@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "detail": "A total decoder can be obtained by serializing time/root/state/prime records beside S_A, but those external labels do not force additive collisions. Making each record a free coordinate preserves data while making the additive set generic.",
+      "id": "OBSX-R22-01-LOSSLESS-LABEL-TAUTOLOGY",
+      "status": "REF"
+    },
+    {
+      "detail": "Cleared rational 122 and 113 signature sets each have E=15, |S+S|=6, |S-S|=7. Energy alone neither detects odd integrality nor excludes the source-containing rational relaxation.",
+      "id": "OBSX-R22-02-RATIONAL-ENERGY-BLINDNESS",
+      "status": "REF"
+    },
+    {
+      "detail": "The exact valuation-one N-prefix state set from 2^N-1 is Sidon for arbitrary N, with E=2N^2-N and doubling (N+1)/2. Local recurrence/root information cannot imply uniform concentration.",
+      "id": "OBSX-R22-03-UNBOUNDED-SIDON-PREFIX",
+      "status": "REF"
+    },
+    {
+      "detail": "Canonical actual-prime slots retain identities but separate different primes. No source law forces cross-slot high energy; anonymous-color projection manufactures collisions and loses the decoder.",
+      "id": "OBSX-R22-04-PRIME-DIRECT-SUM-INDEPENDENCE",
+      "status": "REF"
+    },
+    {
+      "detail": "Deleting the prime-event component from all three cards leaves their additive state/signature calculations and recurrence checks. No decisive prime-essential inequality or target consequence was found.",
+      "id": "OBSX-R22-05-PRIME-DELETION",
+      "status": "REF"
+    },
+    {
+      "detail": "For N-point Sidon prefixes any proper rank-d GAP containing a Freiman-2 image has V>=N(N+1)/2^(d+1). Fixed-rank linear-volume compression fails, but no exact-cycle concentration theorem supplies an incompatible upper bound.",
+      "id": "OBSX-R22-06-GAP-COMPLEXITY-ESCAPE",
+      "status": "REF"
+    },
+    {
+      "detail": "Removing time/root/order makes rotations of 113 additively indistinguishable and prefix signatures for 7/23 collide despite divergent futures. Restoring the data removes the desired compression.",
+      "id": "OBSX-R22-07-LOSSY-ROOT-ORDER-QUOTIENT",
+      "status": "REF"
+    },
+    {
+      "detail": "The 34-step trace 47->23 and the 2^N-1 prefixes are not cyclic sources. They are exact falsifiers for local or fixed-bound premises, never positive evidence for an exact-return contradiction.",
+      "id": "OBSX-R22-08-NONCLOSURE-DOMAIN",
+      "status": "REF"
+    },
+    {
+      "detail": "No external Freiman/inverse/energy theorem is imported with exact constants and arbitrary-p hypothesis map. Fixed-p counts therefore cannot support OBL-UFR-R22-02.",
+      "id": "OBSX-R22-09-ABSENT-UNIFORM-THEOREM",
+      "status": "REF"
+    },
+    {
+      "detail": "No smaller energy, dimension, rank, progression volume, coefficient height or model size decodes to a strictly smaller prompt-typed cyclic target under a standard well-founded measure.",
+      "id": "OBSX-R22-10-MISSING-TARGET-DECODER",
+      "status": "REF"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

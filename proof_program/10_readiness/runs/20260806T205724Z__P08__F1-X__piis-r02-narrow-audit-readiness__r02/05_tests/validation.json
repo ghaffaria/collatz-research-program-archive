@@ -1,0 +1,46 @@
+{
+  "evidence_typing": {
+    "bounded_tests_not_promoted": true,
+    "certificate_present": false,
+    "certificate_verifier_required": false,
+    "external_review_present": false,
+    "formalization_present": false,
+    "identity_not_promoted": true,
+    "r01_advisory_not_promoted": true,
+    "verifier_report_status": "not_applicable_symbolic_packet_no_certificate"
+  },
+  "mathematical_content": {
+    "F1X_open": true,
+    "F1_open": true,
+    "N4_open": true,
+    "N8_earliest_selected_cut": true,
+    "N8_open": true,
+    "R_open": true,
+    "aggregate_completion_metric_absent": true,
+    "and_or_dag_explicit": true,
+    "dependency_deletion_recorded": true,
+    "hostile_cases_scope_only": true,
+    "maturity_claim_scoped": true,
+    "node_count": 39,
+    "node_ledger_complete": true,
+    "root_and_map_locked": true,
+    "six_local_audit_statuses_preserved": true
+  },
+  "package_outcome": "READINESS_OPEN_CUT_PIIS_R02_N8",
+  "preflight": {
+    "current_r02_snapshot": "PASS",
+    "duplicate_absent": "PASS",
+    "historical_p7_snapshot": "PASS",
+    "preserved_r01_snapshot": "PASS",
+    "two_snapshot_replay": "PASS"
+  },
+  "release": {
+    "external_root_release_gate_reached": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "result": "PASS_FOR_REPORTED_OPEN_CUT",
+  "run_id": "20260806T205724Z__P08__F1-X__piis-r02-narrow-audit-readiness__r02",
+  "schema_version": "collatz-p8-piis-r02-readiness-validation/v2",
+  "validation_scope": "identity, completeness, scope typing, DAG/readiness consistency, and release-gate consistency; not a new mathematical audit"
+}

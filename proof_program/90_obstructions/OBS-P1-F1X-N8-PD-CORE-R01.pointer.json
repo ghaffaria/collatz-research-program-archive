@@ -1,0 +1,46 @@
+{
+  "schema_version": "collatz-obstruction-pointer/v1",
+  "pointer_id": "OBS-P1-F1X-N8-PD-CORE-R01",
+  "status": "active-obstruction-set-with-one-unaudited-per-period-envelope-survivor",
+  "scope": "P1 F1-X N8 periodic-divisibility canonical-core triage r01. The exact entries preserve terminal, rational-rotation, negative-denominator, unbounded-period, minimum/lift, envelope-tail, automatic-prefix, and bounded-scan obstructions. They do not refute the envelope lemmas, but the envelope alone cannot be a universal sieve and does not establish uniform-family rejection, core emptiness, either N8 branch exclusion, N8, or any target-reaching theorem.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260807T023055Z__P01__F1-X__n8-pd-r01-canonical-core-empty-triage__r01/03_output/obstruction_ledger.json",
+    "size_bytes": 2893,
+    "sha256": "5a4ce44df22e29b131b9373dbd35d8f7601393b57393c0aabe6deb8fa8f39475"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260807T023055Z__P01__F1-X__n8-pd-r01-canonical-core-empty-triage__r01/08_manifest/manifest.json",
+    "sha256": "6de400902d533b42885fec3d6183d41555957f34fc87121cf9026f1a4bf4dcea"
+  },
+  "entry_ids": [
+    "TERMINAL-CORE",
+    "RATIONAL-ROTATIONS",
+    "NEGATIVE-DENOMINATOR",
+    "PROPER-POWER-PRIMITIVITY",
+    "P-EQUALS-ONE",
+    "UNBOUNDED-P",
+    "MINIMUM-AND-LIFTS",
+    "TARGET-BOUNDARY",
+    "OBSX-PD-CORE-R01-ENVELOPE-TAIL",
+    "OBSX-PD-CORE-R01-PREFIX-RECORD-AUTOMATIC",
+    "OBS-PD-CORE-R01-P14-WORD-SCAN",
+    "CERT-C-PD-CORE-R01-P200-START-SCAN",
+    "OBS-PD-CORE-R01-OPEN"
+  ],
+  "survivor_id": "R01-PER-PERIOD-DISTINCT-STATE-ENVELOPE",
+  "survivor_status": "DEF-C/LEM-C candidate-complete author-side; independent symbolic audit absent",
+  "decisive_open_cut": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+  "open_obligations": [
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE"
+  ],
+  "root_state": {
+    "N8": "open",
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open"
+  },
+  "recorded_at_utc": "2026-08-07T02:57:31Z"
+}

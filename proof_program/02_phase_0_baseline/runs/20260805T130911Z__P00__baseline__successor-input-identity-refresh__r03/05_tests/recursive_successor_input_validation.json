@@ -1,0 +1,955 @@
+{
+  "argv_command": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/05_tests/validate_successor_input.py [LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03 --prefreeze-output-dir [LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/05_tests",
+  "candidate_input_complete": true,
+  "checker": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/05_tests/validate_successor_input.py",
+    "hardlink_count": 1,
+    "identity": "p0-successor-input-identity-refresh-checker/v1",
+    "mode_octal": "0644",
+    "sha256": "667ebea010d062e28ee8d00d80f34f8510c18e47df4f209e48d4f5389f8a9bc3",
+    "size_bytes": 76784,
+    "writable_mode_bits": true
+  },
+  "checks": [
+    {
+      "errors": [],
+      "evidence": {
+        "contract": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/01_contract/detached_validation_contract.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "af6ca2b4d7d196a3783673602f6f60aca3141a44efb0fb85eb547fdbc6f3c28f",
+          "size_bytes": 3648,
+          "writable_mode_bits": true
+        },
+        "desired_verdict_supplied": false,
+        "external_attestation_contract": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/01_contract/external_gate_attestation_contract.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "bcf7483e97d05a3e1aabe4606b41373bac6f51c1b823783deb83119600cccc1c",
+          "size_bytes": 2737,
+          "writable_mode_bits": true
+        }
+      },
+      "name": "detached_validation_contract",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "derived_p0_refresh_authorization": "AUTHORIZED",
+        "records_passed": 14,
+        "records_total": 14,
+        "source_identity": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/source_identity_replay.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "e6088d80e6e958a836a00248f84b4d684839601dc6cf924a42a72cc3620d6da3",
+          "size_bytes": 6203,
+          "writable_mode_bits": true
+        }
+      },
+      "name": "governance_source_identity_and_authorization",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "classification": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/predecessor_replay_classification.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "3e572ed1fb5087713b4c56f202706dd644ce47ec83de91ab9ab58ccd0621aa64",
+          "size_bytes": 39471,
+          "writable_mode_bits": true
+        },
+        "failure_count": 4,
+        "failure_set": [
+          "00_governance/state/CURRENT_STATE.md",
+          "00_governance/state/branch_registry.jsonl",
+          "00_governance/state/phase_registry.jsonl",
+          "00_governance/state/program_state.json"
+        ],
+        "package": {
+          "actual_regular_files": 24,
+          "entry_failures": [],
+          "exact_file_set": true,
+          "expected_regular_files": 24,
+          "forbidden_nodes": [],
+          "hardlinks": [],
+          "manifest": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.json",
+            "hardlink_count": 1,
+            "mode_octal": "0444",
+            "sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f",
+            "size_bytes": 7579,
+            "writable_mode_bits": false
+          },
+          "manifest_entries": 22,
+          "manifest_sidecar": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.sha256",
+            "hardlink_count": 1,
+            "mode_octal": "0444",
+            "sha256": "d3a9ff71ce07a5bbbfea69ee17da1d53870d2fde711c8019b49f816786abec74",
+            "size_bytes": 80,
+            "writable_mode_bits": false
+          },
+          "nonregular_nodes": [],
+          "opaque_binary_files": [],
+          "result": "PASS",
+          "run_id": "20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+          "run_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+          "symlinks": [],
+          "writable_nodes": []
+        },
+        "recursive_replay": "42/46 PASS",
+        "target_count": 46,
+        "unexpected_mismatches": 0,
+        "unique_path_count": 46
+      },
+      "name": "predecessor_package_and_historical_recursive_replay",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "P0_gate_sidecar": {
+          "expected_line": "fb161fe3252e38d68e84143a813d7a02222ceb4332537173af741c225eb9705d  20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.json",
+          "observed_line": "fb161fe3252e38d68e84143a813d7a02222ceb4332537173af741c225eb9705d  20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.json",
+          "result": "PASS",
+          "sidecar": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.sha256",
+            "hardlink_count": 1,
+            "mode_octal": "0644",
+            "sha256": "1b86ca40961cf32c19ddf917b6fafc11ab076341819cc2e5a821448ec22ecaff",
+            "size_bytes": 144,
+            "writable_mode_bits": true
+          },
+          "target": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.json",
+            "hardlink_count": 1,
+            "mode_octal": "0644",
+            "sha256": "fb161fe3252e38d68e84143a813d7a02222ceb4332537173af741c225eb9705d",
+            "size_bytes": 21356,
+            "writable_mode_bits": true
+          }
+        },
+        "P2_audit_sidecar": {
+          "expected_line": "ec2010ed83c6eecb0f9a7fc8d749e23c95bba063288cda1755915d30a4db26b1  audit_seal.json",
+          "observed_line": "ec2010ed83c6eecb0f9a7fc8d749e23c95bba063288cda1755915d30a4db26b1  audit_seal.json",
+          "result": "PASS",
+          "sidecar": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/audit_seal.sha256",
+            "hardlink_count": 1,
+            "mode_octal": "0444",
+            "sha256": "ec773571e37b3061e72a923099f938a35c21f1d96ef7638aef0f2eb72c7fb8a5",
+            "size_bytes": 82,
+            "writable_mode_bits": false
+          },
+          "target": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/audit_seal.json",
+            "hardlink_count": 1,
+            "mode_octal": "0444",
+            "sha256": "ec2010ed83c6eecb0f9a7fc8d749e23c95bba063288cda1755915d30a4db26b1",
+            "size_bytes": 10208,
+            "writable_mode_bits": false
+          }
+        },
+        "P2_memo_sidecar_rows": 6,
+        "P2_synthesis_sidecar": {
+          "expected_line": "7b4951c6fd7b0703a354af40f4d5ff4f069831548d35782725915439edd38a09  synthesis_packet_v2.json",
+          "observed_line": "7b4951c6fd7b0703a354af40f4d5ff4f069831548d35782725915439edd38a09  synthesis_packet_v2.json",
+          "result": "PASS",
+          "sidecar": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis_successor/synthesis_packet_v2.sha256",
+            "hardlink_count": 1,
+            "mode_octal": "0444",
+            "sha256": "021ee143c7fd6a08d49727017eef8688aeba07bac0ed7ebc413ee7678cb0d03b",
+            "size_bytes": 91,
+            "writable_mode_bits": false
+          },
+          "target": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis_successor/synthesis_packet_v2.json",
+            "hardlink_count": 1,
+            "mode_octal": "0444",
+            "sha256": "7b4951c6fd7b0703a354af40f4d5ff4f069831548d35782725915439edd38a09",
+            "size_bytes": 12602,
+            "writable_mode_bits": false
+          }
+        },
+        "P3_registered_state": {
+          "P3_started": false,
+          "admissible_for_P3_integration": false,
+          "integration_started": false,
+          "status": "NO_ADMISSIBLE_P3_INTEGRATION_INPUT"
+        },
+        "explicit_records": {
+          "P2_sidecars_and_seals.audit_seal": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/audit_seal.json",
+            "actual_sha256": "ec2010ed83c6eecb0f9a7fc8d749e23c95bba063288cda1755915d30a4db26b1",
+            "actual_size_bytes": 10208,
+            "artifact_id": null,
+            "declared_sha256": "ec2010ed83c6eecb0f9a7fc8d749e23c95bba063288cda1755915d30a4db26b1",
+            "declared_size_bytes": 10208,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "P2_sidecars_and_seals.audit_seal_sidecar": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/audit_seal.sha256",
+            "actual_sha256": "ec773571e37b3061e72a923099f938a35c21f1d96ef7638aef0f2eb72c7fb8a5",
+            "actual_size_bytes": 82,
+            "artifact_id": null,
+            "declared_sha256": "ec773571e37b3061e72a923099f938a35c21f1d96ef7638aef0f2eb72c7fb8a5",
+            "declared_size_bytes": 82,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "P2_sidecars_and_seals.memo_hashes": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memo_hashes.sha256",
+            "actual_sha256": "a50c55e7fb57db33c871bd0c4f0a053c0adae07044085163bbf7c7fad3838f60",
+            "actual_size_bytes": 534,
+            "artifact_id": null,
+            "declared_sha256": "a50c55e7fb57db33c871bd0c4f0a053c0adae07044085163bbf7c7fad3838f60",
+            "declared_size_bytes": 534,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "P2_sidecars_and_seals.memo_seals": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memo_seals.json",
+            "actual_sha256": "810de7bb8bf8c9a8d43eb515874c7034a7cfe24f707e224e5fdee4c81b79d8d4",
+            "actual_size_bytes": 6855,
+            "artifact_id": null,
+            "declared_sha256": "810de7bb8bf8c9a8d43eb515874c7034a7cfe24f707e224e5fdee4c81b79d8d4",
+            "declared_size_bytes": 6855,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "P2_sidecars_and_seals.synthesis_seal": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/synthesis_seal.json",
+            "actual_sha256": "f1bbabc7d99cd34ad56d57ea71a3ee7742c99f16a7fe3e68a99b672b2f91c042",
+            "actual_size_bytes": 5300,
+            "artifact_id": null,
+            "declared_sha256": "f1bbabc7d99cd34ad56d57ea71a3ee7742c99f16a7fe3e68a99b672b2f91c042",
+            "declared_size_bytes": 5300,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "P2_sidecars_and_seals.synthesis_successor": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis_successor/synthesis_packet_v2.json",
+            "actual_sha256": "7b4951c6fd7b0703a354af40f4d5ff4f069831548d35782725915439edd38a09",
+            "actual_size_bytes": 12602,
+            "artifact_id": null,
+            "declared_sha256": "7b4951c6fd7b0703a354af40f4d5ff4f069831548d35782725915439edd38a09",
+            "declared_size_bytes": 12602,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "P2_sidecars_and_seals.synthesis_successor_sidecar": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis_successor/synthesis_packet_v2.sha256",
+            "actual_sha256": "021ee143c7fd6a08d49727017eef8688aeba07bac0ed7ebc413ee7678cb0d03b",
+            "actual_size_bytes": 91,
+            "artifact_id": null,
+            "declared_sha256": "021ee143c7fd6a08d49727017eef8688aeba07bac0ed7ebc413ee7678cb0d03b",
+            "declared_size_bytes": 91,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "controller_only_target_provenance.S02": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S02.md",
+            "actual_sha256": "78aea4e7436ef7a702cef5c1aa3b0755163056339fc5ef8381a821c0f3f28238",
+            "actual_size_bytes": 7470,
+            "artifact_id": null,
+            "declared_sha256": "78aea4e7436ef7a702cef5c1aa3b0755163056339fc5ef8381a821c0f3f28238",
+            "declared_size_bytes": 7470,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "controller_only_target_provenance.open_obligations": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/open_obligations.md",
+            "actual_sha256": "6011cfdf261152ecc745b35af925771eaea307d87781ac2172f158407531cbed",
+            "actual_size_bytes": 1622,
+            "artifact_id": null,
+            "declared_sha256": "6011cfdf261152ecc745b35af925771eaea307d87781ac2172f158407531cbed",
+            "declared_size_bytes": 1622,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "controller_only_target_provenance.p3_input_proposal": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/p3_input_proposal.json",
+            "actual_sha256": "7a418f4dfe0432c613433a042d01915f89a54ab494780952822aeee03e524752",
+            "actual_size_bytes": 7984,
+            "artifact_id": null,
+            "declared_sha256": "7a418f4dfe0432c613433a042d01915f89a54ab494780952822aeee03e524752",
+            "declared_size_bytes": 7984,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "predecessor_handoffs_and_gate.P0_gate": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.json",
+            "actual_sha256": "fb161fe3252e38d68e84143a813d7a02222ceb4332537173af741c225eb9705d",
+            "actual_size_bytes": 21356,
+            "artifact_id": null,
+            "declared_sha256": "fb161fe3252e38d68e84143a813d7a02222ceb4332537173af741c225eb9705d",
+            "declared_size_bytes": 21356,
+            "mode_octal": "0644",
+            "result": "PASS",
+            "writable_mode_bits": true
+          },
+          "predecessor_handoffs_and_gate.P0_gate_sidecar": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.sha256",
+            "actual_sha256": "1b86ca40961cf32c19ddf917b6fafc11ab076341819cc2e5a821448ec22ecaff",
+            "actual_size_bytes": 144,
+            "artifact_id": null,
+            "declared_sha256": "1b86ca40961cf32c19ddf917b6fafc11ab076341819cc2e5a821448ec22ecaff",
+            "declared_size_bytes": 144,
+            "mode_octal": "0644",
+            "result": "PASS",
+            "writable_mode_bits": true
+          },
+          "predecessor_handoffs_and_gate.P1_handoff": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/09_handoff/handoff.json",
+            "actual_sha256": "85ae073caf52666da1fa30db0de97daa469e50594a6feb207bd9ab34eb14660f",
+            "actual_size_bytes": 11797,
+            "artifact_id": null,
+            "declared_sha256": "85ae073caf52666da1fa30db0de97daa469e50594a6feb207bd9ab34eb14660f",
+            "declared_size_bytes": 11797,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "predecessor_handoffs_and_gate.P2_handoff": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/handoff.json",
+            "actual_sha256": "c5a39c7a4279c20cae06b76b3ee6e1d00bb32373a458957faf54d7bfa8d4485b",
+            "actual_size_bytes": 21634,
+            "artifact_id": null,
+            "declared_sha256": "c5a39c7a4279c20cae06b76b3ee6e1d00bb32373a458957faf54d7bfa8d4485b",
+            "declared_size_bytes": 21634,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          }
+        },
+        "packages": {
+          "P0": {
+            "actual_regular_files": 24,
+            "entry_failures": [],
+            "exact_file_set": true,
+            "expected_regular_files": 24,
+            "forbidden_nodes": [],
+            "hardlinks": [],
+            "manifest": {
+              "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.json",
+              "hardlink_count": 1,
+              "mode_octal": "0444",
+              "sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f",
+              "size_bytes": 7579,
+              "writable_mode_bits": false
+            },
+            "manifest_entries": 22,
+            "manifest_sidecar": {
+              "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.sha256",
+              "hardlink_count": 1,
+              "mode_octal": "0444",
+              "sha256": "d3a9ff71ce07a5bbbfea69ee17da1d53870d2fde711c8019b49f816786abec74",
+              "size_bytes": 80,
+              "writable_mode_bits": false
+            },
+            "nonregular_nodes": [],
+            "opaque_binary_files": [],
+            "result": "PASS",
+            "run_id": "20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+            "run_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+            "symlinks": [],
+            "writable_nodes": []
+          },
+          "P1": {
+            "actual_regular_files": 58,
+            "entry_failures": [],
+            "exact_file_set": true,
+            "expected_regular_files": 58,
+            "forbidden_nodes": [],
+            "hardlinks": [],
+            "manifest": {
+              "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/08_manifest/manifest.json",
+              "hardlink_count": 1,
+              "mode_octal": "0444",
+              "sha256": "806533bff06b3db95048870d0c6f06da44f394cd1020b3f0e77bc1349f7607ae",
+              "size_bytes": 14781,
+              "writable_mode_bits": false
+            },
+            "manifest_entries": 56,
+            "manifest_sidecar": {
+              "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/08_manifest/manifest.sha256",
+              "hardlink_count": 1,
+              "mode_octal": "0444",
+              "sha256": "3bd537ec1039555f17549cf45fb0794420b0f137a8161994ee6bf1ef0737fa63",
+              "size_bytes": 80,
+              "writable_mode_bits": false
+            },
+            "nonregular_nodes": [],
+            "opaque_binary_files": [],
+            "result": "PASS",
+            "run_id": "20260805T084552Z__P01__F1-X__mechanism-triage__r01",
+            "run_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01",
+            "symlinks": [],
+            "writable_nodes": []
+          },
+          "P2": {
+            "actual_regular_files": 161,
+            "entry_failures": [],
+            "exact_file_set": true,
+            "expected_regular_files": 161,
+            "forbidden_nodes": [],
+            "hardlinks": [],
+            "manifest": {
+              "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/08_manifest/manifest.json",
+              "hardlink_count": 1,
+              "mode_octal": "0444",
+              "sha256": "2cecbf38e00ee5ade17085fce2bcbf38199afe92d24ecc3829f2a7cfc2ff3623",
+              "size_bytes": 39257,
+              "writable_mode_bits": false
+            },
+            "manifest_entries": 159,
+            "manifest_sidecar": {
+              "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/08_manifest/manifest.sha256",
+              "hardlink_count": 1,
+              "mode_octal": "0444",
+              "sha256": "ef972c72128f395ed7e1226225260f761a70519976f62b4aab51444bc323cfe2",
+              "size_bytes": 80,
+              "writable_mode_bits": false
+            },
+            "nonregular_nodes": [],
+            "opaque_binary_files": [],
+            "result": "PASS",
+            "run_id": "20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01",
+            "run_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01",
+            "symlinks": [],
+            "writable_nodes": []
+          }
+        },
+        "upstream_ledger": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/upstream_identity_replay.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "febcaf260567e39d9b78e8f5afca2a3bb8df9b0551dcab36f3f266e83ad8cf0f",
+          "size_bytes": 28334,
+          "writable_mode_bits": true
+        }
+      },
+      "name": "explicit_frozen_upstream_packages",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "manifest": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+          "hardlink_count": 1,
+          "mode_octal": "0444",
+          "sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1",
+          "size_bytes": 14286,
+          "writable_mode_bits": false
+        },
+        "passed": 29,
+        "total": 29,
+        "writable_reference_count": 11
+      },
+      "name": "predecessor_common_inputs",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "accepted_attempt": "attempt-01",
+        "attempt_ledger": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/snapshot_attempt_ledger.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "0659a78ef6512e28c3c1b2e913a2855794a2fe7d8e835090b2d1fa53a8d40148",
+          "size_bytes": 8975,
+          "writable_mode_bits": true
+        },
+        "attempts_used": 1,
+        "bundle_sha256": "bbb5d909146d7d60ed2f83d763e686767cacb4774f4cf96e140c15d5a0ebca7f",
+        "current_live_state_inventory": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/current_live_state_inventory.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "ddde60af07769773a91ec6deb3f8cb1fa8c2377067391197a51cf75a1f7496af",
+          "size_bytes": 2219,
+          "writable_mode_bits": true
+        },
+        "inventory": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/immutable_snapshot_inventory.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "8f16b3b273d6f65317b6d75ed8d17a344342dc8ea50b424490786e2afe31db22",
+          "size_bytes": 3490,
+          "writable_mode_bits": true
+        },
+        "semantic_replay": {
+          "branch_registry_records": 13,
+          "checks": {
+            "branch_registry_f1x_open": true,
+            "current_state_math_open": true,
+            "current_state_p1_identity": true,
+            "current_state_p2_identity": true,
+            "current_state_structure": true,
+            "phase_registry_p1_sealed": true,
+            "phase_registry_p2_sealed": true,
+            "phase_registry_p3_blocked": true,
+            "program_state_explicit_successor_route": true,
+            "program_state_math_open": true,
+            "program_state_p1_identity": true,
+            "program_state_p1_zero_survivor": true,
+            "program_state_p2_audit": true,
+            "program_state_p2_identity": true,
+            "program_state_p3_blocked": true,
+            "program_state_schema": true
+          },
+          "phase_registry_records": 21,
+          "result": "PASS"
+        },
+        "snapshots": [
+          {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/state_snapshot/attempt-01/program_state.json",
+            "actual_sha256": "970c6ae71f68a45f3681f51788fa651dc3b80b7777a4777ec8103c1ef59b319b",
+            "actual_size_bytes": 1981,
+            "artifact_id": "STATE-SNAPSHOT-program_state.json",
+            "declared_sha256": "970c6ae71f68a45f3681f51788fa651dc3b80b7777a4777ec8103c1ef59b319b",
+            "declared_size_bytes": 1981,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/state_snapshot/attempt-01/CURRENT_STATE.md",
+            "actual_sha256": "626de7d2610bb137e6799647c4e88d7f34f9ff631e6cb71eb232b21daa354208",
+            "actual_size_bytes": 2295,
+            "artifact_id": "STATE-SNAPSHOT-CURRENT_STATE.md",
+            "declared_sha256": "626de7d2610bb137e6799647c4e88d7f34f9ff631e6cb71eb232b21daa354208",
+            "declared_size_bytes": 2295,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/state_snapshot/attempt-01/phase_registry.jsonl",
+            "actual_sha256": "0dc333aaeae4af62c5567b09cfed606da9beb3b54b90fe45390b67e6959f9a0d",
+            "actual_size_bytes": 11537,
+            "artifact_id": "STATE-SNAPSHOT-phase_registry.jsonl",
+            "declared_sha256": "0dc333aaeae4af62c5567b09cfed606da9beb3b54b90fe45390b67e6959f9a0d",
+            "declared_size_bytes": 11537,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/state_snapshot/attempt-01/branch_registry.jsonl",
+            "actual_sha256": "d5493e9943f9b4f928cba92abda14fc9e930286100643c2c9830b04472b1f74a",
+            "actual_size_bytes": 9172,
+            "artifact_id": "STATE-SNAPSHOT-branch_registry.jsonl",
+            "declared_sha256": "d5493e9943f9b4f928cba92abda14fc9e930286100643c2c9830b04472b1f74a",
+            "declared_size_bytes": 9172,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          }
+        ]
+      },
+      "name": "coherent_immutable_state_snapshot",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "common_manifest": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "f0a292a64cfc7dc47cc91bb3f9f3cd51413a3c1b697afec20e6a158d90795d1d",
+          "size_bytes": 21542,
+          "writable_mode_bits": true
+        },
+        "common_shared_input_count": 39,
+        "external_writable_mode_count": 14,
+        "forbidden_dependency_intersection": [],
+        "ledger_common_cross_binding": true,
+        "ledger_entry_count": 38,
+        "records_passed": 40,
+        "records_total": 40,
+        "successor_ledger": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/successor_replay_critical_inputs.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "b20bc1ea2e7dc29581288c74e51119f558ef7aced6e8e12e7805f0e5f6972506",
+          "size_bytes": 20788,
+          "writable_mode_bits": true
+        }
+      },
+      "name": "recursive_successor_replay_critical_inputs",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "common_manifest_record": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "actual_sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "actual_size_bytes": 3294,
+          "artifact_id": "TARGET-CARD",
+          "declared_sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "declared_size_bytes": 3294,
+          "mode_octal": "0644",
+          "result": "PASS",
+          "writable_mode_bits": true
+        },
+        "missing_markers": [],
+        "provenance_ledger": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/target_card_provenance_ledger.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "aa1ba4676be1d7da0bde3a900644be4bc503c7e5eee08915442b9e73c755d466",
+          "size_bytes": 2547,
+          "writable_mode_bits": true
+        },
+        "provenance_sources": {
+          "P2_P3_proposal": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/p3_input_proposal.json",
+            "actual_sha256": "7a418f4dfe0432c613433a042d01915f89a54ab494780952822aeee03e524752",
+            "actual_size_bytes": 7984,
+            "artifact_id": null,
+            "declared_sha256": "7a418f4dfe0432c613433a042d01915f89a54ab494780952822aeee03e524752",
+            "declared_size_bytes": 7984,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "P2_S02": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S02.md",
+            "actual_sha256": "78aea4e7436ef7a702cef5c1aa3b0755163056339fc5ef8381a821c0f3f28238",
+            "actual_size_bytes": 7470,
+            "artifact_id": null,
+            "declared_sha256": "78aea4e7436ef7a702cef5c1aa3b0755163056339fc5ef8381a821c0f3f28238",
+            "declared_size_bytes": 7470,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          },
+          "P2_open_obligations": {
+            "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/open_obligations.md",
+            "actual_sha256": "6011cfdf261152ecc745b35af925771eaea307d87781ac2172f158407531cbed",
+            "actual_size_bytes": 1622,
+            "artifact_id": null,
+            "declared_sha256": "6011cfdf261152ecc745b35af925771eaea307d87781ac2172f158407531cbed",
+            "declared_size_bytes": 1622,
+            "mode_octal": "0444",
+            "result": "PASS",
+            "writable_mode_bits": false
+          }
+        },
+        "required_markers": 47,
+        "source_p2_s02_sha256": "78aea4e7436ef7a702cef5c1aa3b0755163056339fc5ef8381a821c0f3f28238",
+        "target_card": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "writable_mode_bits": true
+        }
+      },
+      "name": "deterministic_target_card_and_provenance",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "installed": {
+          "absolute_path": "[LOCAL_USER_HOME]/.codex/skills/the-mind-of-a-mathematician",
+          "file_count": 8,
+          "files": [
+            {
+              "relative_path": "SKILL.md",
+              "sha256": "b51b91ad06f2548ade06b3ab24b608d845ed54444ede331e353bc0a127a0e269",
+              "size_bytes": 10579
+            },
+            {
+              "relative_path": "agents/openai.yaml",
+              "sha256": "966a1a626caa6ac34322cbfdff1ed787d37f468ba746e8441a0a04cd3cd65d8d",
+              "size_bytes": 284
+            },
+            {
+              "relative_path": "references/creative-reasoning-workflow.md",
+              "sha256": "cf1eacb21680e4839c2062a2efe4d86adf28926fcae79d428cba0fab8bc8d8e2",
+              "size_bytes": 14812
+            },
+            {
+              "relative_path": "references/evaluation-protocol.md",
+              "sha256": "524974ad57f63354eb1272fbe8551c921a67f0f4b4a1e0466a93f454acbf4a93",
+              "size_bytes": 11475
+            },
+            {
+              "relative_path": "references/historical-proof-patterns.md",
+              "sha256": "c9d920c41ff7f4c9ce7f08e5c1e374f1c2d04b9f6cc653df2f978b0c0bf93eca",
+              "size_bytes": 22341
+            },
+            {
+              "relative_path": "references/proof-architecture-routing.md",
+              "sha256": "5036c672686ad43fa028e11579d35128aa3d8463125cb6db211ba805b7d9138b",
+              "size_bytes": 19208
+            },
+            {
+              "relative_path": "references/representation-families-and-falsifiers.md",
+              "sha256": "1eea0f585bd787788b758f365733b1731791bcca6ae84d390d11ed8a3198a59b",
+              "size_bytes": 29700
+            },
+            {
+              "relative_path": "references/tool-invention-protocol.md",
+              "sha256": "a7c07fbfbe7a4b5260ff6636f3e0f1381d11fbf43090cd4cd34e21e8aa7d958e",
+              "size_bytes": 10046
+            }
+          ],
+          "total_size_bytes": 118445,
+          "tree_sha256": "228589002b4efe62d75dfafa1a13c5d3a0cbbe2bd740b7815b3f7a457c55fa13"
+        },
+        "ledger": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/the_mind_tree_identity.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "94892fb8dcc5b9710432ec5e289d431aae9c4fb9984d8e85b0a45194f69609f6",
+          "size_bytes": 5652,
+          "writable_mode_bits": true
+        },
+        "source_local": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/codex_skills/the-mind-of-a-mathematician",
+          "file_count": 8,
+          "files": [
+            {
+              "relative_path": "SKILL.md",
+              "sha256": "b51b91ad06f2548ade06b3ab24b608d845ed54444ede331e353bc0a127a0e269",
+              "size_bytes": 10579
+            },
+            {
+              "relative_path": "agents/openai.yaml",
+              "sha256": "966a1a626caa6ac34322cbfdff1ed787d37f468ba746e8441a0a04cd3cd65d8d",
+              "size_bytes": 284
+            },
+            {
+              "relative_path": "references/creative-reasoning-workflow.md",
+              "sha256": "cf1eacb21680e4839c2062a2efe4d86adf28926fcae79d428cba0fab8bc8d8e2",
+              "size_bytes": 14812
+            },
+            {
+              "relative_path": "references/evaluation-protocol.md",
+              "sha256": "524974ad57f63354eb1272fbe8551c921a67f0f4b4a1e0466a93f454acbf4a93",
+              "size_bytes": 11475
+            },
+            {
+              "relative_path": "references/historical-proof-patterns.md",
+              "sha256": "c9d920c41ff7f4c9ce7f08e5c1e374f1c2d04b9f6cc653df2f978b0c0bf93eca",
+              "size_bytes": 22341
+            },
+            {
+              "relative_path": "references/proof-architecture-routing.md",
+              "sha256": "5036c672686ad43fa028e11579d35128aa3d8463125cb6db211ba805b7d9138b",
+              "size_bytes": 19208
+            },
+            {
+              "relative_path": "references/representation-families-and-falsifiers.md",
+              "sha256": "1eea0f585bd787788b758f365733b1731791bcca6ae84d390d11ed8a3198a59b",
+              "size_bytes": 29700
+            },
+            {
+              "relative_path": "references/tool-invention-protocol.md",
+              "sha256": "a7c07fbfbe7a4b5260ff6636f3e0f1381d11fbf43090cd4cd34e21e8aa7d958e",
+              "size_bytes": 10046
+            }
+          ],
+          "total_size_bytes": 118445,
+          "tree_sha256": "228589002b4efe62d75dfafa1a13c5d3a0cbbe2bd740b7815b3f7a457c55fa13"
+        }
+      },
+      "name": "the_mind_tree_identity",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "assessment": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/transition_authorization_assessment.md",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "dc76e4ff58928a2d2ed5f6a394c772f1ee252e48ac3cec36e36fdf988d4c171a",
+          "size_bytes": 2468,
+          "writable_mode_bits": true
+        },
+        "governance_derivation": "AUTHORIZED",
+        "p0_refresh_authorization": "AUTHORIZED",
+        "p1_launch_started": false,
+        "p1_successor_transition_admissibility": "ADMISSIBLE",
+        "state_registry_derivation": "ADMISSIBLE"
+      },
+      "name": "transition_authorization_and_no_launch",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "capability_probe": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/07_environment/environment_isolation_capability_probe.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "efa114c4c9d0758d32910478fd42574491d09097eb498b29295873d03c9f16d1",
+          "size_bytes": 1933,
+          "writable_mode_bits": true
+        },
+        "sandbox_environment_marker": "not-set",
+        "sandbox_profile": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/01_contract/detached_readonly.sb",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "b3318b2f4484927acef794956ce5dc4db91135c8f77250ba48a49e50f678687f",
+          "size_bytes": 104,
+          "writable_mode_bits": true
+        }
+      },
+      "name": "detached_validation_capability",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "actual": {
+          "P1": [
+            "20260805T084552Z__P01__F1-X__mechanism-triage__r01"
+          ],
+          "P2": [
+            "20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01"
+          ],
+          "P3": [],
+          "P4": [],
+          "P5": [],
+          "P6": [],
+          "P7": [],
+          "P8": [],
+          "P9": []
+        },
+        "inventory": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/downstream_run_inventory.json",
+          "hardlink_count": 1,
+          "mode_octal": "0644",
+          "sha256": "582465bb7b955b8b375cc05481a53b965415ff36e6608665420708e97b3db49b",
+          "size_bytes": 606,
+          "writable_mode_bits": true
+        },
+        "statement": "No new P1, P2, P3, P4, or downstream run was launched by this task."
+      },
+      "name": "no_downstream_launch",
+      "status": "PASS"
+    },
+    {
+      "errors": [],
+      "evidence": {
+        "F1": "open",
+        "F1-X": "open",
+        "R": "open",
+        "proof_candidate": "none",
+        "root_release_gate": "FAIL",
+        "state_registry_semantic_replay": {
+          "branch_registry_records": 13,
+          "checks": {
+            "branch_registry_f1x_open": true,
+            "current_state_math_open": true,
+            "current_state_p1_identity": true,
+            "current_state_p2_identity": true,
+            "current_state_structure": true,
+            "phase_registry_p1_sealed": true,
+            "phase_registry_p2_sealed": true,
+            "phase_registry_p3_blocked": true,
+            "program_state_explicit_successor_route": true,
+            "program_state_math_open": true,
+            "program_state_p1_identity": true,
+            "program_state_p1_zero_survivor": true,
+            "program_state_p2_audit": true,
+            "program_state_p2_identity": true,
+            "program_state_p3_blocked": true,
+            "program_state_schema": true
+          },
+          "phase_registry_records": 21,
+          "result": "PASS"
+        }
+      },
+      "name": "unchanged_mathematical_status",
+      "status": "PASS"
+    }
+  ],
+  "command": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/05_tests/validate_successor_input.py [LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03 --prefreeze-output-dir [LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/05_tests",
+  "contract": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/01_contract/detached_validation_contract.json",
+    "hardlink_count": 1,
+    "mode_octal": "0644",
+    "sha256": "af6ca2b4d7d196a3783673602f6f60aca3141a44efb0fb85eb547fdbc6f3c28f",
+    "size_bytes": 3648,
+    "writable_mode_bits": true
+  },
+  "derived_verdict": "PREFREEZE_PASS",
+  "failed_checks": [],
+  "final_manifest": null,
+  "mathematical_status": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "mode": "author-side-prefreeze",
+  "nonlaunch_statement": "No new P1, P2, P3, P4, or downstream run was launched by this task.",
+  "p0_refresh_authorization": "AUTHORIZED",
+  "p1_launch_started": false,
+  "p1_successor_transition_admissibility": "ADMISSIBLE",
+  "result": "PASS",
+  "run_id": "20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03",
+  "run_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03",
+  "runtime": {
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "python_executable": "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "python_version": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+    "pythondontwritebytecode": "1",
+    "sandbox_marker": "not-set"
+  },
+  "sandbox_profile": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/01_contract/detached_readonly.sb",
+    "hardlink_count": 1,
+    "mode_octal": "0644",
+    "sha256": "b3318b2f4484927acef794956ce5dc4db91135c8f77250ba48a49e50f678687f",
+    "size_bytes": 104,
+    "writable_mode_bits": true
+  },
+  "schema_version": "collatz-p0-refresh-validator-raw-report/v1",
+  "successor_input_manifest": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+    "hardlink_count": 1,
+    "mode_octal": "0644",
+    "sha256": "f0a292a64cfc7dc47cc91bb3f9f3cd51413a3c1b697afec20e6a158d90795d1d",
+    "size_bytes": 21542,
+    "writable_mode_bits": true
+  },
+  "successor_input_ready": false,
+  "timing": {
+    "duration_ms": 172.164,
+    "ended_at_utc": "2026-08-05T13:38:48.811725Z",
+    "started_at_utc": "2026-08-05T13:38:48.651633Z"
+  }
+}

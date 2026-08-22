@@ -1,0 +1,221 @@
+{
+  "assumptions": [
+    "Prompt-locked exact odd-only cyclic-return semantics, q/c equations, cancellation signs/zeros/units/kappa, d/B numerators, original-minimum tag, terminal/proper-power/rotation/C2 typing, and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r16 package is the immediate mathematical handoff; r01-r16 claims remain at exact scopes and statuses.",
+    "The displayed elliptic curve and rational fiber calculations use exact integer/rational algebra only. Minimal-model, conductor, residual-image, modularity, automorphy, level-lowering, and finiteness theorems are not assumed.",
+    "Rational words and prefixes are diagnostics and are not assumed prompt-typed integer cycles.",
+    "All r17 calculations and route decisions are discovery-side observations, candidate lemmas, obstructions, or author-side REF labels pending independent review."
+  ],
+  "bridge_deficits": [
+    "The explicit elliptic curve retains only p,A,d and loses the valuation word, cyclic root, states, q/c data, and actual-prime cancellation identities.",
+    "Displayed discriminant is not a minimal discriminant or conductor calculation; reduction types and local inertial data at all bad/source primes are absent.",
+    "Residual irreducibility and reducible/CM/dihedral/exceptional/small-image branches are not uniformly controlled for the deterministic ell policy.",
+    "No verbatim external arithmetic-geometry theorem with provenance and complete hypothesis map is imported; conjectural uniformity cannot be used.",
+    "The fixed-word cycle fiber has growing presentation and its bounded-dimensional quotient loses decisive source information; its exact calculation is a prior determinant/normal-form alias.",
+    "No two independently justified classifications are disjoint for every arbitrary-period source, and no smaller prompt-typed target under a standard well-founded measure is decoded."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R17-01-DISPLAYED-FREY-CURVE-INVARIANTS: for a=3^p,d=2^A-3^p>0, E:y^2=x(x-a)(x+d) is a nonsingular integral displayed model with Delta=16*a^2*d^2*(a+d)^2=2^(2A+4)*3^(2p)*d^2 and c4=16*(a^2+a*d+d^2). Candidate-complete author-side polynomial identity only; minimality, conductor and target connection remain open.",
+    "LEM-C-UFR-R17-02-PERIOD-SLACK-COMPRESSION-COLLISION: AG-R17-A depends only on (p,A); hence sources sharing (p,A) have the same curve. The explicit rational words (1,2,2) and (1,1,3) witness loss of word/root/state semantics. Candidate author-side obstruction to this compiler, not a Collatz result.",
+    "LEM-C-UFR-R17-03-RESIDUAL-INTERFACE-BOUNDARY: E[ell] would supply a two-dimensional residual representation with cyclotomic determinant under standard elliptic-curve theory, but exact theorem provenance is NOT_IMPORTED and no irreducibility, local-type, conductor, image-classification, or exception theorem is supplied. Candidate interface only.",
+    "LEM-C-UFR-R17-04-FIXED-WORD-RATIONAL-CYCLE-FIBER: for fixed b with d nonzero, the linear cyclic recurrence has the unique rational point x_r=B_r/d; source integrality requires d|B_r for every r. Candidate-complete author-side normal-form calculation; it supplies no bounded-dimensional rigidity and is target-disconnected.",
+    "BR-UFR-R17-05-ARITHMETIC-GEOMETRIC-RIGIDITY-TO-UNIFORM-REJECTION remains open: OBL-UFR-R17-01 AND OBL-UFR-R17-02 AND OBL-UFR-R17-03 would reach the program cut only with a total information-retaining compiler, exact sourced incompatible classifications, and complete source implication or strict target descent. No r17 card closes these premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R17-PRIME-CANCELLATION-FREY-TYPE-GALOIS-REPRESENTATION-RIGIDITY-OBSTRUCTION": "author-side REF for three exact r17 compilers; hypothesis class not universally refuted",
+    "LEM-C-UFR-R17-01/02/04": "candidate-complete author-side narrow algebraic/collision/normal-form scopes; no target closure",
+    "LEM-C-UFR-R17-03": "candidate interface only; exact imported theorem provenance absent",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-UFR-R17-01/02/03": "open at required compiler/rigidity/target scopes"
+  },
+  "excluded_scope": [
+    "Any object, residual prime, theorem, local type, modular form, quotient, contradiction, target, or measure selected after observing desired rejection, full-core membership, solver output, or smaller target.",
+    "Unproved Frey-Mazur, Fontaine-Mazur, generalized modularity/automorphy, effective Faltings/Shafarevich, or uniform boundedness statements used to close a node.",
+    "Fixed period, bounded conductor/support/coefficient field, finite exception table, and high-dimensional variety rhetoric without uniform theorem or information-retaining quotient.",
+    "Nonstandard/WQO/height/S-unit/reciprocity/parity/capacity/rank/determinant/forest/charge/finite-state/target-language/proof-architecture aliases as decisive mechanisms.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation, and root release."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-CURVE-EXISTS-WITHOUT-INTEGER-SOURCE",
+      "predicate": "For b=(1,2,2), p=3,A=5,d=5 and rooted states are (23,37,29)/5. AG-R17-A produces the nonsingular integral model y^2=x(x-27)(x+5), Delta=298598400 despite the absence of an integer cycle; rotations preserve the curve and change the root/tag. Thus curve existence is weaker than source typing, denominator clearing does not create a valid target, and a source decoder is mandatory.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-SAME-CURVE-DIFFERENT-WORD-AND-TAG",
+      "predicate": "For b=(1,1,3), p=3,A=5,d=5 and rooted states are (19,31,49)/5. It maps to exactly the same AG-R17-A curve and residual representation as (1,2,2), while word, rooted states, cancellation labels, and rotation semantics differ. The (p,A)-compiler is noninjective precisely on target-relevant data; original-minimum recovery and actual-prime identity fail.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-FUTURE-DEPENDENCE-UNBOUNDED-LOCAL-DATA",
+      "predicate": "For m=16k+11, q=(0,8k+6,2k+2), c=(16k+12,-16k-10), the prefix has growing coefficients and varying actual primes, but no future p,A,d or closure. Any Frey curve or residual prime selected from the prefix is post-hoc or unstable under extension. A full-cycle object removes prefix ambiguity only by waiting for all unbounded data and still offers no uniform conductor or theorem.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-NONCLOSURE-OBJECT-ADMISSION",
+      "predicate": "The prompt-locked 34-step odd-only trace from 47 ends at 23, not 47. It does not satisfy the cycle variety closure equation. Any object compiler using only local equations admits a non-cycle; any correct compiler must replay closure before object construction. This rejects false source encoders but is not a cycle counterexample.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-CONDUCTOR-SUPPORT-AND-PREFIX-STRESS",
+      "predicate": "For m=2^N-1 valuation-one prefixes, q_j=2^(N-j)(3^j-2^j) grows and future word, d, curve, conductor, residual prime, and quotient data remain unbounded. No fixed conductor/support/exception table or finite local-type list covers this family, and prefix behavior gives no cyclic closure. This defeats hidden bounded-resource arithmetic geometry.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-PREFIX-OBJECT-SELECTION-INSTABILITY",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1) and then have next valuations 2 and 5. A prefix-selected object or local type collides and cannot be a total cycle compiler. Complete exact coding distinguishes them only after future data arrive; then AG-R17-A still compresses to (p,A), and AG-R17-C grows with p.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ZERO-SINGULAR-REDUCIBLE-CM-C2",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones, rotations, zero q/c boundaries, repeated/single-prime labels, prime renamings, C2 empty/nonempty, points at infinity, and reducible/CM/small-image cases require explicit branches. AG-R17-A even forms a nonsingular curve for p=2,A=4,d=7 without encoding the proper-power reduction; all-ones has d<0 and is outside the locked positive-slack domain. The object alone does not type exceptions.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-DELETION-PROVENANCE-INCOMPATIBILITY-TARGET-BRIDGE-ANTI-ALIAS",
+      "predicate": "Deleting source decode, actual-prime identity, root/tag, nondegeneracy, one local calculation, residual irreducibility, each external theorem, the independent incompatibility, target replay/measure, or exception handling disables the corresponding bridge. All deep theorem candidates are NOT_IMPORTED; no unproved conjecture is allowed. Unbounded period/conductor/support remains. Removing arithmetic-geometric vocabulary from C leaves the prior linear-system/determinant normal form, so it is an alias rather than a new mechanism.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only AG-R17-A/B/C at their exact definitions, not every Frey object, Galois representation, cycle variety, arithmetic-geometric, or hypothetical uniform-family mechanism.",
+    "The displayed discriminant/c4 identities are not minimal-model, conductor, reduction, or modularity results.",
+    "The residual representation card has no exact theorem import or independent audit; standard names provide no theorem credit.",
+    "The collision witnesses are rational anti-generalizations; the 47, 7/23, 16k+11, and 2^N-1 data are bounded/prefix diagnostics, not nontrivial integer cycles.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that nonsingular curve existence, a Galois representation, modularity terminology, a finite-type variety, or a displayed discriminant yields a contradiction.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, agent agreement, Lean, or solver output is independent mathematical verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R17-01 remains open for a total explicit compiler retaining integrality, nondegeneracy, cyclic tag, actual primes, local invariants, decoder, and every exception over arbitrary unbounded period.",
+    "OBL-UFR-R17-02 remains open for exact sourced theorem statements, complete hypothesis maps, all image/local branches, and two independently justified strictly incompatible constraints uniformly over unbounded conductor/support.",
+    "OBL-UFR-R17-03 remains open for all-source contradiction coverage or a decoded strictly smaller valid standard target under an explicit standard well-founded measure.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, N8, N1, N4, F1-X, F1, F0, and R remain open.",
+    "HYP-UFR-R18-PRIME-CANCELLATION-NONCOMMUTATIVE-PRODUCT-GROWTH-ESCAPE-FROM-SUBVARIETIES-OBSTRUCTION is only a proposed sibling for controller classification; it supplies no evidence or route authority."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R17-01-EXACT-SOURCE-TO-ARITHMETIC-GEOMETRIC-OBJECT-COMPILER",
+          "OBL-UFR-R17-02-UNIFORM-EXTERNAL-THEOREM-HYPOTHESIS-AND-LOCAL-GLOBAL-RIGIDITY",
+          "OBL-UFR-R17-03-TARGET-PRESERVING-CONTRADICTION-OR-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r16 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package replay ACCEPT"
+      },
+      {
+        "id": "LEM-C-UFR-R17-01",
+        "status": "candidate-complete author-side displayed-model invariant identity"
+      },
+      {
+        "id": "LEM-C-UFR-R17-02",
+        "status": "candidate-complete author-side compiler collision obstruction"
+      },
+      {
+        "id": "LEM-C-UFR-R17-03",
+        "status": "candidate interface; theorem provenance and image/local calculations absent"
+      },
+      {
+        "id": "LEM-C-UFR-R17-04",
+        "status": "candidate-complete author-side fixed-word rational normal form; target-disconnected"
+      },
+      {
+        "id": "OBL-UFR-R17-01-EXACT-SOURCE-TO-ARITHMETIC-GEOMETRIC-OBJECT-COMPILER",
+        "status": "open; author-side REF for A/B/C at required total information-retaining scope"
+      },
+      {
+        "id": "OBL-UFR-R17-02-UNIFORM-EXTERNAL-THEOREM-HYPOTHESIS-AND-LOCAL-GLOBAL-RIGIDITY",
+        "status": "open; no imported theorem or disjoint S1/S2"
+      },
+      {
+        "id": "OBL-UFR-R17-03-TARGET-PRESERVING-CONTRADICTION-OR-WELL-FOUNDED-LIFT",
+        "status": "open; no exact contradiction coverage or target descent"
+      },
+      {
+        "id": "BR-UFR-R17-05",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "DEF-C. For every prompt-typed source set a=3^p, d=2^A-3^p>0 and attach E_(p,A): y^2=x(x-a)(x+d). This is a total deterministic integral Weierstrass model and is nonsingular because a,d,a+d=2^A are nonzero. Direct polynomial calculation gives displayed-model Delta=16*a^2*d^2*(a+d)^2=2^(2A+4)*3^(2p)*d^2 and c4=16*(a^2+a*d+d^2). No claim of minimality is made: minimal discriminant valuations, Tate-algorithm reduction types, and conductor exponents at 2,3 and primes dividing d remain uncomputed, and primes from x,q,c cancellation not dividing d do not enter the model at all. The curve is invariant under cyclic rotation, but that invariance deletes the original-minimum tag rather than recovering it. It depends only on (p,A), so distinct valuation words, roots, states, q/c data, and actual-prime cancellation profiles collide. Exact diagnostic: rational words (1,2,2) and (1,1,3) both have p=3,A=5,d=5 and hence the identical curve y^2=x(x-27)(x+5), Delta=298598400, while their rooted rational states are respectively (23,37,29)/5 and (19,31,49)/5. Thus even nonsingular object existence does not enforce integer source semantics. At p=2,A=4,d=7 it also forms a curve for the proper-power word (2,2), so exception typing is external. DELETE-ACTUAL-PRIME-IDENTITY and DELETE-ORIGINAL-MINIMUM-TAG do not change E; the required decisive steps already cannot depend on those data. Unbounded p produces unbounded d and potentially unbounded bad-prime support; no bounded-conductor or uniform theorem is imported. Every modularity, level-lowering, isogeny, Shafarevich, Faltings, or Frey-Mazur theorem has provenance_status=NOT_IMPORTED and is used for no inference. First failed survivor predicate: ACTUAL_PRIME_AND_TAG_RETAINING_SOURCE_DECODER. Secondary failures: minimal local invariants, external-theorem map, independent incompatibility, and target bridge. Information loss is structural, so this exact curve compiler is author-side REF as a universal route.",
+      "id": "AG-R17-A-LEGENDRE-FREY-CURVE-FROM-PERIOD-SLACK",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Starting from AG-R17-A, choose ell(s) as the least odd prime ell>=5 with ell not dividing 6d; this policy is deterministic and pre-contradiction but is not bounded as d varies. Attach rho_bar_(s,ell): Gal(Qbar/Q)->GL_2(F_ell) on E_(p,A)[ell]. The coefficient field is F_ell, dimension is 2, determinant is the mod-ell cyclotomic character, and complex conjugation has determinant -1 for odd ell. Outside ell and bad reduction primes, the expected representation is unramified; however the exact minimal discriminant, conductor, inertia types at 2,3,ell and every prime dividing d, and the finite-flat/semistable hypotheses have not been calculated here. No source-generated cancellation prime outside the curve discriminant is retained. Absolute irreducibility is not established. Reducible, rational-isogeny, CM, dihedral, exceptional, and small-image branches have no uniform exclusion; selecting ell after observing a favorable irreducible image would violate the policy. The object inherits AG-R17-A's collision: the two rational p=3,A=5 words give the same E and therefore the same representation for the same policy, despite incompatible roots/tags/local source profiles. DELETE-RESIDUAL-IRREDUCIBILITY removes every large-image or level-lowering route; DELETE-EXTERNAL-THEOREM leaves only a representation with no contradiction. No verbatim modularity/automorphy/level-lowering/image theorem, theorem number, provenance, excluded-prime list, or complete hypothesis map is locally imported; all such candidates are provenance_status=NOT_IMPORTED. Fontaine-Mazur and Frey-Mazur are not assumed. No independently justified S1/S2 disjoint image classes are derived; the listed local conditions are not shown mutually incompatible. First failed survivor predicate: RESIDUAL_IRREDUCIBILITY_AND_COMPLETE_EXCEPTION_BRANCHES. Independent additional failures are exact local-type/conductor calculation, theorem provenance, uniform residual-prime/conductor control, source decode, and target implication. This differs from A by testing Galois-classification leverage, but supplies no independent support and is author-side REF.",
+      "id": "AG-R17-B-RESIDUAL-REPRESENTATION-WITH-DETERMINISTIC-ELL",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. For each full valuation word b of length p, define the affine Q-cycle fiber V_b in A^p with equations 2^(b_r)X_(r+1)-3X_r=1 for r mod p, together with tagged source conditions X_0=M, X_r>M, odd-positive integrality, q/c equations, and separately recorded actual-prime cancellation predicates. Over Q the recurrence linear system has determinant up to sign d=2^A-3^p, so d>0 yields one rational point X_r=B_r/d; this exact calculation is a candidate source roundtrip, not new geometry. Integrality is the arithmetic condition d divides every B_r and positivity/minimum/prime events are not Zariski-closed consequences of the rational fiber. Specify the bounded-dimensional quotient pi_b:V_b->A^3 by pi_b(X)=(M=X_0,D=d,N=B_0), whose image satisfies D*M=N. It is nonconstant only across the family, not within a fixed zero-dimensional fiber. Its fiber-loss ledger deletes the ordered word except through p,A,B_0, all nonroot states, cyclic orientation beyond the declared tag, and actual-prime cancellation labels; no recovery theorem is supplied. Retaining the full word and all event labels makes the ambient presentation and data length grow with p, while projecting to bounded dimension erases the data needed by a contradiction. Rational pseudocycles are points of V_b but fail integrality; the 34-step trace from 47 ending at 23 fails the closure equation and must not enter V_b. A projective closure adds points at infinity and possible singularities requiring branches, but no projective or Jacobian theorem is invoked. Faltings/general-type/dimension rhetoric is prohibited; every such theorem is provenance_status=NOT_IMPORTED. The only exact advantage, solving a linear recurrence and testing d|B_r, is the already known source normal form; making it decisive would be a forbidden rank/determinant alias. DELETE-SOURCE-DECODER or DELETE-ACTUAL-PRIME-IDENTITY leaves the quotient unchanged, DELETE-INCOMPATIBILITY leaves no family rejection, and no second independent constraint on pi_b(V_b) exists. First failed survivor predicate: BOUNDED_DIMENSIONAL_QUOTIENT_RETAINS_DECISIVE_SOURCE_DATA_AND_HAS_SECOND_CONSTRAINT. Secondary failures are alias rejection, theorem provenance, exception completion, and target bridge. Author-side REF.",
+      "id": "AG-R17-C-FIXED-WORD-CYCLE-VARIETY-LOW-DIMENSIONAL-QUOTIENT",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for identity/package replay and r17 classification. Preserve r01-r17, the exact displayed-curve invariant calculation, the (p,A) collision obstruction, the residual-representation exception/provenance deficit, the cycle-variety quotient loss ledger, and every open target node. Proposed genuinely different sibling for controller classification: HYP-UFR-R18-PRIME-CANCELLATION-NONCOMMUTATIVE-PRODUCT-GROWTH-ESCAPE-FROM-SUBVARIETIES-OBSTRUCTION, requiring an explicit source-to-matrix-word compiler over actual-prime residue groups, exact realizability and lift semantics, sourced uniform product-growth/escape statements with complete hypotheses, an independently justified forbidden-subvariety constraint, and a target bridge. It is not an arithmetic-geometric object/Galois representation relabeling and not an r01-r16 rank, determinant, reciprocity-character, finite-state, or capacity alias. Do not pause and do not route to compiler.",
+    "valid": true
+  }
+}

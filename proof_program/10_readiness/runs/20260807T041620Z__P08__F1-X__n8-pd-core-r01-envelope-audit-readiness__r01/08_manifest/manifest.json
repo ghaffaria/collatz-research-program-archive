@@ -1,0 +1,77 @@
+{
+  "content_size_bytes": 257768,
+  "declared_final_regular_file_count": 13,
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "e208f7c2f0cb89bc41d315ebe3faf0f8a346b49c1b5a4b5e0eaf0ba746832bd0",
+      "size_bytes": 89745
+    },
+    {
+      "path": "01_contract/readiness_contract.md",
+      "sha256": "d48accdb07983e63e80065726feffb33b7f09674deadc6afc1ad9c94ccb87a43",
+      "size_bytes": 1538
+    },
+    {
+      "path": "03_output/decisive_open_cut.json",
+      "sha256": "512f9cfc5e4335819ed2c1a69905dde77f38c5f267fa0436ee7b6062e382c45e",
+      "size_bytes": 3171
+    },
+    {
+      "path": "03_output/node_ledger.json",
+      "sha256": "cab71cca2ea9c7352e1e425611c4dd2d6c2e964a95c9439f243cfebd7d07af13",
+      "size_bytes": 111515
+    },
+    {
+      "path": "03_output/readiness_report.md",
+      "sha256": "ae8fc08a5ccae0a74fa9b165ffb49678c32410b65f85c086c283a617e8662fce",
+      "size_bytes": 12616
+    },
+    {
+      "path": "03_output/readiness_snapshot.json",
+      "sha256": "aa35fdce4b2e63c616f3c46afe0bf90cd120e14a90e535a8ce11ba5fe1a10290",
+      "size_bytes": 25389
+    },
+    {
+      "path": "05_tests/validation.json",
+      "sha256": "7f654a6c242ed0c062646031f398e8fa149b0eba9fed3d48920f5202c05a8794",
+      "size_bytes": 2633
+    },
+    {
+      "path": "06_logs/commands.md",
+      "sha256": "91f7e349d15b33aad3d7afc92960417cdf424928499c17f4d9130bbe43e52d22",
+      "size_bytes": 1727
+    },
+    {
+      "path": "07_environment/environment.json",
+      "sha256": "589680ff06f5321ad77702dbb420c7ea21b2d9f888d12752f419462674739c6b",
+      "size_bytes": 939
+    },
+    {
+      "path": "09_handoff/handoff.json",
+      "sha256": "e37bf488fab71958e72fe0e2283028cd6b1eb315cb9665fe199bcbd83ffa09ac",
+      "size_bytes": 8495
+    }
+  ],
+  "entry_count": 10,
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest and is excluded from manifest ledger"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "created after content freeze from fresh reads; binds manifest, sidecar, modes, exact set, request validity, outcome, and fixed boundary"
+    }
+  ],
+  "fixture_id": "20260807T041620Z__P08__F1-X__n8-pd-core-r01-envelope-audit-readiness__r01",
+  "mathematical_nonclaim": "Manifest completeness and hash agreement are package identity only; they prove no mathematical node.",
+  "maximum_canonical_run_bytes": 67108864,
+  "package_outcome": "READINESS_OPEN_CUT_PD_CORE_R01_UNIFORM_FAMILY_REJECTION",
+  "schema_version": "collatz-p8-pd-core-r01-envelope-readiness-manifest/v1",
+  "semantic_lineage": "P08/F1-X/n8-pd-core-r01-envelope-audit-readiness/r01"
+}

@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "id": "AE-R22-A-ROOTED-PREFIX-SIGNATURE-ADDITIVE-ENERGY-SET",
+      "reason": "Rejected because lossless source serialization does not force high energy/small doubling, while lossy projections destroy exact decoding and the unbounded valuation-one prefix family is Sidon.",
+      "witness": "Cleared 122/113 each have E=15, |S+S|=6; N-prefix family has E=2N^2-N and |S+S|=N(N+1)/2."
+    },
+    {
+      "id": "AE-R22-B-ACTUAL-PRIME-CANCELLATION-PROFILE-SUMSET",
+      "reason": "Rejected because canonical actual-prime direct-sum coordinates are independent, anonymous quotients are unsound, and deleting prime data leaves recurrence/additive conclusions.",
+      "witness": "Sparse typed prime-3 events in cleared 122/113 provide no cross-prime collision or target implication."
+    },
+    {
+      "id": "AE-R22-C-ROOTED-FREIMAN-MODEL-PROGRESSION-COMPRESSION",
+      "reason": "Rejected because identity/free models merely store the source, proper-model volume/rank/height are uncontrolled, no inverse theorem is imported, and no model statistic decodes to strict target descent.",
+      "witness": "Sidon N-prefix gives V>=N(N+1)/2^(d+1) in every proper rank-d containing GAP, with no opposing source-forced upper bound."
+    },
+    {
+      "id": "ALIAS-R22-GENERIC-APPLY-FREIMAN-BSG-PLUNNECKE",
+      "reason": "Dropped because no explicit source object, theorem statement, constants, hypothesis map, effectiveness or same-object crossing predicates were supplied.",
+      "witness": "Deleting theorem names leaves no all-p implication."
+    },
+    {
+      "id": "ALIAS-R22-FAVORABLE-MODULAR-QUOTIENT",
+      "reason": "Dropped because reduction or prime-color collapse creates collisions while losing integrality, root/order, actual-prime identity or lifting.",
+      "witness": "Rotated 113 and starts 7/23 collide after the relevant labels are erased."
+    },
+    {
+      "id": "ALIAS-R22-FREE-BASIS-PER-DATUM",
+      "reason": "Dropped because source-dependent basis vectors preserve every record but eliminate nontrivial additive relations by construction.",
+      "witness": "Only commutative pair permutations remain, so E=2|S|^2-|S|."
+    },
+    {
+      "id": "ALIAS-R22-FIXED-RANK-VOLUME-DOUBLING",
+      "reason": "Dropped because p, coordinate height, prime support and Sidon prefix size are unbounded and no uniform reduction supplies fixed parameters.",
+      "witness": "2^N-1 prefixes escape every fixed size/linear-volume table."
+    },
+    {
+      "id": "ALIAS-R22-ADDITIVE-AFFINE-TELESCOPE",
+      "reason": "Dropped as an r21/earlier affine-charge alias when additive sums are only weighted q/c recurrence or d x_0=B.",
+      "witness": "Deleting energy vocabulary exposes the same recurrence/divisibility identity."
+    },
+    {
+      "id": "ALIAS-R22-MODEL-SIZE-AS-DESCENT",
+      "reason": "Dropped because rank, volume, coefficient range and energy are not standard well-founded measures on prompt-typed positive-integer cyclic targets.",
+      "witness": "No exact decoder produces a smaller valid target."
+    },
+    {
+      "id": "ALIAS-R22-ENERGY-OF-NONCLOSED-TRACE",
+      "reason": "Dropped because 47->23 and 2^N-1 prefixes are outside the exact cyclic source range.",
+      "witness": "Closure replay fails before additive object admission."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

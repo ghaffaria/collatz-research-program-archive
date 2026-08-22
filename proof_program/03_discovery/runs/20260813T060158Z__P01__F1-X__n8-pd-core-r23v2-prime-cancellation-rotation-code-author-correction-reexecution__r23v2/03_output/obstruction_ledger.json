@@ -1,0 +1,60 @@
+{
+  "entries": [
+    {
+      "detail": "Failed r23-v1 F-R23-05 falsely stated that the first N valuations from 2^N-1 are all one. The failed package remains unchanged and is excluded from mathematical evidence; r23v2 uses the independently rederived N-1 ones plus one final exceptional valuation statement.",
+      "id": "OBSX-R23V2-00-FROZEN-R23V1-AUTHOR-CLAIM-ERROR",
+      "status": "REF"
+    },
+    {
+      "detail": "Complete length-tagged time/event records decode exactly, but full-symbol Hamming distance depends on unbounded grammar lengths, tags, delimiters and cut alignment. Artifact-stripped projections lose decoder data.",
+      "id": "OBSX-R23V2-01-LOSSLESS-SERIALIZATION-METRIC-ARTIFACT",
+      "status": "REF"
+    },
+    {
+      "detail": "Fresh complete-stream 122/113 Hamming, overlap and edit matrices are compatible and do not detect source odd-integrality; exact replay remains separate.",
+      "id": "OBSX-R23V2-02-RATIONAL-METRIC-BLINDNESS",
+      "status": "REF"
+    },
+    {
+      "detail": "The valid nonclosed 2^N-1 prefix has N-1 valuation ones plus one exception; N rooted parsed rotations have pairwise distance 4, relative distance 4/N and radius-4 list size N.",
+      "id": "OBSX-R23V2-03-CORRECTED-PREFIX-CONSTANT-DISTANCE-LIST",
+      "status": "REF"
+    },
+    {
+      "detail": "Every p-record circular stream has an adjacent cut pair of relative edit distance at most 2/p, independently of source arithmetic.",
+      "id": "OBSX-R23V2-04-UNIVERSAL-ADJACENT-CUT-EDIT-BOUND",
+      "status": "REF"
+    },
+    {
+      "detail": "Rootless proper-power and all-ones rotations coincide. Root fields add bounded label distance without a recurrence-forced contradiction.",
+      "id": "OBSX-R23V2-05-PROPER-POWER-AND-CONSTANT-WORD-COLLISION",
+      "status": "REF"
+    },
+    {
+      "detail": "Fresh typed 7/23 positive-kappa incidence has the same one-event rotation geometry while full event records differ; coarse metric data cannot decode source values.",
+      "id": "OBSX-R23V2-06-TYPED-PRIME-INCIDENCE-COLLAPSE",
+      "status": "REF"
+    },
+    {
+      "detail": "Deleting prime-event fields leaves recurrence, states and closure semantics. Full typed events are not decisive in any found metric conflict.",
+      "id": "OBSX-R23V2-07-PRIME-DELETION",
+      "status": "REF"
+    },
+    {
+      "detail": "The 47 trace and corrected 2^N-1 family are outside the closed-source domain. They falsify local/uniform-bound premises but supply no closed-source conclusion.",
+      "id": "OBSX-R23V2-08-NONCLOSURE-DOMAIN",
+      "status": "REF"
+    },
+    {
+      "detail": "No exact external finite-length coding/list/synchronization theorem is imported with arbitrary-source constants and complete hypothesis map.",
+      "id": "OBSX-R23V2-09-ABSENT-UNIFORM-CODING-THEOREM",
+      "status": "REF"
+    },
+    {
+      "detail": "No distance, edit, overlap, list size, redundancy or collision decodes to a strictly smaller prompt-typed target under a standard well-founded measure.",
+      "id": "OBSX-R23V2-10-MISSING-TARGET-DECODER",
+      "status": "REF"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

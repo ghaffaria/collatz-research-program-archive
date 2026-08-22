@@ -1,0 +1,36 @@
+{
+  "arithmetic": "unbounded Python integers; exact equality only",
+  "binary_subsequence_witness": {
+    "after": [
+      "1011",
+      "10001",
+      false
+    ],
+    "before": [
+      "111",
+      "1011",
+      true
+    ]
+  },
+  "proof_claim": false,
+  "renewal_rank_B": [
+    108,
+    82,
+    62,
+    992
+  ],
+  "renewal_trace": [
+    27,
+    41,
+    62,
+    31
+  ],
+  "schema_version": "collatz-p1-falsifier-replay/v1",
+  "shortcut_to_raw_examples": "PASS",
+  "status": "PASS",
+  "two_power_family_exponents_checked": [
+    4,
+    512
+  ],
+  "two_power_family_scope": "finite replay of a separately stated symbolic identity; not universal evidence"
+}

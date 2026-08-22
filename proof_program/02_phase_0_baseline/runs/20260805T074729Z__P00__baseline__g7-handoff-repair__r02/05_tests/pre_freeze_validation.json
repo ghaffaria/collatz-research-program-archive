@@ -1,0 +1,33 @@
+{
+  "common_observed_fields": [
+    "acceptance_policy",
+    "common_brief",
+    "leakage_policy",
+    "run_id",
+    "schema_version",
+    "shared_inputs",
+    "source_cutoff",
+    "visibility_policy"
+  ],
+  "common_required_fields": [
+    "acceptance_policy",
+    "common_brief",
+    "leakage_policy",
+    "run_id",
+    "schema_version",
+    "shared_inputs",
+    "source_cutoff",
+    "visibility_policy"
+  ],
+  "errors": [],
+  "inherited_hash_line_count": 46,
+  "mode": "author-side-read-only; no gate authority",
+  "parent_common_manifest_sha256": "610d22f85b60288960ed5935272fbb908c1b2fb896715abd59e7b88d7566eb30",
+  "parent_manifest_sha256": "614316ea02c8eb5d29c830c0cf1e351f37f7074bfb0478337785f8138ba56581",
+  "result": "PASS",
+  "run_id": "20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+  "schema_version": "collatz-phase0-pre-freeze-validation/v1",
+  "shared_input_count": 28,
+  "skill_copy_count": 14,
+  "skill_count": 7
+}

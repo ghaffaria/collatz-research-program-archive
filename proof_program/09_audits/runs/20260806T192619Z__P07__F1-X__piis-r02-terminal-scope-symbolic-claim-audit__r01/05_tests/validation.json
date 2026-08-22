@@ -1,0 +1,66 @@
+{
+  "certificate": {
+    "present": false,
+    "verifier_required": false
+  },
+  "exact_arithmetic_regressions": {
+    "engine": "Python 3.10.18 exact integers and fractions.Fraction",
+    "frozen_author_replay": {
+      "byte_identical_to_frozen_output": true,
+      "compatibility_checks": 336,
+      "result": "PASS",
+      "sha256": "a9d4c506383948410487741507518730aaad2cf113fbf4e46652f84e8a809bd8",
+      "terminal_checks": 7140
+    },
+    "independent_falsification": {
+      "alphabet": [1, 5],
+      "arbitrary_positive_n_equivalence_checks": 1003585,
+      "compatibility_checks": 3900,
+      "congruent_lifts": 19525,
+      "hostile_N_max": 64,
+      "max_length": 5,
+      "periodic_prefix_j_max": 300,
+      "result": "PASS",
+      "terminal_mask_checks": 19525,
+      "words": 3905
+    },
+    "role": "finite falsification/regression only"
+  },
+  "formalization": {
+    "claim": "none",
+    "present": false
+  },
+  "hostile_cases": {
+    "all_ones": "PASS: no stabilization, inverse limit -1",
+    "chain_4_2_2": "PASS: stabilization at 5 is separated from all-stage nonterminality",
+    "periodic_1_1_3": "PASS: 108/125 and 19/5 preserved; no N8 promotion",
+    "scoped_lifts": "PASS: all lifts remain downstream and uncollapsed",
+    "two_power_N_minus_one": "PASS: varying-start quantifier preserved",
+    "word_4_2": "PASS: n=5 removed for length 2; n=133 retained; endpoint word (4) at n=5 retained"
+  },
+  "identity_preflight": {
+    "all_size_and_sha256_match": true,
+    "checked": 32,
+    "duplicate_r01_audit_absent_before_scaffold": true,
+    "launch_prompt_sha256_match": true
+  },
+  "package_outcome": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE",
+  "pre_manifest_content_validation": "PASS",
+  "required_predicates": {
+    "C1_both_directions_and_all_intermediate_valuations_audited": true,
+    "C2_mask_exactly_k_lt_j_and_endpoint_allowed": true,
+    "C3_compatibility_nesting_cofinality_oddness_both_directions_no_terminal_promotion": true,
+    "C4_both_directions_with_independent_all_stage_mask": true,
+    "DAG_dependency_deletion_and_domains_exact": true,
+    "N8_and_target_reaching_implications_open": true,
+    "all_scoped_residues_and_lifts_retained_downstream": true,
+    "every_input_path_size_sha256_matches": true,
+    "finite_solver_formal_or_agent_evidence_not_promoted": true,
+    "imported_C3_C4_scope_and_hashes_preserved": true,
+    "no_claim_silently_strengthened": true,
+    "strongest_result_and_nonclaims_explicit": true
+  },
+  "result": "PASS_FOR_REPORTED_NARROW_PASS",
+  "run_id": "20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-piis-r02-symbolic-validation/v1"
+}

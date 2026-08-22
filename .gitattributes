@@ -1,0 +1,5 @@
+proof_program/** -whitespace
+*.md whitespace=-trailing-space,-blank-at-eof
+*.yml whitespace=-blank-at-eof
+.gitignore whitespace=-blank-at-eof
+LICENSE whitespace=-blank-at-eof

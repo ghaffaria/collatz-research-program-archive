@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "detail": "Ultraproducts of finite cycles with unbounded periods are internally/hyperfinitely cyclic but need not have standard period.",
+      "id": "OBSX-R16-INTERNAL-FINITENESS-NOT-STANDARD-FINITENESS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "A_i={i,...,2i} yields internal least [i] with no standard member, defeating naive minimum reflection.",
+      "id": "OBSX-R16-INTERNAL-MINIMUM-NOT-STANDARD",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Long local recurrence fragments omit endpoint closure and produce pseudofinite paths rather than exact cycles.",
+      "id": "OBSX-R16-PREFIX-COMPACTNESS-PSEUDOCYCLE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Factorwise actual primes represented by an unbounded sequence yield an internal prime not identified with any standard actual prime.",
+      "id": "OBSX-R16-ACTUAL-PRIME-BECOMES-INTERNAL-PRIME",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Full integer arithmetic cannot be a finite factor; finite codes must use partial graph semantics or introduce overflow/junk.",
+      "id": "OBSX-R16-FINITE-ARITHMETIC-TOTALITY-BARRIER",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Formula transfer preserves assumed source truths but supplies no contradiction, rigidity, or descending target absent an additional theorem.",
+      "id": "OBSX-R16-LOS-TRANSFERS-BUT-DOES-NOT-INVENT-OBSTRUCTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Ultraproduct witnesses, periods, primes, and minima can vary by coordinate and do not define one standard uniform witness.",
+      "id": "OBSX-R16-VARYING-WITNESS-NONUNIFORMITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Overspill obtains a nonstandard witness from standard unboundedness; it does not recover a standard witness from one internal obstruction.",
+      "id": "OBSX-R16-OVERSPILL-WRONG-DIRECTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No internal set containing all infinite periods or equivalent premise is derived, so underspill cannot be invoked.",
+      "id": "OBSX-R16-UNDERSPILL-HYPOTHESIS-ABSENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rational rotations enter compactness models if integer-sort semantics is weakened, but cannot be reflected as integer targets.",
+      "id": "OBSX-R16-DENOMINATOR-INTEGRALITY-LEAKAGE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "A nonstandard terminal or closure index is not a standard hitting time and requires separate exception semantics.",
+      "id": "OBSX-R16-NONSTANDARD-ENDPOINT-EXCEPTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No internal reduction replays a standard exact target and strictly decreases an explicit standard well-founded measure.",
+      "id": "OBSX-R16-NO-STANDARD-TARGET-MEASURE",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

@@ -1,0 +1,468 @@
+{
+  "engine": {
+    "integer_arithmetic": "exact Python integers",
+    "python": "3.10.18",
+    "rational_arithmetic": "fractions.Fraction"
+  },
+  "generic_roundtrip": {
+    "lifts_per_word": 21,
+    "nesting_compatibility_checks": 336,
+    "result": "PASS",
+    "terminal_filter_equivalence_checks": 7140,
+    "total_lifts": 7140,
+    "words": 340
+  },
+  "mandatory_hostile_regressions": {
+    "all_ones": {
+      "formula": "M_j=2^(j+1), r_j=2^(j+1)-1",
+      "result": "PASS",
+      "samples": [
+        {
+          "M": 4,
+          "j": 1,
+          "r": 3
+        },
+        {
+          "M": 8,
+          "j": 2,
+          "r": 7
+        },
+        {
+          "M": 16,
+          "j": 3,
+          "r": 15
+        },
+        {
+          "M": 32,
+          "j": 4,
+          "r": 31
+        },
+        {
+          "M": 64,
+          "j": 5,
+          "r": 63
+        },
+        {
+          "M": 128,
+          "j": 6,
+          "r": 127
+        },
+        {
+          "M": 256,
+          "j": 7,
+          "r": 255
+        },
+        {
+          "M": 512,
+          "j": 8,
+          "r": 511
+        },
+        {
+          "M": 1024,
+          "j": 9,
+          "r": 1023
+        },
+        {
+          "M": 2048,
+          "j": 10,
+          "r": 2047
+        },
+        {
+          "M": 4096,
+          "j": 11,
+          "r": 4095
+        },
+        {
+          "M": 8192,
+          "j": 12,
+          "r": 8191
+        },
+        {
+          "M": 16384,
+          "j": 13,
+          "r": 16383
+        },
+        {
+          "M": 32768,
+          "j": 14,
+          "r": 32767
+        },
+        {
+          "M": 65536,
+          "j": 15,
+          "r": 65535
+        },
+        {
+          "M": 131072,
+          "j": 16,
+          "r": 131071
+        }
+      ],
+      "stabilizes": false,
+      "two_adic_limit": "-1"
+    },
+    "all_scoped_lifts": {
+      "domain": "n=16q+r, q>=0, r in {7,11,15}",
+      "finite_horizon_promotion_used": false,
+      "lift_diversity_example": {
+        "n_23_states": [
+          23,
+          35,
+          53,
+          5,
+          1
+        ],
+        "n_23_valuations": [
+          1,
+          1,
+          5,
+          4
+        ],
+        "n_7_states": [
+          7,
+          11,
+          17,
+          13,
+          5
+        ],
+        "n_7_valuations": [
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "minimum_representative_reduction_used": false,
+      "result": "PASS",
+      "sample_count": 96,
+      "sample_q_range": [
+        0,
+        31
+      ]
+    },
+    "chain_4_2_2_infinity": {
+      "fixed_start": 5,
+      "r_j_for_j_1_through_12": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "result": "PASS",
+      "terminal_event": "m_1=1"
+    },
+    "periodic_1_1_3": {
+      "positive_integer_realizability_assumed": false,
+      "prefixes_checked": [
+        {
+          "A_j": 1,
+          "E_j": 0,
+          "j": 1,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 2,
+          "E_j": 0,
+          "j": 2,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 5,
+          "E_j": 2,
+          "j": 3,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 6,
+          "E_j": 2,
+          "j": 4,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 7,
+          "E_j": 2,
+          "j": 5,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 10,
+          "E_j": 4,
+          "j": 6,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 11,
+          "E_j": 4,
+          "j": 7,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 12,
+          "E_j": 4,
+          "j": 8,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 15,
+          "E_j": 6,
+          "j": 9,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 16,
+          "E_j": 6,
+          "j": 10,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 17,
+          "E_j": 6,
+          "j": 11,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 20,
+          "E_j": 8,
+          "j": 12,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 21,
+          "E_j": 8,
+          "j": 13,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 22,
+          "E_j": 8,
+          "j": 14,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 25,
+          "E_j": 10,
+          "j": 15,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 26,
+          "E_j": 10,
+          "j": 16,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 27,
+          "E_j": 10,
+          "j": 17,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 30,
+          "E_j": 12,
+          "j": 18,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 31,
+          "E_j": 12,
+          "j": 19,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 32,
+          "E_j": 12,
+          "j": 20,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 35,
+          "E_j": 14,
+          "j": 21,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 36,
+          "E_j": 14,
+          "j": 22,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 37,
+          "E_j": 14,
+          "j": 23,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 40,
+          "E_j": 16,
+          "j": 24,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 41,
+          "E_j": 16,
+          "j": 25,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 42,
+          "E_j": 16,
+          "j": 26,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 45,
+          "E_j": 18,
+          "j": 27,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 46,
+          "E_j": 18,
+          "j": 28,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 47,
+          "E_j": 18,
+          "j": 29,
+          "lhs_le_rhs": true
+        },
+        {
+          "A_j": 50,
+          "E_j": 20,
+          "j": 30,
+          "lhs_le_rhs": true
+        }
+      ],
+      "result": "PASS",
+      "three_step_checkpoint_ratio": "108/125",
+      "two_adic_rational": "19/5"
+    },
+    "two_power_N_minus_one": {
+      "quantifier_warning": "arbitrarily long prefixes use varying starts; no fixed infinite positive start is inferred",
+      "result": "PASS",
+      "samples": [
+        {
+          "N": 2,
+          "all_one_prefix_length": 1,
+          "n": 3
+        },
+        {
+          "N": 3,
+          "all_one_prefix_length": 2,
+          "n": 7
+        },
+        {
+          "N": 4,
+          "all_one_prefix_length": 3,
+          "n": 15
+        },
+        {
+          "N": 5,
+          "all_one_prefix_length": 4,
+          "n": 31
+        },
+        {
+          "N": 6,
+          "all_one_prefix_length": 5,
+          "n": 63
+        },
+        {
+          "N": 7,
+          "all_one_prefix_length": 6,
+          "n": 127
+        },
+        {
+          "N": 8,
+          "all_one_prefix_length": 7,
+          "n": 255
+        },
+        {
+          "N": 9,
+          "all_one_prefix_length": 8,
+          "n": 511
+        },
+        {
+          "N": 10,
+          "all_one_prefix_length": 9,
+          "n": 1023
+        },
+        {
+          "N": 11,
+          "all_one_prefix_length": 10,
+          "n": 2047
+        },
+        {
+          "N": 12,
+          "all_one_prefix_length": 11,
+          "n": 4095
+        },
+        {
+          "N": 13,
+          "all_one_prefix_length": 12,
+          "n": 8191
+        },
+        {
+          "N": 14,
+          "all_one_prefix_length": 13,
+          "n": 16383
+        },
+        {
+          "N": 15,
+          "all_one_prefix_length": 14,
+          "n": 32767
+        },
+        {
+          "N": 16,
+          "all_one_prefix_length": 15,
+          "n": 65535
+        },
+        {
+          "N": 17,
+          "all_one_prefix_length": 16,
+          "n": 131071
+        }
+      ]
+    },
+    "word_4_2": {
+      "A": 6,
+      "B": 19,
+      "M": 128,
+      "n_133_states": [
+        133,
+        25,
+        19
+      ],
+      "n_133_terminalized_length_2_prefix": true,
+      "n_133_valuations": [
+        4,
+        2
+      ],
+      "n_5_terminalized_length_2_prefix": false,
+      "n_5_totalized_states": [
+        5,
+        1,
+        1
+      ],
+      "n_5_totalized_valuations": [
+        4,
+        2
+      ],
+      "r": 5,
+      "result": "PASS"
+    }
+  },
+  "nonclaim": "These finite exact checks can falsify displayed formulas but cannot establish the universal candidate lemmas.",
+  "overall_result": "PASS",
+  "role": "author-side falsification and regression only; not universal proof evidence",
+  "schema_version": "collatz-p1-piis-r02-exact-regression-output/v1"
+}

@@ -1,0 +1,55 @@
+{
+  "artifacts": [
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/handoff.json",
+      "scope": "canonical P0 repair handoff; P1/P2 remain unexecuted pending explicit launch",
+      "sha256": "d80c4481f97245b3dedc995acda229117a7da0be45ecf9349a9e57ad41ef844c",
+      "size_bytes": 12358
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/COMMON_BRIEF-v1.md",
+      "scope": "sealed shared brief for future independent P1 and P2",
+      "sha256": "831bd9a2efe1d545376d46a598297f1b0bc8009ca7b69c5327f443c0bb648762",
+      "size_bytes": 8235
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+      "scope": "schema-conformant frozen common input envelope shared by future P1 and P2",
+      "sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1",
+      "size_bytes": 14286
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/phase_1_and_2_execution_plan.md",
+      "scope": "sealed future launch plan only; no P1/P2 execution in this repair",
+      "sha256": "715181cc497d941edad98bd71c804d20f04164061be81c4b6a283062ba2542ec",
+      "size_bytes": 2611
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.json",
+      "scope": "frozen repair-run identity",
+      "sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f",
+      "size_bytes": 7579
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.sha256",
+      "scope": "manifest binding sidecar",
+      "sha256": "d3a9ff71ce07a5bbbfea69ee17da1d53870d2fde711c8019b49f816786abec74",
+      "size_bytes": 80
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.json",
+      "scope": "canonical independent detached P0 gate decision GO_DISCOVERY",
+      "sha256": "fb161fe3252e38d68e84143a813d7a02222ceb4332537173af741c225eb9705d",
+      "size_bytes": 21356
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.sha256",
+      "scope": "detached gate-attestation binding sidecar",
+      "sha256": "1b86ca40961cf32c19ddf917b6fafc11ab076341819cc2e5a821448ec22ecaff",
+      "size_bytes": 144
+    }
+  ],
+  "gate_decision": "GO_DISCOVERY",
+  "pointer_schema": "collatz-canonical-pointer/v1",
+  "run_id": "20260805T074729Z__P00__baseline__g7-handoff-repair__r02"
+}

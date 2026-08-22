@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "detail": "For alpha=-U/V, exact nonzero separation is at best 1/|V| from source arithmetic; no strictly smaller source upper bound is forced.",
+      "id": "OBSX-R14-LOCAL-GAP-HEIGHT-SIZED",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The exact cyclic multiplier identity yields m<=p2^A/3, a compatible necessary size bound rather than a contradiction.",
+      "id": "OBSX-R14-CYCLIC-IDENTITY-COMPATIBLE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The strongest whole-cycle Archimedean identity survives deletion of U,V,kappa and integer-prime labels, failing mechanism essentiality.",
+      "id": "OBSX-R14-CANCELLATION-DELETION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Primitive projective normalization makes local/global balance invariant but supplies no incompatible inequality; raw scale creates artifacts.",
+      "id": "OBSX-R14-PRODUCT-FORMULA-TAUTOLOGY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Two-position cross ratios may vanish, equal one, change sign, or have arbitrary determinant; source equations force no uniform closeness.",
+      "id": "OBSX-R14-CROSS-RATIO-NO-PROXIMITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No exact sourced effective linear-form theorem, constants, nonzero/independence map, exception list, and certified margin are jointly available.",
+      "id": "OBSX-R14-THEOREM-HYPOTHESIS-DEFICIT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rational rotations preserve height/product identities under clearing and rerooting while integer-prime and tag essentiality fail.",
+      "id": "OBSX-R14-RATIONAL-NORMALIZATION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 2^N-1 family makes source heights and support grow with N; fixed constants and bounded exception tables are not uniform.",
+      "id": "OBSX-R14-UNBOUNDED-HEIGHT-GROWTH",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 7/23 pair collides under short local height data; retaining complete source repairs decoding without a separation theorem.",
+      "id": "OBSX-R14-LOSSLESS-OR-COLLISION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Terminal/zero/same-sign/dependent branches make logarithmic forms partial and cannot be repaired by convention.",
+      "id": "OBSX-R14-ZERO-DEPENDENCE-EXCEPTIONS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No candidate supplies exact lower>upper on the identical normalized object for arbitrary unbounded p.",
+      "id": "OBSX-R14-NO-CERTIFIED-MARGIN",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No height card replays every affine transition and exception into an internal contradiction or smaller valid target.",
+      "id": "OBSX-R14-NO-TARGET-LIFT",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

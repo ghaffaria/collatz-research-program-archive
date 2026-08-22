@@ -1,0 +1,52 @@
+[
+  {
+    "audit_status": "PASS",
+    "issues": [],
+    "memo_id": "P2-S01-v1",
+    "scope_preserved": true,
+    "strongest_justified_claim": "برای `n=2^N-1` با `N` فرد و دست‌کم ۵، نخستین بازگشت فرد پس از run اجباری هنوز از شروع بزرگ‌تر است؛ پس مکانیزم عمومی `M-RUN1` رد می‌شود، نه `F1-X`."
+  },
+  {
+    "audit_status": "WARN",
+    "issues": [
+      "totality checkpoint اثبات نشده و آزمون افق متناهی falsifier واقعی آن نیست."
+    ],
+    "memo_id": "P2-S02-v1",
+    "scope_preserved": true,
+    "strongest_justified_claim": "اگر برای هر lift یک checkpoint با شرط صحیح اعلام‌شده وجود داشته باشد، بسط odd-only به raw یک تکرار زیر شروع می‌دهد؛ antecedent همگانی کاملاً باز است."
+  },
+  {
+    "audit_status": "PASS",
+    "issues": [],
+    "memo_id": "P2-S03-v1",
+    "scope_preserved": true,
+    "strongest_justified_claim": "برای هر افق خام ثابت `B` عضوی از residue 15 وجود دارد که تا آن افق نزول نمی‌کند؛ بنابراین پوشش متناهی cylinderها با بیشینهٔ عمق مشترک کافی نیست."
+  },
+  {
+    "audit_status": "WARN",
+    "issues": [
+      "کلاس گواه گرافی و مفهوم ارتفاع رتبه پیش از refutation نهایی به schema دقیق‌تر نیاز دارند."
+    ],
+    "memo_id": "P2-S04-v1",
+    "scope_preserved": true,
+    "strongest_justified_claim": "تحت فرض صریحِ رتبه با ارتفاع `H` و یال‌های خام با طول حداکثر `B`، گواه کران یکنواخت `BH` می‌سازد و خانوادهٔ `2^N-1` آن معماری را رد می‌کند."
+  },
+  {
+    "audit_status": "WARN",
+    "issues": [
+      "exceptional-set eliminator باید برای هر residue جدا کمی‌سازی شود، نه با اشتراک سه residue ناسازگار."
+    ],
+    "memo_id": "P2-S05-v1",
+    "scope_preserved": true,
+    "strongest_justified_claim": "tail bound، چگالی صفر یا احتمال یک بدون یک قضیهٔ حسابیِ حذف استثنا نمی‌تواند quantifier همگانی `F1-X` را نتیجه دهد؛ خانوادهٔ all-odd این شکاف را نشان می‌دهد."
+  },
+  {
+    "audit_status": "WARN",
+    "issues": [
+      "mutation endpoint `2N+1` falsifier ریاضی معتبر نیست و فقط تغییر schema را می‌آزماید."
+    ],
+    "memo_id": "P2-S06-v1",
+    "scope_preserved": true,
+    "strongest_justified_claim": "گزارهٔ bounded-horizon با خانوادهٔ نمادین `2^N-1` رد می‌شود: برای هر `B` شروعی در residue 15 هست که تمام گام‌های خام تا `B` بالاتر از مبدأ می‌مانند."
+  }
+]

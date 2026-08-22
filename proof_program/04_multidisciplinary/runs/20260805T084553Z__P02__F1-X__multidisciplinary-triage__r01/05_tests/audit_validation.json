@@ -1,0 +1,46 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "blocking_count": 3,
+      "completed_external_action_items": 0,
+      "errors": [],
+      "gate_recommendation": "P2_GATE_FAIL",
+      "independent_verdict": "FAIL",
+      "memo_statuses": {
+        "P2-S01-v1": "FAIL",
+        "P2-S02-v1": "FAIL",
+        "P2-S03-v1": "FAIL",
+        "P2-S04-v1": "FAIL",
+        "P2-S05-v1": "FAIL",
+        "P2-S06-v1": "FAIL"
+      },
+      "structural_status": "PASS"
+    },
+    {
+      "attempt": 2,
+      "blocking_count": 0,
+      "completed_external_action_items": 0,
+      "errors": [],
+      "gate_recommendation": "P2_GATE_PASS_SEALED_AUDITED",
+      "independent_verdict": "PASS_WITH_LIMITATIONS",
+      "memo_statuses": {
+        "P2-S01-v1": "PASS",
+        "P2-S02-v1": "WARN",
+        "P2-S03-v1": "PASS",
+        "P2-S04-v1": "WARN",
+        "P2-S05-v1": "WARN",
+        "P2-S06-v1": "WARN"
+      },
+      "structural_status": "PASS"
+    }
+  ],
+  "errors": [],
+  "final_blocking_count": 0,
+  "final_gate_recommendation": "P2_GATE_PASS_SEALED_AUDITED",
+  "final_independent_verdict": "PASS_WITH_LIMITATIONS",
+  "root_release_gate": "FAIL",
+  "root_state": "open",
+  "schema_version": "collatz-p2-audit-validation/v1",
+  "status": "PASS"
+}

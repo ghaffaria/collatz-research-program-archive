@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "memo_id": "arithmetic-model-to-positive-integers-audit",
+  "sealed_at_utc": "2026-08-13T08:54:00Z",
+  "supersedes_scratch_hash": "1efde3967508642f1fe2b32667692abe0198756dc9ef0f31b27571125c23b50a",
+  "mode": "canonical-read-only-scratch-write-only",
+  "intended_verdict_given_to_auditor": false,
+  "artifact_hashes": {
+    "chang_v6_pdf_sha256": "d53cdec3aa8d744b51d5893ce21be0096fb4619218fb27a8ba8dba7bdaa4c215",
+    "chang_v6_text_sha256": "743bf3b48a3f5f551f0146f8497f6ef7636017859742f8ec190e7d27abe2f9c9",
+    "chang_v6_arxiv_source_archive_sha256": "815f9ce9c46c0962c2ac8ebbc2afa39a8f8d6d92562c7affe3ee80fe1b20fd8d",
+    "chang_v6_tex_sha256": "4db30917cc65bebe4f9857cd631a89e891138a37f234590e94634ff2322f8ceb",
+    "user_report_sha256": "f7fc549961da8b48df1109cf4dec6a870f226ef1884bc154160078daf9520bd6",
+    "laurent_2008_pdf_sha256": "c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1"
+  },
+  "overall_verdict": "incomplete",
+  "universal_collatz_implication": false,
+  "findings": [
+    {
+      "id": "AB-01",
+      "severity": "P0",
+      "verdict": "refuted",
+      "claim": "CIC and one class-5 encounter imply universal Collatz",
+      "evidence": "C_infinity covers only forever-{1,2} valuation paths; v>=3 is local contraction, not first descent; orbit 27 has 445->167 with v=3 while 167>27",
+      "repair_class": "new-bridge-required"
+    },
+    {
+      "id": "AB-02",
+      "severity": "P0",
+      "verdict": "refuted",
+      "claim": "number of depth-D words in {1,2}^D equals 2*3^(D-1)",
+      "evidence": "D=2 gives 6 claimed words but only 4 binary words exist",
+      "repair_class": "scope-reduction"
+    },
+    {
+      "id": "AB-03",
+      "severity": "P0",
+      "verdict": "incomplete",
+      "claim": "nontrivial C_infinity natural member has n_d tending to infinity",
+      "evidence": "finite cycle verification cannot exclude larger cycles; aperiodicity does not imply tending to infinity",
+      "repair_class": "new-bridge-required"
+    },
+    {
+      "id": "AB-04",
+      "severity": "P0",
+      "verdict": "refuted",
+      "claim": "literal WMH holds for every odd start",
+      "evidence": "n0=1 and every convergent odd orbit has infinite empirical measure delta_1, not uniform",
+      "repair_class": "architecture-invalid"
+    },
+    {
+      "id": "AB-05",
+      "severity": "P0",
+      "verdict": "refuted",
+      "claim": "mod-8^r absorption for every L>=1 without I_r revisit",
+      "evidence": "r=2,s=59,L=12,n0=52985 revisits q=7 in I_2 at step 21 before n=1 mod64 at step25; proof tested only L=10000",
+      "repair_class": "scope-reduction"
+    },
+    {
+      "id": "AB-07",
+      "severity": "P1",
+      "verdict": "incomplete",
+      "claim": "Haar-a.e. theorem restricts to positive integers in B_k",
+      "evidence": "N is countable and Haar-null, so Haar-a.e. on B_k intersect N is vacuous; accelerated odd-only map is not continuous at -1/3, witnessed by two 2-adic sequences with outputs 3 and 15",
+      "repair_class": "scope-reduction"
+    },
+    {
+      "id": "AB-08",
+      "severity": "P1",
+      "verdict": "incomplete",
+      "claim": "D>2^F for all L>=3 by Laurent after L>2494",
+      "evidence": "E,F undefined; Laurent absent from bibliography; primary theorem hypotheses and constants not specialized; exact finite check only is insufficient",
+      "repair_class": "local-fix"
+    },
+    {
+      "id": "AB-09",
+      "severity": "P1",
+      "verdict": "incomplete",
+      "claim": "class-3 recurrence with survival probability 1/2 on each orbit",
+      "evidence": "universal congruence asserted from L<=7 check and finite-cylinder frequency is conflated with fixed-orbit probability",
+      "repair_class": "scope-reduction"
+    },
+    {
+      "id": "AB-10",
+      "severity": "P1",
+      "verdict": "not-a-formal-claim",
+      "claim": "every aperiodic safe itinerary grows at stationary 11.4 percent rate",
+      "evidence": "aperiodicity does not imply stationary symbol frequencies",
+      "repair_class": "scope-reduction"
+    },
+    {
+      "id": "AB-11",
+      "severity": "P1",
+      "verdict": "not-a-formal-claim",
+      "claim": "29-paradigm mathematical exhaustion theorem",
+      "evidence": "no closed framework universe, cutoff, completeness proof, or independent audit",
+      "repair_class": "scope-reduction"
+    },
+    {
+      "id": "AB-12",
+      "severity": "P1",
+      "verdict": "incomplete",
+      "claim": "C_div has density and Haar measure zero and dimension about 0.68",
+      "evidence": "C_div undefined; supporting trail is computational revision-log prose; no all-lifts or measurable-event proof",
+      "repair_class": "new-bridge-required"
+    },
+    {
+      "id": "AB-13",
+      "severity": "P2",
+      "verdict": "incomplete",
+      "claim": "approximately 1014 scripts support 630 formal results reproducibly",
+      "evidence": "arXiv source bundle includes no scripts, repository pin, environment lock, raw outputs, or independent verifiers",
+      "repair_class": "local-fix"
+    }
+  ],
+  "cleared_candidate_findings": [
+    {
+      "topic": "projective_limit_I_r",
+      "disposition": "cleared",
+      "reason": "surjectivity is not required; exact reductions land in preceding cores and enumeration supports unique infinite -1 branch"
+    }
+  ],
+  "surviving_results": [
+    {
+      "id": "SR-MERSENNE",
+      "verdict": "valid-local-result",
+      "statement": "2^N-1 realizes arbitrarily long all-odd increasing shortcut prefixes, blocking fixed-depth extinction"
+    },
+    {
+      "id": "SR-CARRY-PERMUTATION",
+      "verdict": "valid-local-result",
+      "statement": "for a corrected fixed finite cylinder, endpoint mod8 permutes odd residues over four high lifts; no fixed-orbit independence follows"
+    },
+    {
+      "id": "SR-FIBER-LOCAL",
+      "verdict": "valid-local-result",
+      "statement": "the q=7 mod8 two-step return and initial q=3 branch identities are exact local arithmetic"
+    },
+    {
+      "id": "SR-D-GAP-FINITE",
+      "verdict": "verified-finite-computation",
+      "statement": "under inferred E,F definitions, exact integer test confirms D>2^F for 3<=L<=10000; not a universal proof"
+    }
+  ],
+  "mandatory_tests": {
+    "mersenne_2_to_N_minus_1": "applied; refutes every fixed-depth extinction promotion",
+    "all_lifts_7_11_15_mod16": "applied; representatives do not determine long paths",
+    "z2_vs_N_vs_cylinder": "failed by audited routes",
+    "local_vs_first_descent": "failed; 27 example",
+    "cycle_vs_aperiodic_divergence": "failed by Route B proof"
+  },
+  "minimum_next_action": "Freeze as literature input; import only corrected local claims. Build an exact claim ledger and independently verify a fully defined D>2^F Laurent specialization before any theorem-advantage promotion."
+}

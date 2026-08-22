@@ -1,0 +1,65 @@
+{
+  "actual_regular_file_bytes": 8618077,
+  "downstream_inventory_after": {
+    "P1": [
+      "20260805T084552Z__P01__F1-X__mechanism-triage__r01",
+      "20260805T145020Z__P01__F1-X__valuation-checkpoint-totality-triage__r01"
+    ],
+    "P2": [
+      "20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01"
+    ],
+    "P3": [],
+    "P4": [],
+    "P5": [],
+    "P6": [],
+    "P7": [],
+    "P8": [],
+    "P9": []
+  },
+  "errors": [],
+  "maximum_canonical_run_bytes": 268435456,
+  "result": "PASS",
+  "run_id": "20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03",
+  "schema_version": "collatz-p0-artifact-capacity-premanifest-validation/v1",
+  "state_replay": {
+    "files": {
+      "00_governance/ARTIFACT_ROUTING.md": {
+        "actual_sha256": "17e7f617dcb7de0b4b0e6f92b3f388c9805d07e31ebd0385455e1c4e8f0fd64c",
+        "expected_sha256": "17e7f617dcb7de0b4b0e6f92b3f388c9805d07e31ebd0385455e1c4e8f0fd64c",
+        "result": "PASS"
+      },
+      "00_governance/RUN_PROTOCOL.md": {
+        "actual_sha256": "bb0c32777664187e4e65583b1d054a0671753d92a0bcb1eb71848906586aafa0",
+        "expected_sha256": "bb0c32777664187e4e65583b1d054a0671753d92a0bcb1eb71848906586aafa0",
+        "result": "PASS"
+      },
+      "00_governance/prompts/NEW_CHAT_MASTER_PROMPT_FA.md": {
+        "actual_sha256": "f2290309e3d33bfade8f4d7ed82d7cbc989fb391cd812906e6138cae97e9736c",
+        "expected_sha256": "f2290309e3d33bfade8f4d7ed82d7cbc989fb391cd812906e6138cae97e9736c",
+        "result": "PASS"
+      },
+      "00_governance/state/CURRENT_STATE.md": {
+        "actual_sha256": "ab14a48c49f483bca64f0c75cf44b6b45b3534ee680f073269d18d0a203c7142",
+        "expected_sha256": "ab14a48c49f483bca64f0c75cf44b6b45b3534ee680f073269d18d0a203c7142",
+        "result": "PASS"
+      },
+      "00_governance/state/branch_registry.jsonl": {
+        "actual_sha256": "d5493e9943f9b4f928cba92abda14fc9e930286100643c2c9830b04472b1f74a",
+        "expected_sha256": "d5493e9943f9b4f928cba92abda14fc9e930286100643c2c9830b04472b1f74a",
+        "result": "PASS"
+      },
+      "00_governance/state/phase_registry.jsonl": {
+        "actual_sha256": "f2c24670979c24c5452c6c89df93dbb6a5f87cc67c35fe372b69310f5c7aebac",
+        "expected_sha256": "f2c24670979c24c5452c6c89df93dbb6a5f87cc67c35fe372b69310f5c7aebac",
+        "result": "PASS"
+      },
+      "00_governance/state/program_state.json": {
+        "actual_sha256": "d01838fc8de479028e041f2933fc28ccc273f81a86c8e493fffc18782478dc70",
+        "expected_sha256": "d01838fc8de479028e041f2933fc28ccc273f81a86c8e493fffc18782478dc70",
+        "result": "PASS"
+      }
+    },
+    "result": "PASS"
+  },
+  "validated_at_utc": "2026-08-06T15:17:48.072039Z"
+}

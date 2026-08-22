@@ -1,0 +1,182 @@
+{
+  "assumptions": [
+    "The raw Collatz map, scoped domain, odd-only sequence, valuations, and checkpoint inequality are exactly those in the frozen target card.",
+    "Only elementary exact integer identities derived from those definitions are used; no predecessor mathematical output or desired verdict is imported.",
+    "No uniform bound on the checkpoint index is assumed."
+  ],
+  "bridge_deficits": [
+    "OBL-VCT-R02-TOTALITY: for every scoped positive integer, some checkpoint index exists; this universal-existential node remains open.",
+    "No non-circular mechanism excludes a positive-integer valuation itinerary for which m_j never equals 1 and 3^j*2^A_j never exceeds 10^j.",
+    "Finite congruence-cylinder compactness can retain a non-positive-integer inverse-limit object; a positive-integer image/lifting theorem is absent."
+  ],
+  "bridge_lemmas": [
+    "BL-R02-01 (candidate-complete, author-side): K_j=sum_{i<j}(1+a_i) gives C^{K_j}(n)=m_j by composing one odd raw step and a_i halving steps at each odd-only transition.",
+    "BL-R02-02 (candidate-complete, author-side): if no m_i with i<j is 1 and 3^j*2^A_j>10^j, then m_j/n=product_{i<j}(3+1/m_i)/2^{a_i}<1 because every odd m_i>1 is at least 3 and hence 3+1/m_i<=10/3. Thus checkpoint totality would imply F1-X, but this candidate bridge has not received independent audit.",
+    "OBSX-R02-UNBOUNDED-DELAY (author-side REF of every uniform checkpoint bound): for any J choose N>=max(4,J+1) and n=2^N-1. Then n is 15 mod 16, a_i=1 and m_i=3^i*2^{N-i}-1 for i<J, so A_j=j and 3^j*2^A_j=6^j<=10^j for 1<=j<=J."
+  ],
+  "claim_statuses": {
+    "BL-R02-01": "candidate-complete author-side; independent audit absent",
+    "BL-R02-02": "candidate-complete author-side; independent audit absent",
+    "F1-X": "open",
+    "OBL-VCT-R02-TOTALITY": "open decisive cut",
+    "OBSX-R02-UNBOUNDED-DELAY": "author-side REF of uniform checkpoint-index bounds and bounded-block reductions",
+    "R01": "REF as a live totality route; exact bridge retained",
+    "R02": "REF as a live totality route; finite symbolic identities retained",
+    "R03": "REF as a live totality route",
+    "R04": "REF as a universal route"
+  },
+  "excluded_scope": [
+    "Equivalence of checkpoint totality and F1-X.",
+    "A uniform or global bound on j.",
+    "Residue classes outside 7, 11, and 15 modulo 16.",
+    "Promotion of finite search, average drift, probability, density, 2-adic genericity, or agent agreement to universal coverage.",
+    "Compilation, solver work, Lean, certificate verification, implication audit, readiness, integration, external review, and root release.",
+    "Any conclusion that F1, R, or the Collatz conjecture is closed."
+  ],
+  "falsifiers": [
+    {
+      "id": "F01",
+      "predicate": "The symbolic family n_N=2^N-1 must not permit a uniform checkpoint index or bounded-block reduction.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F02",
+      "predicate": "For odd N>=3, the end of the first all-odd renewal for n_N need not activate the checkpoint.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F03",
+      "predicate": "The odd-only witness 7 -> 11 -> 17 -> 13 defeats first-renewal descent and activation.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F04",
+      "predicate": "The raw witness 27 -> 82 -> 41 -> 124 -> 62 -> 31 defeats natural-renewal descent and activation.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F05",
+      "predicate": "Different lifts of one residue must not be replaced by a minimum representative or one deterministic residue successor.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F06",
+      "predicate": "The analysis and every universal route claim must explicitly cover all three classes 7, 11, and 15 modulo 16.",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "id": "F07",
+      "predicate": "Odd-only steps must expand to raw-map steps with original-start descent and terminal semantics unchanged.",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "id": "F08",
+      "predicate": "Exceptional-set accounting must block every density/probability-to-universal promotion.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "The two bridge lemmas are author-side candidate derivations, not independent verdicts.",
+    "The decisive universal checkpoint-totality obligation remains open and no survivor supplies a strictly easier closing mechanism.",
+    "Exact searches over finite ranges and exact regression examples are falsification aids only.",
+    "The obstruction family rules out bounded checkpoint timing but does not refute unbounded checkpoint totality or F1-X."
+  ],
+  "nonclaims": [
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM",
+    "No route, bridge, finite computation, or artifact in this package establishes F1-X, F1, R, or the Collatz conjecture.",
+    "No controlled verdict of proved, verified, audited, or release-ready is assigned."
+  ],
+  "open_obligations": [
+    "OBL-VCT-R02-TOTALITY: exclude every infinite checkpoint-avoiding valuation itinerary arising from a scoped positive integer, without a uniform index assumption.",
+    "Find a new unbounded-state invariant or positive-integer image separator that is not equivalent to restating checkpoint totality.",
+    "If BL-R02-01 or BL-R02-02 is reused downstream, freeze it separately and send it to an independent symbolic auditor; it does not authorize compilation or verification by itself."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "N1-CHECKPOINT-TOTALITY",
+          "N2-CHECKPOINT-TO-ODD-DESCENT",
+          "N3-ODD-TO-RAW-SIMULATION",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "semantics": "AND implication",
+        "to": "N0-F1X"
+      },
+      {
+        "from": [
+          "N5-UNBOUNDED-POSITIVE-INTEGER-IMAGE-SEPARATOR"
+        ],
+        "semantics": "candidate implication; currently unstated",
+        "to": "N1-CHECKPOINT-TOTALITY"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "N0-F1X",
+        "statement": "For every n>1 with n mod 16 in {7,11,15}, some k>=1 has C^k(n)<n.",
+        "status": "open"
+      },
+      {
+        "id": "N1-CHECKPOINT-TOTALITY",
+        "statement": "For every scoped n, some j>=1 has m_j=1 or 3^j*2^A_j>10^j.",
+        "status": "open decisive cut"
+      },
+      {
+        "id": "N2-CHECKPOINT-TO-ODD-DESCENT",
+        "statement": "A checkpoint event yields an odd-only iterate below the original start, unless terminality occurred earlier.",
+        "status": "candidate-complete author-side"
+      },
+      {
+        "id": "N3-ODD-TO-RAW-SIMULATION",
+        "statement": "C^{sum_{i<j}(1+a_i)}(n)=m_j.",
+        "status": "candidate-complete author-side"
+      },
+      {
+        "id": "N4-SCOPED-DOMAIN-COVERAGE",
+        "statement": "All lifts n=16q+r for q>=0 and r in {7,11,15} are included.",
+        "status": "open in every rejected totality route"
+      },
+      {
+        "id": "N5-UNBOUNDED-POSITIVE-INTEGER-IMAGE-SEPARATOR",
+        "statement": "A new non-circular theorem excludes positive integers from every infinite checkpoint-avoiding symbolic cylinder chain.",
+        "status": "open; no candidate statement with measurable advantage"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "Direct odd-only valuation slack Q_j=3^j*2^A_j/10^j with exact recurrence and a candidate checkpoint-to-descent bridge. Semantic correspondence and bridge survive, but the only remaining route claim is eventual Q_j>1 or m_j=1 for every scoped n, exactly the open checkpoint-totality node; no stricter mechanism is supplied.",
+      "id": "R01-DIRECT-VALUATION-SLACK",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Finite valuation-word and affine-offset cylinders using 2^A_j*m_j=3^j*n+B_j. Finite words retain exact realizability constraints, but arbitrarily long bad prefixes exist and inverse-limit compactness can land on a non-positive-integer object. The missing positive-integer image separator is as hard as the decisive cut.",
+      "id": "R02-AFFINE-CONGRUENCE-CYLINDERS",
+      "status": "REJECTED"
+    },
+    {
+      "description": "First-renewal/barrier blocks that seek a large valuation after low-valuation growth. The odd-N n_N family and witnesses 7 and 27 defeat first-renewal and every globally bounded-block variant; allowing unbounded adaptive renewals adds no stated well-founded invariant.",
+      "id": "R03-RENEWAL-BARRIER-BLOCKS",
+      "status": "REJECTED"
+    },
+    {
+      "description": "2-adic/probabilistic valuation distributions and drift. They may describe typical valuation excess but lose individual positive starts; the sparse infinite n_N family can sit inside an exceptional set. No pointwise lifting theorem is present.",
+      "id": "R04-DISTRIBUTIONAL-VALUATION-DRIFT",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return P1_DISCOVERY_NO_SURVIVOR to collatzproof. A sibling discovery revision should target an unbounded positive-integer image separator or a genuinely new unbounded-state invariant; it must not use finite-state plus bounded correction plus globally bounded block length.",
+    "valid": true
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "-c",
+    "compile(open('[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py', encoding='utf-8').read(), '[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py', 'exec')"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 0,
+  "purpose": "python_syntax_check",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "bc23a27e6c3b53865f7e98966a259d2b785d926293b0556229c2aa9c19b445f9",
+  "stdout_size_bytes": 12
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "-c",
+    "compile(open('[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/build_neutral_fixtures.py', encoding='utf-8').read(), '[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/build_neutral_fixtures.py', 'exec')"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 0,
+  "purpose": "python_syntax_check",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "bc23a27e6c3b53865f7e98966a259d2b785d926293b0556229c2aa9c19b445f9",
+  "stdout_size_bytes": 12
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "-c",
+    "compile(open('[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_r03_qualification.py', encoding='utf-8').read(), '[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_r03_qualification.py', 'exec')"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 0,
+  "purpose": "python_syntax_check",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "bc23a27e6c3b53865f7e98966a259d2b785d926293b0556229c2aa9c19b445f9",
+  "stdout_size_bytes": 12
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/positive_complete"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 0,
+  "purpose": "positive_complete_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "73555eac6bd20a8b5938023e92b88161abc23f998fc1512ce6b75ced38ce951e",
+  "stdout_size_bytes": 370
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/negative_missing_mandatory_file"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "missing_mandatory_file_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "97cc87cdada4247bfd1585fd2165fcd0344429d49cabd364cb4235cb306dd35f",
+  "stdout_size_bytes": 226
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/negative_empty_required_section"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "empty_required_section_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "094e0421ff15a03f9ce603b6d98185ef577567adf834826f0513561be35eb441",
+  "stdout_size_bytes": 236
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/negative_wrong_falsifier_cardinality"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "wrong_falsifier_cardinality_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "991cc5390abeb51cc7c8be26f6b9247e3343b72a17f790e6b2e6f8aee98e5a49",
+  "stdout_size_bytes": 207
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/negative_representation_below_min"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "representation_cardinality_below_3_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "62537a66ca7b674780c8946a8df1386292918f5af23b6909b980dbbff049e9c8",
+  "stdout_size_bytes": 209
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/negative_representation_above_max"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "representation_cardinality_above_6_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "94002084e2f45950507766f18c0606e87f389c4a939b8f146efbf10c803a4740",
+  "stdout_size_bytes": 209
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/negative_survivor_above_max"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "survivor_cardinality_above_2_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "43c506174ffed04d422043901babf9217396db0fa5f32cb201b115c378ab2e33",
+  "stdout_size_bytes": 197
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/negative_oversize_file"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "oversize_file_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "8e86c82506595a9d36b248f249f7019a9f4fb938f29a6b21dd513c1d8e0c5044",
+  "stdout_size_bytes": 232
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/negative_manifest_identity_mismatch"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "manifest_identity_mismatch_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "fbdb860deeb598098fb0d47937e965bd9e2a6a9bd4e2fdf69597a13cc9784dd9",
+  "stdout_size_bytes": 204
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/98_scratch/not_evidence/r03-t_dda60f41-nonregular"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "symlink_or_nonregular_node_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "a8b5f167b3d8d608b7cbe2c740abf315ca13ab4e9a4ce16f13d5aa56b73006cb",
+  "stdout_size_bytes": 232
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/negative_unfinished_checkpoint"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "unfinished_checkpoint_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "00d882ab9fb753cb3bf25dd41af7ac854b255458c6872a43b0ba9e56d69d1e15",
+  "stdout_size_bytes": 220
+}
+{
+  "argv": [
+    "/usr/local/bin/python",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/02_source/validate_p1_artifact_package.py",
+    "[REDACTED_HOST_PATH]/workspace/02_phase_0_baseline/runs/20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03/03_fixtures/negative_postfreeze_replay_mismatch"
+  ],
+  "cwd": "[REDACTED_HOST_PATH]/workspace",
+  "exit_code": 2,
+  "purpose": "postfreeze_replay_mismatch_fixture",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_size_bytes": 0,
+  "stdout_sha256": "afede7f7d0bcc66ccac6a9a0e71e6a23d7cd720dbf80bef0ef7c4c14a07a4284",
+  "stdout_size_bytes": 204
+}

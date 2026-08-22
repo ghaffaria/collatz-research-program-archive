@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "id": "WQO-R15-A-EXACT-EVENT-WORD-HIGMAN-EMBEDDING",
+      "reason": "Base event alphabet is not proved WQO under exact labels; relaxed labels and subsequence deletion lose source reflection.",
+      "witness": "16k+11 prime-label antichain, 7/23 numerical comparison, and affine block noncontraction."
+    },
+    {
+      "id": "WQO-R15-B-ROOTED-NESTED-CANCELLATION-BLOCK-TREE",
+      "reason": "Labeled-tree theorem hypotheses and cyclic affine reflection cannot hold together.",
+      "witness": "Exact-label antichain; suppressed block has 3^L,C_block; closure edge is not tree structure."
+    },
+    {
+      "id": "WQO-R15-C-PRIME-INDEXED-FINITE-SUPPORT-DICKSON-MULTISET",
+      "reason": "Dickson fixed dimension fails over unbounded actual-prime support, while relabeling loses valuation arithmetic and order.",
+      "witness": "The e_ell vectors and unbounded 2^N-1/47 support diagnostics."
+    },
+    {
+      "id": "WQO-R15-D-SOURCE-FAITHFUL-ROOTED-CYCLE-MINIMAL-BAD-SEQUENCE",
+      "reason": "Exact successor-preserving cycle order is too rigid and no target-failure bad sequence or strict reduction is proved.",
+      "witness": "Different ambient cycle lengths are incomparable; relaxing successors invokes forbidden affine block contraction."
+    },
+    {
+      "id": "ALIAS-R15-WQO-HEIGHT-SUPPORT-RECIPROCITY",
+      "reason": "Dropped by anti-alias test: ordering prior scalar, height, support, or reciprocity labels adds no WQO reflection mechanism.",
+      "witness": "Removing the WQO vocabulary leaves the r12-r14 predicate unchanged."
+    },
+    {
+      "id": "ALIAS-R15-WQO-CAPACITY-RANK-FOREST-CHARGE",
+      "reason": "Dropped because multiset size, unmatched count, row rank, forest order, or accumulated charge reproduces r01-r11 mechanisms.",
+      "witness": "The decisive invariant remains the prior scalar/combinatorial obstruction after profile labels are removed."
+    },
+    {
+      "id": "ALIAS-R15-HIDDEN-BOUNDED-ALPHABET-STATE",
+      "reason": "Dropped because fixed primes, bounded period/depth/width, or finite exceptions violate arbitrary unbounded p.",
+      "witness": "The 2^N-1 and 16k+11 families force unbounded resources."
+    },
+    {
+      "id": "ALIAS-R15-DESIRED-ORDER-ORACLE",
+      "reason": "Dropped because defining P preceq Q by existence of a smaller valid target assumes the target-reduction obligation.",
+      "witness": "Deleting the circular reduction clause leaves comparability with no descent."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

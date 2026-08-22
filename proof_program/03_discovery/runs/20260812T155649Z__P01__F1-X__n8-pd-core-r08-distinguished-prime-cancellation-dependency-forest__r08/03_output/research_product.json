@@ -1,0 +1,250 @@
+{
+  "analogy": {
+    "analogy": "Term-rewriting dependency forests can expose a well-founded call graph.",
+    "anti_analogy": "Here affine addition creates/destroys prime support and equal valuations require arbitrarily deep unit residues; no rewrite order is shown to decrease and graph pruning does not simulate a Collatz target card.",
+    "id": "ANA-R08-DEPENDENCY-PAIR-TERMINATION"
+  },
+  "branch_id": "P01/F1-X/n8-pd-core-r01/uniform-family-rejection/r08",
+  "calibrated_conclusion": {
+    "author_side_ref": "The five frozen r08 definitions and three aliases; no controlled independent verdict is assigned.",
+    "established_author_side": "Exact local valuation trichotomy and exact bounded uplift arithmetic are candidate/observation scoped. Five representations were explicitly defined and falsified at named predicates.",
+    "open": "All universal correctness, unavoidable-cut, target-lift, PD-core, N8 and root obligations.",
+    "suggested": "Prime-cancellation provenance may be usefully represented by a residue-enriched hyperDAG for bookkeeping, but not presently as a forest or descent mechanism."
+  },
+  "candidate_tools": [
+    {
+      "correctness_obligation": "Show total exact construction and decoding including equality cases, zeros, signs, positions, rotations, tag, terminal/proper-power and C2.",
+      "decision": "discard this version: correctness can be purchased only by lossless source reconstruction; connection remains open.",
+      "id": "DEF-C-UFR-R08-01-RESIDUE-ENRICHED-CANCELLATION-HYPERDAG",
+      "theorem_connection_obligation": "Derive a deletion-sensitive unavoidable cut and a target-preserving strict reduction without merely retaining the source."
+    }
+  ],
+  "classification": "NO_GO_MATHEMATICAL",
+  "compiler_route_authorized": false,
+  "computation_certificate_plan": {
+    "certificate_claim": "none",
+    "compiler_route": "unauthorized",
+    "machine_ready": false,
+    "role": "exact bounded author-side falsification only",
+    "tcb": [
+      "Python interpreter and exploratory script for witness discovery only; witnesses are stated in replayable exact integer form.",
+      "Qualified package validator establishes package shape/identity only."
+    ]
+  },
+  "decisive_open_cut": "OBL-UFR-R08-02-UNAVOIDABLE-ROOTED-DEPENDENCY-CUT",
+  "downstream_open_nodes": [
+    "OBL-UFR-R08-01-PRIME-CANCELLATION-DEPENDENCY-FOREST-CORRECTNESS",
+    "OBL-UFR-R08-02-UNAVOIDABLE-ROOTED-DEPENDENCY-CUT",
+    "OBL-UFR-R08-03-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N8",
+    "N1-CHECKPOINT-TOTALITY",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "F1-X",
+    "F1",
+    "F0",
+    "R"
+  ],
+  "falsification_results": {
+    "exact_computation_role": "Falsification/exploration only; Python exact integer arithmetic located the equality-uplift witness and replayed the 47 prefix. No finite-reduction theorem is claimed.",
+    "mandatory_witnesses": {
+      "2N_minus_1": "Unbounded depth/window/prime regression retained.",
+      "m_16k_plus_11": "At k=0 q_2=2 has empty odd-prime layer.",
+      "prefix_34_47": "Prime support creation/destruction and power-of-two gaps kill conservation premises only.",
+      "rational_122": "Dependency order survives denominator clearing; integer-prime deletion fails.",
+      "rotations_113": "Unrooted dependency graph survives; tag is decorative.",
+      "starts_7_23": "Lossy dependency-prefix lift collision retained.",
+      "terminal_proper_power_C2": "Separately typed; no candidate supplied all branches."
+    },
+    "route_stop": "All five nonduplicate cards rejected at their first failed predicates; aliases preserved."
+  },
+  "fixed_proof_boundary": {
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "handoff": {
+    "independence_note": "No downstream mathematical verdict is requested; discovery role does not certify its own output.",
+    "next_reviewer": "collatzproof controller classification only",
+    "proposed_verdict": null,
+    "requested_action": "Classify NO_GO_MATHEMATICAL, preserve r01-r08, and dispatch a versioned r09 sibling discovery prompt; do not compile, audit, verify or pause.",
+    "required_skill": "collatz-autonomous-proof-loop"
+  },
+  "machine_ready_obligation": false,
+  "morphology": {
+    "bridge_deficit": "No exact implication from addition-cancellation ancestry to an unavoidable tag-sensitive global cut, and none from graph pruning/cut to a smaller valid Collatz target card.",
+    "initial_obligation_dag": [
+      "OBL-UFR-R08-01 total dependency-forest decoder",
+      "OBL-UFR-R08-02 global deletion-sensitive unavoidable root/cut",
+      "OBL-UFR-R08-03 target-preserving strict lift",
+      "AND -> OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+    ],
+    "shape": "Universal finite-but-unbounded cyclic arithmetic/dynamics claim with local-to-global, lossless-decoding, rotation-root, and well-founded target-lift burdens."
+  },
+  "observations": [
+    {
+      "claim": "For odd ell and a=v_ell(3q_r), z=v_ell(c_r), v_ell(q_(r+1))=min(a,z) when a!=z; when a=z the output is a plus the valuation of the sum of normalized ell-adic units. Thus equality is precisely the nonlocal-residue cancellation case.",
+      "id": "LEM-C-UFR-R08-01-LOCAL-VALUATION-TRICHOTOMY",
+      "status": "candidate-complete author-side algebra"
+    },
+    {
+      "claim": "For m=19 at edge r=5: x=5,b=4,q=-14,c=-246,q_next=-18 and ell=3 gives input valuations (1,1), output valuation 2.",
+      "id": "LEM-C-UFR-R08-02-EQUALITY-UPLIFT-WITNESS",
+      "status": "OBS exact arithmetic; bounded non-universal"
+    },
+    {
+      "claim": "Exponent-only ancestry is not total; a total exact residue-enriched object is a DAG/hypergraph and lossless source reconstruction, not a strictly advantageous forest.",
+      "id": "LEM-C-UFR-R08-03-FOREST-DECODER-DILEMMA",
+      "status": "HYP supported by tournament, open universally"
+    }
+  ],
+  "outcome": "P1_DISCOVERY_NO_SURVIVOR_DISTINGUISHED_PRIME_CANCELLATION_DEPENDENCY_FOREST_R08",
+  "proof_candidate": "none",
+  "proof_obligation_dag": [
+    {
+      "dependencies": [],
+      "edge_semantics": "AND prerequisite",
+      "id": "OBL-UFR-R08-01-PRIME-CANCELLATION-DEPENDENCY-FOREST-CORRECTNESS",
+      "status": "open universally; author-side REF for five exact definitions"
+    },
+    {
+      "dependencies": [
+        "OBL-UFR-R08-01-PRIME-CANCELLATION-DEPENDENCY-FOREST-CORRECTNESS"
+      ],
+      "edge_semantics": "AND prerequisite",
+      "id": "OBL-UFR-R08-02-UNAVOIDABLE-ROOTED-DEPENDENCY-CUT",
+      "status": "open universally; author-side REF for five exact definitions"
+    },
+    {
+      "dependencies": [
+        "OBL-UFR-R08-02-UNAVOIDABLE-ROOTED-DEPENDENCY-CUT"
+      ],
+      "edge_semantics": "implication required",
+      "id": "OBL-UFR-R08-03-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+      "status": "open universally; no candidate lift"
+    },
+    {
+      "dependencies": [
+        "OBL-UFR-R08-01-PRIME-CANCELLATION-DEPENDENCY-FOREST-CORRECTNESS",
+        "OBL-UFR-R08-02-UNAVOIDABLE-ROOTED-DEPENDENCY-CUT",
+        "OBL-UFR-R08-03-TARGET-PRESERVING-WELL-FOUNDED-LIFT"
+      ],
+      "edge_semantics": "AND",
+      "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+      "status": "open"
+    }
+  ],
+  "representation_count": 5,
+  "representations": [
+    {
+      "decision": "REF author-side; reject",
+      "deletions": {
+        "dependency_provenance": "FAIL: forgetting arrows leaves r07 local valuation laws, but this is moot because correctness already fails at equality.",
+        "integer_divisibility": "FAIL: denominator-cleared rational numerators admit the same addition graph.",
+        "tag_0": "FAIL: local parent rules do not use tag_0."
+      },
+      "first_failed_predicate": "source correctness / total forest decoder",
+      "global_advantage": "Candidate ancestry/causal depth.",
+      "id": "PCDF-R08-A-LOCAL-CANCELLATION-PARENT-FOREST",
+      "information_loss": "Without exact residual units equality uplifts and cancellations are lost; with them the source addition is reconstructed.",
+      "object": "For every edge r and odd prime ell in q_r,c_r,q_(r+1), make input nodes (ell,r,Q),(ell,r,C), output (ell,r+1,Q), and orient a parent from the uniquely smaller valuation input; equality is an exceptional hyperedge carrying residual units."
+    },
+    {
+      "decision": "REF author-side; reject",
+      "deletions": {
+        "dependency_provenance": "PASS only syntactically: interval order is removed, but no unavoidable cut exists.",
+        "integer_divisibility": "FAIL: cleared rational numerator support still has intervals.",
+        "tag_0": "FAIL: cyclic intervals are unrooted until a decorative cut is chosen."
+      },
+      "first_failed_predicate": "global conservation or unavoidable root/cut",
+      "global_advantage": "Candidate interval cut separating births from deaths.",
+      "id": "PCDF-R08-B-PRIME-LIFETIME-INTERVAL-FOREST",
+      "information_loss": "Support intervals discard valuations and unit residues; exact enrichment becomes card A/E.",
+      "object": "Prime components are maximal consecutive position intervals on which ell divides a Q-gap or C-coefficient, with birth/death edges induced by local equations."
+    },
+    {
+      "decision": "REF author-side; reject",
+      "deletions": {
+        "dependency_provenance": "FAIL: seam crossing is ordering, not a consequence of cancellation ancestry.",
+        "integer_divisibility": "FAIL: the same seam exists for rational cleared data.",
+        "tag_0": "FAIL: deleting tag only removes a chosen seam; unrooted graph and local mathematics persist."
+      },
+      "first_failed_predicate": "nondecorative original-minimum-tag dependence",
+      "global_advantage": "Candidate seam cut required to meet tag_0.",
+      "id": "PCDF-R08-C-ROOTED-ANCESTOR-CUT-DAG",
+      "information_loss": "Valuation-only nodes lose unit residues; exact nodes reconstruct q,c and local equations.",
+      "object": "Keep all summand-to-output hyperedges, root the cyclic ordered DAG at tag_0, and define the cut of dependency paths crossing the root seam."
+    },
+    {
+      "decision": "REF author-side; reject",
+      "deletions": {
+        "dependency_provenance": "PASS as graph operation but not as mathematics.",
+        "integer_divisibility": "FAIL: graph pruning is also defined on rational-cleared data.",
+        "tag_0": "FAIL: rank is root-independent."
+      },
+      "first_failed_predicate": "target-preserving smaller-card decoder",
+      "global_advantage": "Explicit graph-size well-founded order.",
+      "id": "PCDF-R08-D-DEPENDENCY-PRUNING-DESCENT",
+      "information_loss": "Pruning destroys factors required to reconstruct q,c; preserving them prevents strict rank decrease.",
+      "object": "Prune a leaf prime component or contract a terminal dependency branch; rank by lexicographic (number of nodes, edges, total valuation mass)."
+    },
+    {
+      "decision": "REF author-side; reject",
+      "deletions": {
+        "dependency_provenance": "FAIL: deleting arrows leaves the same exact source equations and residues.",
+        "integer_divisibility": "FAIL: numerator clearing supplies analogous residue data at primes away from denominators.",
+        "tag_0": "FAIL: tag is an attached label unless source minimum is restated."
+      },
+      "first_failed_predicate": "strict measurable theorem advantage / target connection",
+      "global_advantage": "Exact cancellation depth and total provenance.",
+      "id": "PCDF-R08-E-RESIDUE-ENRICHED-CANCELLATION-HYPERFOREST",
+      "information_loss": "Total when exact data are retained; no material information loss.",
+      "object": "For equal valuation a retain ell-adic unit residues of 3q/ell^a and c/ell^a through the first nonzero sum digit, together with exact signs, positions, q,c and edge formula; allow two-parent hyperedges."
+    }
+  ],
+  "root_release_gate": "FAIL",
+  "root_state": "open",
+  "run_id": "20260812T155649Z__P01__F1-X__n8-pd-core-r08-distinguished-prime-cancellation-dependency-forest__r08",
+  "schema_version": "collatz-p1-research-product/v1",
+  "semantic_revision": "r08",
+  "sibling_hypothesis": "HYP-UFR-R09-DISTINGUISHED-CANCELLATION-CYCLE-RANK-OBSTRUCTION",
+  "sibling_rationale": "The forest requirement is defeated by multi-parent equality uplifts and cyclic creation/destruction. A genuinely different sibling should test cycle-space/rank obstructions of the full signed cancellation hyperDAG, with the same deletion and target-lift gates, rather than selecting parents or pruning components.",
+  "survivor_count": 0,
+  "survivors": [],
+  "target_lock": {
+    "acceptance": "All OBL-UFR-R08-01/02/03 candidate-complete author-side, all survivor predicates and hostile witnesses passed; downstream nodes remain open pending independent gates.",
+    "map": "Odd-only Syracuse recurrence 2^(b_r)x_(r+1)=3x_r+1; rooted gaps satisfy 2^(b_r)q_(r+1)=3q_r+c_r.",
+    "negation": "There exists an in-scope return, or a mandatory precondition witness sufficient to defeat a purported universal premise, for which the proposed forest is not total/correct, has no unavoidable deletion-sensitive root/cut, or has no target-preserving well-founded lift.",
+    "quantifiers": "Universal over arbitrary finite unbounded p and all exact integer cyclic states in scope; bounded computation may only falsify premises.",
+    "target": "For every arbitrary finite unbounded p>=2 actual primitive nonterminal exact integer return in the locked PD core, a finite prime-labelled cancellation dependency forest must force a genuinely global, integer-prime, original-minimum-tag-sensitive unavoidable root/cut and output a strictly smaller valid target card under an explicit well-founded measure or a fully typed terminal exception."
+  },
+  "task_id": "t_c2591dc4",
+  "translation_contracts": [
+    {
+      "coverage": "Open for a forest; candidate-complete only for a lossless residue-enriched DAG/hypergraph.",
+      "encoding": "Prime-labelled position nodes and local addition hyperedges derived from 2^(b_r)q_(r+1)=3q_r+c_r.",
+      "id": "TC-R08-01-SOURCE-TO-DEPENDENCY-OBJECT",
+      "lost": "Exponent-only cards lose normalized unit residues; support cards also lose valuation multiplicity.",
+      "open_bridge": "OBL-UFR-R08-01.",
+      "preserved": "Positions, named primes, valuations, signs/zeros and local equations according to card.",
+      "reverse_lift": "Fails for lossy cards; lossless card decodes source data but supplies no theorem advantage.",
+      "source": "Exact cyclic integer states with x_0=m, b_r, q_r, signed c_r and tag_0."
+    },
+    {
+      "coverage": "No candidate survived.",
+      "encoding": "Proposed leaf pruning/component contraction.",
+      "id": "TC-R08-02-DEPENDENCY-CUT-TO-TARGET-CARD",
+      "lost": "Exact Collatz affine constant, source state, integrality and transition semantics under pruning.",
+      "open_bridge": "OBL-UFR-R08-03.",
+      "preserved": "Graph combinatorics only.",
+      "reverse_lift": "Absent.",
+      "source": "A dependency object satisfying a proposed unavoidable root/cut.",
+      "target": "A strictly smaller valid PD target card or typed terminal exception."
+    }
+  ]
+}

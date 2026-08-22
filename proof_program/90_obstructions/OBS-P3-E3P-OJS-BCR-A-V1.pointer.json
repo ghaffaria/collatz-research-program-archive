@@ -1,0 +1,28 @@
+{
+  "schema_version": "collatz-obstruction-pointer/v1",
+  "pointer_id": "OBS-P3-E3P-OJS-BCR-A-V1",
+  "status": "active-audited-local-counterexample",
+  "scope": "The exact p=2 orbit fragment 27 -> 41 -> 31 -> 47 -> 71 refutes only Candidate A's OJS-BCR all-p emptiness theorem. It does not refute joint predicates generally, exclude a real cycle, or change E3P, E3A, or the root.",
+  "canonical_bytes": {
+    "path": "05_interdisciplinary/runs/20260821T155703Z__P03__E3P__joint-cycle-predicate-target-equivalence-gate__r01/03_output/KILL_CANDIDATES_DOSSIER.md",
+    "size_bytes": 1280,
+    "sha256": "e982e89c6324e2c75b421a05c0a0fcd2960586ae1018df6d0fa603ef39e99d33"
+  },
+  "audit_report": {
+    "path": "05_interdisciplinary/runs/20260821T155703Z__P03__E3P__joint-cycle-predicate-target-equivalence-gate__r01/03_output/FINAL_SCOPE_AUDIT.md",
+    "size_bytes": 12650,
+    "sha256": "2b87f1102d243e1c7e76169a9c5fbe687dc21e414471b99b550bd71ea996583e"
+  },
+  "manifest": {
+    "path": "05_interdisciplinary/runs/20260821T155703Z__P03__E3P__joint-cycle-predicate-target-equivalence-gate__r01/08_manifest/manifest.json",
+    "sha256": "f12b12ea0597aa21874af33e04aab5364bb5260cb25cc7f6c3cc64bac69e93f9"
+  },
+  "candidate_id": "CA-OJS-BCR-v1",
+  "root_state": {
+    "JOINT-CYCLE-PREDICATE-AND-COVERAGE-v1": "open",
+    "E3P-ALL-UNBOUNDED-PERIODS-v1": "open",
+    "E3A-FIXED-POSITIVE-APERIODIC-ESCAPE-v1": "open",
+    "R": "open"
+  },
+  "recorded_at_utc": "2026-08-21T16:15:51Z"
+}

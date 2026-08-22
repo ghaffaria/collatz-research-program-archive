@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "id": "CCD-R10-A-LOCAL-CANCELLATION-LEVEL-CUT",
+      "reason": "Strict deficit is a sum of local cancellation digits inserted by definition; global cut interaction and nonlocal incidences are absent.",
+      "witness": "DELETE-CUT-INTERACTION leaves def=|S|; denominator-cleared rational (1,2,2) preserves it."
+    },
+    {
+      "id": "CCD-R10-B-PRIME-PROVENANCE-HALL-DEFICIENCY",
+      "reason": "Fresh-prime singleton deficiency is consistent; two providers/incidences, integer essentiality, tag essentiality, and target connection are unforced.",
+      "witness": "Fresh primes in the 47 prefix and denominator-cleared rational rotations."
+    },
+    {
+      "id": "CCD-R10-C-TAG-INTERVAL-PRIME-VALUATION-FLOW",
+      "reason": "The exact capacity-demand identity has zero deficiency for every admitted interval and survives cancellation deletion.",
+      "witness": "alpha_u+sum G=alpha_v+sum L by positive/negative-part telescoping."
+    },
+    {
+      "id": "CCD-R10-D-SIGNED-UNIT-CONGRUENCE-MATROID-RANK",
+      "reason": "Row dependence is not universally forced and is compatible with an exact solution; chosen nonlocal rows are replaceable and no target lift follows.",
+      "witness": "Rational clearing and cyclic row/column permutations preserve rank shape; deleting I1 need not remove dependence."
+    },
+    {
+      "id": "CCD-R10-E-CYCLIC-RECURRENCE-DETERMINANT-VALUATION-CUT",
+      "reason": "Determinant deficit is not inconsistency; proper cuts lose interaction, the full cyclic determinant loses tag dependence, and annotations I1/I2 are inessential.",
+      "witness": "det(M_b)=(-1)^(p-1)d and integer linear systems permit right-hand-side cancellation beyond determinant valuation."
+    },
+    {
+      "id": "ALIAS-R10-SCALAR-CANCELLATION-CHARGE",
+      "reason": "Dropped by duplicate-family test: identical local event digits, scalar sum, deletion behavior, and target deficit as CCD-A.",
+      "witness": "Removing charge terminology changes no formula or falsifier."
+    },
+    {
+      "id": "ALIAS-R10-EVENT-MATCHING-BOTTLENECK",
+      "reason": "Dropped by duplicate-family test: identical Hall neighborhood/demand object as CCD-B.",
+      "witness": "Same singleton fresh-prime obstruction and provider non-unavoidability."
+    },
+    {
+      "id": "ALIAS-R10-CYCLIC-RESULTANT-CAPACITY",
+      "reason": "Dropped by duplicate-family test: same cyclic recurrence determinant and valuation cuts as CCD-E.",
+      "witness": "The resultant equals the determinant up to the fixed sign/coordinate presentation."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

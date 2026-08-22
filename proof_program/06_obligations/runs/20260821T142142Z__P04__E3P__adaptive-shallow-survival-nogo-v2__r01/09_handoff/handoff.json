@@ -1,0 +1,13 @@
+{
+  "run_id":"20260821T142142Z__P04__E3P__adaptive-shallow-survival-nogo-v2__r01",
+  "phase":"P4",
+  "node_id":"LEM-C-ADAPTIVE-SHALLOW-FACTORWISE-NOGO-v2",
+  "narrow_claim":"a shallow adaptive finite-multiscale independently sorted survival-product decision rule has explicit false-positive minima for all qualifying p,L",
+  "status":"frozen-symbolic-candidate",
+  "machine_ready":false,
+  "next_phase":"P7 symbolic proof audit",
+  "exact_downstream_question":"Are every quantified implication and constant valid, and is the KILL-SUBCLASS scope neither overbroad nor target-equivalent?",
+  "forbidden_inferences":["no nonterminal cycles","E3P solved","Collatz solved"],
+  "proof_flags":{"proof_candidate":"none","root_claim_changed":false}
+}
+

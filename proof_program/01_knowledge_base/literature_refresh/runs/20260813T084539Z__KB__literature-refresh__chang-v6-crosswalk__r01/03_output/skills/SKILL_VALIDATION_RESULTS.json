@@ -1,0 +1,34 @@
+{
+  "schema_version": "collatz-skill-validation/v1",
+  "structural_validator": {
+    "path": "[LOCAL_USER_HOME]/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+    "runtime": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "pyyaml_version": "6.0.2",
+    "results": [
+      {"target": "[LOCAL_PROJECT_ROOT]/codex_skills/collatz-literature-intake", "result": "PASS"},
+      {"target": "[LOCAL_USER_HOME]/.codex/skills/collatz-literature-intake", "result": "PASS"},
+      {"target": "00_governance/automation/skills/collatz-autonomous-proof-loop", "result": "PASS"}
+    ],
+    "scope_limit": "structure only; no mathematical correctness"
+  },
+  "source_install_binding": {
+    "collatz-literature-intake": "PASS_BYTE_IDENTICAL",
+    "generic_project_skills": "PASS_BYTE_IDENTICAL",
+    "hermes_delivery": "DIRECT_EXTERNAL_DIR_REFERENCE"
+  },
+  "controller_unit_tests": {"passed": 11, "failed": 0, "result": "PASS"},
+  "forward_behavior_tests": {"passed": 10, "failed": 0, "result": "PASS"},
+  "initial_nonpassing_attempts": [
+    {
+      "kind": "validator-runtime",
+      "result": "NOT_COUNTED",
+      "reason": "selected Python runtime lacked PyYAML; rerun under Python 3.13 with PyYAML passed"
+    },
+    {
+      "kind": "forward-test-fixture",
+      "result": "NOT_COUNTED",
+      "reason": "test computed proof root one parent too high; fixture path corrected and all ten tests rerun"
+    }
+  ],
+  "overall": "PASS"
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "collatz-p1-piis-r02-rejected-route-ledger/v1",
+  "run_id": "20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02",
+  "entries": [
+    {
+      "id": "RR-PIIS-R02-01-PURE-CONGRUENCE-TERMINALIZED-PREFIX",
+      "status": "REF_AUTHOR_SIDE",
+      "reason": "A final congruence exactly encodes the totalized algebraic word but does not remove an earlier visit to terminal state 1.",
+      "witness": "word (4,2), class 5 mod 128: start 133 realizes two terminalized steps while start 5 stops after one",
+      "eligible_revision": "BL-PIIS-R02-02 uses the same totalized cylinder intersected with m_k!=1 for every k<j"
+    },
+    {
+      "id": "RR-PIIS-R02-02-STABILIZATION-ALONE-INFINITE-TERMINALIZED-IMAGE",
+      "status": "REF_AUTHOR_SIDE",
+      "reason": "Eventual least-residue stabilization identifies a diagonal positive integer in Z_2 but contains no all-stage orbit nonterminality.",
+      "witness": "chain (4,2,2,...) stabilizes at 5, while fixed start 5 terminates at m_1=1",
+      "eligible_revision": "BL-PIIS-R02-04 conjoins stabilization with tilde m_k(n)!=1 for every k"
+    },
+    {
+      "id": "RR-PIIS-R02-03-INFLATED-N5-AND-N6-EDGE",
+      "status": "REF_AUTHOR_SIDE",
+      "reason": "N5 is redundant for fixed-start N7 and the unqualified positive-integer domain exceeds the audited positive-odd domain.",
+      "witness": "dependency deletion leaves the N6=>N7 argument unchanged",
+      "eligible_revision": "minimal fixed-start edge N6=>N7 on positive odd starts; N5 reserved for abstract-chain translation"
+    },
+    {
+      "id": "RR-PIIS-R02-04-UNBOUNDED-E-TO-CHECKPOINT-RATE",
+      "status": "REF_AS_AN_IMPLICATION",
+      "reason": "Unbounded excess is not an exponential rate theorem.",
+      "witness": "abstract word (1,1,3)^infinity has E_(3t)=2t and checkpoint block ratio 108/125",
+      "eligible_revision": "none in this task; N8 remains open"
+    },
+    {
+      "id": "RR-PIIS-R02-05-INHERITED-R01-KILLED-ROUTES",
+      "status": "PRESERVED_REF",
+      "reason": "No new terminal-scope formulation repairs their structural coverage or non-circularity failures.",
+      "witness": "all-ones inverse limit -1, varying starts 2^N-1, lift diversity, n=27 height-horizon failure, and coarse-modulus collisions",
+      "routes": [
+        "finite-cylinder compactness without positive-image control",
+        "universal static 2-adic separation restating N1",
+        "periodic-only coverage",
+        "height-indexed finite ranks without induction",
+        "coarse modulus 2^A_j",
+        "finite-state plus bounded correction plus globally bounded block",
+        "minimum-representative and first-renewal forcing"
+      ]
+    }
+  ],
+  "prohibited_promotions": [
+    "pure congruence class equals terminalized prefix without earlier-terminal exclusion",
+    "stabilization alone implies infinite terminalized itinerary",
+    "N5 is required for fixed-start N7",
+    "N7 applies to even starts without a separately frozen preprocessing bridge",
+    "finite execution or validator acceptance closes a universal node",
+    "r02 terminal-scope repair closes N8, checkpoint totality, F1-X, F1, or R"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "collatz-evidence-graph-source-provenance/v1",
+  "observed_at": "2026-08-19",
+  "hash_algorithm": "sha256",
+  "sources": [
+    {
+      "evidence_ids": ["V01"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/00_governance/ARTIFACT_ROUTING.md",
+      "size_bytes": 4016,
+      "sha256": "99a678bf1150328a8bae251a9146630dba7661555f962e2b4a889cb472bf95b8",
+      "scope": ["3-31"]
+    },
+    {
+      "evidence_ids": ["V02"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/00_governance/RUN_PROTOCOL.md",
+      "size_bytes": 4626,
+      "sha256": "bb0c32777664187e4e65583b1d054a0671753d92a0bcb1eb71848906586aafa0",
+      "scope": ["3-27", "48-70"]
+    },
+    {
+      "evidence_ids": ["V03"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/00_governance/state/CURRENT_STATE.md",
+      "size_bytes": 1859,
+      "sha256": "3c50d0486a7d3960a394b8e30541e75bba54c040570f97e6c1b44502d0ceb4e1",
+      "scope": ["3-26"]
+    },
+    {
+      "evidence_ids": ["V04"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/01_knowledge_base/literature_refresh/runs/20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01/03_output/intake/SOURCE_MANIFEST.json",
+      "size_bytes": 14711,
+      "sha256": "d072ef7d39ee399f5b3f943edb9c5e9ec8319c917c576221cc59b8c209cd62a4",
+      "scope": ["1-35", "147-278"]
+    },
+    {
+      "evidence_ids": ["V05"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/01_knowledge_base/literature_refresh/runs/20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01/03_output/intake/REPRODUCIBILITY_LEDGER.json",
+      "size_bytes": 3929,
+      "sha256": "68e1dac1ed53ff5229ce579a05e2720b54556fc0402c35575af64c6cb8168dc0",
+      "scope": ["1-117"]
+    },
+    {
+      "evidence_ids": ["V06"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/01_knowledge_base/literature_refresh/runs/20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01/03_output/intake/CLAIM_INVENTORY.jsonl",
+      "size_bytes": 3334,
+      "sha256": "1eb83fcc790c42648472180817aa9f3674da2d04bfbf00d2d0a930b0ee3815c9",
+      "scope": ["1-14"]
+    },
+    {
+      "evidence_ids": ["V07"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/01_knowledge_base/literature_refresh/runs/20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01/03_output/audits/EXTERNAL_EVIDENCE_VERDICTS.json",
+      "size_bytes": 694,
+      "sha256": "d727a47ce8c542088caebd8ef56cdb95dbfcf489fa4521d27dff4a66c8be63be",
+      "scope": ["1-23"]
+    },
+    {
+      "evidence_ids": ["V08"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/01_knowledge_base/literature_refresh/runs/20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01/03_output/crosswalk/LITERATURE_PROJECT_CROSSWALK.json",
+      "size_bytes": 56682,
+      "sha256": "61363decfa113ee4c7fb55529b2fb4acd0ca2b2bf908e7181f6c7b0a39816388",
+      "scope": ["814-947"]
+    },
+    {
+      "evidence_ids": ["V09"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/01_knowledge_base/literature_refresh/runs/20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01/03_output/readiness/LITERATURE_REFRESH_PROOF_OBLIGATION_DAG.json",
+      "size_bytes": 7802,
+      "sha256": "b410abbf1306eb5b45c75c4684d50df110d491d0a83cfa08c90e17ce301eefe2",
+      "scope": ["22-50"]
+    },
+    {
+      "evidence_ids": ["V10"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/01_knowledge_base/literature_refresh/runs/20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01/03_output/readiness/READINESS_REPORT_FA.md",
+      "size_bytes": 3140,
+      "sha256": "47ac2da19b21ef19d845c60ee8301a5aea1373a265aa8de4b4d70832fa9ec6b2",
+      "scope": ["3-45"]
+    },
+    {
+      "evidence_ids": ["V11"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/01_knowledge_base/literature_refresh/runs/20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01/03_output/audits/LEAN_EXTERNAL_ARTIFACT_VERIFICATION.md",
+      "size_bytes": 1838,
+      "sha256": "9dfedf3810fde6ec2e4a4c3325db76107b2a37adf5a366c466811daba78f5a04",
+      "scope": ["3-23"]
+    },
+    {
+      "evidence_ids": ["V12"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/01_knowledge_base/literature_refresh/runs/20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01/03_output/audits/code_lean_repro_audit.md",
+      "size_bytes": 23514,
+      "sha256": "7984677bb8c7653239451e06b84c29ef00650717c395ae12dbb3104d83096609",
+      "scope": ["76-111", "126-189"]
+    },
+    {
+      "evidence_ids": ["V13"],
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/12_formalization/lean_sandbox/SCOPE.md",
+      "size_bytes": 342,
+      "sha256": "15343b5138c2a0cc43563243b09d4eaada7c9631e396bb709629a4ef3aca57a8",
+      "scope": ["1-5"]
+    }
+  ]
+}
+

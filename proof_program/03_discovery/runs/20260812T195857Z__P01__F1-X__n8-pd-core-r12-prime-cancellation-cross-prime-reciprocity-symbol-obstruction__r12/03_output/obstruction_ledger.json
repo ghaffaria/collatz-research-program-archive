@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "detail": "Exact reciprocity transforms evaluate the identical fully typed product. A distinct class requires an independent exact-return source law; reciprocity alone supplies no contradiction.",
+      "id": "OBSX-R12-RECIPROCITY-IDENTICAL-PRODUCT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Foreign actual primes can divide signed carriers. Totalized symbols become zero; dropping them changes the product. The 47 diagnostics have eight U-transport zeros and nine ratio-holonomy zeros.",
+      "id": "OBSX-R12-CHARACTER-ZERO-ABSORPTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "ell^j divides U+V at the cancellation prime ell, but gives no character relation modulo a different conductor q.",
+      "id": "OBSX-R12-LOCAL-OWN-PRIME-NOT-FOREIGN-PRIME",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rational rotations, terminal/proper-power cards, and start 7 diagnostics have zero or one occurring cancellation prime, hence no total two-incidence cross-prime system.",
+      "id": "OBSX-R12-SPARSE-PRIME-SUPPORT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Reciprocal products chi_q(p)chi_p(q) retain exact QR signs but discard U,V,kappa and signed cancellation provenance; the resulting congruence class is not an integer-return contradiction.",
+      "id": "OBSX-R12-PRIME-LABEL-CYCLE-LOSES-UNITS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Reciprocal-edge products are orientation/reroot invariant; directed products change under rotation without an exact source law selecting a class. Tag_0 alone supplies neither.",
+      "id": "OBSX-R12-TAG-REROOTING",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 2^N-1 family defeats fixed alphabets, conductors, windows, correction tables, and bounded incidence depth.",
+      "id": "OBSX-R12-UNBOUNDED-CONDUCTOR-SUPPORT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Starts 7 and 23 share the initial valuation/event labels but produce incompatible later cross-prime symbol systems; exact source retention repairs decoding without theorem advantage.",
+      "id": "OBSX-R12-LOSSLESS-OR-COLLISION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Quartic conductors exclude primes congruent 3 mod 4 and require primary/unit/ramification choices; restricted tokens do not cover arbitrary source cards.",
+      "id": "OBSX-R12-HIGHER-CHARACTER-COVERAGE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No card makes cancellation, integer, tag, I1, I2, interaction, character, and correction factors separately indispensable to a source-versus-reciprocity mismatch.",
+      "id": "OBSX-R12-DELETION-ESSENTIALITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Character products do not replay affine constant-one recurrence, integrality, positivity, minimum, terminal/proper-power/rotation/C2 typing, or decode a smaller valid target.",
+      "id": "OBSX-R12-NO-TARGET-SIMULATION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Denominator-cleared rational cards preserve local residue/dependency shapes while cross-prime incidence support vanishes or reroots; integer-prime essentiality is not automatic.",
+      "id": "OBSX-R12-RATIONAL-CLEARING",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

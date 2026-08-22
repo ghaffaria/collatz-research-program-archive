@@ -1,0 +1,14 @@
+{"schema_version":"collatz-run-manifest/v1","run_id":"20260821T140811Z__P02__E_failure_modes__e3p-all-periods__r01","exclusions":["08_manifest/manifest.json","08_manifest/manifest.sha256"],"files":[
+{"path":"01_contract/COMMON_BRIEF-v1.md","size":7440,"sha256":"c88d74f1c78744f3a1cc133b777b32a25cd4cbb31d877bc8361f13cf689981e8","status":"superseded-before-output"},
+{"path":"01_contract/COMMON_BRIEF-v2.md","size":6631,"sha256":"cf521cdd795d310784e11fc117345f30beaa3920c69fcce7ad9bbb7153b8d148"},
+{"path":"01_contract/COMMON_INPUT_MANIFEST-v1.json","size":2012,"sha256":"bd0e83b4191c7641e330603fda8c2dcd4a9450f3c76190685cf21a717e2dbf6a","status":"superseded-before-output"},
+{"path":"01_contract/COMMON_INPUT_MANIFEST-v2.json","size":2179,"sha256":"5861b7650627e4e05a0c0646869dfbfee7ab0d2c835aed0a50cab0b6782370fa"},
+{"path":"03_output/MULTIDISCIPLINARY_META_SYNTHESIS.md","size":5920,"sha256":"4953723796133430a4482f9a6d91c78c4ab489e870a2fdc4ba008b1ee815aff6"},
+{"path":"03_output/memos/S01_THEOREM_DESIGNER.md","size":7775,"sha256":"ac365fb9e3c2b0dc4fc7c425be04804d29bff6ba865cb6805a0aad73e9092a16"},
+{"path":"03_output/memos/S02_CYCLE_ARITHMETIC.md","size":6793,"sha256":"7e999e334565157f095057a663d385e641765d1db957cdca7af3f1869be7b788"},
+{"path":"03_output/memos/S03_OBSTRUCTION_SPECIALIST.md","size":7550,"sha256":"b67688d7ffaedb0ce795e39385bd48fd64e9f8620be3f58202be44c9ae5dc7f8"},
+{"path":"03_output/memos/S04_DIOPHANTINE_APPROXIMATION.md","size":8587,"sha256":"0cee6aee7b40872637ad30173d4ef97995f9c02055aef39d3586e4b18a6a0f82"},
+{"path":"06_logs/brief_v1_supersession.md","size":543,"sha256":"35221158afb8cd5a560a76a5f5f68f70c0404c789a29ac04170d34bed6bf6497"},
+{"path":"09_handoff/handoff.json","size":576,"sha256":"e3e620408122823b7c12c585b62b5a5d5e86e07d954a19bcf6e2525d5e47d221"},
+{"path":"09_handoff/run_manifest.md","size":551,"sha256":"6868a2e2b58ab85baed178ab37203eebbc81020b41215581174ca9d35b3c85aa"}]}
+

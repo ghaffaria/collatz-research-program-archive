@@ -1,0 +1,101 @@
+{
+  "assumptions": [
+    "fixture bytes are technical sentinels"
+  ],
+  "bridge_deficits": [
+    "neutral bridge deficit sentinel remains open"
+  ],
+  "bridge_lemmas": [],
+  "claim_statuses": {
+    "SENTINEL-N1": "OPEN"
+  },
+  "excluded_scope": [
+    "mathematical correctness and theorem implication"
+  ],
+  "falsifiers": [
+    {
+      "id": "SENTINEL-F1",
+      "predicate": "neutral structural predicate 1",
+      "status": "OPEN"
+    },
+    {
+      "id": "SENTINEL-F2",
+      "predicate": "neutral structural predicate 2",
+      "status": "OPEN"
+    },
+    {
+      "id": "SENTINEL-F3",
+      "predicate": "neutral structural predicate 3",
+      "status": "OPEN"
+    },
+    {
+      "id": "SENTINEL-F4",
+      "predicate": "neutral structural predicate 4",
+      "status": "OPEN"
+    },
+    {
+      "id": "SENTINEL-F5",
+      "predicate": "neutral structural predicate 5",
+      "status": "OPEN"
+    },
+    {
+      "id": "SENTINEL-F6",
+      "predicate": "neutral structural predicate 6",
+      "status": "OPEN"
+    },
+    {
+      "id": "SENTINEL-F7",
+      "predicate": "neutral structural predicate 7",
+      "status": "OPEN"
+    },
+    {
+      "id": "SENTINEL-F8",
+      "predicate": "neutral structural predicate 8",
+      "status": "OPEN"
+    }
+  ],
+  "limitations": [
+    "this fixture tests structure only"
+  ],
+  "nonclaims": [
+    "no mathematical result is asserted"
+  ],
+  "open_obligations": [
+    "replace neutral sentinels with independently governed research artifacts"
+  ],
+  "proof_obligation_dag": {
+    "edges": [],
+    "nodes": [
+      {
+        "claim": "neutral structural placeholder",
+        "id": "SENTINEL-N1",
+        "status": "OPEN"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "neutral representation sentinel one",
+      "id": "SENTINEL-R1",
+      "status": "REJECTED"
+    },
+    {
+      "description": "neutral representation sentinel two",
+      "id": "SENTINEL-R2",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "return a bounded discovery deficit without node closure",
+    "valid": true
+  }
+}

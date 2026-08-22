@@ -1,0 +1,211 @@
+{
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "assumptions": [
+    "The raw Collatz map, scoped classes, odd-only map, valuations, cumulative A_j, and checkpoint inequality are exactly those in the frozen target card.",
+    "For candidate cylinder statements, a finite valuation word consists of positive integers a_i and B_0=0, B_(i+1)=3 B_i+2^A_i; all modular inverses are of odd 3^j modulo powers of two.",
+    "The odd-only trajectory is terminalized when m_j=1; no behavior after terminality is used.",
+    "BL-R02-01 and BL-R02-02 are imported only with their frozen author-side candidate-complete status; independent audit is absent.",
+    "Exact computations in this run are falsification and regression evidence only."
+  ],
+  "bridge_deficits": [
+    "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE: exclude a scoped positive-integer exact itinerary with E_j=A_j-j unbounded while 3^j*2^(j+E_j)<=10^j and m_j!=1 for every j. This is the decisive survivor cut.",
+    "Unbounded E_j is strictly weaker than checkpoint exit: the exact periodic abstract word (1,1,3)^infinity has E_(3t)=2t and remains checkpoint-subcritical, while its associated 2-adic value is 19/5 rather than a positive integer.",
+    "The candidate exact-cylinder identity, positive-integer stabilization criterion, and bounded-excess exclusion have not received independent symbolic audit.",
+    "The inherited odd-only/checkpoint/raw-map implication remains candidate-complete author-side and cannot be upgraded here.",
+    "No finite-reduction theorem, machine-ready obligation, certificate, or proof-producing computation is supplied."
+  ],
+  "bridge_lemmas": [
+    "BL-PIIS-R01-01 (candidate-complete author-side): for a length-j exact valuation word, M_j=2^(A_j+1) and r_j=((2^A_j-B_j)*(3^j)^(-1)) mod M_j characterize one exact cylinder n congruent to r_j modulo M_j; the extra factor 2 records that m_j is odd and prevents coarse divisibility-only collisions.",
+    "BL-PIIS-R01-02 (candidate-complete author-side): nested exact cylinders define one x in Z_2; x is a positive integer n exactly when their least nonnegative residues r_j eventually stabilize at n, because M_j tends to infinity.",
+    "LEM-PIIS-R01-03 (candidate-complete author-side): for every fixed positive odd start, either the terminal state 1 is hit or E_j=A_j-j is unbounded. If E_j were bounded, a_i-1 would eventually be zero, so a tail would have a_i=1; L such steps give m_(t+L)+1=3^L(m_t+1)/2^L and hence 2^L divides m_t+1 for every L, impossible for positive m_t.",
+    "BL-PIIS-R01-04 (candidate-complete author-side identity): checkpoint activation at j is exactly 3^j*2^(j+E_j)>10^j, equivalently 2^E_j>(5/3)^j; therefore mere unboundedness of E_j does not imply activation.",
+    "BL-R02-01 and BL-R02-02 (imported status unchanged): indexed odd-only/raw simulation and checkpoint-to-original-start descent are author-side candidate-complete only."
+  ],
+  "claim_statuses": {
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open inherited decisive cut",
+    "BL-PIIS-R01-01": "candidate-complete author-side; independent audit absent",
+    "BL-PIIS-R01-02": "candidate-complete author-side; independent audit absent",
+    "LEM-PIIS-R01-03": "candidate-complete author-side narrow survivor; independent audit absent",
+    "BL-PIIS-R01-04": "candidate-complete author-side exact identity; independent audit absent",
+    "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE": "open decisive survivor cut",
+    "R01-EXACT-CYLINDER-CARRY-EXCESS": "SURVIVOR at discovery-only candidate status",
+    "R02-FINITE-CYLINDER-COMPACTNESS": "REF as a live route",
+    "R03-STATIC-2ADIC-SERIES-SEPARATOR": "REF as a universal live route; periodic formula retained",
+    "R04-HEIGHT-INDEXED-FINITE-RANK": "REF as a live route"
+  },
+  "excluded_scope": [
+    "Equivalence of checkpoint totality and F1-X.",
+    "Any uniform checkpoint index, globally bounded block length, or assumed global bound on j.",
+    "A claim that unbounded E_j alone forces checkpoint activation.",
+    "A claim that every compatible infinite valuation word is the itinerary of a positive integer.",
+    "Minimum-representative or one-successor reduction of a residue class.",
+    "Promotion of finite search, periodic-word enumeration, average drift, density, probability, genericity, compactness, Lean acceptance, solver output, or agent agreement to universal coverage.",
+    "Compilation, verification, implication audit, readiness, integration, external review, and root release.",
+    "Any conclusion that F1-X, F1, R, or the Collatz conjecture is closed."
+  ],
+  "falsifiers": [
+    {
+      "id": "F01-UNBOUNDED-DELAY",
+      "predicate": "The 2^N-1 family must reject every uniform checkpoint index and globally bounded-block or bounded-memory route while leaving an unbounded fixed-start separator eligible.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F02-FIXED-VERSUS-VARYING",
+      "predicate": "Compatible cylinders realized by varying starts must not be treated as one positive-integer trajectory; the all-ones prefixes have exact residues 2^(j+1)-1 and do not stabilize.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F03-POSITIVE-INTEGER-IMAGE",
+      "predicate": "A 2-adic inverse limit, including the all-ones limit -1, must be separated from the diagonal positive integers by an exact image criterion.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F04-LIFT-COMPLETENESS",
+      "predicate": "All n=16q+r for r in {7,11,15} must remain in scope; lifts 7 and 23 must not collapse despite different exact cylinder carry histories.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F05-TRANSLATION-ROUNDTRIP",
+      "predicate": "A modulus 2^A_j that records only divisibility is insufficient; exact valuation timing requires the odd quotient bit and exact cylinder modulus 2^(A_j+1), plus retained r_j and B_j.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F06-NONCIRCULARITY",
+      "predicate": "The blanket claim that every subcritical 2-adic series is not a positive integer is checkpoint totality under a static encoding and must be rejected; only the bounded-excess subfamily has a separate candidate derivation.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F07-TARGET-CONNECTION",
+      "predicate": "Invariant correctness, positive-image separation, checkpoint-rate exit, inherited odd/raw simulation, and F1-X must be separate DAG edges; the word (1,1,3)^infinity witnesses the gap between unbounded E and checkpoint exit.",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "id": "F08-EXCEPTIONAL-SET-UNBOUNDED-MEMORY",
+      "predicate": "Probability, density, finite state, or bounded correction may leave a scoped positive integer exceptional; the survivor must instead retain unbounded E_j, growing modulus, exact residue, and fixed-start identity.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "The survivor closes no target-reaching cut: it removes only bounded-excess infinite bad cylinder chains from the positive-integer image.",
+    "The remaining unbounded-excess, checkpoint-subcritical image-exclusion obligation may still contain the central difficulty of N1; no complexity claim is made beyond the exact case reduction.",
+    "All novel lemmas are author-side candidate material awaiting independent symbolic audit.",
+    "Finite scans through n<=2000000, sample round trips, and periodic words through period 10 are discovery-only and cannot establish any universal statement.",
+    "No state or registry update and no downstream mathematical role transition is performed by this discovery run."
+  ],
+  "nonclaims": [
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM",
+    "No candidate lemma, computation, representation, validator acceptance, or agent output in this package establishes F1-X, F1, R, or the Collatz conjecture.",
+    "The survivor is not verified, audited, machine-ready, proof-ready, readiness-rated, or release-ready.",
+    "Root release remains forbidden."
+  ],
+  "open_obligations": [
+    "OBL-PIIS-R01-AUDIT: independently audit BL-PIIS-R01-01, BL-PIIS-R01-02, LEM-PIIS-R01-03, and BL-PIIS-R01-04 with exact domains and terminal convention.",
+    "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE: exclude positive-integer stabilization for every scoped exact valuation chain with E_j unbounded but 3^j*2^(j+E_j)<=10^j and m_j!=1 for all j.",
+    "OBL-PIIS-R01-RATE-OR-SEPARATOR: find a non-circular digit/carry/height condition that forces either checkpoint activation or non-stabilization on the remaining subcritical unbounded-excess chains.",
+    "OBL-VCT-R02-TOTALITY / N1-CHECKPOINT-TOTALITY remains open until the bounded and unbounded branches are both closed.",
+    "If the inherited BL-R02 bridges are used, freeze and send them to an independent symbolic auditor without status promotion by this author."
+  ],
+  "proof_obligation_dag": {
+    "nodes": [
+      {
+        "id": "N0-F1X",
+        "statement": "For every n>1 with n mod 16 in {7,11,15}, some raw iterate C^k(n) is below n.",
+        "status": "open"
+      },
+      {
+        "id": "N1-CHECKPOINT-TOTALITY",
+        "statement": "Every scoped n has j>=1 with m_j=1 or 3^j*2^A_j>10^j.",
+        "status": "open inherited decisive cut"
+      },
+      {
+        "id": "N2-CHECKPOINT-TO-ODD-DESCENT",
+        "statement": "Checkpoint activation yields odd-only descent below the original start unless terminality occurred.",
+        "status": "candidate-complete author-side inherited"
+      },
+      {
+        "id": "N3-ODD-TO-RAW-SIMULATION",
+        "statement": "C^(sum_(i<j)(1+a_i))(n)=m_j.",
+        "status": "candidate-complete author-side inherited"
+      },
+      {
+        "id": "N4-SCOPED-DOMAIN-COVERAGE",
+        "statement": "All q>=0 and r in {7,11,15} are retained with exact lift identity.",
+        "status": "open downstream; candidate representation quantifies all positive odd starts"
+      },
+      {
+        "id": "N5-POSITIVE-INTEGER-IMAGE-SEPARATOR",
+        "statement": "Nested exact cylinder residues represent a positive integer exactly when they eventually stabilize.",
+        "status": "candidate-complete author-side"
+      },
+      {
+        "id": "N6-NEW-UNBOUNDED-STATE-INVARIANT",
+        "statement": "For a fixed positive odd start, terminality occurs or E_j=A_j-j is unbounded.",
+        "status": "candidate-complete author-side survivor"
+      },
+      {
+        "id": "N7-BOUNDED-EXCESS-BAD-IMAGE-EXCLUSION",
+        "statement": "No fixed positive integer has an infinite nonterminal exact itinerary with bounded E_j.",
+        "status": "candidate-complete author-side consequence of N5 and N6"
+      },
+      {
+        "id": "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+        "statement": "No scoped positive integer has an infinite nonterminal exact itinerary with E_j unbounded and 3^j*2^(j+E_j)<=10^j for all j.",
+        "status": "open decisive survivor cut"
+      }
+    ],
+    "edges": [
+      {
+        "from": ["N1-CHECKPOINT-TOTALITY", "N2-CHECKPOINT-TO-ODD-DESCENT", "N3-ODD-TO-RAW-SIMULATION", "N4-SCOPED-DOMAIN-COVERAGE"],
+        "to": "N0-F1X",
+        "semantics": "AND implication; all assumptions and map/terminal conventions unchanged"
+      },
+      {
+        "from": ["N5-POSITIVE-INTEGER-IMAGE-SEPARATOR", "N6-NEW-UNBOUNDED-STATE-INVARIANT"],
+        "to": "N7-BOUNDED-EXCESS-BAD-IMAGE-EXCLUSION",
+        "semantics": "AND implication; candidate author-side only"
+      },
+      {
+        "from": ["N7-BOUNDED-EXCESS-BAD-IMAGE-EXCLUSION", "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION", "N4-SCOPED-DOMAIN-COVERAGE"],
+        "to": "N1-CHECKPOINT-TOTALITY",
+        "semantics": "AND implication by bounded/unbounded E case split; N8 and downstream coverage remain open"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "id": "R01-EXACT-CYLINDER-CARRY-EXCESS",
+      "description": "SURVIVOR. Source: fixed positive odd n with its exact odd-only valuation itinerary. Target: nested exact cylinders with M_j=2^(A_j+1), least residue r_j, affine offset B_j, carry digits, and unbounded state E_j=A_j-j. Encoding is the full exact prefix; decoding is the unique Z_2 inverse limit, and the positive-integer image is candidate-characterized by eventual stabilization r_j=n. Information loss is explicit: the infinite target also contains noninteger and nonpositive 2-adic states. Candidate lemma LEM-PIIS-R01-03 excludes every bounded-E infinite nonterminal chain from the positive-integer image, using a fixed-start divisibility argument and no uniform index. This is not checkpoint totality in disguise because it handles only the bounded-E branch; exact advantage is a universal pointwise case elimination. All positive odd lifts, hence all scoped lifts, are retained. Correctness, image, rate-to-checkpoint, inherited odd/raw bridge, and terminal semantics are separate nodes. Cheapest falsifier is a fixed positive integer with bounded E and no terminal state; no such witness is compatible with the candidate divisibility derivation. TCB: exact integer arithmetic and parser/file identities only for regression; non-TCB: finite scans cannot close the lemma. Status: LEM-C/candidate-complete author-side, independent audit absent.",
+      "status": "SURVIVOR"
+    },
+    {
+      "id": "R02-FINITE-CYLINDER-KONIG-COMPACTNESS",
+      "description": "Source: all finite checkpoint-avoiding exact cylinders over varying starts. Target: a finitely branching prefix tree and an infinite branch selected by compactness. Encoding retains each finite word but loses a fixed start and Archimedean height. Exact advantage promised was infinite-branch extraction. The all-ones branch has residues 2^(j+1)-1 and limit -1 in Z_2, so extraction does not produce one positive integer. Adding eventual residue stabilization as a hypothesis is exactly the missing image theorem. Earliest failed predicate: fixed-start/positive-integer image and lifting; status author-side REF.",
+      "status": "REJECTED"
+    },
+    {
+      "id": "R03-STATIC-2ADIC-SERIES-SEPARATOR",
+      "description": "Source: infinite valuation words. Target: x=-sum_(i>=0)2^A_i/3^(i+1) in Z_2, with ultimately periodic words represented by an exact rational denominator. The blanket theorem that every checkpoint-subcritical word has x outside positive integers is equivalent to N1 after exact image semantics, so it fails non-circularity. Restricting to periodic words gives exact algebraic tests but loses nonperiodic all-lifts coverage; period enumeration is finite evidence only. The word (1,1,3)^infinity gives x=19/5 and is subcritical, showing positivity/rationality alone is not an integer separator. Earliest failed predicate: non-circular measurable advantage for the universal version, and universal coverage for the periodic version; status author-side REF.",
+      "status": "REJECTED"
+    },
+    {
+      "id": "R04-HEIGHT-INDEXED-FINITE-RANK",
+      "description": "Source: scoped starts grouped by bit length h. Target: a finite search horizon J(h) or a finite-state rank with bounded correction. Defining J(h) as the maximum first event over finitely many n is tautological and supplies no induction across h; the concrete guess J(h)=h^2 is killed by n=27, where the first terminal/checkpoint event is j=41>25. Every globally bounded replacement is killed by 2^N-1, and an arbitrary larger J(h) merely restates totality without a new invariant. Earliest failed predicate: structural advantage/non-circularity, with bounded-memory variants also failing the unbounded-delay test; status author-side REF.",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "survivors": [
+    "R01-EXACT-CYLINDER-CARRY-EXCESS"
+  ],
+  "zero_survivor_branch": {
+    "valid": false,
+    "next_action": "Inactive because one discovery-only survivor is frozen. Return the exact candidate and DAG to collatzproof for a separately governed obligation-freeze or symbolic-audit decision; if an independent audit rejects the candidate, preserve this package and choose a new sibling route rather than editing r01."
+  }
+}

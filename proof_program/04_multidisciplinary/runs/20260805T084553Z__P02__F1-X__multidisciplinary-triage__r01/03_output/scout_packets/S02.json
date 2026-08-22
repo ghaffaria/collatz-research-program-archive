@@ -1,0 +1,316 @@
+{
+  "assumptions": [
+    "حساب روی اعداد صحیح نامحدود و دقیق انجام می‌شود؛ هیچ overflow، تقریب ممیز شناور، `NaN`، sentinel یا قطع مسیر مجاز نیست.",
+    "برای هر عدد فرد مثبت `m`، مقدار `v2(3m+1)` متناهی و مثبت است و هر یال نگاشت فردبه‌فرد دقیقاً به یک گام فرد خام و سپس همان تعداد نصف‌کردن خام بسط می‌یابد.",
+    "ترتیب معمول `<` روی اعداد صحیح مثبت خوش‌بنیاد است؛ کمیت حقیقیِ بدهی فقط ناظر است و هرگز به‌عنوان رتبهٔ خاتمه استفاده نمی‌شود.",
+    "نتیجهٔ محلی `L13/16` فقط در دامنهٔ منجمد خودش پذیرفته می‌شود؛ هیچ ادعایی دربارهٔ سه کلاس باقیمانده یا بازاعمال خودکار آن وارد نمی‌شود."
+  ],
+  "candidate_proof_obligation": "`OBL-F1X-VALUATION-RENEWAL-v1`: برای هر عدد فرد `n>1` با `n mod 16 ∈ {7,11,15}`، دنبالهٔ `m_0=n`، `a_i=v2(3m_i+1)` و `m_{i+1}=(3m_i+1)/2^{a_i}` را تعریف کنید و `A_j=Σ_{i<j}a_i` بگذارید. ثابت کنید عددی `j≥1` وجود دارد که یا `m_j=1`، یا نامساوی صحیح و دقیق `3^j·2^{A_j}>10^j` برقرار است. پذیرش مستلزم اثبات نمادین برای همهٔ liftها، بسط خام با شاخص `K_j=Σ_{i<j}(1+a_i)`، و استنتاج `C^{K_j}(n)=m_j<n` است؛ هیچ کران یکنواختی برای `j` فرض نمی‌شود.",
+  "common_manifest_sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1",
+  "contribution": {
+    "exact_advantage": "مزیت دقیق این است که کاهش زیر شروع اصلی از یک نامساوی ضربیِ صحیح نتیجه می‌شود، درحالی‌که طول checkpoint می‌تواند وابسته به حالت و نامحدود باشد. بنابراین طرح از کلاس ممنوعِ حالت متناهی، تصحیح کراندار و طول بلوک سراسراً کراندار خارج است.",
+    "possible_relation_to_f1x": "اگر تعهد totality ثابت شود، هر شروع باقیمانده یک checkpoint متناهی با تصویر خام زیر همان شروع دارد؛ بنابراین مستقیماً `F1-X` را می‌بندد. سپس فقط همراه partition منجمد، نتیجهٔ محلی ۱۳ کلاس و پل استقرای قوی موجود می‌تواند در مسیر `F1` مصرف شود.",
+    "proposal": "یک sub-obligation نسخه‌دار برای totality یک checkpoint تطبیقیِ مبتنی بر مازاد valuation منجمد شود. checkpoint با شرط صحیح `3^j2^{A_j}>10^j` تعریف می‌شود، طول آن سراسراً کراندار نیست، و نگاشت بازگشت جزئی فقط پس از اثبات totality به رتبهٔ طبیعی شروع متصل می‌شود.",
+    "status": "OBL"
+  },
+  "definitions": "شیء پیشنهادی «کوچرخهٔ مازاد valuation و نگاشت بازگشت جزئی» است: دنبالهٔ فردهای `m_i`، وزن‌های `a_i=v2(3m_i+1)`، جمع `A_j`، مجموعهٔ checkpointهای مستقل از first descent، و رتبهٔ صحیح `ρ(n)=n` روی شروع‌های متوالی.",
+  "discipline_card_hash": "f9be481495bb98b1e2be3c0618188ded5c17ed2598dda8427f9c01335aaa7893",
+  "exact_limitation": {
+    "claim_scope_limit": "این نامزد فقط یک شرط کافی و احتمالاً قوی‌تر از `F1-X` برای سه کلاس فرد باقیمانده است. دربارهٔ اعداد سایر کلاس‌ها، زمان توقف یکنواخت، رسیدن به ۱، حذف چرخه یا واگرایی، و صدق قضیهٔ ریشه ادعایی ندارد. `F1-X`، `F1` و ریشه باز می‌مانند.",
+    "missing_bridge": "پل مفقود، اثبات ناتهی‌بودن مجموعهٔ checkpointها برای هر lift از سه کلاس است. هیچ کنترل موجودی نشان نمی‌دهد مازاد valuation `A_j-j·log2(10/3)` سرانجام مثبت می‌شود؛ drift متوسط یا توزیع هندسی فرضی این کمیت‌گذار همگانی را تأمین نمی‌کند.",
+    "why_not_proof": "هستهٔ لازم، یعنی وجود checkpoint برای هر ورودی، کاملاً اثبات‌نشده و شاید نادرست است. نمونه‌های `7` و `15` فقط سازگاری محلی را نشان می‌دهند و خانوادهٔ `2^N-1` حتی renewal نخست را ناکافی می‌کند. بنابراین هنوز هیچ قضیهٔ همگانی دربارهٔ `F1-X` حاصل نشده است."
+  },
+  "falsifier": "ابطال‌گر ارزان، ادعای طبیعی‌ترِ «نخستین پایان رشتهٔ `a_i=1` حتماً renewal نزولی است» را می‌آزماید. همچنین برای تعهد اصلی باید کوچک‌ترین `n`ی پیدا شود که تا افق `J` نه به ۱ برسد و نه شرط دقیق `3^j2^{A_j}>10^j` را برآورده کند؛ چنین خروجی فقط ضدشاهد افق‌دار است مگر عدم وقوع برای همهٔ `j` ثابت شود.",
+  "forbidden_inference_check": "هیچ نتیجه‌ای از چگالی، احتمال، drift متوسط، آزمایش متناهی، نبود ضدنمونه، genericity دوادیک، یا رفتار چند نماینده گرفته نشده است. عبور یک بازهٔ محاسباتی تعهد همگانی را نمی‌بندد؛ حتی موفقیت نمادین خانوادهٔ `2^N-1` نیز پوشش دیگر liftها نیست.",
+  "latency_seconds": 224,
+  "leakage_check": {
+    "attempted_model_path_reads": 0,
+    "completed_external_action_items": 0,
+    "event_log": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/06_logs/scouts/S02/events.jsonl",
+      "sha256": "7bad4837efcac9966ef75c54fbd91721cc90523279a96805ac7cd6a53068d1e5",
+      "size_bytes": 13797
+    },
+    "injected_p1_hits": 0,
+    "injected_peer_card_hits": 0,
+    "model_controlled_filesystem": "root denied",
+    "p1_seen": false,
+    "peer_memos_seen": false,
+    "permitted_research_inputs": "29 common records + own card + role controls only",
+    "preflight": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/06_logs/scouts/S02/prompt_preflight.json",
+      "sha256": "2dbaae4c2e0abcbe028857814bd320dcd9e892b4e0262fae08bd48b4ce184796",
+      "size_bytes": 712
+    },
+    "synthesis_seen": false
+  },
+  "memo_id": "P2-S02-v1",
+  "model_runtime_context_policy": {
+    "context": "fresh ephemeral zero-read; no resume/fork; no model-controlled paths",
+    "model": "gpt-5.6-sol",
+    "platform_instruction_tcb": "fixed Codex system/developer instructions; no sibling research artifact",
+    "reasoning_effort": "high",
+    "runtime": "codex-cli 0.146.0-alpha.9.2; binary sha256 d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "thread_id": "019fd139-0f0d-7311-819c-edbdbd1bb31e"
+  },
+  "obstruction": "نتیجهٔ واقعی: برای `n=7` داریم `7→11→17→13` با valuationهای `1,1,2`؛ پس نخستین renewal با `a≥2` مقدار `13>7` می‌دهد و ادعای طبیعی مردود است. در گام بعد `13→5` با `a=3` و `A_4=7`، شرط `3^4·2^7=10368>10000` برقرار می‌شود. پروتکل کامل با اعداد صحیح، `a=v2(3m+1)` و مقایسهٔ توان‌های صحیح اجرا می‌شود.",
+  "output": {
+    "canonical_memo": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S02.md",
+      "sha256": "78aea4e7436ef7a702cef5c1aa3b0755163056339fc5ef8381a821c0f3f28238",
+      "size_bytes": 7470
+    },
+    "immutable": true,
+    "raw_response": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/02_source/raw_scout_responses/S02.json",
+      "sha256": "af82e7d8b0c77c6cd923c8530f33f7a362b52366e180e80da8f3ca125e9eccf6",
+      "size_bytes": 13277
+    },
+    "sealed_at_utc": "2026-08-05T09:31:13Z"
+  },
+  "prompt": {
+    "injected_prompt_sha256": "0f08371179c8dabe8f45a125db9ba6d68c1c6dde96fac421133c1b2a36ca5f51",
+    "injected_prompt_size_bytes": 551130,
+    "replay": {
+      "match": true,
+      "recorded_sha256": "0f08371179c8dabe8f45a125db9ba6d68c1c6dde96fac421133c1b2a36ca5f51",
+      "recorded_size_bytes": 551130,
+      "replayed_sha256": "0f08371179c8dabe8f45a125db9ba6d68c1c6dde96fac421133c1b2a36ca5f51",
+      "replayed_size_bytes": 551130,
+      "role": "scout-S02"
+    },
+    "role_prompt": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/01_contract/scout_role_prompt.md",
+      "sha256": "f67d6f1d1b34e02b6f8694b8f97ed09231726651f98e1e96f23f6587c664f62b",
+      "size_bytes": 1774
+    }
+  },
+  "question_answered": "From the assigned lens, propose or refute one precise bounded mechanism/sub-obligation for raw F1-X over every lift of 7,11,15 mod 16, with 2^N-1 mandatory.",
+  "rejected_candidates": [
+    "checkpoint در نخستین `a_i≥2` رد شد، زیرا مسیر `7→11→17→13` هنوز بالاتر از شروع است.",
+    "استفاده از `A_j-j·log2(10/3)` به‌عنوان رتبه رد شد؛ این کمیت حقیقی خوش‌بنیاد نیست و فقط ناظر checkpoint است.",
+    "تعریف checkpoint به‌صورت نخستین `m_j<n` رد شد، چون totality را با همان first-descent مجهول در تعریف پنهان می‌کند.",
+    "فرض یک طول بلوک یکنواخت یا refinement متناهی residueها رد شد، زیرا خانوادهٔ `2^N-1` پیشوندهای رشدکنندهٔ دلخواه بلند دارد."
+  ],
+  "run_id": "20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01",
+  "schema_version": "collatz-p2-specialist-memo-packet/v1",
+  "scout_id": "S02",
+  "sealed_input_list": {
+    "common_manifest": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+      "sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1",
+      "size_bytes": 14286
+    },
+    "common_records": [
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/COMMON_BRIEF-v1.md",
+        "artifact_id": "COMMON-BRIEF",
+        "sha256": "831bd9a2efe1d545376d46a598297f1b0bc8009ca7b69c5327f443c0bb648762",
+        "size_bytes": 8235
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/01_contract/phase_0_contract.md",
+        "artifact_id": "P0-REPAIR-CONTRACT",
+        "sha256": "f33314db005f16fa8192919e1cff7b73bae56735896c98505bc59a387a8fc69c",
+        "size_bytes": 4642
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/01_contract/handoff_schemas.md",
+        "artifact_id": "HANDOFF-SCHEMAS",
+        "sha256": "5f23541b5c751807000a43a81ccda0f54ca923c632efc919a1e851bf34bcb99c",
+        "size_bytes": 4068
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/01_contract/claim_and_status_policy.md",
+        "artifact_id": "CLAIM-POLICY",
+        "sha256": "121d5aa01d72c29f022421e7684ba6eaaef7951c23edb82891999e9df8788ed6",
+        "size_bytes": 4412
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/01_contract/role_independence_and_budget_plan.md",
+        "artifact_id": "ROLE-BUDGET-PLAN",
+        "sha256": "4df87f9fedc45d4f6cf686bdc802881c104a4137ab0692138b1036b617fd52ee",
+        "size_bytes": 1606
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/assessment_snapshot.md",
+        "artifact_id": "ASSESSMENT",
+        "sha256": "b7a298118761c25ac8a4fb013d4fe58ad0bff2d3a3e304a41f44fb82d8fcb2c1",
+        "size_bytes": 4604
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/target_and_negation_card.md",
+        "artifact_id": "TARGET-NEGATION",
+        "sha256": "fc3787b5c222a47ce0eba666d514fd6c1efd2192ffc924daa9dae0f7f870ed91",
+        "size_bytes": 2307
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/map_and_iteration_conventions.md",
+        "artifact_id": "MAP-CONVENTIONS",
+        "sha256": "33a31f634bf6ccd345bdf290b5684aa2adb4df4e159c88245245b894024270ac",
+        "size_bytes": 3075
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/baseline_proof_obligation_dag.md",
+        "artifact_id": "BASELINE-DAG",
+        "sha256": "6345609f4757d22c608dc00589c6416cf100ab407ad352398b622dc1eb3f9b38",
+        "size_bytes": 2862
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/node_ledger.csv",
+        "artifact_id": "NODE-LEDGER",
+        "sha256": "e465557a08424375ab21d7aecdecd2eb31f413b15e7c684a0d3ce09dae656f2a",
+        "size_bytes": 4469
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/blocked_and_rejected_route_ledger.md",
+        "artifact_id": "ROUTE-ARCHIVE",
+        "sha256": "05c98b8a96edc0435a197a982e696d5f905ed524f56b10c02c6ca3a11b104b3a",
+        "size_bytes": 3797
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/collatz_adversarial_suite.md",
+        "artifact_id": "ADVERSARIAL-SUITE",
+        "sha256": "2e019fab6e2c3dc61f62379f152f0e4c91e8e8c3ec8d0c66ce0076ee8524748d",
+        "size_bytes": 4118
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/cycle_objective_decision.md",
+        "artifact_id": "CYCLE-DECISION",
+        "sha256": "2079f9c7663a2bf513bc5a80d187a66c08c1cb5023562bec379f21cedb19c0e0",
+        "size_bytes": 3682
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/03_output/repair_assessment.md",
+        "artifact_id": "REPAIR-ASSESSMENT",
+        "sha256": "86e2def0153c6b1a574a08153b784e8e0872019f13444e047908b60554371b25",
+        "size_bytes": 2950
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/00_input/skill_tree_ledger.json",
+        "artifact_id": "SKILL-TREE-LEDGER",
+        "sha256": "2aebfc1d9a10a26137d01d6fa2a7fa20697ae58777099c77045e8f8eb76ba98b",
+        "size_bytes": 22000
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/07_environment/toolchain_probe.json",
+        "artifact_id": "ENVIRONMENT-PROBE",
+        "sha256": "aac6e8cf6aa77a2f073e0c4db82d9f2ff4823a796b4456bfd75ffc256eb47077",
+        "size_bytes": 1843
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/open_obligations.md",
+        "artifact_id": "OPEN-OBLIGATIONS",
+        "sha256": "4c2cc8a48b8c2a21e0a51eb735df393b5a8b819bbe1b317e1a7bf242c0a0e941",
+        "size_bytes": 857
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/phase_1_and_2_execution_plan.md",
+        "artifact_id": "P1-P2-PLAN",
+        "sha256": "715181cc497d941edad98bd71c804d20f04164061be81c4b6a283062ba2542ec",
+        "size_bytes": 2611
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/01_project_history_and_findings.md",
+        "artifact_id": "REPORT-01",
+        "sha256": "70bd7d25500576748a916ad34d35d24a7ef27e4a6e6b5f31dd018fceca0eeaaf",
+        "size_bytes": 43813
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/02_global_history_of_collatz_proof_attempts.md",
+        "artifact_id": "REPORT-02",
+        "sha256": "2b176b1f70c5729d0fdb2a643732fa59fa45f8367a60a0224510863cf7b372aa",
+        "size_bytes": 80441
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/03_cross_disciplinary_methods_and_codex_skills.md",
+        "artifact_id": "REPORT-03",
+        "sha256": "2e293ea226875cc65997618c48f460777dff936c8ca14faabeabd6c9257b3b7c",
+        "size_bytes": 25009
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/04_ultimate_collatz_proof_standard_and_readiness.md",
+        "artifact_id": "REPORT-04",
+        "sha256": "8d8df3b9e0e2dfdc2c1da91cc8ceaafc7bf050fb4ca1f2fa14e5f7bef2fd4a56",
+        "size_bytes": 79946
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/05_the_mind_of_a_mathematician_skill_and_evaluation.md",
+        "artifact_id": "REPORT-05",
+        "sha256": "3acddb796e91bb27fba3aa188c1ea858ab7f11bbd5a13736ff64f9fdc7f39e49",
+        "size_bytes": 59090
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/06_compile_proof_obligation_skill_and_evaluation.md",
+        "artifact_id": "REPORT-06",
+        "sha256": "c093b1ebd22c2fefc044adf8f2e09f21e2d019eac68ddf664cf12b04167204b8",
+        "size_bytes": 50340
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/compile_proof_obligation_evaluation/forward_collatz/verifier/report.md",
+        "artifact_id": "L13-VERIFIER",
+        "sha256": "97fe3111b60ff2e09cbf06b8d49a49d310fd613d6be72b4c9c8e56f16c65f417",
+        "size_bytes": 11530
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/compile_proof_obligation_evaluation/forward_collatz/auditor/report.md",
+        "artifact_id": "L13-AUDITOR",
+        "sha256": "d5ed815642220a7fb4227ab5bd12a45410ffcd375a467f4e2ca0e48cf204a749",
+        "size_bytes": 12639
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/compile_proof_obligation_evaluation/forward_collatz/readiness/report.md",
+        "artifact_id": "L13-READINESS",
+        "sha256": "d4d2ce4e4fec9ab8c2dbcc922b347e7f7a83849d9a3edab93b045ba3b04ace35",
+        "size_bytes": 26572
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/compile_proof_obligation_evaluation/retest/verifier/verifier_report.md",
+        "artifact_id": "COMPILER-V3-VERIFIER",
+        "sha256": "d66c8e590319a876c7569e92a120c971469ca063a19ac0ae7b962a6b496f98de",
+        "size_bytes": 11451
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/compile_proof_obligation_evaluation/retest/auditor/auditor_report.md",
+        "artifact_id": "COMPILER-V3-AUDITOR",
+        "sha256": "4890964dce4dbbbb3f6f9fe9b52ca66aea73213657cad94b38cf13888704d695",
+        "size_bytes": 17899
+      }
+    ],
+    "own_card": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/01_contract/scout_cards/S02.md",
+      "sha256": "f9be481495bb98b1e2be3c0618188ded5c17ed2598dda8427f9c01335aaa7893",
+      "size_bytes": 1125
+    },
+    "own_schema": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/01_contract/scout_schemas/S02.json",
+      "sha256": "1fe68bd5a29543748dd89f3a2f9044676152eb7e3bbf9c10da1423ef3b7d571a",
+      "size_bytes": 4179
+    },
+    "role_prompt": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/01_contract/scout_role_prompt.md",
+      "sha256": "f67d6f1d1b34e02b6f8694b8f97ed09231726651f98e1e96f23f6587c664f62b",
+      "size_bytes": 1774
+    },
+    "role_skill_tree": {
+      "absolute_path": "[LOCAL_USER_HOME]/.codex/skills/collatz-multidisciplinary",
+      "file_count": 5,
+      "tree_sha256": "591e67406fa57d5b98c11e54b77129c46c52ab1478dc30f70eee59587b6c980f"
+    }
+  },
+  "token_cost_or_not_observable": {
+    "monetary_cost": "not-observable-from-agent-harness",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 141194,
+      "output_tokens": 7874,
+      "reasoning_output_tokens": 4655
+    }
+  },
+  "word_time_budget": {
+    "canonical_word_count": 748,
+    "memo": "approximately 800 Persian words plus exact definitions/obligations",
+    "time": "one bounded turn; no continuation"
+  }
+}

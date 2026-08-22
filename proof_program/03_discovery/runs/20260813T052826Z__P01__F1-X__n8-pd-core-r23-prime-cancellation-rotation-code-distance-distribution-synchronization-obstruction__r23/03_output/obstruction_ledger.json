@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "detail": "Complete records decode exactly, but raw Hamming distance depends on variable-length integer grammar, delimiters and cut alignment. Artifact-stripped fields lose decoder data.",
+      "id": "OBSX-R23-01-LOSSLESS-SERIALIZATION-METRIC-ARTIFACT",
+      "status": "REF"
+    },
+    {
+      "detail": "Exact 122/113 Hamming and edit matrices are compatible and do not detect odd integrality; integrality remains a separate decoder predicate.",
+      "id": "OBSX-R23-02-RATIONAL-DISTANCE-BLINDNESS",
+      "status": "REF"
+    },
+    {
+      "detail": "The rooted parsed one-defect stress word has p rotations pairwise distance 4, relative distance 4/p and radius-4 list size p for arbitrary p.",
+      "id": "OBSX-R23-03-ONE-DEFECT-CONSTANT-DISTANCE-LIST",
+      "status": "REF"
+    },
+    {
+      "detail": "Every p-record circular stream has an adjacent cut pair with relative edit distance at most 2/p, independently of source arithmetic.",
+      "id": "OBSX-R23-04-UNIVERSAL-ADJACENT-CUT-EDIT-BOUND",
+      "status": "REF"
+    },
+    {
+      "detail": "Rootless proper-power and constant valuation words have identical rotations. Root/index markers add only bounded semantic-label distance.",
+      "id": "OBSX-R23-05-PROPER-POWER-ROTATION-COLLISION",
+      "status": "REF"
+    },
+    {
+      "detail": "Prime incidence may be empty or time-constant; coarse rows cannot decode units/values. Private prime blocks manufacture separation.",
+      "id": "OBSX-R23-06-PRIME-INCIDENCE-COLLAPSE",
+      "status": "REF"
+    },
+    {
+      "detail": "Deleting prime-event fields leaves recurrence, closure and state serialization; no decisive prime-essential metric predicate was found.",
+      "id": "OBSX-R23-07-PRIME-DELETION",
+      "status": "REF"
+    },
+    {
+      "detail": "The 47->23 trace and long 2^N-1 prefixes are not cyclic sources. They falsify local/fixed-bound premises but provide no exact-cycle conclusion.",
+      "id": "OBSX-R23-08-NONCLOSURE-DOMAIN",
+      "status": "REF"
+    },
+    {
+      "detail": "No external exact finite-length coding/list/synchronization theorem is imported with constants and complete arbitrary-source hypothesis map.",
+      "id": "OBSX-R23-09-ABSENT-UNIFORM-CODING-THEOREM",
+      "status": "REF"
+    },
+    {
+      "detail": "No distance, edit cost, list size, overlap, redundancy or code length decodes to a strictly smaller prompt-typed target under a standard well-founded measure.",
+      "id": "OBSX-R23-10-MISSING-TARGET-DECODER",
+      "status": "REF"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

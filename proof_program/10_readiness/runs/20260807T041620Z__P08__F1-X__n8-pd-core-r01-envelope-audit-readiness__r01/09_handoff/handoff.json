@@ -1,0 +1,166 @@
+{
+  "TCB": [
+    "frozen input bytes and SHA-256",
+    "two-snapshot lineage typing",
+    "fixed independent auditor statements at exact scope",
+    "Python standard-library JSON/hash/mode/schema replay"
+  ],
+  "branch": "F1-X",
+  "certificate_present": false,
+  "certificate_verifier_required": false,
+  "decisive_open_cut": {
+    "bottleneck_frontier": [
+      "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+      "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+      "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+      "OBL-N8-R01-APERIODIC-IMAGE",
+      "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+      "N4-SCOPED-DOMAIN-COVERAGE",
+      "N2-CHECKPOINT-TO-ODD-DESCENT",
+      "N3-ODD-TO-RAW-SIMULATION",
+      "F1X-TO-F1-COVERAGE",
+      "F0-MAP-EQUIVALENCE"
+    ],
+    "conditional_edge": {
+      "from": [
+        "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+        "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+        "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      ],
+      "semantics": "AND conditional implication with C2 empty/nonempty threshold-set semantics; C3 is auxiliary and not a premise",
+      "status": "AUDIT_PASS as a conditional implication only; uniform-family rejection and canonical-core emptiness remain open",
+      "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+    },
+    "cut_scope": "earliest strict open sub-obligation on the selected active periodic canonical-core path",
+    "cut_semantics": "open AND premise of the exact audited C1/C2/uniform-rejection conditional edge",
+    "downstream_open_nodes": [
+      "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+      "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+      "OBL-N8-R01-APERIODIC-IMAGE",
+      "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+      "N1-CHECKPOINT-TOTALITY",
+      "N4-SCOPED-DOMAIN-COVERAGE",
+      "F1X-SCOPED-DESCENT",
+      "F1-FIRST-DESCENT",
+      "F0-MAP-EQUIVALENCE",
+      "R-RAW-COLLATZ"
+    ],
+    "exact_next_owner_question": "Can the arbitrary-unbounded-period candidate families left by C1 and C2 be rejected uniformly—that is, for every p>=2, with an empty S_p excluding that period directly and every candidate odd m congruent to 3 modulo 4 with 3<=m<=M_p in the nonempty branch failing at least one full canonical-core predicate—without assuming a period cap or promoting any bounded scan to universal evidence?",
+    "exact_next_owner_question_count": 1,
+    "node": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+    "not_performed": [
+      "prove, assume, refute, or search uniform-family rejection",
+      "prove, assume, refute, or search canonical-core emptiness",
+      "promote a bounded scan or per-fixed-p finite set to universal evidence",
+      "prove either N8 branch exclusion or N8"
+    ],
+    "package_outcome": "READINESS_OPEN_CUT_PD_CORE_R01_UNIFORM_FAMILY_REJECTION",
+    "route_return": "Return this fixed readiness open cut to collatzproof for governed discovery rerouting; readiness does not dispatch discovery directly.",
+    "run_id": "20260807T041620Z__P08__F1-X__n8-pd-core-r01-envelope-audit-readiness__r01",
+    "schema_version": "collatz-p8-pd-core-r01-envelope-decisive-open-cut/v1",
+    "selected_next_question_node": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+    "state": "open",
+    "strongest_surviving_result_without_cut": "C1, C2, and C3 remain valid local lemmas; prior P1-P4 normalization and N7 remain valid local results; no target-reaching theorem survives.",
+    "task_id": "t_02c13756",
+    "why_earliest_on_selected_active_path": "C1 and C2 are fixed AUDIT_PASS at exact local scope; C3 is auxiliary; uniform rejection over arbitrary unbounded p is the first necessary premise not established."
+  },
+  "exact_downstream_question": "Classify only READINESS_OPEN_CUT_PD_CORE_R01_UNIFORM_FAMILY_REJECTION; preserve all fixed local passes and open target nodes; then route exactly one discovery question: Can the arbitrary-unbounded-period candidate families left by C1 and C2 be rejected uniformly—that is, for every p>=2, with an empty S_p excluding that period directly and every candidate odd m congruent to 3 modulo 4 with 3<=m<=M_p in the nonempty branch failing at least one full canonical-core predicate—without assuming a period cap or promoting any bounded scan to universal evidence?",
+  "exact_next_owner_question_count": 1,
+  "external_review_present": false,
+  "external_root_release_gate_reached": false,
+  "fixed_boundary": {
+    "F0": "open",
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "open",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "formalization_present": false,
+  "hard_stop": false,
+  "immutable_transition_request_path": "00_governance/automation/runtime/requests/p8-f1x-n8-pd-core-r01-uniform-family-open-cut-t_02c13756.json",
+  "next_owner": "collatzproof",
+  "next_owner_skill": "collatz-autonomous-proof-loop",
+  "next_phase": "controller classification; READINESS_OPEN_CUT returns the decisive cut to governed discovery",
+  "non_TCB": [
+    "bounded regressions as universal proof",
+    "package identity as mathematics",
+    "agent agreement",
+    "verifier non-applicability as evidence",
+    "prior readiness judgment as a new audit"
+  ],
+  "open_bridges": [
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "N1-CHECKPOINT-TOTALITY",
+    "N2-CHECKPOINT-TO-ODD-DESCENT",
+    "N3-ODD-TO-RAW-SIMULATION",
+    "F1X-SCOPED-DESCENT",
+    "F1-FIRST-DESCENT",
+    "F0-MAP-EQUIVALENCE",
+    "R-RAW-COLLATZ"
+  ],
+  "output_identities_before_manifest": [
+    {
+      "path": "03_output/decisive_open_cut.json",
+      "sha256": "512f9cfc5e4335819ed2c1a69905dde77f38c5f267fa0436ee7b6062e382c45e",
+      "size_bytes": 3171
+    },
+    {
+      "path": "03_output/node_ledger.json",
+      "sha256": "cab71cca2ea9c7352e1e425611c4dd2d6c2e964a95c9439f243cfebd7d07af13",
+      "size_bytes": 111515
+    },
+    {
+      "path": "03_output/readiness_report.md",
+      "sha256": "ae8fc08a5ccae0a74fa9b165ffb49678c32410b65f85c086c283a617e8662fce",
+      "size_bytes": 12616
+    },
+    {
+      "path": "03_output/readiness_snapshot.json",
+      "sha256": "aa35fdce4b2e63c616f3c46afe0bf90cd120e14a90e535a8ce11ba5fe1a10290",
+      "size_bytes": 25389
+    },
+    {
+      "path": "05_tests/validation.json",
+      "sha256": "7f654a6c242ed0c062646031f398e8fa149b0eba9fed3d48920f5202c05a8794",
+      "size_bytes": 2633
+    }
+  ],
+  "package_outcome": "READINESS_OPEN_CUT_PD_CORE_R01_UNIFORM_FAMILY_REJECTION",
+  "parent_run_ids": [
+    "20260807T031557Z__P07__F1-X__n8-pd-core-r01-envelope-symbolic-claim-audit__r01",
+    "20260807T014917Z__P08__F1-X__n8-r01-periodic-divisibility-normalization-audit-readiness__r01"
+  ],
+  "phase": "P8",
+  "proof_candidate": "none",
+  "rejected_or_blocked_routes": [
+    "pure congruence without terminal mask",
+    "stabilization without all-stage nonterminality",
+    "finite/minimum-representative lifting",
+    "bounded finite-state plus bounded correction plus globally bounded block"
+  ],
+  "root_release_authority": false,
+  "root_release_gate": "FAIL",
+  "run_id": "20260807T041620Z__P08__F1-X__n8-pd-core-r01-envelope-audit-readiness__r01",
+  "schema_version": "collatz-p8-pd-core-r01-envelope-readiness-handoff/v1",
+  "semantic_lineage": "P08/F1-X/n8-pd-core-r01-envelope-audit-readiness/r01",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "The fixed independent P7 audit establishes C1 as a necessary rational envelope for every already-assumed full core, C2 as an exact finite candidate-minimum reduction for each separately fixed p (or exclusion of that one p), C3 as an auxiliary initial-run congruence, and the exact C1 AND C2 AND uniform-rejection conditional edge. The prior portfolio preserves P1-P4 periodic normalization and N7 as target-adjacent valid local results. Uniform-family rejection, canonical-core emptiness, both N8 branch exclusions, and every target-reaching theorem remain open.",
+  "task_id": "t_02c13756",
+  "verifier_report_status": "not_applicable_symbolic_packet_no_certificate"
+}

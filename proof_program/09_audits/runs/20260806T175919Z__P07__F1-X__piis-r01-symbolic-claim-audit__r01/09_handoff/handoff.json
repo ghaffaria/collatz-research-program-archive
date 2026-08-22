@@ -1,0 +1,101 @@
+{
+  "schema_version": "collatz-p7-audit-handoff/v1",
+  "run_id": "20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01",
+  "task_id": "t_5e67381a",
+  "parent_run_ids": [
+    "20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01"
+  ],
+  "phase": "P7",
+  "branch": "F1-X",
+  "semantic_lineage": "P07/F1-X/piis-r01-symbolic-claim-audit/r01",
+  "node_ids": [
+    "BL-PIIS-R01-01",
+    "BL-PIIS-R01-02",
+    "LEM-PIIS-R01-03",
+    "BL-PIIS-R01-04",
+    "N5_AND_N6_IMPLIES_N7"
+  ],
+  "narrow_claim": "Independent audit only of the fixed C1-C4 statements and N5/N6-to-N7 edge under terminal odd-only semantics.",
+  "package_outcome": "AUDIT_PARTIAL_PASS_EXACT_FAILURES",
+  "calibrated_verdict": "incomplete",
+  "claim_statuses": {
+    "C1/BL-PIIS-R01-01": "AUDIT_SCOPE_CORRECTION",
+    "C2/BL-PIIS-R01-02": "AUDIT_SCOPE_CORRECTION",
+    "C3/LEM-PIIS-R01-03": "AUDIT_PASS",
+    "C4/BL-PIIS-R01-04": "AUDIT_PASS",
+    "N5_AND_N6_IMPLIES_N7": "AUDIT_SCOPE_CORRECTION"
+  },
+  "failed_claim_ids": [
+    "C1/BL-PIIS-R01-01",
+    "C2/BL-PIIS-R01-02"
+  ],
+  "scope_corrected_edge": "N5_AND_N6_IMPLIES_N7",
+  "strongest_surviving_result": "Affine identities, terminal-aware exact cylinders, pure Z_2 stabilization, C3 terminality-or-unbounded-E, C4 checkpoint-rate identity, and direct N6=>N7 on fixed positive odd starts survive. No target-reaching edge closes.",
+  "evidence_type": "independent symbolic derivation plus exact falsification/regression; no certificate or formalization",
+  "output_identities": [
+    {
+      "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/audit_report.md",
+      "size_bytes": 11405,
+      "sha256": "402158452bc39845f1a5f7e82a08d0d0cba14e29b246b4aa5a9af734e5f397c7"
+    },
+    {
+      "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/findings.json",
+      "size_bytes": 3106,
+      "sha256": "caf62077b7092eed81f29ab6a86745cf8d09eec8830f2e34e63d76f17a2c3433"
+    },
+    {
+      "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+      "size_bytes": 16070,
+      "sha256": "df2a273e6b8e1947db1eb188dfabd91d976467a6eda899998603512a1d2a5f22"
+    },
+    {
+      "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/05_tests/validation.json",
+      "size_bytes": 2692,
+      "sha256": "d165fee4a20de6dcdd51b1b093f713b18ce055fd1190b48542372a57debc0957"
+    }
+  ],
+  "assumptions": [
+    "state 1 is terminal",
+    "odd-only start domain is positive odd integers",
+    "compatible cylinder chains have nested powers-of-two moduli"
+  ],
+  "open_bridges": [
+    "terminal-aware exact cylinder semantics for C1",
+    "all-stage nonterminal condition or totalized-map reformulation for C2",
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+    "N1-CHECKPOINT-TOTALITY",
+    "F1-X"
+  ],
+  "rejected_or_blocked_routes": [
+    "pure congruence class as a terminalized prefix set",
+    "stabilization alone as infinite terminalized-itinerary membership",
+    "readiness promotion of this partial package"
+  ],
+  "TCB": [
+    "frozen source bytes and SHA-256 identities",
+    "integer symbolic algebra",
+    "Python exact-integer/Fraction counterexample replay for displayed values"
+  ],
+  "non_TCB": [
+    "discovery finite scans",
+    "period enumeration beyond the displayed exact separator",
+    "agent agreement",
+    "package identity validator as mathematical evidence"
+  ],
+  "next_phase": "controller decision; author/discovery repair is indicated",
+  "next_owner": "collatzproof",
+  "exact_downstream_question": "Preserve P1 r01 and P7 r01; route the exact C1 terminal-shadow and C2 stabilization-terminal counterexamples to a new author/discovery revision that chooses terminal-aware cylinders or explicit totalization. Keep N8, N1, and F1-X open; do not route this partial audit to readiness.",
+  "fixed_boundary": {
+    "p3_admissible": false,
+    "p3_started": false,
+    "integration_started": false,
+    "N8": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "root_release_authority": false
+}

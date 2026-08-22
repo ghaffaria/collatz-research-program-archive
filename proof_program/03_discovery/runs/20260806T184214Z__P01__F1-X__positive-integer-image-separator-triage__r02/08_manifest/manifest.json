@@ -1,0 +1,109 @@
+{
+  "content_size_bytes": 107410,
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "8477f5bd2be8133716a976e202e913914cf568cfc681e836cf8098c076b0c5b7",
+      "size_bytes": 7157
+    },
+    {
+      "path": "01_contract/role_control.md",
+      "sha256": "eaa14ce0bc54766422ab84552b5744570ac5fc23f733d99399fe81b689fc33b3",
+      "size_bytes": 2064
+    },
+    {
+      "path": "01_contract/target_card_identity.json",
+      "sha256": "28ea77d16587786bc3d3b0cb4fe4c32a8ccd6d396d87926d952b631b79d35c3d",
+      "size_bytes": 437
+    },
+    {
+      "path": "03_output/obstruction_ledger.json",
+      "sha256": "25f46c332c2bc2a37c4ab30ff4a2cb3069dd63ad497931c19d218ae4418bef3c",
+      "size_bytes": 3719
+    },
+    {
+      "path": "03_output/rejected_route_ledger.json",
+      "sha256": "9c010b640fca7bf540cf7434fe229412e8185b105901f25401af34f03713a0ce",
+      "size_bytes": 3181
+    },
+    {
+      "path": "03_output/research_product.json",
+      "sha256": "4748283932a3f1c69b7619ef59002446f20d07d45a13bbd5b2588f0666765967",
+      "size_bytes": 15554
+    },
+    {
+      "path": "03_output/research_product.md",
+      "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92",
+      "size_bytes": 21491
+    },
+    {
+      "path": "05_tests/freeze_package.py",
+      "sha256": "a0cfd10204f9fabacc59a9ed185eed792c575b41ec472cd7f6803373190dee2e",
+      "size_bytes": 8724
+    },
+    {
+      "path": "05_tests/regression.py",
+      "sha256": "77b7f9931ec373d0816e2c19708938c764c20c3ea0e3e559bbbb30bb4af78073",
+      "size_bytes": 8743
+    },
+    {
+      "path": "05_tests/regression_output.json",
+      "sha256": "a9d4c506383948410487741507518730aaad2cf113fbf4e46652f84e8a809bd8",
+      "size_bytes": 8932
+    },
+    {
+      "path": "05_tests/validate_package.py",
+      "sha256": "d0b6e6f82e7519554504ece322870c039de113c2d422b0de9e99095dcb2bb3eb",
+      "size_bytes": 10902
+    },
+    {
+      "path": "05_tests/validation.json",
+      "sha256": "4125db1abde9ff58cefc4e1086178743a3dea836da395e1375b78a57ab3cb70c",
+      "size_bytes": 2611
+    },
+    {
+      "path": "06_logs/commands.md",
+      "sha256": "1a33ea91b990e5dbfb5070707552ae2efb83f12c094e4d047d1ecd4ea92bfe34",
+      "size_bytes": 3987
+    },
+    {
+      "path": "07_environment/environment.json",
+      "sha256": "4396e9a33a648d5ebded487f93580a4908e372eae3a1a8b8add8cf7eac7df785",
+      "size_bytes": 875
+    },
+    {
+      "path": "09_handoff/handoff.json",
+      "sha256": "90f07b5d1bef2559c3934a22157df07b32caead0d27bceb2d492b2f3ec878588",
+      "size_bytes": 7139
+    },
+    {
+      "path": "09_handoff/open_obligations.md",
+      "sha256": "6d807b21d6c7099f66c6ce4e9f16de6145613acf6fb979e69e957a85d1bf20a2",
+      "size_bytes": 1894
+    }
+  ],
+  "entry_count": 16,
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest and is excluded from the manifest ledger"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "created after freeze and binds manifest, sidecar, modes, source identities, and exact file set"
+    }
+  ],
+  "fixture_id": "20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02",
+  "maximum_canonical_run_bytes": 67108864,
+  "package_outcome": "P1_AUTHOR_REVISION_CANDIDATE_READY",
+  "pre_manifest_validation_result": "ACCEPT",
+  "regression_result": "PASS",
+  "schema_version": "collatz-p1-piis-r02-manifest/v1",
+  "semantic_lineage": "P01/F1-X/positive-integer-image-separator-triage/r02",
+  "source_identity_count": 30,
+  "validation_scope": "identity, completeness, containment, modes, and source replay only; not mathematical correctness"
+}

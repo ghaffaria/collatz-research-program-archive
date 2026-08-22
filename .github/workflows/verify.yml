@@ -1,0 +1,21 @@
+name: Verify sanitized archive
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify every public file
+        run: python3 code/verify_manifest.py . PUBLIC_MANIFEST.json
+      - name: Run manifest tampering test
+        run: python3 -m unittest discover -s tests -v
+

@@ -1,0 +1,11 @@
+{
+  "run_id":"20260821T143302Z__P04__E3P__adaptive-shallow-factorwise-nogo-v3__r01",
+  "phase":"P4",
+  "node_id":"LEM-C-ADAPTIVE-SHALLOW-FACTORWISE-NOGO-v3",
+  "change_from_v2":"dependency and symbol-definition repair only; theorem scope unchanged",
+  "status":"frozen-symbolic-candidate",
+  "next_phase":"P7 fresh identity/scope audit",
+  "forbidden_inferences":["cycle exclusion","E3P closure","E3A closure","root proof"],
+  "proof_flags":{"proof_candidate":"none","root_claim_changed":false}
+}
+

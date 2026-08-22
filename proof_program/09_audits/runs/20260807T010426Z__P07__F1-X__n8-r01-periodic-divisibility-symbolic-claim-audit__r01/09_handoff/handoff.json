@@ -1,0 +1,52 @@
+{
+  "calibrated_verdict": "proof-candidate-no-gap-found-in-this-audit",
+  "claim_statuses": {
+    "EDGE/PD-R01-CANONICAL-EMPTY-TO-PERIODIC-EXCLUSION": "AUDIT_PASS",
+    "P1/BL-PD-R01-01-ARITHMETIC-ROUNDTRIP": "AUDIT_PASS",
+    "P2/BL-PD-R01-02-BUDGET-REDUNDANCY": "AUDIT_PASS",
+    "P3/BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION": "AUDIT_PASS",
+    "P4/BL-PD-R01-04-CANONICAL-EQUIVALENCE": "AUDIT_PASS"
+  },
+  "created_at_utc": "2026-08-07T01:04:26Z",
+  "evidence_paths": [
+    "03_output/audit_report.md",
+    "03_output/findings.json",
+    "03_output/claim_ledger.json",
+    "05_tests/validation.json",
+    "08_manifest/manifest.json",
+    "08_manifest/manifest.sha256",
+    "09_handoff/postfreeze_replay.json"
+  ],
+  "hard_stop": false,
+  "next_action": "Classify only this fixed narrow AUDIT_PASS. Route the fixed P1-P4 normalization report and evidence to readiness while canonical-core emptiness and every downstream target remain open.",
+  "next_owner": "collatzproof",
+  "next_skill": "collatz-autonomous-proof-loop",
+  "nonclaims": [
+    "Canonical-core emptiness is not proved.",
+    "The selected periodic exclusion and aperiodic sibling are not proved.",
+    "No finite reduction, period bound, reverse A2 decoder, N8, F1-X, F1, F0, R, or Collatz theorem is proved.",
+    "Package validation and bounded scans are not theorem evidence."
+  ],
+  "open_obligations": [
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N8",
+    "N4",
+    "N1",
+    "N2",
+    "N3",
+    "F1-X",
+    "F1",
+    "F0",
+    "R"
+  ],
+  "package_outcome": "AUDIT_PASS_NARROW_PD_R01_NORMALIZATION",
+  "proof_candidate": "none",
+  "root_release_gate": "FAIL",
+  "run_id": "20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-pd-r01-handoff/v1",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "P1-P4 validly normalize exactly the selected periodic counterexample family to the primitive minimum-rotated arithmetic core at arbitrary unbounded period. Core emptiness and every target node remain open.",
+  "task_id": "t_f4825c9b"
+}

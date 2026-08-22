@@ -1,0 +1,55 @@
+{
+  "contains_discovery_claim": false,
+  "fixtures": {
+    "negative_empty_required_section": {
+      "predicate": "EMPTY_REQUIRED_SECTION",
+      "verdict": "REJECT"
+    },
+    "negative_manifest_identity_mismatch": {
+      "predicate": "MANIFEST_IDENTITY_MISMATCH",
+      "verdict": "REJECT"
+    },
+    "negative_missing_mandatory_file": {
+      "predicate": "MISSING_MANDATORY_FILE",
+      "verdict": "REJECT"
+    },
+    "negative_oversize_file": {
+      "predicate": "FILE_SIZE_LIMIT_EXCEEDED",
+      "verdict": "REJECT"
+    },
+    "negative_postfreeze_replay_mismatch": {
+      "predicate": "POSTFREEZE_REPLAY_MISMATCH",
+      "verdict": "REJECT"
+    },
+    "negative_representation_above_max": {
+      "predicate": "REPRESENTATION_CARDINALITY",
+      "verdict": "REJECT"
+    },
+    "negative_representation_below_min": {
+      "predicate": "REPRESENTATION_CARDINALITY",
+      "verdict": "REJECT"
+    },
+    "negative_survivor_above_max": {
+      "predicate": "SURVIVOR_CARDINALITY",
+      "verdict": "REJECT"
+    },
+    "negative_symlink_or_nonregular": {
+      "predicate": "NONREGULAR_NODE",
+      "verdict": "REJECT"
+    },
+    "negative_unfinished_checkpoint": {
+      "predicate": "CHECKPOINT_UNFINISHED",
+      "verdict": "REJECT"
+    },
+    "negative_wrong_falsifier_cardinality": {
+      "predicate": "FALSIFIER_CARDINALITY",
+      "verdict": "REJECT"
+    },
+    "positive_complete": {
+      "predicate": "ALL_PREDICATES_PASS",
+      "verdict": "ACCEPT"
+    }
+  },
+  "neutral_technical_sentinels": true,
+  "schema_version": "collatz-p1-neutral-fixture-expectations/v1"
+}

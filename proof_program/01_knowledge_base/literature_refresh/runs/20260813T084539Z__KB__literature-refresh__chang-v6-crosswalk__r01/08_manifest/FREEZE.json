@@ -1,0 +1,10 @@
+{
+  "freeze_rule": "Do not alter this run. Any correction requires a fresh versioned run.",
+  "frozen_at_utc": "2026-08-13T09:50:00Z",
+  "frozen_file_count": 88,
+  "manifest_path": "01_knowledge_base/literature_refresh/runs/20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01/08_manifest/manifest.json",
+  "manifest_sha256": "7f33eb7abca978680ed3fc0b11f194c6e2a12a9157b8207a8d4d09db0992ff6d",
+  "manifest_sidecar_sha256": "26ab30962849e604cc5d8ff50fe7016ba568207542647ddec7b218bc9a23b5b4",
+  "run_id": "20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01",
+  "schema_version": "collatz-literature-refresh-freeze/v1"
+}

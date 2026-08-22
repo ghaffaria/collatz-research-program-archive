@@ -1,0 +1,118 @@
+{
+  "budget_bytes": 67108864,
+  "budget_pass": true,
+  "content_files_mode_0444": true,
+  "credential_marker_scan_pass": true,
+  "directories_mode_0555": true,
+  "entries_replayed": [
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "92dd5b7823a467c2499e104927dcdc7c50cb2caa9554800c9ef69c994c83c9d6",
+      "size_bytes": 21280
+    },
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "01_contract/audit_contract.md",
+      "sha256": "9f23f6b754844b58c9a3fe5dd291b1c24ec5d11ab9b6829f009521dcb9afc090",
+      "size_bytes": 2597
+    },
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "03_output/audit_report.md",
+      "sha256": "4ead2872d4abde45220ff9d7c874b658b8772586d59bc16f75237bb11f0c9545",
+      "size_bytes": 10533
+    },
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "03_output/claim_ledger.json",
+      "sha256": "a673a04f0d34f7d9a5946d4ee7c81f21e00a11788abfadbfb18212794b3033b7",
+      "size_bytes": 11231
+    },
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "03_output/findings.json",
+      "sha256": "d16681905fdea3250d4f8e1e47352b20610e8a65339fb7520996639c707dc159",
+      "size_bytes": 2423
+    },
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "05_tests/validation.json",
+      "sha256": "b0b7ec81f66a3d9446ccffbda50303d44e10ad04e86cd53f3b75a2daf0e63c2d",
+      "size_bytes": 7493
+    },
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "06_logs/commands.md",
+      "sha256": "1a12ddf09723a21cdeec84616154b15d3aef0000c79dabda3641abb1eaf08c3b",
+      "size_bytes": 1547
+    },
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "07_environment/environment.json",
+      "sha256": "1581554163cb9da1cbf6ffc1a8b2346ab1adcee11c17352b194e57f538088c31",
+      "size_bytes": 928
+    },
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "08_manifest/manifest.json",
+      "sha256": "f657b923eefc78b48ba6150a3b1cd2601ee9bc3c505d935a24af5e930c43e020",
+      "size_bytes": 2486
+    },
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "08_manifest/manifest.sha256",
+      "sha256": "e5f6d758d8eeb4b597d159da97bf6c6512e464dba2bf0c71f59877a9d941251f",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "09_handoff/handoff.json",
+      "sha256": "650e645de0aac571f957057b9f03a0b5aea1950466044eea4a73eb67482744ea",
+      "size_bytes": 1916
+    }
+  ],
+  "exact_pre_replay_file_set": true,
+  "expected_final_file_set": [
+    "00_input/input_identity_replay.json",
+    "01_contract/audit_contract.md",
+    "03_output/audit_report.md",
+    "03_output/claim_ledger.json",
+    "03_output/findings.json",
+    "05_tests/validation.json",
+    "06_logs/commands.md",
+    "07_environment/environment.json",
+    "08_manifest/manifest.json",
+    "08_manifest/manifest.sha256",
+    "09_handoff/handoff.json",
+    "09_handoff/postfreeze_replay.json"
+  ],
+  "identities_match": true,
+  "json_parse_pass": true,
+  "manifest_entry_count": 9,
+  "manifest_sha256": "f657b923eefc78b48ba6150a3b1cd2601ee9bc3c505d935a24af5e930c43e020",
+  "manifest_sidecar_sha256": "e5f6d758d8eeb4b597d159da97bf6c6512e464dba2bf0c71f59877a9d941251f",
+  "mathematical_nonclaim": "This replay validates identity/completeness only and does not prove any mathematical claim.",
+  "no_hardlinks": true,
+  "no_path_escape": true,
+  "no_symlinks": true,
+  "package_size_before_replay_bytes": 62514,
+  "regular_files_only": true,
+  "replayed_at_utc": "2026-08-06T22:47:30Z",
+  "result": "PASS",
+  "run_id": "20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-n8-r01-postfreeze-replay/v1",
+  "state_and_registries_mutated": false,
+  "utf8_text_only": true
+}

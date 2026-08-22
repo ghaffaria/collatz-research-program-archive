@@ -1,0 +1,38 @@
+{
+  "authority": {
+    "admission_authority": false,
+    "proof_authority": false,
+    "proof_candidate": "none",
+    "proof_loop_admitted": false,
+    "root_claim_changed": false
+  },
+  "files": [
+    {"path":"00_input/local/arxiv-2601.04289v1.txt","sha256":"65b7ced63134f5dcd7d367ea69118c623c7108ac71e468b43348557dbde01adb"},
+    {"path":"00_input/primary-pdfs/arxiv-2601.04289v1.pdf","sha256":"fcd96d070ce9a59e07d7e7c0dcc8c4cffff1f58868243a2fa6039c0ef171c63c"},
+    {"path":"00_input/web/arxiv-2601.04289-abs.html","sha256":"5c350b07e73c9d37d62ab1db2d4a455e44b5af2943ec0f6196a158f9fb18cfb3"},
+    {"path":"00_input/web/crossref-collatz-cylindrical-query.json","sha256":"0b2047d8014b88936a5aca5cedf0947813eabf438554385070e6e638f40e77a6"},
+    {"path":"00_input/web/openalex-collatz-cylindrical-query.json","sha256":"04fb99d834a9eb1827cec5cfaafec221628b3a1f9049f0c0fe5a3df9c23828b8"},
+    {"path":"00_input/web/practicallyzen-collatz.html","sha256":"90a7ca4bdce9a36b2e6e17ff986cb62ca9b1b35cc90753d545c3afa3f796ec9a"},
+    {"path":"00_input/web/swygert-cylindrical-prime-lattice.html","sha256":"0591366af22add61a0bd59eb2a554b073ed47d89accfa804de603201e7d33871"},
+    {"path":"01_contract/LITERATURE_REFRESH_CONTRACT.md","sha256":"d4358c5941a0381af9892557fad26552ef94bb7983ec63e93a9c0424f1406deb"},
+    {"path":"03_output/crosswalk/ARITHMETIC_CYLINDER_CROSSWALK_FA.md","sha256":"7a19e59fb11ef0223ad6351ba7b793a02399098681f28fc1f0c0cedec897daeb"},
+    {"path":"03_output/crosswalk/DUPLICATION_AND_NOVELTY_LEDGER.jsonl","sha256":"86e4a2cf0c1f34f9a8a66089854bd5eb20daa10d74dea48d3d7ce8a210844e87"},
+    {"path":"03_output/intake/CLAIM_INVENTORY.jsonl","sha256":"0396dab13377208afb41cd322e4f0239bb3af9ff8c43474d115d1307ea4d14db"},
+    {"path":"03_output/intake/PUBLICATION_STATUS_LEDGER.json","sha256":"fbb248f81c22bdf6c190e22811180207aa104bc01319b483d6fb4e88f6870ff8"},
+    {"path":"03_output/intake/SOURCE_HASHES.sha256","sha256":"b11d26cae77af6af1dffe5e4787285fbfeaf3e5dcf4c9d5c87e40c5a5ca547b9"},
+    {"path":"03_output/intake/SOURCE_MANIFEST.json","sha256":"84513a9ee777885f7d16de86c4be08b16fe127119e687b7a95ef3f1574d8c4be"},
+    {"path":"09_handoff/FINAL_HANDOFF_FA.md","sha256":"a5858e84c671e45ebf25a0356ac8db682d7014565b712c66b93bfbd2a73933c0"}
+  ],
+  "linked_outputs": [
+    {
+      "path": "01_knowledge_base/workshop_ideation/W1_IDEATION_CUMULATIVE_REPORT_ADDENDA_INDEX_FA.md",
+      "sha256": "2b53a5d2b14167b01c6eaa4731cf046fa80c60feb32f07013bf4dc8611461a76"
+    },
+    {
+      "path": "01_knowledge_base/workshop_ideation/W1_POST_WORKSHOP_ADDENDUM_ARITHMETIC_CYLINDER_FA.md",
+      "sha256": "43d91ca0f83c2447944682778ef0b7b8e8a7f98773974368dd6e1794291f10af"
+    }
+  ],
+  "run_id": "20260821T104341Z__KB__literature-refresh__arithmetic-cylinder-crosswalk__r01",
+  "schema_version": "collatz-literature-refresh-manifest/v1"
+}

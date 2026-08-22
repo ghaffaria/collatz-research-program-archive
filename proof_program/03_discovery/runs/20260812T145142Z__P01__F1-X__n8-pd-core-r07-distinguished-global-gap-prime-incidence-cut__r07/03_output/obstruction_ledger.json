@@ -1,0 +1,60 @@
+{
+  "entries": [
+    {
+      "detail": "In 2^b q'=3q+c, odd support can appear by cancellation even when ell divides neither q nor c, or disappear at the next edge. The 47 prefix supplies exact bounded creation/destruction instances.",
+      "id": "OBSX-R07-STATIC-INCIDENCE-NONCONSERVATION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Support and valuations lose unit-residue cancellation data; retaining prime factors, residual cofactors, positions, signs, local equations, and tag_0 reconstructs the source and yields no strict advantage.",
+      "id": "OBSX-R07-LOSSLESS-OR-ADVANTAGE-DILEMMA",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "(1,2,2) has denominator-five gaps. Integer incidence is unavailable, but clearing the denominator preserves affine and telescoping flow forms, so integer-domain restriction alone performs no theorem work.",
+      "id": "OBSX-R07-RATIONAL-122",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rotations change rooted q signs and minimum semantics, while unrooted support, Hall, product, and valuation-flow laws remain tag-independent; retaining tag_0 as a label is decorative.",
+      "id": "OBSX-R07-ROTATION-113",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "m=16k+11 gives q=(0,8k+6,2k+2), c=(16k+12,-16k-10), and total gcd two. At k=0 q_2=2 has no odd incidence, blocking local-law Hall coverage.",
+      "id": "OBSX-R07-PARAMETRIC-16K11",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 34-step prefix from 47 has odd global q/c content one, power-of-two gap vertices, and multiple exact odd-prime creation/destruction events; this is pre-return evidence only.",
+      "id": "OBSX-R07-PRETURN-34-47",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For m=2^N-1 the first N-1 valuations are one and incidence/cofactor data grow without a fixed prime set, modulus, window, or globally bounded correction.",
+      "id": "OBSX-R07-UNBOUNDED-2N-1",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Starts 7 and 23 share initial valuations (1,1) and diverge, so support/prefix data without exact residuals have no total lift.",
+      "id": "OBSX-R07-STARTS-7-23",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Conditional division by a common odd content changes the affine constant and does not scale x_0; no smaller valid Collatz target card is decoded.",
+      "id": "OBSX-R07-GLOBAL-CONTENT-NONSIMULATION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "q_0=q_p=0 require boundary symbols, not finite valuations. Terminal, proper-power, all-ones, rotation, and C2 empty/nonempty branches remain disjoint.",
+      "id": "OBSX-R07-TYPED-ZEROS-BOUNDARIES",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Every card fails at least one of global-incidence essentiality, integer-prime essentiality, tag essentiality, or the separately required target connection.",
+      "id": "OBSX-R07-THREE-DELETIONS",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

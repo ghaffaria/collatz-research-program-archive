@@ -1,0 +1,9 @@
+{
+  "canonical_run_is_directory": true,
+  "canonical_run_path_under_proof_root": true,
+  "nonregular_fixture_materialized_only_in_scratch": true,
+  "proof_root_exists": true,
+  "result": "PASS",
+  "schema_version": "collatz-filesystem-capability/v1",
+  "scratch_fixture_deleted_after_test": true
+}

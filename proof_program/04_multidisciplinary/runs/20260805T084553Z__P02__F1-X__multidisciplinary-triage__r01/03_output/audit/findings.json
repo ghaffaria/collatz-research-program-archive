@@ -1,0 +1,77 @@
+{
+  "blocking_findings": [],
+  "bridge_validity_findings": [
+    {
+      "artifact_id": "P2-S02-v1",
+      "finding": "نامساوی `3^j·2^{A_j}>10^j` واقعاً `m_j<n` و سپس یک شاخص خام معتبر را نتیجه می‌دهد، ولی وجود چنین `j` برای هر lift اثبات نشده است.",
+      "impact": "پل `S→C` و original-start descent صحیح‌اند، اما پل totality باز است؛ بنابراین این memo هیچ بخش از `F1-X` را نمی‌بندد.",
+      "required_disposition": "تنها implication شرطی حفظ شود و هر استناد آینده صریحاً totality را antecedent باز و احتمالاً قوی‌تر از `F1-X` ثبت کند.",
+      "severity": "WARN"
+    },
+    {
+      "artifact_id": "P2-S05-v1",
+      "finding": "عبارت مربوط به اشتراک `B_m(7)`, `B_m(11)`, `B_m(15)` اگر لفظی خوانده شود نادرست‌صورت‌بندی شده، زیرا سه خانواده از نظر residue جدا هستند.",
+      "impact": "پل درست باید برای هر `r` جداگانه `∩_m B_m(r)=∅` را ثابت کند؛ صورت فعلی می‌تواند تهی‌بودن بدیهی میان residueهای ناسازگار را القا کند.",
+      "required_disposition": "byteهای memo تغییر نکنند؛ در ledger دامنه، صورت اصلاح‌شدهٔ per-residue ثبت و متن اصلی فقط به‌عنوان ambiguity هشدارخورده مصرف شود.",
+      "severity": "WARN"
+    },
+    {
+      "artifact_id": "P2-S01/S03/S06",
+      "finding": "فرمول‌های خانوادهٔ `2^N-1`، بازه‌های شاخص خام و تبدیل گام‌های shortcut به raw در این سه memo با یکدیگر و با قرارداد مرجع سازگارند.",
+      "impact": "این هویت‌ها no-go افق ثابت و رد نخستین بازگشت را در دامنهٔ اعلام‌شده پشتیبانی می‌کنند، ولی هیچ terminal bridge یا نزول نهایی نمی‌سازند.",
+      "required_disposition": "هویت‌ها فقط برای obstructionهای نام‌برده مصرف شوند؛ از نبود کران یکنواخت، نادرستی `F1-X` یا واگرایی نتیجه‌گیری نشود.",
+      "severity": "INFO"
+    }
+  ],
+  "brief_drift_findings": [
+    {
+      "artifact_id": "P2-S02-v1",
+      "finding": "تعهد totality مربوط به checkpoint مازاد valuation دقیق است، اما با بستن مستقیم همهٔ liftهای سه residue تقریباً هم‌اندازهٔ cut اصلی `F1-X` باقی می‌ماند.",
+      "impact": "این مورد برای triage مفید است ولی هنوز یک هدف کوچک و آمادهٔ P4 نیست و نباید به‌عنوان پیشرفت اثباتی یا obligation آماده معرفی شود.",
+      "required_disposition": "تعهد در وضعیت `OBL` و خارج از DAG اثباتی بماند تا یک زیرخانواده، falsifier واقعی یا decomposition کوچک‌تر برای totality تعیین شود.",
+      "severity": "WARN"
+    }
+  ],
+  "claim_inflation_findings": [
+    {
+      "artifact_id": "P2-S04-v1",
+      "finding": "وضعیت `REF` برای no-go گرافی از صورت‌بندی «گواه متناهی دقیق» استفاده می‌کند، درحالی‌که schema کامل این کلاس گواه هنوز منجمد نشده است.",
+      "impact": "هستهٔ استدلال `B×H` معتبر است، اما دامنهٔ refutation نباید فراتر از فرض‌های صریحِ رتبهٔ متناهی و یال با طول کراندار خوانده شود.",
+      "required_disposition": "این نتیجه فقط به‌عنوان no-go مشروط نگه داشته شود و پیش از هر freeze بعدی، نوع گواه، ارتفاع رتبه و completeness گذارها دقیق تعریف شوند.",
+      "severity": "WARN"
+    }
+  ],
+  "falsifier_validity_findings": [
+    {
+      "artifact_id": "P2-S02-v1",
+      "finding": "یافتن ورودی بدون trigger تا افق متناهی `J` falsifier تعهد totality نیست؛ تنها counterevidence افق‌دار است، مگر عدم trigger برای همهٔ `j` ثابت شود.",
+      "impact": "فیلد falsifier یک آزمون جست‌وجویی مفید دارد ولی معیار ابطال قطعی و سریع برای obligation همگانی فراهم نمی‌کند.",
+      "required_disposition": "در routing بعدی آن را «فشارآزمایی محدود» بنامند و نبود trigger تا `J` را هرگز refutation یا evidence عدم totality ثبت نکنند.",
+      "severity": "WARN"
+    },
+    {
+      "artifact_id": "P2-S06-v1",
+      "finding": "mutation تغییر endpoint از `2N` به `2N+1` الزاماً گزارهٔ ریاضی را کاذب نمی‌کند؛ برای `N≥4` مقدار گام `2N+1` نیز هنوز بالاتر از شروع است.",
+      "impact": "این mutation فقط می‌تواند تغییر غیرمجاز schema منجمد را بیازماید و نباید به‌عنوان counterexample معنایی یا falsifier قضیه گزارش شود.",
+      "required_disposition": "در بستهٔ آینده mutation هویتی از mutation معنایی جدا شود و برای آزمون معنایی، ضریب، residue، علامت یا بازه‌ای واقعاً کاذب انتخاب گردد.",
+      "severity": "WARN"
+    }
+  ],
+  "leakage_findings": [
+    {
+      "artifact_id": "CONTEXT_VISIBILITY_LEDGER",
+      "finding": "برای هر scout، context تازه، منع filesystem root، نبود P1 و peer/synthesis، صفر access ثبت‌شده و کارت اختصاصی hash-pinned گزارش شده است.",
+      "impact": "هیچ leakage قابل مشاهده‌ای از P1، memoهای همتا، synthesis یا verdict مطلوب یافت نشد؛ هم‌بستگی ناشی از مدل مشترک همچنان محدودیت استقلال است.",
+      "required_disposition": "ledger و event-logهای فعلی همراه بسته حفظ شوند؛ توافق میان memoها فقط هم‌پوشانی مدل‌محور تلقی شود و نه verification مستقل.",
+      "severity": "INFO"
+    }
+  ],
+  "nonblocking_findings": [
+    "تعهد checkpoint در `S02` دقیق ولی totality آن باز و falsifier ارائه‌شده صرفاً افق‌دار است.",
+    "no-go گرافی `S04` باید فقط تحت schema صریحِ رتبه و طول یال مصرف شود.",
+    "عبارت exceptional set در `S05` باید به‌صورت جداگانه برای هر residue تفسیر شود.",
+    "mutation `2N→2N+1` در `S06` آزمون هویتی است، نه falsifier ریاضی.",
+    "هم‌بستگی مدل و corpus مشترک استقلال شش scout را محدود می‌کند، هرچند leakage ثبت‌شده صفر است."
+  ],
+  "scope_drift_findings": []
+}

@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "id": "PPO-R11-A-SAME-PRIME-LEVEL-COMPLEMENT-BUCKET-PAIRING",
+      "reason": "Finite pair parity collapses to uncontrolled fixed-point weights; source oddness, two incidences, and target lift are unforced.",
+      "witness": "The 47 prefix has odd |D|=41 and singleton fresh-prime buckets; local U+V complementarity remains intra-position."
+    },
+    {
+      "id": "PPO-R11-B-TAG-REFLECTION-SIGNED-UNIT-MIRROR",
+      "reason": "Boundary augmentation cannot simultaneously preserve source-functional identity and pair cancellation.",
+      "witness": "Actual/boundary weights either differ, or copied boundary weights double the source into trivial evenness."
+    },
+    {
+      "id": "PPO-R11-C-CREATION-NEXT-USE-BOUNDARY-PAIRING",
+      "reason": "The mechanism is an unmatched-neighborhood Hall/capacity alias and input uses are not necessarily cancellation digits.",
+      "witness": "Fresh primes have no cancellation partner; resolving competition requires the forbidden deficiency count."
+    },
+    {
+      "id": "PPO-R11-D-PRIME-ORBIT-TAG-REVERSAL",
+      "reason": "Reversal is involutive but does not preserve signed-unit weights; central fixed weights are unforced.",
+      "witness": "Rational rotations reroot prime lists and digit parity without an integer/tag source-oddness law."
+    },
+    {
+      "id": "PPO-R11-E-LOSSLESS-LEXICOGRAPHIC-ADJACENT-PAIRING",
+      "reason": "Pair invariance is imposed by definition, while a nonneutral leftover merely renames odd cardinality/unmatched deficiency.",
+      "witness": "Deleting pair interaction leaves a sorted cardinality count; no smaller target decodes."
+    },
+    {
+      "id": "ALIAS-R11-ODD-UNMATCHED-PERFECT-MATCHING",
+      "reason": "Dropped by anti-alias test: its decisive quantity is unmatched-set/Hall deficiency.",
+      "witness": "Removing parity terminology leaves the same neighborhood cardinality predicate."
+    },
+    {
+      "id": "ALIAS-R11-PFAFFIAN-PAIR-SIGN",
+      "reason": "Dropped by duplicate/anti-alias test: without a forced skew form and semantic target bridge it is determinant/rank terminology.",
+      "witness": "Pair sign depends on an arbitrary ordering and no exact-return identity supplies a nonzero Pfaffian class."
+    },
+    {
+      "id": "ALIAS-R11-LOCAL-U-V-SIDE-SWAP",
+      "reason": "Dropped because it pairs the two inputs of one addition rather than typed cancellation digits at distinct nonlocal incidences.",
+      "witness": "The involution is local and survives deletion of tag_0, I1, and I2."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

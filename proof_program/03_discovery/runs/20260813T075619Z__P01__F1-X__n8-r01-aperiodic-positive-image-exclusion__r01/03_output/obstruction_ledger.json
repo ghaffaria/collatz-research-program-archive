@@ -1,0 +1,35 @@
+{
+  "entries": [
+    {
+      "detail": "n_N=2^N-1; kills compactness-from-growing-prefixes, fixed-start deletion. This is an author-side mechanism falsifier, not an independent audit verdict.",
+      "id": "OBS-AE-R01-VARYING-START",
+      "status": "REF"
+    },
+    {
+      "detail": "all-ones residues are 2^(j+1)-1 and limit to -1 in Z_2; kills compatible-chain implies positive integer. This is an author-side mechanism falsifier, not an independent audit verdict.",
+      "id": "OBS-AE-R01-NONPOSITIVE-LIMIT",
+      "status": "REF"
+    },
+    {
+      "detail": "(4,2,2,...) stabilizes at 5 after terminal 5->1; kills stabilization implies infinite terminalized word. This is an author-side mechanism falsifier, not an independent audit verdict.",
+      "id": "OBS-AE-R01-TERMINAL-TAIL",
+      "status": "REF"
+    },
+    {
+      "detail": "valuation 2 at power-of-two positions, otherwise 1; kills budget plus aperiodicity alone, low complexity alone. This is an author-side mechanism falsifier, not an independent audit verdict.",
+      "id": "OBS-AE-R01-SPARSE-APERIODIC",
+      "status": "REF"
+    },
+    {
+      "detail": "exact c_j recurrence has unbounded integer state; kills unscoped finite automaton, decoder-free quotient. This is an author-side mechanism falsifier, not an independent audit verdict.",
+      "id": "OBS-AE-R01-CARRY-MEMORY",
+      "status": "REF"
+    },
+    {
+      "detail": "47 reaches 23 after 34 odd-only steps; kills assumed nonclosure under tails, short-transient inference. This is an author-side mechanism falsifier, not an independent audit verdict.",
+      "id": "OBS-AE-R01-LONG-TRANSIENT",
+      "status": "REF"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

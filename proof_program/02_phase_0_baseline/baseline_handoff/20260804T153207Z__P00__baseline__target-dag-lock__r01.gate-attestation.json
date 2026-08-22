@@ -1,0 +1,178 @@
+{
+  "schema_version": "collatz-phase0-gate-attestation/v1",
+  "validator": {
+    "identity": "codex-independent-detached-phase0-gate-attestor/v1",
+    "role": "fresh independent gate attestor",
+    "desired_verdict_supplied": false,
+    "authority": "read-only package gate only",
+    "mathematical_authority": "none"
+  },
+  "timing": {
+    "started_at_utc": "2026-08-04T16:01:42.677129Z",
+    "ended_at_utc": "2026-08-04T16:01:43.193777Z",
+    "checker_duration_ms": 516.674
+  },
+  "checker": {
+    "identity": "inline-python-phase0-replay/v1",
+    "source": "import csv,datetime,hashlib,io,json,os,pathlib,platform,re,stat,sys,time\nsrc=sys.argv[2]; root=pathlib.Path(sys.argv[1]); t0=time.monotonic(); started=datetime.datetime.now(datetime.timezone.utc).isoformat().replace('+00:00','Z')\ndef H(p): return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()\ndef referr(r,label):\n e=[]; ks={'absolute_path','size_bytes','sha256'}\n if not ks<=set(r): return [label+':missing '+','.join(sorted(ks-set(r)))]\n p=pathlib.Path(r['absolute_path'])\n if not p.is_file() or p.is_symlink(): return [label+':not regular file']\n if p.stat().st_size!=r['size_bytes']: e.append(label+':size')\n if H(p)!=r['sha256']: e.append(label+':sha256')\n return e\nchecks=[]\ndef add(n,evidence,errors): checks.append({'name':n,'status':'PASS' if not errors else 'FAIL','evidence':evidence,'errors':errors})\nmp=root/'08_manifest/manifest.json'; sp=root/'08_manifest/manifest.sha256'; cmop=root/'09_handoff/COMMON_INPUT_MANIFEST-v1.json'; hp=root/'09_handoff/handoff.json'\nm=json.loads(mp.read_text()); cm=json.loads(cmop.read_text()); hd=json.loads(hp.read_text())\nmanifest_hash=H(mp); side_hash=H(sp)\nme=[]; entries=m.get('entries',[]); paths=[x.get('path') for x in entries]\nif m.get('schema_version')!='collatz-phase-run-manifest/v1': me.append('schema_version')\nif m.get('canonical_run_path')!=str(root): me.append('canonical_run_path')\nif len(paths)!=len(set(paths)): me.append('duplicate entry path')\nif m.get('file_count')!=len(entries): me.append('file_count')\nif m.get('total_size_bytes')!=sum(x.get('size_bytes',-1) for x in entries): me.append('total_size_bytes')\nif {x.get('path') for x in m.get('explicit_exclusions',[])}!={'08_manifest/manifest.json','08_manifest/manifest.sha256'}: me.append('explicit_exclusions')\nadd('manifest_json',{'entries':len(entries),'total_size_bytes':m.get('total_size_bytes')},me)\nwant=(manifest_hash+'  manifest.json\\n').encode(); se=[] if sp.read_bytes()==want else ['sidecar bytes']\nadd('manifest_sidecar',{'manifest_sha256':manifest_hash,'sidecar_sha256':side_hash},se)\nnodes=[root]\nfor dp,dn,fn in os.walk(root,followlinks=False): nodes += [pathlib.Path(dp)/n for n in dn+fn]\nsyms=[str(p.relative_to(root)) for p in nodes if p.is_symlink()]\nwrite=[str(p.relative_to(root)) if p!=root else '.' for p in nodes if p.lstat().st_mode & 0o222]\nfiles=[p for p in nodes if stat.S_ISREG(p.lstat().st_mode)]\nactual={str(p.relative_to(root)) for p in files}; covered=actual-{'08_manifest/manifest.json','08_manifest/manifest.sha256'}\nfe=[]\nif covered!=set(paths): fe += ['missing:'+','.join(sorted(set(paths)-covered)),'extra:'+','.join(sorted(covered-set(paths)))]\nadd('exact_manifest_file_set',{'run_files':len(actual),'covered_files':len(covered),'excluded_files':2},[x for x in fe if not x.endswith(':')])\nie=[]\nfor x in entries:\n pth=x.get('path'); pp=pathlib.PurePosixPath(pth or '')\n if not {'path','size_bytes','sha256','scope'}<=set(x) or pp.is_absolute() or '..' in pp.parts: ie.append(str(pth)+':schema/path'); continue\n p=root/pth\n if not p.is_file() or p.is_symlink(): ie.append(pth+':not regular'); continue\n if p.stat().st_size!=x['size_bytes']: ie.append(pth+':size')\n if H(p)!=x['sha256']: ie.append(pth+':sha256')\nif m.get('common_input_manifest_sha256')!=H(cmop): ie.append('common_input_manifest_sha256')\nif m.get('gate_candidate_sha256')!=H(root/'09_handoff/GATE_CANDIDATE.md'): ie.append('gate_candidate_sha256')\nadd('manifest_entries',{'validated':len(entries)},ie)\nbanparts={'__pycache__','.pytest_cache','.mypy_cache','.cache','.venv','venv','.lake','build','dist','tmp','temp','node_modules'}\nbansuffix=('.pyc','.pyo','.tmp','.temp','.swp','.swo','.o','.a','.so','.dylib','.exe','.class','.jar','~')\nbanned=[]; binary=[]\nmagics=(b'\\x7fELF',b'MZ',b'PK\\x03\\x04',b'\\xfe\\xed\\xfa\\xce',b'\\xce\\xfa\\xed\\xfe',b'\\xfe\\xed\\xfa\\xcf',b'\\xcf\\xfa\\xed\\xfe',b'\\xca\\xfe\\xba\\xbe')\nfor p in nodes[1:]:\n rel=p.relative_to(root); low=[z.lower() for z in rel.parts]\n if any(z in banparts for z in low) or str(rel).lower().endswith(bansuffix): banned.append(str(rel))\nfor p in files:\n b=p.read_bytes()\n if b'\\0' in b or b.startswith(magics): binary.append(str(p.relative_to(root)))\nadd('package_hygiene',{'symlinks':syms,'write_bits':write,'banned_paths':banned,'binary_files':binary},syms+write+banned+binary)\nrequired={'00_input/inherited_sources.sha256','00_input/input_inventory.jsonl','01_contract/phase_0_contract.md','01_contract/handoff_schemas.md','01_contract/claim_and_status_policy.md','01_contract/role_independence_and_budget_plan.md','03_output/target_and_negation_card.md','03_output/map_and_iteration_conventions.md','03_output/baseline_proof_obligation_dag.md','03_output/node_ledger.csv','03_output/blocked_and_rejected_route_ledger.md','03_output/collatz_adversarial_suite.md','03_output/cycle_objective_decision.md','06_logs/discrepancies.md','06_logs/failures.md','07_environment/platform_snapshot.txt','07_environment/toolchain_probe.json','08_manifest/manifest.json','08_manifest/manifest.sha256','09_handoff/COMMON_BRIEF-v1.md','09_handoff/COMMON_INPUT_MANIFEST-v1.json','09_handoff/GATE_CANDIDATE.md','09_handoff/handoff.json','09_handoff/open_obligations.md','09_handoff/phase_1_and_2_execution_plan.md'}\nmiss=sorted(required-actual); add('required_files',{'required':len(required)},miss)\npe=[]; jc=jl=cr=0; inventory=[]\nfor p in files:\n try:\n  if p.suffix=='.json': json.loads(p.read_text()); jc+=1\n  elif p.suffix=='.jsonl':\n   rec=[json.loads(x) for x in p.read_text().splitlines() if x.strip()]; jl+=len(rec)\n   if p.name=='input_inventory.jsonl': inventory=rec\n  elif p.suffix=='.csv':\n   rd=csv.DictReader(io.StringIO(p.read_text())); rows=list(rd); cr+=len(rows)\n   if not rd.fieldnames or not rows: raise ValueError('empty csv')\n except Exception as ex: pe.append(str(p.relative_to(root))+':'+type(ex).__name__)\nadd('structured_parsing',{'json_files':jc,'jsonl_records':jl,'csv_rows':cr},pe)\nhe=[]; lines=(root/'00_input/inherited_sources.sha256').read_text().splitlines(); seen=set()\nfor i,line in enumerate(lines,1):\n mo=re.fullmatch(r'([0-9a-f]{64})  (/.+)',line)\n if not mo: he.append('line '+str(i)+':syntax'); continue\n dig,pth=mo.groups(); p=pathlib.Path(pth)\n if pth in seen: he.append('line '+str(i)+':duplicate')\n seen.add(pth)\n if not p.is_file() or p.is_symlink(): he.append('line '+str(i)+':not regular')\n elif H(p)!=dig: he.append('line '+str(i)+':sha256')\nadd('inherited_hash_lines',{'lines':len(lines)},he)\nce=[]; refs=[('common_brief',cm.get('common_brief',{}))]+[(x.get('artifact_id','baseline'),x) for x in cm.get('baseline_packet',[])]+[(x.get('artifact_id','external'),x) for x in cm.get('authoritative_external_inputs',[])]\nfor label,r in refs: ce+=referr(r,label)\ninv={x.get('absolute_path'):x for x in inventory}\nfor s in cm.get('skill_tree_identities',[]):\n a=pathlib.Path(s.get('source_path','')); b=pathlib.Path(s.get('installed_path','')); label=s.get('skill','skill')\n if not a.is_dir() or not b.is_dir() or a.is_symlink() or b.is_symlink(): ce.append(label+':tree path'); continue\n af={str(p.relative_to(a)):p for p in a.rglob('*') if p.is_file() and not p.is_symlink()}; bf={str(p.relative_to(b)):p for p in b.rglob('*') if p.is_file() and not p.is_symlink()}\n if set(af)!=set(bf) or any(af[k].read_bytes()!=bf[k].read_bytes() for k in set(af)&set(bf)): ce.append(label+':tree diff')\n if len(af)!=s.get('files') or sum(p.stat().st_size for p in af.values())!=s.get('size_bytes_each_copy'): ce.append(label+':tree count/size')\n if 'SKILL.md' not in af or H(af['SKILL.md'])!=s.get('skill_md_sha256'): ce.append(label+':SKILL.md sha256')\n if inv.get(str(a),{}).get('sha256')!=s.get('tree_sha256') or inv.get(str(b),{}).get('sha256')!=s.get('tree_sha256'): ce.append(label+':tree identity cross-ref')\nif cm.get('source_run_id')!=m.get('run_id') or cm.get('schema_version')!='collatz-common-input/v1': ce.append('common run/schema identity')\nadd('common_manifest_references',{'file_refs':len(refs),'skill_trees':len(cm.get('skill_tree_identities',[])),'common_manifest_sha256':H(cmop)},ce)\nhde=[]\nfor label,r in hd.get('primary_files',{}).items(): hde+=referr(r,'handoff.'+label)\nif hd.get('run_id')!=m.get('run_id'): hde.append('handoff run_id')\nif H(cmop) not in hd.get('common_manifest_consumption_rule',''): hde.append('handoff common hash rule')\nif hd.get('phase_boundaries',{}).get('P1_executed') is not False or hd.get('phase_boundaries',{}).get('P2_executed') is not False: hde.append('handoff execution state')\nadd('handoff_references',{'primary_refs':len(hd.get('primary_files',{}))},hde)\nreqtop={'schema_version','run_id','common_brief','shared_inputs','visibility_policy','leakage_policy','acceptance_policy','source_cutoff'}; missing=sorted(reqtop-set(cm)); cse=[]\nif missing: cse.append('missing required top-level fields: '+', '.join(missing))\nif 'shared_inputs' in cm and not isinstance(cm['shared_inputs'],list): cse.append('shared_inputs is not an array')\nadd('common_manifest_schema',{'declared_schema':'collatz-common-input/v1','required_fields':sorted(reqtop),'observed_fields':sorted(cm)},cse)\nended=datetime.datetime.now(datetime.timezone.utc).isoformat().replace('+00:00','Z'); failed=[x['name'] for x in checks if x['status']=='FAIL']\nout={'started_at_utc':started,'ended_at_utc':ended,'duration_ms':round((time.monotonic()-t0)*1000,3),'checker_source_sha256':hashlib.sha256(src.encode()).hexdigest(),'checker_source_bytes':len(src.encode()),'runtime':{'executable':sys.executable,'implementation':platform.python_implementation(),'version':platform.python_version(),'version_full':sys.version,'pythondontwritebytecode':os.environ.get('PYTHONDONTWRITEBYTECODE')},'inputs':{'run_path':str(root),'manifest_path':str(mp),'manifest_sha256':manifest_hash,'sidecar_path':str(sp),'sidecar_sha256':side_hash},'checks':checks,'failed_checks':failed,'result':'PASS' if not failed else 'FAIL'}\nprint(json.dumps(out,ensure_ascii=False,separators=(',',':')))\nsys.exit(0 if not failed else 1)",
+    "source_encoding": "UTF-8 exactly as stored; no terminal LF",
+    "source_sha256": "a3fd8f16b876d0e29d69981e8833331a234181a26bc7e78ecc08c9313d2c1dc6",
+    "source_bytes": 9918,
+    "shell_variables": {
+      "RUN": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01",
+      "SRC": "exact checker.source"
+    },
+    "command": "PYTHONDONTWRITEBYTECODE=1 [REDACTED_HOST_PATH]/homebrew/bin/python3 -c \"$SRC\" \"$RUN\" \"$SRC\"",
+    "argv_expansion": [
+      {
+        "literal": "[REDACTED_HOST_PATH]/homebrew/bin/python3"
+      },
+      {
+        "literal": "-c"
+      },
+      {
+        "exact_bytes_ref": "checker.source"
+      },
+      {
+        "literal": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01"
+      },
+      {
+        "exact_bytes_ref": "checker.source"
+      }
+    ],
+    "environment": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "runtime": {
+      "invoked_executable": "[REDACTED_HOST_PATH]/homebrew/bin/python3",
+      "resolved_executable": "[REDACTED_HOST_PATH]/homebrew/opt/python@3.14/bin/python3.14",
+      "implementation": "CPython",
+      "version": "3.14.5",
+      "version_full": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]"
+    },
+    "exit_code": 1,
+    "result": "FAIL",
+    "failed_check": "common_manifest_schema"
+  },
+  "inputs": {
+    "run": {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01",
+      "identity_basis": "manifest-bound frozen run",
+      "manifest_sha256": "614316ea02c8eb5d29c830c0cf1e351f37f7074bfb0478337785f8138ba56581"
+    },
+    "manifest": {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/08_manifest/manifest.json",
+      "size_bytes": 6708,
+      "sha256": "614316ea02c8eb5d29c830c0cf1e351f37f7074bfb0478337785f8138ba56581"
+    },
+    "manifest_sidecar": {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/08_manifest/manifest.sha256",
+      "size_bytes": 80,
+      "sha256": "dd5ca153fcdb758619087f732097c4e44d29c92e9b4c809ce48a24167cc147cc"
+    },
+    "phase_0_contract": {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/01_contract/phase_0_contract.md",
+      "size_bytes": 5385,
+      "sha256": "ca8ea6e7058a618812c7cd6eed71048e637376bfd3d8b56fd50c8479071070aa"
+    },
+    "handoff_schemas": {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/01_contract/handoff_schemas.md",
+      "size_bytes": 4068,
+      "sha256": "5f23541b5c751807000a43a81ccda0f54ca923c632efc919a1e851bf34bcb99c"
+    },
+    "gate_candidate": {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/09_handoff/GATE_CANDIDATE.md",
+      "size_bytes": 2307,
+      "sha256": "85b09e517efa57b112d3ea7031b3b5d6bc19180f950973d6837ec85c338ddb3c"
+    },
+    "common_input_manifest": {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+      "size_bytes": 15267,
+      "sha256": "610d22f85b60288960ed5935272fbb908c1b2fb896715abd59e7b88d7566eb30"
+    },
+    "handoff": {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/09_handoff/handoff.json",
+      "size_bytes": 4540,
+      "sha256": "b835dbbca25489e9b3990cf8177f133e84c4c07e04893e35e62d3badae8a4fcb"
+    }
+  },
+  "mechanical_replay": {
+    "result": "FAIL",
+    "passed": [
+      "manifest JSON: 25 entries and 139193 covered bytes",
+      "sidecar exact binding",
+      "exact run file set: 27 files, 25 covered, 2 explicit exclusions",
+      "all 25 manifest path/size/SHA-256 entries",
+      "no symlinks, write bits, banned cache/build/temp paths, or detected binaries",
+      "25 required files",
+      "parse: 4 JSON files, 90 JSONL records, 16 CSV rows",
+      "47 inherited SHA-256 lines",
+      "25 common file references and 7 skill-tree structural/cross references",
+      "8 handoff primary references"
+    ],
+    "failed": [
+      "COMMON_INPUT_MANIFEST-v1 required-field conformance"
+    ]
+  },
+  "checks": [
+    {
+      "id": "G1",
+      "status": "PASS",
+      "evidence": "target_and_negation_card.md and map_and_iteration_conventions.md consistently lock Z_{>0}, raw C, C^0/iteration, finite hitting of 1, R, and exact not-R."
+    },
+    {
+      "id": "G2",
+      "status": "PASS",
+      "evidence": "DAG and 16-row node ledger retain R, F1, F1-X, E1, E2 open; D no-candidate; L13/16 imported local-only."
+    },
+    {
+      "id": "G3",
+      "status": "PASS",
+      "evidence": "blocked/rejected ledger scopes historical refutations and the bounded finite-state obstruction; adversarial suite A01-A24 includes finite-to-infinite, terminal, map, arithmetic, encoding, and universal-quantifier checks."
+    },
+    {
+      "id": "G4",
+      "status": "PASS",
+      "evidence": "claim policy and role plan separate Discovery, Integration, Builder, Verifier, Auditor, and Readiness authorities and prohibit Phase-0 promotion."
+    },
+    {
+      "id": "G5",
+      "status": "PASS",
+      "evidence": "2026-08-04 environment snapshot lists available and missing tools and explicitly records no installation, solver instance, compiler build, or Lean build."
+    },
+    {
+      "id": "G6",
+      "status": "PASS",
+      "evidence": "OBJ-001 is bounded to one mechanism/sub-obligation/obstruction; alternatives ALT-E, ALT-P6, and ALT-D remain available."
+    },
+    {
+      "id": "G7",
+      "status": "FAIL",
+      "evidence": "All common-brief/common-file/handoff byte references replay, prompts and policies are frozen, and execution_state is not-executed; however handoff_schemas.md requires top-level run_id and shared_inputs for collatz-common-input/v1, while COMMON_INPUT_MANIFEST-v1.json omits both and instead uses source_run_id plus baseline_packet/authoritative_external_inputs."
+    },
+    {
+      "id": "G8",
+      "status": "PASS",
+      "evidence": "Manifest exactly covers all 25 substantive files, excluding only manifest.json and manifest.sha256; every path, size, and SHA-256 replays."
+    },
+    {
+      "id": "G9",
+      "status": "PASS",
+      "evidence": "Exclusions are explicit; all run nodes lack write bits; no symlink/banned/binary artifact found; this fresh read-only role replay used separately identified inline checker SHA-256 a3fd8f16b876d0e29d69981e8833331a234181a26bc7e78ecc08c9313d2c1dc6."
+    },
+    {
+      "id": "G10",
+      "status": "PASS",
+      "evidence": "Recorded provenance gaps do not affect target, raw map, DAG semantics, or role authority; the newly found discrepancy affects required handoff-envelope conformance and is captured under G7."
+    }
+  ],
+  "decision": "NO_GO",
+  "failed_criteria": [
+    "G7"
+  ],
+  "limitations": [
+    "Decision concerns baseline completeness only and closes no mathematical node.",
+    "No proof, certificate, solver, Lean, or root-readiness claim was assessed or created.",
+    "Skill trees were checked for file-set/byte equality, counts, sizes, SKILL.md hashes, and internal tree-hash cross-reference; no canonical tree-digest serialization is declared for an independent tree_sha256 recomputation."
+  ]
+}

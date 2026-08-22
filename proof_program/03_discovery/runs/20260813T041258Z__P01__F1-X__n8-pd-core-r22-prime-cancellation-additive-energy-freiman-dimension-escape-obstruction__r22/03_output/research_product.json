@@ -1,0 +1,269 @@
+{
+  "assumptions": [
+    "The only conditional source is exactly the prompt-typed nonterminal odd-positive-integer cyclic return; no existence or absence assumption is promoted.",
+    "All displayed energies use ordered-pair representation functions r_(S+S) and exact integer arithmetic; sets and multisets are distinguished explicitly.",
+    "The r21 package and narrow NO_GO_MATHEMATICAL boundary are imported only through its identity-valid qualified-validator handoff.",
+    "No external additive-combinatorics theorem is imported; Freiman-2 maps and proper GAPs are used only as explicit definitions plus an elementary containment/counting inequality."
+  ],
+  "bridge_deficits": [
+    "No card makes actual-prime cancellation indispensable to a same-object additive concentration or escape statement; exact prime labels either separate coordinates or are lost by quotienting.",
+    "No exact source law with explicit constants forces high additive energy, small sumset/difference set, bounded doubling, bounded Freiman dimension, or bounded proper-GAP volume for arbitrary exact cycles.",
+    "The unbounded valuation-one prefix Sidon family defeats every concentration inference based only on local recurrence/root prefixes; closure would need a new nonlocal theorem not provided here.",
+    "No fully imported arbitrary-p additive-combinatorics theorem with exact statement, provenance, effectiveness, constants, properness, and complete source hypothesis map is used; theorem_provenance=NOT_IMPORTED.",
+    "No concentration and escape predicates cross on the identical source-derived object; available escape diagnostics concern valid prefixes while the desired source domain is closed exact returns.",
+    "No exact decoder turns smaller energy, doubling, dimension, progression volume, coefficient height, or model size into a strictly smaller prompt-typed target under a standard well-founded measure."
+  ],
+  "bridge_lemmas": [
+    "OBS-R22-01-LOSSLESS-SIGNATURE-SERIALIZATION: S_A with its ordered label/event table is a total exact finite compiler/decoder for any prompt-typed source, but additive energy uses only the Z^7 points; author-side candidate-complete definition audit, not a theorem advantage.",
+    "OBS-R22-02-RATIONAL-DIAGNOSTIC-ENERGY: the cleared 122 and 113 three-point signature sets each have ordered-pair energy 15, sumset size 6 and difference-set size 7; exact finite diagnostic only.",
+    "LEM-C-UFR-R22-03-VALUATION-ONE-PREFIX-SIDON: x_r=3^r2^(N-r)-1 for 0<=r<N has only trivial unordered two-sum equalities, hence E=2N^2-N, |X+X|=N(N+1)/2 and |X-X|=N(N-1)+1; author-side candidate-complete elementary derivation for valid prefixes, not cycles.",
+    "OBS-R22-04-PRIME-DIRECT-SUM-ESSENTIALITY-FAILURE: exact actual-prime slots preserve event identity but no source rule creates cross-slot additive concentration; collapsing slots is lossy and deleting them leaves recurrence semantics.",
+    "LEM-C-UFR-R22-05-PROPER-GAP-VOLUME-LOWER-BOUND: if a Freiman-2 image of an N-point Sidon set lies in a proper rank-d GAP of volume V, then N(N+1)/2<=product_i(2L_i-1)<=2^d V; author-side candidate-complete elementary containment/counting statement.",
+    "BR-UFR-R22-06-ADDITIVE-CONFLICT-TO-FAMILY-REJECTION: candidate bridge schema requiring OBL-UFR-R22-01/02/03 jointly; all premises remain open and no survivor instantiates it."
+  ],
+  "claim_statuses": {
+    "AE-R22-A": "REF by no source-forced concentration and Sidon-prefix obstruction",
+    "AE-R22-B": "REF by direct-sum independence, lossy quotient alternative, and actual-prime essentiality failure",
+    "AE-R22-C": "REF by uncontrolled rank/volume/height and absent model-to-target descent",
+    "HYP-UFR-R22-PRIME-CANCELLATION-ADDITIVE-ENERGY-FREIMAN-DIMENSION-ESCAPE-OBSTRUCTION": "REF at author-side scope of the three frozen cards; narrow zero-survivor result, not an independent verdict or universal additive-combinatorics no-go",
+    "audit_route_authorized": "false",
+    "compiler_route_authorized": "false",
+    "integration_started": "false",
+    "machine_ready_obligation": "false",
+    "p3_admissible": "false",
+    "p3_started": "false",
+    "theorem_provenance": "NOT_IMPORTED for every external additive-combinatorics/inverse/progression theorem; only displayed elementary exact counting arguments are candidate-derived"
+  },
+  "excluded_scope": [
+    "P2/P3 integration, compilation, certificate verification, independent audit, readiness assessment, formalization, proof-state mutation and root release.",
+    "Numerical energy heuristics, random-set statistics, black-box Freiman/BSG/Plunnecke/Kneser/Ruzsa invocation, bounded period/rank/doubling/volume searches and favorable quotients.",
+    "Any claim that rational pseudocycles or nonclosed prefixes are positive-integer cycles, or that prefix Sidon behavior is itself a closed-source theorem.",
+    "Any universal no-go for additive energy, Freiman models, progression compression or additive combinatorics beyond AE-R22-A/B/C as frozen."
+  ],
+  "falsifiers": [
+    {
+      "id": "F-R22-01-RATIONAL-122-AND-ROTATIONS",
+      "predicate": "For b=(1,2,2), d=5 and the rooted rational states are (23,37,29)/5. Denominator-cleared A-signatures are (0,0,23,0,28,1,1), (1,1,37,14,-18,2,0), (2,3,29,6,-18,2,0); exact ordered-pair energy is 15, |S+S|=6 and |S-S|=7. Thus additive counts accept a rational pseudocycle unless integrality remains in the decoder, and those counts supply no contradiction. Rotations test root typing.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R22-02-ROTATED-113-ROOT-LOSS",
+      "predicate": "For b=(1,1,3), d=5 and ordered states (19,31,49)/5, the cleared A-signatures again have energy 15, |S+S|=6 and |S-S|=7. Rotations preserve unrooted additive counts while only the least-state root has the required strict inequalities; quotienting rotations or dropping time/root labels destroys original_minimum_tag and multiplicity recovery.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R22-03-16K11-UNBOUNDED-HEIGHT",
+      "predicate": "For every k>=0, m=16k+11 gives q=(0,8k+6,2k+2) and c=(16k+12,-16k-10) on the first two exact steps. Coordinates, units, possible prime support, progression interval volume, and coefficient ranges are unbounded. Fixed-height/rank-volume constants or post-hoc models do not cover the source union.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R22-04-47-NONCLOSURE",
+      "predicate": "The exact odd-only trace from 47 has 34 steps to 23 rather than 47. Any prefix-signature set, prime-event multiset, energy count, or Freiman model built from that trace is not in the cyclic source image. Closure must be checked before additive construction; near-return data cannot supply source evidence.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R22-05-2NMINUS1-SIDON-PREFIXES",
+      "predicate": "For m=2^N-1 and 0<=r<N, valuation-one prefix states x_r=3^r 2^(N-r)-1 form a Sidon set: E=2N^2-N, |S+S|=N(N+1)/2 and |S-S|=N(N-1)+1. The proof uses exact 2-adic valuation of two-term sums. Hence local recurrence/root data alone do not force concentration; fixed doubling, volume, coefficient, exception, or proof-length bounds fail on arbitrary N.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R22-06-7-23-PREFIX-COLLISION",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1) but continue with valuations 2 and 5 and states (7,11,17,13) versus (23,35,53,5). A prefix-only additive signature collides while futures differ. Restoring exact state/history removes that collision but yields generic labels with no forced energy advantage.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R22-07-EXCEPTION-BRANCH-SUITE",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones, rotations, zero/same-sign/undefined cancellation, repeated/single-prime, prime renaming, C2 empty/nonempty, boundary, small-period, quotient-torsion and exceptional branches were tested. Scalar state sets lose multiplicity/root; prime-event sets can be empty or independent; trivial models store rather than descend.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R22-08-DELETION-CIRCULARITY-ANTI-ALIAS",
+      "predicate": "Deleting source compiler, root/order, actual-prime typing, additive relations, concentration, escape, uniform theorem/constants, Freiman soundness, exception control, or target bridge separately destroys any implication. Removing additive/Freiman vocabulary leaves only serialized recurrence, affine telescoping/divisibility, direct-sum labels or a model-size assertion, all aliases or presentation-only records.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "The signature compiler is exact only because a label/event table serializes the full source; its additive projection does not make that information mathematically active.",
+    "The Sidon derivation is an exact author-side candidate statement about valid valuation-one prefixes, not about a hypothetical closed nonterminal source.",
+    "The prime-event direct sum and GAP volume inequality expose obstructions but provide no all-p exact-cycle theorem or target implication.",
+    "Exact diagnostic execution checked finite arithmetic instances and formulas but is not independent mathematical verification.",
+    "No survivor, imported uniform theorem chain, finite machine-ready obligation, exact target descent, proof candidate, compiler route or audit route exists."
+  ],
+  "nonclaims": [
+    "No Collatz theorem, nontrivial-cycle absence, canonical-core emptiness, or root implication is established or refuted.",
+    "No theorem of additive combinatorics is established, imported, or independently audited by this discovery package.",
+    "Validator acceptance and exact computation attest only package/diagnostic predicates, not mathematical correctness.",
+    "The zero-survivor decision concerns only AE-R22-A/B/C and closes no program node."
+  ],
+  "open_obligations": [
+    "OBL-UFR-R22-01-EXACT-SOURCE-TO-ROOTED-FINITE-ADDITIVE-CONFIGURATION-COMPILER",
+    "OBL-UFR-R22-02-UNIFORM-SOURCE-FORCED-ADDITIVE-CONCENTRATION-ESCAPE-DICHOTOMY",
+    "OBL-UFR-R22-03-ADDITIVE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION",
+    "OBL-UFR-R21-01/02/03; OBL-UFR-R20-01/02/03; OBL-UFR-R19-01/02/03 remain open.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION; OBL-PD-R01-CANONICAL-CORE-EMPTY; OBL-N8-R01-PERIODIC-DIVISIBILITY; OBL-N8-R01-APERIODIC-IMAGE; N8; N1; N4; F1-X; F1; F0; R."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R22-01-EXACT-SOURCE-TO-ROOTED-FINITE-ADDITIVE-CONFIGURATION-COMPILER",
+          "OBL-UFR-R22-02-UNIFORM-SOURCE-FORCED-ADDITIVE-CONCENTRATION-ESCAPE-DICHOTOMY",
+          "OBL-UFR-R22-03-ADDITIVE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "semantics": "candidate AND implication; all premises remain open",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "OBS-R22-01-LOSSLESS-SIGNATURE-SERIALIZATION",
+          "OBS-R22-02-RATIONAL-DIAGNOSTIC-ENERGY",
+          "LEM-C-UFR-R22-03-VALUATION-ONE-PREFIX-SIDON",
+          "OBS-R22-04-PRIME-DIRECT-SUM-FAILURE",
+          "LEM-C-UFR-R22-05-PROPER-GAP-VOLUME-LOWER-BOUND"
+        ],
+        "semantics": "author-side falsification/diagnostic evidence only; no exact-cycle or target implication",
+        "to": "r22 representation tournament"
+      },
+      {
+        "from": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "program edge remains open and is not established here",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      }
+    ],
+    "nodes": [
+      {
+        "dependencies": [],
+        "id": "OBS-R22-01-LOSSLESS-SIGNATURE-SERIALIZATION",
+        "proposition": "The labelled Z^7 signature compiler is finite, total and exactly decodable on each prompt-typed source, but labels external to addition carry much of the semantics.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "OBS-R22-02-RATIONAL-DIAGNOSTIC-ENERGY",
+        "proposition": "Cleared 122 and 113 signature sets have E=15, |S+S|=6 and |S-S|=7 and do not distinguish rational pseudocycles from integer-source syntax.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "LEM-C-UFR-R22-03-VALUATION-ONE-PREFIX-SIDON",
+        "proposition": "Every N-point valuation-one prefix state set is Sidon with exact energy/sum/difference formulas; scoped to valid nonclosed prefixes.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "OBS-R22-04-PRIME-DIRECT-SUM-FAILURE",
+        "proposition": "Canonical actual-prime direct sums preserve identity but supply no forced cross-prime additive concentration; anonymous quotients lose decoding.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [
+          "LEM-C-UFR-R22-03-VALUATION-ONE-PREFIX-SIDON"
+        ],
+        "id": "LEM-C-UFR-R22-05-PROPER-GAP-VOLUME-LOWER-BOUND",
+        "proposition": "A proper rank-d GAP containing a Freiman-2 image of an N-point Sidon set has volume at least N(N+1)/2^(d+1).",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R22-01-EXACT-SOURCE-TO-ROOTED-FINITE-ADDITIVE-CONFIGURATION-COMPILER",
+        "proposition": "Produce a total source-preserving additive compiler and decoder with prime/root/order/integrality/branch semantics participating decisively rather than as external serialization.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R22-01-EXACT-SOURCE-TO-ROOTED-FINITE-ADDITIVE-CONFIGURATION-COMPILER"
+        ],
+        "id": "OBL-UFR-R22-02-UNIFORM-SOURCE-FORCED-ADDITIVE-CONCENTRATION-ESCAPE-DICHOTOMY",
+        "proposition": "Prove explicit incompatible concentration and escape bounds on the identical object for arbitrary finite unbounded p, height and prime support, with imported theorem chain and exact checker.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R22-01-EXACT-SOURCE-TO-ROOTED-FINITE-ADDITIVE-CONFIGURATION-COMPILER",
+          "OBL-UFR-R22-02-UNIFORM-SOURCE-FORCED-ADDITIVE-CONCENTRATION-ESCAPE-DICHOTOMY"
+        ],
+        "id": "OBL-UFR-R22-03-ADDITIVE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION",
+        "proposition": "Lift the additive conflict or compression to all-source contradiction or strict descent to a smaller prompt-typed target under a standard well-founded measure.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R19/R20/R21",
+        "proposition": "All previously preserved residue-sheaf, transfer-operator and semialgebraic/SOS compiler, obstruction and target-lift obligations remain open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R22-01-EXACT-SOURCE-TO-ROOTED-FINITE-ADDITIVE-CONFIGURATION-COMPILER",
+          "OBL-UFR-R22-02-UNIFORM-SOURCE-FORCED-ADDITIVE-CONCENTRATION-ESCAPE-DICHOTOMY",
+          "OBL-UFR-R22-03-ADDITIVE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "proposition": "Reject every prompt-typed nonterminal exact cyclic source or produce a strictly smaller valid standard target.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "proposition": "Canonical-core emptiness remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "proposition": "N8 periodic-divisibility branch remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "proposition": "N8 aperiodic-image branch remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "proposition": "Every downstream program target remains open; proof_candidate=none and root release is forbidden.",
+        "status": "open"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "REJECTED. Ambient class: finite rooted labelled subsets of torsion-free G_A=Z^7. For an exact integer source put P_r=sum_(j<r)b_j and s_r=(r,P_r,x_r,q_r,c_r,b_r,1_[r=0]); S_A={s_r}. An ordered label table retains cyclic successor, integrality/positivity/closure and the complete actual-prime event record, so sorting by r and replaying labels is an exact decoder. Addition is coordinatewise; r_(S+S) counts ordered pairs and E(S)=sum_z r(z)^2. This compiler is total but its losslessness is only serialization: prime labels do not enter the additive counts. Exact denominator-cleared rational diagnostics 122 and 113 each give E=15, |S+S|=6, |S-S|=7 and maximum representation count 2. More decisively, valuation-one prefixes from 2^N-1 project to the Sidon state set x_r=3^r2^(N-r)-1, so their full signatures are Sidon with E=2N^2-N and doubling (N+1)/2. Removing history can manufacture collisions but loses exact decoding; keeping a free label per datum destroys concentration. No source theorem forces high energy/small doubling after closure, no incompatible same-object escape bound is supplied, and every local q/c sum reduces to prior affine recurrence/telescoping. First failed predicate: OBL-UFR-R22-02 source-forced additive concentration with explicit uniform constants.",
+      "id": "AE-R22-A-ROOTED-PREFIX-SIGNATURE-ADDITIVE-ENERGY-SET",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. Ambient class: finite labelled multisets in G_B=Z^3 direct-sum over all odd primes ell of Z^10, with canonical finite presentation obtained by sorting the actual source support. At each (ell,r), common coordinates retain r/root/branch type; the ell-slot encodes definedness and exact a=v_ell(3q_r), g=v_ell(c_r), h=v_ell(2^b q_(r+1)), signed normalized units U,V, and defined cancellation depth kappa; zero, same-sign, terminal and undefined cases have separate integer tags. Multiplicity and prime identity are explicit, and the ordered event table plus the A decoder recovers the source. Coordinatewise addition yields exact multiset representation functions. The construction is total, but different-prime slots are independent by definition and the source equations do not force repeated cross-prime sums, high energy, or bounded doubling. Collapsing slots to anonymous colors creates spurious collisions and violates decoding; retaining slots makes prime renaming change syntax without producing a target obstruction. The 122/113 cleared diagnostics contain only sparse prime-3 typed events, including input/output-zero branches, and no conflict. Deleting prime coordinates leaves the same recurrence/divisibility semantics, so actual-prime structure is not decisive. First failed predicate: one unavoidable prime-essential concentration/escape inequality on the identical multiset.",
+      "id": "AE-R22-B-ACTUAL-PRIME-CANCELLATION-PROFILE-SUMSET",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. Start from the rooted indexed state multiset X=(x_r,r,tag_0,event-labels). A Freiman-2 model is an injective map on indexed points preserving and reflecting every relation x_i+x_j=x_k+x_l, while a proper rank-d GAP P={a_0+sum n_i a_i:0<=n_i<L_i} has volume V=product L_i and uniquely represented coordinates. Root, cyclic order, multiplicity and event labels must be recoverable by a separate exact decoder. The identity model in Z is always available but its interval volume and coefficient height are uncontrolled; a free-coordinate model always stores the source but rank/volume grow with p. For the Sidon N-prefix, any proper rank-d GAP containing a Freiman-2 image obeys the elementary bound N(N+1)/2=|X+X|<=|P+P|=product(2L_i-1)<=2^d V, hence V>=N(N+1)/2^(d+1). This is escape from linear-volume fixed-rank compression, but no source equation supplies the opposing bounded-volume concentration for exact cycles. No imported inverse theorem, effective constants, properness theorem, uniform exception control, or decoder from smaller model statistics to a smaller prompt-typed target is present. First failed predicate: source-forced uniformly bounded-complexity proper model plus exact model-induced target descent.",
+      "id": "AE-R22-C-ROOTED-FREIMAN-MODEL-PROGRESSION-COMPRESSION",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Route the frozen identity-valid r22 package to collatzproof for narrow NO_GO_MATHEMATICAL classification and selection of one genuinely different versioned r23 sibling. Ordinary zero-survivor discovery is not a pause; compiler/auditor routing is unauthorized.",
+    "valid": true
+  }
+}

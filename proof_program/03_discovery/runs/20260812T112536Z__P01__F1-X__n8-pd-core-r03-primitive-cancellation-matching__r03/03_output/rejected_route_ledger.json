@@ -1,0 +1,120 @@
+{
+  "entries": [
+    {
+      "id": "RR-UFR-R02-WEIGHTED-VALUATION-DEFECT",
+      "reason": "The exact step decomposition has a negative atom on every d>0 word because some valuation is at least two; strict charge positivity is structurally unavailable.",
+      "witness": "general negative-drop derivation and exact (34,47) minimum step charge -1053842312804696064"
+    },
+    {
+      "id": "RR-UFR-R02-EUCLIDEAN-RESIDUE-BUDGET",
+      "reason": "Nonnegative residues leave one Archimedean budget D-R; proving its nonnegativity with a strict residue is the strengthened endpoint sign and is false on an in-scope prompt candidate.",
+      "witness": "(34,47): residue sum 44834791551842521, budget -909525920006977753"
+    },
+    {
+      "id": "RR-UFR-R02-PRIMITIVE-FACTOR-DEFECT",
+      "reason": "Least-period factorization is exact for proper powers, but on the required primitive scope Q=1 and the sole charge is D itself; no theorem advantage remains.",
+      "witness": "(2,2)->(2) handles only a proper power; primitive (34,47) has singleton D=-864691128455135232"
+    },
+    {
+      "id": "RR-UFR-R02-PREFIX-COBOUNDARY",
+      "reason": "The exact coboundary telescopes to D and strict-prefix return forces its final term negative; positivity is the source excursion/return contradiction in derivative coordinates.",
+      "witness": "chi_(p-1)=-Delta_(p-1)<0 under strict return; (34,47) minimum coboundary -927741523238322176"
+    },
+    {
+      "id": "RR-UFR-R01-CROSS-PERIOD-THRESHOLD-INDUCTION",
+      "reason": "The exact carry/threshold recurrence does not map rejection, nonemptiness, or any full core predicate between p,q and p+q; projected membership has no decoder.",
+      "witness": "delta takes both 0 and 1; E_71(3)>=2 and (71,3) is a projection nondecoder"
+    },
+    {
+      "id": "RR-UFR-R01-FIRST-SURPLUS-SLACK-RESTATEMENT",
+      "reason": "The lossless slack path buys no new theorem: strict positivity and terminal zero are exactly the original minimum and return predicates.",
+      "witness": "Delta_j=2^A_j(m_j-m), Delta_p=0"
+    },
+    {
+      "id": "RR-UFR-R01-VARIABLE-MODULUS-CARRY",
+      "reason": "Local zero-sum/carry data lose Archimedean sign/order and require an unbounded word-dependent modulus; restoring all data restores the source problem.",
+      "witness": "terminal (2), all-ones, and rational rotations"
+    },
+    {
+      "id": "RR-UFR-R01-PRIMITIVE-NECKLACE-INDUCTION",
+      "reason": "Proper-power descent supplies no quantified descent for primitive words, and rotation does not preserve B or the distinguished minimum card unchanged.",
+      "witness": "(2,2)->(2); rotations of (1,1,3) have B=19,31,49"
+    },
+    {
+      "id": "RR-UFR-R01-UNBOUNDED-MEMORY-RANK",
+      "reason": "No total well-founded rank was constructed; bounded memory and bounded blocks are structurally invalid.",
+      "witness": "2^N-1 arbitrary one-runs; starts 7 and 23 diverge after equal initial run"
+    },
+    {
+      "id": "RR-UFR-R01-LINEAR-FORM-GAP",
+      "reason": "The analytic identity lacks a frozen explicit lower-bound theorem and a pointwise bridge preserving divisibility/order; unnamed estimates cannot be imported.",
+      "witness": "fixed predecessor linear-form obstruction and envelope tail"
+    },
+    {
+      "id": "RR-UFR-R01-BARE-DIVISIBILITY",
+      "reason": "Divisibility alone admits terminal, negative, and rational/local false positives and does not enforce B>d, primitivity, or prefix minima.",
+      "witness": "(2), all-ones, (1,1,3)"
+    },
+    {
+      "id": "RR-UFR-R01-FIXED-CYCLOTOMIC-OR-MODULUS",
+      "reason": "No fixed modulus covers d=2^A-3^p over arbitrary unbounded (A,p), and local divisibility has no ordered lift.",
+      "witness": "variable-modulus-order hostile slot"
+    },
+    {
+      "id": "RR-UFR-R01-UNPROVED-PRIMITIVE-REDUCTION",
+      "reason": "Restricting to primitive words without exact descent/lift accounting discards valid lifts and only removes proper powers.",
+      "witness": "(2,2)->(2)"
+    },
+    {
+      "id": "RR-UFR-R01-UNCHANGED-B-ROTATION",
+      "reason": "Cyclic rotation changes B and prefix inequalities; quotienting without the transform loses the target semantics.",
+      "witness": "(1,1,3) rotations have B=19,31,49"
+    },
+    {
+      "id": "RR-UFR-R01-BOUNDED-PERIOD",
+      "reason": "A finite scan has no universal force without a proved period bound or finite reduction.",
+      "witness": "p<=14 and p<=200 exact zero-hit scans"
+    },
+    {
+      "id": "RR-UFR-R01-PROBABILISTIC-OR-AVERAGE-DRIFT",
+      "reason": "A density, entropy, pressure, or average statement permits exceptional candidate words and cannot prove pointwise rejection.",
+      "witness": "2^N-1 long structured prefixes and universal target quantifier"
+    },
+    {
+      "id": "RR-UFR-R01-BOUNDED-FINITE-STATE-CORRECTION-BLOCK",
+      "reason": "The preserved strategy-blocked class cannot retain unbounded runs, variable modulus, and complete word history with bounded correction/block length.",
+      "witness": "2^N-1 and variable d"
+    },
+    {
+      "id": "RR-UFR-R01-ENVELOPE-AS-UNIVERSAL-SIEVE",
+      "reason": "The envelope reduces each fixed period but becomes too permissive in the tail and cannot decide the deterministic full predicates.",
+      "witness": "E_70(3)<2<=E_71(3); (71,3) nondecoder"
+    },
+    {
+      "id": "RR-UFR-R03-GLOBAL-FRACTIONAL-TRANSPORT",
+      "reason": "Exact zero-sum transport is tautological and leaves zero surplus; residual surplus is D itself.",
+      "witness": "mass balance U+ - U- = D; (34,47) has P<N"
+    },
+    {
+      "id": "RR-UFR-R03-PREFIX-STACK-CAUSAL",
+      "reason": "Causal matchability repackages strict-prefix Delta positivity, and exact return consumes every positive lot.",
+      "witness": "sum_(j<k)chi_j=3^(p-k)Delta_k; final inventory D=0"
+    },
+    {
+      "id": "RR-UFR-R03-RUN-BLOCK-QUEUE",
+      "reason": "Immediate local runs cannot pay consecutive/large drops; unbounded old capacity collapses to the prefix stack.",
+      "witness": "seven negative local slacks on (34,47); 7/23 shared-run divergence"
+    },
+    {
+      "id": "RR-UFR-R03-WHOLE-ATOM-BIPARTITE",
+      "reason": "Mass equality does not imply an indivisible subset-sum partition; splitting collapses to fractional transport.",
+      "witness": "formal rational word (1,2,2): 252/5 cannot be assigned whole to both 108/5 and 144/5 demands"
+    },
+    {
+      "id": "RR-UFR-R03-ROTATION-ORBIT-MATCHING",
+      "reason": "Orbit averaging loses distinguished minimum semantics and atom-level surplus is not rotation invariant; tags remove the quotient advantage.",
+      "witness": "rotations of (1,1,3) have B=19,31,49 and distinct signed atom patterns"
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

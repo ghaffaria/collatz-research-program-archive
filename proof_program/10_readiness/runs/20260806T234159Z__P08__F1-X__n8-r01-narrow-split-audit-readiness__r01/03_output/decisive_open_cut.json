@@ -1,0 +1,35 @@
+{
+  "bottleneck_frontier": [
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "N2-CHECKPOINT-TO-ODD-DESCENT",
+    "N3-ODD-TO-RAW-SIMULATION",
+    "F1X-TO-F1-COVERAGE",
+    "F0-MAP-EQUIVALENCE"
+  ],
+  "conditional_edge": "A2/BL-N8-R01-02 AND OBL-N8-R01-PERIODIC-DIVISIBILITY AND OBL-N8-R01-APERIODIC-IMAGE => N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+  "cut_semantics": "AND",
+  "edge_status": "AUDIT_PASS as conditional implication only; both branch exclusions remain open",
+  "evidence_present": false,
+  "exact_next_owner_question": "Can every exact positive returning tuple emitted by A2 be excluded for arbitrary unbounded period p, while retaining positivity, odd integrality x>1, copied exact valuations/nonterminality, and 3^p*2^A<=10^p, without assuming a period bound or a reverse decoder?",
+  "nodes": [
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE"
+  ],
+  "not_performed": [
+    "prove either branch obligation",
+    "assume either branch obligation",
+    "refute either branch obligation",
+    "search either branch obligation or N8"
+  ],
+  "package_outcome": "READINESS_OPEN_CUT_N8_R01_BRANCH_EXCLUSIONS",
+  "route_return": "Return this fixed readiness open cut to collatzproof for governed discovery rerouting; do not dispatch discovery from readiness.",
+  "run_id": "20260806T234159Z__P08__F1-X__n8-r01-narrow-split-audit-readiness__r01",
+  "schema_version": "collatz-p8-n8-r01-decisive-open-cut/v1",
+  "selected_bounded_next_question_node": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+  "state": "open",
+  "strongest_surviving_result_without_cut": "N7 remains the strongest target-adjacent valid local result; A1-A3 and the conditional edge refine N8 without proving either branch exclusion or N8.",
+  "task_id": "t_72991bed",
+  "why_earliest_on_active_route": "A1, forward A2, and typed A3 are valid local results. The fixed evidence proves neither universal branch exclusion. Both are required before the audited conditional edge can close N8, and N8 is required before N1 and the active F route can advance."
+}

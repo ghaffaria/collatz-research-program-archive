@@ -1,0 +1,19 @@
+{
+  "classification": "GO",
+  "derived_from_fixture_matrix": true,
+  "external_model_probe_count": 0,
+  "fixture_header_matrix_result": "PASS",
+  "fixture_matrix_result": "PASS",
+  "mathematical_state_changed": false,
+  "p1_launch_started": false,
+  "provider_token_capacity_measured": false,
+  "r03_expected_outcomes_hash_exact": true,
+  "r03_validator_hash_exact": true,
+  "reason_code": "P0_ARTIFACT_CAPACITY_R04_QUALIFIED",
+  "run_id": "20260806T155103Z__P00__baseline__p1-worker-artifact-capacity-qualification__r04",
+  "schema_version": "collatz-p0-artifact-capacity-qualification-result/v1",
+  "source_syntax_result": "PASS",
+  "subagent_count": 0,
+  "successful_model_controlled_external_action_count": 0,
+  "verdict_marker": "P0_P1_WORKER_ARTIFACT_CAPACITY_QUALIFIED"
+}

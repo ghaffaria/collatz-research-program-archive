@@ -1,0 +1,10 @@
+{
+  "run_id":"20260821T143302Z__P07__E3P__adaptive-shallow-factorwise-nogo-v3__r01",
+  "phase":"P7",
+  "audited_node":"LEM-C-ADAPTIVE-SHALLOW-FACTORWISE-NOGO-v3",
+  "verdict":"valid-local-result",
+  "findings":"none P0-P3",
+  "proof_flags":{"proof_candidate":"none","root_claim_changed":false},
+  "readiness_status":"READY_FOR_SEALING_AS_P7_VALID_LOCAL_RESULT; NOT_READY_FOR_E3P_OR_ROOT_PROMOTION",
+  "next_phase":"P8 readiness"
+}

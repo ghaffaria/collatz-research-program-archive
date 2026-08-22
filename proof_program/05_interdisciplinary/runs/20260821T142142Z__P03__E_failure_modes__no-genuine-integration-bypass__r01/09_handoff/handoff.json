@@ -1,0 +1,9 @@
+{
+  "run_id":"20260821T142142Z__P03__E_failure_modes__no-genuine-integration-bypass__r01",
+  "phase":"P3",
+  "decision":"no-genuine-integration-bypass",
+  "reason":"no shared object or bridge definition was jointly negotiated; only an open requirement list exists",
+  "next_phase":"P4 obligation freeze",
+  "proof_flags":{"proof_candidate":"none","root_claim_changed":false}
+}
+

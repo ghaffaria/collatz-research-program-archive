@@ -1,0 +1,79 @@
+{
+  "schema_version": "collatz-phase-handoff/v1",
+  "run_id": "20260804T153207Z__P00__baseline__target-dag-lock__r01",
+  "from_phase": "P0",
+  "to_phases": ["P1", "P2"],
+  "handoff_status": "prepared-awaiting-detached-gate-and-user-instruction",
+  "mathematical_state": {
+    "root_theorem": "R: forall n>0, exists k>=0 such that C^k(n)=1",
+    "root_status": "open",
+    "proof_candidate": "none",
+    "decisive_open_cuts": {
+      "F": ["F1-X"],
+      "E": ["E1", "E2"],
+      "D": ["no-candidate"]
+    },
+    "imported_root_release_gate": "FAIL",
+    "phase0_gate_semantics": "baseline completeness only; no mathematical node closure"
+  },
+  "primary_files": {
+    "common_brief": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/09_handoff/COMMON_BRIEF-v1.md",
+      "size_bytes": 7922,
+      "sha256": "72a3fbee146845a3e1f853cbc26647a6f6d581c3d9e99f1ccb27f8d97b8422b0"
+    },
+    "common_input_manifest": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+      "size_bytes": 15267,
+      "sha256": "610d22f85b60288960ed5935272fbb908c1b2fb896715abd59e7b88d7566eb30"
+    },
+    "target": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/target_and_negation_card.md",
+      "size_bytes": 2307,
+      "sha256": "fc3787b5c222a47ce0eba666d514fd6c1efd2192ffc924daa9dae0f7f870ed91"
+    },
+    "map_conventions": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/map_and_iteration_conventions.md",
+      "size_bytes": 3075,
+      "sha256": "33a31f634bf6ccd345bdf290b5684aa2adb4df4e159c88245245b894024270ac"
+    },
+    "dag": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/baseline_proof_obligation_dag.md",
+      "size_bytes": 2862,
+      "sha256": "6345609f4757d22c608dc00589c6416cf100ab407ad352398b622dc1eb3f9b38"
+    },
+    "node_ledger": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/node_ledger.csv",
+      "size_bytes": 4469,
+      "sha256": "e465557a08424375ab21d7aecdecd2eb31f413b15e7c684a0d3ce09dae656f2a"
+    },
+    "cycle_objective": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/cycle_objective_decision.md",
+      "size_bytes": 3682,
+      "sha256": "2079f9c7663a2bf513bc5a80d187a66c08c1cb5023562bec379f21cedb19c0e0"
+    },
+    "execution_plan": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/09_handoff/phase_1_and_2_execution_plan.md",
+      "size_bytes": 2943,
+      "sha256": "7a3707ebb2b245fad092e3123e150b9ad37f14fb564509c4c244edb6c5be95cf"
+    }
+  },
+  "common_manifest_consumption_rule": "P1 and P2 must record and consume exactly sha256 610d22f85b60288960ed5935272fbb908c1b2fb896715abd59e7b88d7566eb30",
+  "recommended_cycle_objective": "OBJ-001-F1X-MECHANISM-TRIAGE",
+  "alternatives_preserved": ["ALT-E", "ALT-P6", "ALT-D"],
+  "phase_boundaries": {
+    "P1_executed": false,
+    "P2_executed": false,
+    "P3_executed": false,
+    "compiler_executed": false,
+    "new_certificate_verification_executed": false,
+    "new_semantic_audit_executed": false,
+    "new_readiness_verdict_executed": false
+  },
+  "launch_conditions": [
+    "detached gate attestation outside the frozen run is valid",
+    "gate decision is GO_DISCOVERY",
+    "program state records the exact attestation identity",
+    "user explicitly instructs launch of P1 and P2"
+  ]
+}

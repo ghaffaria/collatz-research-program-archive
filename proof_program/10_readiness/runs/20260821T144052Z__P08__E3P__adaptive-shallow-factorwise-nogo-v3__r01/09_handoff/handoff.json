@@ -1,0 +1,12 @@
+{
+  "run_id":"20260821T144052Z__P08__E3P__adaptive-shallow-factorwise-nogo-v3__r01",
+  "phase":"P8",
+  "disposition":"KILL-SUBCLASS",
+  "local_maturity":"valid-local-lemma",
+  "E3P":"OPEN",
+  "E3A":"OPEN",
+  "root":"OPEN",
+  "proof_candidate":"none",
+  "root_claim_changed":false,
+  "next_phase":"P9 final cycle decision and obstruction routing"
+}

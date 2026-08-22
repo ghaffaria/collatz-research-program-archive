@@ -1,0 +1,272 @@
+{
+  "control_flow_marker": "P1_SUCCESSOR_NO_GO_ISOLATION",
+  "downstream_run_launched": false,
+  "empty_directories": [
+    "03_output/branch_packets",
+    "03_output/representation_packets",
+    "03_output/survivor_packets",
+    "08_manifest"
+  ],
+  "file_count": 50,
+  "files": [
+    {
+      "path": "00_input/consumed_input_identity_ledger.json",
+      "sha256": "f131c7011d3b679b96ae71dd85c479482703d1f9040de2c00eeceb892f48d21c",
+      "size_bytes": 16977
+    },
+    {
+      "path": "00_input/controller_input_inventory.json",
+      "sha256": "8f2abf067fe098259bac4a83b44c9176b990190bed3e31be1c54723843de1f0a",
+      "size_bytes": 8722
+    },
+    {
+      "path": "00_input/current_state_launch_assessment.json",
+      "sha256": "f126f714bebab4c2f98bfe10a98aa99e9be01f8db0ec22df976c0332b9c0d185",
+      "size_bytes": 2296
+    },
+    {
+      "path": "00_input/downstream_run_inventory.json",
+      "sha256": "266fff6eb2374cda048846792d8e306875cdc532e87e2336191cefee341743e3",
+      "size_bytes": 935
+    },
+    {
+      "path": "00_input/preflight_decisions.json",
+      "sha256": "5e8be5f355d55422497987673b8178605accd347d820b12d322382cc2c0bdee6",
+      "size_bytes": 1950
+    },
+    {
+      "path": "00_input/provenance_limitations.md",
+      "sha256": "703bb054f949553d67871ae3e1875676db299773ff24fd0be6041cfc54390b83",
+      "size_bytes": 2270
+    },
+    {
+      "path": "00_input/run_id_collision_check.json",
+      "sha256": "bc99b2275d33fb7719915409da5257c70c7df9841d769a411e6437207bcb6bb0",
+      "size_bytes": 1387
+    },
+    {
+      "path": "00_input/successor_envelope_validation.json",
+      "sha256": "2c0969e5e5ca9861f7bfb44e66a7e086b887ce10dbdcced1d9b1eadcc7e8b241",
+      "size_bytes": 2843
+    },
+    {
+      "path": "00_input/the_mind_identity_replay.json",
+      "sha256": "7e2bf310f95d25f10502efbfb969dd07078180961128f4fdb6732be239af28fa",
+      "size_bytes": 2845
+    },
+    {
+      "path": "01_contract/claim_status_mapping.md",
+      "sha256": "a03c2ffabee4b2287c4ec2c8a40b7cb1f5fe99c9d7e33c801b255b511c151555",
+      "size_bytes": 1148
+    },
+    {
+      "path": "01_contract/context_visibility_policy.md",
+      "sha256": "7a67c84e7b03b827d5a5804bceda6b8187355194d800d6ed1608abd853436b02",
+      "size_bytes": 1496
+    },
+    {
+      "path": "01_contract/discovery_contract.md",
+      "sha256": "09fdc8fc5bd22109c107d6959f418797f7576c3e9cbeddadd2313671e02e22a1",
+      "size_bytes": 2835
+    },
+    {
+      "path": "01_contract/exact_acceptance_predicate.md",
+      "sha256": "32b3ddcf7976a5dc16297b1e19329b13cf8bcc6bc6cc0c52c315b0b03139d942",
+      "size_bytes": 5569
+    },
+    {
+      "path": "01_contract/execution_runtime_budget.json",
+      "sha256": "9ded683db1b113718874516703de8b0e031938870c7b0e095adc680c7504c467",
+      "size_bytes": 1150
+    },
+    {
+      "path": "01_contract/independent_validation_contract.md",
+      "sha256": "6412b5f7cb0c0cda5882c579a1c203b29b1ae03b5ab29814c3e55f5f7c81c1a2",
+      "size_bytes": 1166
+    },
+    {
+      "path": "01_contract/leakage_policy.md",
+      "sha256": "d045e141209ca6dac52de060810fe572c5f3388e091c5f0eff1810ae3d4646f3",
+      "size_bytes": 1204
+    },
+    {
+      "path": "01_contract/p1_output_schema.json",
+      "sha256": "db101abcc9358108c048310f6dbebfca1e6b1e69faa5de5dd908350a5eb97cc3",
+      "size_bytes": 39885
+    },
+    {
+      "path": "01_contract/p1_role_prompt.md",
+      "sha256": "246ae3dd0ac01dea2af26ee42117e9bd8d031367797ed91a2a21b3601971aa33",
+      "size_bytes": 8543
+    },
+    {
+      "path": "01_contract/retry_and_materialization_contract.md",
+      "sha256": "85aca76777411b7c614d720ad087b46df19423462011418624ef2624e3785e37",
+      "size_bytes": 1495
+    },
+    {
+      "path": "02_source/README_PRELAUNCH_ABORT.md",
+      "sha256": "16e573ec409a61fad23f23eea3b7d56e4a6201742f6e61ca018a9ee8973909d7",
+      "size_bytes": 696
+    },
+    {
+      "path": "02_source/__pycache__/build_handoff.cpython-314.pyc",
+      "sha256": "f5bcc87eba9929af2b9d2190caa4a63918532395af26e1a1d6b807ee5b36a86b",
+      "size_bytes": 27851
+    },
+    {
+      "path": "02_source/__pycache__/materialize_worker_response.cpython-314.pyc",
+      "sha256": "a78fea536f743597be651946ac4138f4b488b9b87cc623b76a30881b174d86cb",
+      "size_bytes": 16179
+    },
+    {
+      "path": "02_source/build_handoff.py",
+      "sha256": "ea4fb214379844a281b96bd7eea0e51994e33c31aee329d123b0af3fd03cc021",
+      "size_bytes": 23885
+    },
+    {
+      "path": "02_source/materialize_worker_response.py",
+      "sha256": "afa2d97e6afe3817ae6f0c8e648c23aca670e7a2f59c4b719f2d4d0d44b70b29",
+      "size_bytes": 17559
+    },
+    {
+      "path": "02_source/probe_zero_read_capability.sh",
+      "sha256": "d61f3785758e739a05ed194d949eaa13fed47696f04404eb200d79aec5749d4e",
+      "size_bytes": 9402
+    },
+    {
+      "path": "04_certificate/README.md",
+      "sha256": "21862bb7f3720fb0914d77d492db3c0ff18b03e270141f7d5a3a0fd013b5d6a9",
+      "size_bytes": 169
+    },
+    {
+      "path": "05_tests/__pycache__/exact_falsifier_replay.cpython-314.pyc",
+      "sha256": "cee1631b5b22046de55ebb9d929b8e32ac9aaa2731df5980d9a5f0a7db68efe5",
+      "size_bytes": 12837
+    },
+    {
+      "path": "05_tests/__pycache__/validate_premanifest.cpython-314.pyc",
+      "sha256": "0b222727eeaff789cb59b265ad4013238774c0d74c18e0ca846abfc607dcd6f1",
+      "size_bytes": 24874
+    },
+    {
+      "path": "05_tests/__pycache__/validate_worker_output.cpython-314.pyc",
+      "sha256": "e6948958ff058e5f2a4157f45224c0af17ff80fbf22a51d1cd97622ac8b67147",
+      "size_bytes": 43919
+    },
+    {
+      "path": "05_tests/build_manifest.py",
+      "sha256": "6db46dfd6eacd87d70a10e0a02c294977c317ba35ba8a231c220dc7f9337ba39",
+      "size_bytes": 11398
+    },
+    {
+      "path": "05_tests/build_prelaunch_abort_manifest.py",
+      "sha256": "8e16573aad606cce0d476fe95f348b6b7a374a3019a67471f528ba10ba64816e",
+      "size_bytes": 3599
+    },
+    {
+      "path": "05_tests/exact_falsifier_replay.py",
+      "sha256": "a2098dbb4feec978be6f64e244d01e04674c4d5be3eeeb71a5f93c32c10ab0fb",
+      "size_bytes": 10652
+    },
+    {
+      "path": "05_tests/independent_validation/prelaunch_abort_validation.json",
+      "sha256": "e07faa4f1dbe758540ef950eb5174d2c410bf9bbd741d5d7b75f9437b4879605",
+      "size_bytes": 1348
+    },
+    {
+      "path": "05_tests/validate_frozen_manifest.py",
+      "sha256": "34596f9f56640ef9a8e01806ecdf43adf303ed65ba53805e0a9f6cf0db188145",
+      "size_bytes": 11064
+    },
+    {
+      "path": "05_tests/validate_prelaunch_abort.py",
+      "sha256": "7c2a91dd0e4c3b84bfb2986945abaaca29e7edbc1dfe47d022c528105af29193",
+      "size_bytes": 7207
+    },
+    {
+      "path": "05_tests/validate_premanifest.py",
+      "sha256": "080788d80a8f5c397745075f4b4590c09934cbde05e96704b7fbee767a346fb4",
+      "size_bytes": 16910
+    },
+    {
+      "path": "05_tests/validate_worker_output.py",
+      "sha256": "725b6f2abfadd1371fab336ede9d239349254b463bb27638b30a62ccc403d4c4",
+      "size_bytes": 30513
+    },
+    {
+      "path": "05_tests/verify_prelaunch_abort_manifest.py",
+      "sha256": "569aa0dfd37355b32b23b7a292363e3a678f8a576154489b4dae746db43f8220",
+      "size_bytes": 3957
+    },
+    {
+      "path": "06_logs/isolation_capability_attempt_03_events.jsonl",
+      "sha256": "05faa83c2f5db57233b029e2b7e64b6c572df5f9f072f6c2e18045422c0ff657",
+      "size_bytes": 1925
+    },
+    {
+      "path": "06_logs/isolation_capability_attempt_03_last_message.json",
+      "sha256": "7625b9235b9cb35f9b08ffd5d63393c0ba4d11a49df4bb45e6e4b5b1f794473b",
+      "size_bytes": 1195
+    },
+    {
+      "path": "06_logs/isolation_capability_attempt_03_stderr.log",
+      "sha256": "f470e2b7ddbdda99ba9b807e14c420634d2f2696d9655ab0507632fbc202b46d",
+      "size_bytes": 342
+    },
+    {
+      "path": "06_logs/isolation_capability_attempt_04_events.jsonl",
+      "sha256": "ddbb2dc02497e81cb0d9a5eaa16d96248e66b7a3b01acf0e49fff515a462bc3b",
+      "size_bytes": 693
+    },
+    {
+      "path": "06_logs/isolation_capability_attempt_04_last_message.json",
+      "sha256": "7786f3d70399adf8c151b828c38e4b3c32c85756b3d5b24077d5aa45819c25b2",
+      "size_bytes": 180
+    },
+    {
+      "path": "06_logs/isolation_capability_attempt_04_stderr.log",
+      "sha256": "22e68d92bdbf754502b07c5c6fd1c315e60d93ca6a6d6443cee706be964908e6",
+      "size_bytes": 429
+    },
+    {
+      "path": "07_environment/isolation_capability_attempt_03.json",
+      "sha256": "41ef143b0d51ea719a7461ca7f88f47793d3acf043664eb8eddddd4b3f592547",
+      "size_bytes": 1479
+    },
+    {
+      "path": "07_environment/isolation_capability_attempt_04.json",
+      "sha256": "01d7e73a60e89df3809c73a9dc6c5fc24f988c8b7f613e006b2ae43cd600282b",
+      "size_bytes": 3321
+    },
+    {
+      "path": "07_environment/isolation_capability_probe.json",
+      "sha256": "5441c20ee0f22c2464f01472833456082bad1d4b9f50f75cec73d9d27fd74ab1",
+      "size_bytes": 10653
+    },
+    {
+      "path": "07_environment/prelaunch_hard_stop.json",
+      "sha256": "86ff66b42c4ab35f1cff4d040f7e2a453690e92805995637f9e41da5299ace71",
+      "size_bytes": 2677
+    },
+    {
+      "path": "07_environment/runtime_probe.json",
+      "sha256": "ea49dac3f542411b7a1b19fe07dc2bc6b7f31b855bd547c2332a4d6ed07ba830",
+      "size_bytes": 1344
+    },
+    {
+      "path": "09_handoff/prelaunch_abort_handoff.json",
+      "sha256": "b4df23a27d0cd9199d72272c21531edf89eefe7f8ad03f8e24a297d0a92341c6",
+      "size_bytes": 6296
+    }
+  ],
+  "mathematical_discovery_performed": false,
+  "mathematical_worker_launched": false,
+  "p1_package_result": "not-issued",
+  "run_id": "20260805T145020Z__P01__F1-X__valuation-checkpoint-totality-triage__r01",
+  "schema_version": "collatz-p1-successor-prelaunch-abort-manifest/v1",
+  "scope": "Immutable provenance for a prelaunch isolation hard stop; not a P1 discovery package or mathematical verdict.",
+  "state_or_registry_mutated": false,
+  "status": "PRELAUNCH_ABORTED_NO_WORKER",
+  "total_size_bytes": 409269
+}

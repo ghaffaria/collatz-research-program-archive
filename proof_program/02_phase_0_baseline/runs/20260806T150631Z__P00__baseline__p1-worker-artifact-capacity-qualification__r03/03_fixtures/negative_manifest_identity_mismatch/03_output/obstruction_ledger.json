@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "detail": "tampered after manifest",
+      "id": "OBS-SENTINEL",
+      "status": "OPEN"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

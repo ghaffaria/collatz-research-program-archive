@@ -1,0 +1,33 @@
+{
+  "schema_version": "collatz-obstruction-pointer/v1",
+  "pointer_id": "OBS-P1-F1X-VCT-R02",
+  "status": "active-obstruction-set",
+  "scope": "F1-X valuation-checkpoint totality triage r02; obstruction to bounded checkpoint timing and listed mechanism classes only; not a refutation of unbounded checkpoint totality or F1-X",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260806T163218Z__P01__F1-X__valuation-checkpoint-totality-triage__r02/03_output/obstruction_ledger.json",
+    "size_bytes": 2788,
+    "sha256": "92d0ba171933b311992d6d15c40a30ffb117a45c7a7b8aa8795e7ef88bf69376"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260806T163218Z__P01__F1-X__valuation-checkpoint-totality-triage__r02/08_manifest/manifest.json",
+    "sha256": "10f833fac7ce653f7d1082a81f0cc76d3696d59c65fc1e3ba72997890c856e52"
+  },
+  "entry_ids": [
+    "OBSX-R02-01",
+    "OBSX-R02-02",
+    "OBSX-R02-03",
+    "OBSX-R02-04",
+    "OBSX-R02-05",
+    "OBSX-R02-06",
+    "OBSX-R02-07",
+    "OBSX-R02-08",
+    "OBS-R02-09"
+  ],
+  "decisive_open_cut": "OBL-VCT-R02-TOTALITY",
+  "root_state": {
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open"
+  },
+  "recorded_at_utc": "2026-08-06T16:54:03Z"
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "collatz-rejected-route-pointer/v1",
+  "pointer_id": "REJECT-P1-F1X-PIIS-R01",
+  "status": "rejected-mechanism-set",
+  "scope": "The listed r01 mechanisms are rejected as live universal routes for the positive-integer image/checkpoint-totality cut. The exact-cylinder carry/excess survivor is not rejected, but remains unaudited author-side candidate material.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/rejected_route_ledger.json",
+    "size_bytes": 2631,
+    "sha256": "595de49b0e39c5676c651888d2100a41056bd635b65314f8608817d5e02b7b8c"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/08_manifest/manifest.json",
+    "sha256": "9951cb795b9298c2cb033415cd752978dbd45bf303616d3120625decb6307099"
+  },
+  "entry_ids": [
+    "RR-PIIS-R01-01",
+    "RR-PIIS-R01-02",
+    "RR-PIIS-R01-03",
+    "RR-PIIS-R01-04",
+    "RR-PIIS-R01-05"
+  ],
+  "prohibited_revival_without_new_hypothesis": [
+    "finite-cylinder or Konig compactness without a fixed-start positive-integer image theorem",
+    "universal static 2-adic integer exclusion that merely restates checkpoint totality",
+    "periodic-word coverage promoted to all nonperiodic itineraries",
+    "height-indexed finite maxima without a cross-height induction",
+    "coarse exact-cylinder modulus 2^A_j that omits the odd quotient bit",
+    "uniform checkpoint index",
+    "minimum-representative residue reasoning",
+    "distributional-to-universal promotion",
+    "finite-state plus bounded correction plus globally bounded block length"
+  ],
+  "recorded_at_utc": "2026-08-06T17:38:25Z"
+}

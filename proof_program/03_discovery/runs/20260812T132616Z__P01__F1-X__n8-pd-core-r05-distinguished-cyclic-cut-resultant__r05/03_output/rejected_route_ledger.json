@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "id": "DCCR-R05-A-CYCLIC-AFFINE-COKERNEL-SNF",
+      "reason": "Single torsion coordinate only; all-cut solvability is d|B_0, tag_0 is inert, and no uniform rejection follows.",
+      "witness": "Exact recurrence plus candidate SNF; (1,2,2) residues (3,2,4), (1,1,3) residues (4,1,4), and (34,47) B0 residue 6131560913247723."
+    },
+    {
+      "id": "DCCR-R05-B-CYCLIC-STATE-UNIT-IDEAL",
+      "reason": "gcd states equals one but this is compatible with a primitive nonterminal integer tuple and independent of the distinguished minimum.",
+      "witness": "Adjacent equation forces unit ideal; terminal/proper-power states also satisfy it; DELETE-DISTINGUISHED-START-TAG leaves it unchanged."
+    },
+    {
+      "id": "DCCR-R05-C-CYCLOTOMIC-CUT-NUMERATOR-RESULTANT",
+      "reason": "Resultant divisibility is a homogeneous repackaging of coefficient divisibility and is rotation/tag invariant.",
+      "witness": "R(1,2,2)=13172 mod125=47; R(1,1,3)=67716 mod125=91; proper power (2,2) gives zero resultant. Integer case implication still begins with d|all B_r equivalent d|B0."
+    },
+    {
+      "id": "DCCR-R05-D-DISTINGUISHED-STATE-POLYNOMIAL-DERIVATIVE",
+      "reason": "Uses cyclic comparison, integer roots, and tag_0, but signed derivative positivity is exactly strict-minimum order and yields no arithmetic rejection or target-preserving descent.",
+      "witness": "Rational roots show integrality domain distinction; arbitrary distinct positive odd integer root sets show the sign predicate has no incompatible arithmetic content."
+    },
+    {
+      "id": "ALIAS-R05-TAGGED-CUT-DIFFERENCE-VECTOR",
+      "reason": "Dropped by duplicate-family test: (B_r-B_0)/d=x_r-x_0 is the r04 normalized orbit-gap lattice with cyclic indexing.",
+      "witness": "Restoring full CYC/tag decoder makes the encoding lossless but adds no observable beyond r04 S_k/q_k gap data."
+    },
+    {
+      "id": "ALIAS-R05-GCD-IDEAL-OF-BR-D",
+      "reason": "Dropped by duplicate-family test: gcd(d,B_0,...,B_(p-1))=gcd(d,B_0) follows from cut recurrence and is the congruence view of A.",
+      "witness": "Modulo d, multiplication by powers of two and three is invertible, so every cut residue is determined by B_0."
+    },
+    {
+      "id": "ALIAS-R05-BOUNDED-RESIDUE-CUT-AUTOMATON",
+      "reason": "Dropped by duplicate-family test: it is the finite-modulus projection of A; full lift restores A and fixed modulus loses unbounded integer/order data.",
+      "witness": "2^N-1 gives arbitrarily long prefixes and p-dependent states; starts 7 and 23 collide on first two valuations and then diverge."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

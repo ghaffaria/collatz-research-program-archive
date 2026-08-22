@@ -1,0 +1,89 @@
+{
+  "records": [
+    {
+      "formalization_status": "no proof-assistant formalization identified",
+      "machine_checked_scope": "none from PDF alone",
+      "peer_review_status": "not-peer-reviewed-preprint",
+      "source_id": "SRC-CHANG-V6-PDF",
+      "source_type": "arXiv preprint PDF"
+    },
+    {
+      "formalization_status": "TeX source, not formalization",
+      "machine_checked_scope": "none",
+      "peer_review_status": "not-peer-reviewed-preprint",
+      "source_id": "SRC-CHANG-V6-SOURCE",
+      "source_type": "arXiv source archive"
+    },
+    {
+      "formalization_status": "not-applicable",
+      "machine_checked_scope": "none",
+      "peer_review_status": "not-applicable",
+      "source_id": "SRC-USER-GUIDE",
+      "source_type": "discovery guide"
+    },
+    {
+      "formalization_status": "project formalization index",
+      "machine_checked_scope": "site reports formalization workflow status",
+      "peer_review_status": "not a publication",
+      "source_id": "SRC-CC-HOME",
+      "source_type": "official live webpage"
+    },
+    {
+      "formalization_status": "describes Lean formalization and separate audit",
+      "machine_checked_scope": "workflow only",
+      "peer_review_status": "not a publication",
+      "source_id": "SRC-CC-METHOD",
+      "source_type": "official methodology webpage"
+    },
+    {
+      "formalization_status": "Lean artifact included",
+      "machine_checked_scope": "narrow modular/residue obstruction",
+      "peer_review_status": "repository not peer review",
+      "source_id": "SRC-TULI-REPO",
+      "source_type": "Git repository"
+    },
+    {
+      "formalization_status": "not proof-assistant formalization",
+      "machine_checked_scope": "published finite computation n < 2^71",
+      "peer_review_status": "peer-reviewed-journal-article",
+      "source_id": "SRC-BARINA-PAPER",
+      "source_type": "journal article PDF"
+    },
+    {
+      "formalization_status": "not formalization",
+      "machine_checked_scope": "finite verifier implementation",
+      "peer_review_status": "repository supporting a peer-reviewed finite result",
+      "source_id": "SRC-BARINA-CODE",
+      "source_type": "Git repository"
+    },
+    {
+      "formalization_status": "not formalization",
+      "machine_checked_scope": "logarithmic-density almost-all theorem",
+      "peer_review_status": "peer-reviewed status not asserted by this packet",
+      "source_id": "SRC-TAO",
+      "source_type": "author/arXiv paper"
+    },
+    {
+      "formalization_status": "not formalization",
+      "machine_checked_scope": "natural-density stopping-time result",
+      "peer_review_status": "peer-reviewed historical journal article",
+      "source_id": "SRC-TERRAS",
+      "source_type": "journal paper"
+    },
+    {
+      "formalization_status": "not formalization",
+      "machine_checked_scope": "linear-form lower bounds with hypotheses",
+      "peer_review_status": "peer-reviewed journal article",
+      "source_id": "SRC-LAURENT",
+      "source_type": "journal paper"
+    },
+    {
+      "formalization_status": "not formalization",
+      "machine_checked_scope": "survey only",
+      "peer_review_status": "peer-reviewed survey provenance",
+      "source_id": "SRC-LAGARIAS",
+      "source_type": "historical survey page"
+    }
+  ],
+  "schema_version": 1
+}

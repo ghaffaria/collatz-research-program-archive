@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "id": "LPG-R06-A-ROOTED-ADJACENT-Q-GCD-TRANSFER",
+      "reason": "Common-prime content substitutes to q_r and c_r, so two adjacent gaps are not essential and no descent follows.",
+      "witness": "Exact transfer identity; m=16k+11 gives gcd(q_1,q_2)=2; q_3,q_4=(114,74) for (34,47)."
+    },
+    {
+      "id": "LPG-R06-B-SIGNED-CONSECUTIVE-DELTA-PRIME-DIFFERENCE-LAW",
+      "reason": "A genuine pair law only restricts a common odd prime; it neither forces one nor uses tag_0 or yields a rank.",
+      "witness": "m=16k+11 gives delta=(8k+6,-6k-4), gcd 2; repeated (34,47) peaks also have odd gcd one."
+    },
+    {
+      "id": "LPG-R06-C-PRIME-NORMALIZED-ROOTED-GAP-DESCENT",
+      "reason": "Local gap division is exact but does not decode another target trajectory and leaves the proposed well-founded measure without a valid target card.",
+      "witness": "The new affine constant is [1+(ell-1)(2^b-3)x_0]/ell, not 1; ell cannot divide x_0."
+    },
+    {
+      "id": "LPG-R06-D-P-DEPENDENT-VALUATION-ORDER-SIGNATURE",
+      "reason": "Finite signature loses magnitudes/lifts; adding them restores the source. Tag and prime data give no well-founded order.",
+      "witness": "7/23 collision, 2^N-1 unbounded prefixes, and the exact-or-lossless dilemma."
+    },
+    {
+      "id": "ALIAS-R06-ROOTED-TWO-GAP-IDEAL",
+      "reason": "Dropped by duplicate-family test: (q_r,q_(r+1)) ideal content is exactly LPG-A gcd transfer.",
+      "witness": "Odd ideal content equals gcd(oddpart(q_r),oddpart(c_r))."
+    },
+    {
+      "id": "ALIAS-R06-LOCAL-PEAK-PRIME-RANK",
+      "reason": "Dropped by duplicate-family test: sign-filtering LPG-B at delta_r>0>delta_(r+1) does not alter its prime law or bridge.",
+      "witness": "Parametric m=16k+11 and (34,47) peaks have gcd 2."
+    },
+    {
+      "id": "ALIAS-R06-FIXED-PRIME-RESIDUE-AUTOMATON",
+      "reason": "Dropped by duplicate-family test: fixed-prime truncation is a lossy projection of LPG-D and full lift restores LPG-D/source.",
+      "witness": "2^N-1 and 7/23 defeat bounded local state."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

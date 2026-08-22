@@ -1,0 +1,333 @@
+{
+  "integrity_does_not_imply_mathematical_truth": true,
+  "retrieval_cutoff_utc": "2026-08-13T08:45:39Z",
+  "run_id": "20260813T084539Z__KB__literature-refresh__chang-v6-crosswalk__r01",
+  "schema_version": "collatz-literature-source-manifest/v1",
+  "source_count": 12,
+  "sources": [
+    {
+      "audit_status": "independent audits complete; overall incomplete",
+      "authors_or_owner": "Edward Y. Chang",
+      "claimed_results": [
+        "630 author-described results",
+        "29 paradigms",
+        "explicitly not a Collatz proof"
+      ],
+      "commit_or_version": "v6",
+      "formalization_status": "no proof-assistant formalization identified",
+      "known_limitations": [
+        "multiple P0/P1 claim defects",
+        "about 1014 claimed scripts absent from source bundle"
+      ],
+      "license": "arXiv distribution terms; reuse not inferred",
+      "local_path": "00_input/local/2603.11066v6.pdf",
+      "machine_checked_scope": "none from PDF alone",
+      "peer_review_status": "not-peer-reviewed-preprint",
+      "publication_or_revision_date": "2026-04-22",
+      "reproducibility_status": "reproducibility unavailable for unpublished scripts",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "d53cdec3aa8d744b51d5893ce21be0096fb4619218fb27a8ba8dba7bdaa4c215",
+      "size_bytes": 6639348,
+      "source_id": "SRC-CHANG-V6-PDF",
+      "source_type": "arXiv preprint PDF",
+      "title": "Exploring Collatz Dynamics with Human-LLM Collaboration",
+      "url": "https://arxiv.org/abs/2603.11066v6",
+      "usable_scope": "claim-discovery and scoped local algebra after audit"
+    },
+    {
+      "audit_status": "inventory verified",
+      "authors_or_owner": "Edward Y. Chang",
+      "claimed_results": [
+        "one TeX manuscript and figures"
+      ],
+      "commit_or_version": "v6",
+      "formalization_status": "TeX source, not formalization",
+      "known_limitations": [
+        "no supporting scripts in bundle"
+      ],
+      "license": "arXiv distribution terms",
+      "local_path": "00_input/local/2603.11066v6.tar",
+      "machine_checked_scope": "none",
+      "peer_review_status": "not-peer-reviewed-preprint",
+      "publication_or_revision_date": "2026-04-22",
+      "reproducibility_status": "source bytes frozen",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "815f9ce9c46c0962c2ac8ebbc2afa39a8f8d6d92562c7affe3ee80fe1b20fd8d",
+      "size_bytes": 4382185,
+      "source_id": "SRC-CHANG-V6-SOURCE",
+      "source_type": "arXiv source archive",
+      "title": "arXiv source bundle for 2603.11066v6",
+      "url": "https://export.arxiv.org/e-print/2603.11066v6",
+      "usable_scope": "exact statement/provenance audit"
+    },
+    {
+      "audit_status": "claim-by-claim re-sourcing required",
+      "authors_or_owner": "user",
+      "claimed_results": [
+        "source leads and comparison suggestions"
+      ],
+      "commit_or_version": null,
+      "formalization_status": "not-applicable",
+      "known_limitations": [
+        "not independent evidence"
+      ],
+      "license": "user-provided",
+      "local_path": "00_input/local/user-source-guide.txt",
+      "machine_checked_scope": "none",
+      "peer_review_status": "not-applicable",
+      "publication_or_revision_date": "2026-08-13",
+      "reproducibility_status": "hash-pinned",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "f7fc549961da8b48df1109cf4dec6a870f226ef1884bc154160078daf9520bd6",
+      "size_bytes": 15659,
+      "source_id": "SRC-USER-GUIDE",
+      "source_type": "discovery guide",
+      "title": "User-supplied Collatz literature report",
+      "url": null,
+      "usable_scope": "navigation only"
+    },
+    {
+      "audit_status": "status/provenance checked",
+      "authors_or_owner": "Collatz Challenge",
+      "claimed_results": [
+        "1/367 formalized",
+        "4 being formalized",
+        "6 ready to audit",
+        "0 being audited",
+        "375 literature entries"
+      ],
+      "commit_or_version": "live snapshot",
+      "formalization_status": "project formalization index",
+      "known_limitations": [
+        "counts are time-sensitive",
+        "site acceptance is not automatic theorem truth"
+      ],
+      "license": "site terms not determined",
+      "local_path": "00_input/web/ccchallenge-home.html",
+      "machine_checked_scope": "site reports formalization workflow status",
+      "peer_review_status": "not a publication",
+      "publication_or_revision_date": "2026-08-13 snapshot",
+      "reproducibility_status": "HTML snapshot frozen",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "da078f658537437620e194673b7cc02235ad98c37c48b85bee9f9d5e8e52bbca",
+      "size_bytes": 2300718,
+      "source_id": "SRC-CC-HOME",
+      "source_type": "official live webpage",
+      "title": "Collatz Challenge live index",
+      "url": "https://ccchallenge.org/",
+      "usable_scope": "dated status snapshot"
+    },
+    {
+      "audit_status": "method checked",
+      "authors_or_owner": "Collatz Challenge",
+      "claimed_results": [
+        "formalization then independent audit then acceptance"
+      ],
+      "commit_or_version": "live snapshot",
+      "formalization_status": "describes Lean formalization and separate audit",
+      "known_limitations": [
+        "workflow does not validate any particular claim by itself"
+      ],
+      "license": "site terms not determined",
+      "local_path": "00_input/web/ccchallenge-method.html",
+      "machine_checked_scope": "workflow only",
+      "peer_review_status": "not a publication",
+      "publication_or_revision_date": "2026-08-13 snapshot",
+      "reproducibility_status": "HTML snapshot frozen",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "a57f79eb894afd44ea1681471fd0a509ca0e92136ce0511a9c5257fa4e98d3b5",
+      "size_bytes": 31927,
+      "source_id": "SRC-CC-METHOD",
+      "source_type": "official methodology webpage",
+      "title": "Collatz Challenge method",
+      "url": "https://ccchallenge.org/method",
+      "usable_scope": "governance prior art"
+    },
+    {
+      "audit_status": "independent code/Lean audit complete",
+      "authors_or_owner": "Tulio Marchetto",
+      "claimed_results": [
+        "Python computational lab",
+        "Lean CollatzObstruction artifact"
+      ],
+      "commit_or_version": "0fbb610e524101d1ad9ab413b61b223e57636e5c",
+      "formalization_status": "Lean artifact included",
+      "known_limitations": [
+        "exact Lean 4.24.0 unavailable",
+        "default build excludes Modular.lean Real/log theorem"
+      ],
+      "license": "MIT",
+      "local_path": "00_input/repo-pins/tuliomarchetto-README.md",
+      "machine_checked_scope": "narrow modular/residue obstruction",
+      "peer_review_status": "repository not peer review",
+      "publication_or_revision_date": "2026-07-18 commit",
+      "reproducibility_status": "Python replay complete; exact-pin Lean replay failed",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "4e7d17e036d9d80dd4f91831d669566131c9495d5ebc6881ea87808f8d90f493",
+      "size_bytes": 19638,
+      "source_id": "SRC-TULI-REPO",
+      "source_type": "Git repository",
+      "title": "tuliomarchetto/collatz",
+      "url": "https://github.com/tuliomarchetto/collatz",
+      "usable_scope": "local no-go and reproducibility evidence"
+    },
+    {
+      "audit_status": "certificate verdict reproducibility-failure for full claim",
+      "authors_or_owner": "David Barina",
+      "claimed_results": [
+        "finite verification below 2^71"
+      ],
+      "commit_or_version": "version of record",
+      "formalization_status": "not proof-assistant formalization",
+      "known_limitations": [
+        "not universal",
+        "full computation not locally replayed"
+      ],
+      "license": "CC BY 4.0",
+      "local_path": "00_input/primary-pdfs/barina-2025-2pow71.pdf",
+      "machine_checked_scope": "published finite computation n < 2^71",
+      "peer_review_status": "peer-reviewed-journal-article",
+      "publication_or_revision_date": "2025-05-02",
+      "reproducibility_status": "published method/code inspected; full run not independently replayed",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "764fd732ad79545e71440f74bf738bf315b479eb404f68bae2c3b109785a5d06",
+      "size_bytes": 862781,
+      "source_id": "SRC-BARINA-PAPER",
+      "source_type": "journal article PDF",
+      "title": "Improved verification limit for the convergence of the Collatz conjecture",
+      "url": "https://link.springer.com/article/10.1007/s11227-025-07337-0",
+      "usable_scope": "finite empirical boundary only"
+    },
+    {
+      "audit_status": "independent code audit complete",
+      "authors_or_owner": "David Barina",
+      "claimed_results": [
+        "CPU/GPU distributed finite verification code"
+      ],
+      "commit_or_version": "326638d25c11f5849e9a7dc029f68fcf65afef79 (paper-cited 53c2a0608075d6fe3f10cc6eeeaf50e400c86338)",
+      "formalization_status": "not formalization",
+      "known_limitations": [
+        "upstream drift after cited commit",
+        "missing full completion maps and external sieve pin"
+      ],
+      "license": "MIT",
+      "local_path": "00_input/repo-pins/xbarin02-README.md",
+      "machine_checked_scope": "finite verifier implementation",
+      "peer_review_status": "repository supporting a peer-reviewed finite result",
+      "publication_or_revision_date": "2026-08-10 commit",
+      "reproducibility_status": "small blocks replayed only",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "74623d1284741b1e8ae4a4336329e34c5c63d8fc8a84f04dac4cc414e2d28e5d",
+      "size_bytes": 1320,
+      "source_id": "SRC-BARINA-CODE",
+      "source_type": "Git repository",
+      "title": "xbarin02/collatz",
+      "url": "https://github.com/xbarin02/collatz",
+      "usable_scope": "implementation/reproduction analysis"
+    },
+    {
+      "audit_status": "scope checked",
+      "authors_or_owner": "Terence Tao",
+      "claimed_results": [
+        "almost all in logarithmic density attain almost bounded values"
+      ],
+      "commit_or_version": "arXiv source",
+      "formalization_status": "not formalization",
+      "known_limitations": [
+        "not universal convergence"
+      ],
+      "license": "source terms",
+      "local_path": "00_input/primary-pdfs/tao-1909.03562.pdf",
+      "machine_checked_scope": "logarithmic-density almost-all theorem",
+      "peer_review_status": "peer-reviewed status not asserted by this packet",
+      "publication_or_revision_date": "2019",
+      "reproducibility_status": "primary PDF frozen",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e",
+      "size_bytes": 1774306,
+      "source_id": "SRC-TAO",
+      "source_type": "author/arXiv paper",
+      "title": "Almost all orbits of the Collatz map attain almost bounded values",
+      "url": "https://arxiv.org/abs/1909.03562",
+      "usable_scope": "distributional prior art"
+    },
+    {
+      "audit_status": "scope checked",
+      "authors_or_owner": "Riho Terras",
+      "claimed_results": [
+        "density-one finite stopping-time result"
+      ],
+      "commit_or_version": "official PDF",
+      "formalization_status": "not formalization",
+      "known_limitations": [
+        "not universal convergence"
+      ],
+      "license": "publisher terms",
+      "local_path": "00_input/primary-pdfs/terras-1976.pdf",
+      "machine_checked_scope": "natural-density stopping-time result",
+      "peer_review_status": "peer-reviewed historical journal article",
+      "publication_or_revision_date": "1976",
+      "reproducibility_status": "primary PDF frozen",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "2b9c296a05541c5b52f63482a09982519546eba36f581bddd853af6ca014bf89",
+      "size_bytes": 646395,
+      "source_id": "SRC-TERRAS",
+      "source_type": "journal paper",
+      "title": "A stopping time problem on the positive integers",
+      "url": "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/30/3/100573/a-stopping-time-problem-on-the-positive-integers",
+      "usable_scope": "distributional prior art"
+    },
+    {
+      "audit_status": "independent arithmetic audit incomplete",
+      "authors_or_owner": "Michel Laurent",
+      "claimed_results": [
+        "explicit lower bounds; table includes 25.2 for one parameter choice"
+      ],
+      "commit_or_version": "official PDF",
+      "formalization_status": "not formalization",
+      "known_limitations": [
+        "Chang omits citation and hypotheses/specialization"
+      ],
+      "license": "publisher terms",
+      "local_path": "00_input/primary-pdfs/laurent-2008.pdf",
+      "machine_checked_scope": "linear-form lower bounds with hypotheses",
+      "peer_review_status": "peer-reviewed journal article",
+      "publication_or_revision_date": "2008",
+      "reproducibility_status": "primary source frozen; Chang bridge not reproduced",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1",
+      "size_bytes": 255863,
+      "source_id": "SRC-LAURENT",
+      "source_type": "journal paper",
+      "title": "Linear forms in two logarithms and interpolation determinants II",
+      "url": "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/133/4/82485/linear-forms-in-two-logarithms-and-interpolation-determinants-ii",
+      "usable_scope": "potential imported bound after exact specialization"
+    },
+    {
+      "audit_status": "bibliographic context only",
+      "authors_or_owner": "Jeffrey C. Lagarias",
+      "claimed_results": [
+        "historical map and literature survey"
+      ],
+      "commit_or_version": "web snapshot",
+      "formalization_status": "not formalization",
+      "known_limitations": [
+        "not a proof and not source for Chang-specific bridges"
+      ],
+      "license": "publisher/author terms",
+      "local_path": "00_input/web/lagarias-1985.html",
+      "machine_checked_scope": "survey only",
+      "peer_review_status": "peer-reviewed survey provenance",
+      "publication_or_revision_date": "1985",
+      "reproducibility_status": "snapshot frozen",
+      "retrieval_date": "2026-08-13T08:45:39Z",
+      "sha256": "5fd6d7318b66a1387470cd068f3cbd0e7e5fcd6349a452bbe8103263647a4d1a",
+      "size_bytes": 2920,
+      "source_id": "SRC-LAGARIAS",
+      "source_type": "historical survey page",
+      "title": "The 3x+1 problem and its generalizations",
+      "url": "https://cecas.clemson.edu/~rsimms/neural/lagarias.html",
+      "usable_scope": "terminology/prior-art context"
+    }
+  ]
+}

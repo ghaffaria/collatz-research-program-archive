@@ -1,0 +1,222 @@
+{
+  "assumptions": [
+    "Prompt-locked exact odd-only cyclic-return semantics, q/c affine equations, cancellation signs/zeros/units/kappa, d/B numerators, tag_0, terminal/proper-power/rotation/C2 typing, and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r13 package is the immediate mathematical handoff; r01-r13 claims remain at exact scopes and statuses.",
+    "Prompt candidates and diagnostic prefixes are not assumed integer returns; universal mechanisms are tested conditionally on an in-scope exact return, and non-return examples attack only claimed derivations from weaker source data.",
+    "No Baker/Matveev/linear-form theorem is imported: no exact sourced statement, constants, provenance, or independent audit was supplied. Elementary rational and logarithmic inequalities are recorded author-side only.",
+    "All r14 calculations and derivations are discovery-side observations, candidate lemmas, obstructions, or author-side REF route decisions pending independent review."
+  ],
+  "bridge_deficits": [
+    "The strongest exact cyclic Archimedean identity ignores integer-prime cancellation provenance; its exact lower and upper bounds combine into a compatible size bound rather than a contradiction.",
+    "Local alpha=-U/V gaps have only height-sized elementary lower bounds and no source-enforced upper proximity; cancellation depth is divisibility of U+V, not automatically Archimedean smallness.",
+    "Product formulas and projective heights are identities after primitive normalization; unnormalized separations are rescaling artifacts.",
+    "Cross-position ratios lack source-enforced nonvanishing, multiplicative independence, proximity to one, fixed algebraic degree/height controls, and an exact theorem with checked constants.",
+    "All effective theorem labels remain unavailable at the required fully stated/provenance-checked scope; no exact lower>upper certified margin exists for arbitrary finite unbounded p.",
+    "No candidate replays all affine transitions, integrality, positivity, original-minimum tag, exceptions, and a target-preserving well-founded decoder."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R14-01-CYCLIC-ARCHIMEDEAN-MULTIPLIER-IDENTITY: every typed exact nonterminal cyclic return satisfies 2^A/3^p=product_r(1+1/(3x_r)) and A log 2-p log 3=sum_r log(1+1/(3x_r)). Candidate-complete author-side algebraic identity; cancellation-prime data and tag_0 are not needed for the equality.",
+    "LEM-C-UFR-R14-02-ELEMENTARY-COMPATIBLE-SEPARATION-BOUND: d>0 gives A log 2-p log 3>=d/2^A>=2^{-A}; original-minimum typing gives the upper bound <=p/(3m), hence m<=p*2^A/3. Candidate-complete author-side necessary inequality; it is compatible, not contradictory, and supplies no uniform rejection.",
+    "LEM-C-UFR-R14-03-LOCAL-CANCELLATION-RATIO-EXACT-GAP: on each nonzero opposite-sign branch, alpha=-U/V satisfies |1-alpha|=ell^kappa|w|/|V| and therefore >=1/|V| when alpha!=1. Candidate-complete exact rational identity/lower bound; its scale is already the source height and no stronger source upper bound was derived.",
+    "LEM-C-UFR-R14-04-PRODUCT-FORMULA-NON-SEPARATION-BARRIER: projective Q heights and cross-position rational product formulas exactly balance places but do not create an incompatible sign or margin; primitive normalization removes scale artifacts while leaving the source equations satisfiable. Candidate obstruction, no target closure.",
+    "BR-UFR-R14-05-HEIGHT-SEPARATION-TO-UNIFORM-REJECTION remains open: OBL-UFR-R14-01 AND OBL-UFR-R14-02 AND OBL-UFR-R14-03 would reach the program cut only if the identical normalized source object had a certified strict lower>upper margin and the margin replayed an internal contradiction or well-founded target lift. No r14 card closes those premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R14-PRIME-CANCELLATION-ARCHIMEDEAN-LOCAL-HEIGHT-SEPARATION-OBSTRUCTION": "author-side REF for four exact r14 representations; hypothesis class not universally refuted",
+    "LEM-C-UFR-R14-01/02/03": "candidate-complete author-side algebraic/inequality scopes; no target closure",
+    "LEM-C-UFR-R14-04": "candidate non-separation barrier; independent audit absent",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches": "open",
+    "OBL-UFR-R14-01/02/03": "open at required total/universal/target-connection scopes"
+  },
+  "excluded_scope": [
+    "Any height object, place set, normalization, sign branch, or algebraic number selected after observing future return, target rejection, full-core membership, minimum truth beyond tag_0, desired margin, or solver output.",
+    "Any theorem label without exact constants, exception list, nonzero/independence/degree/height/coefficient hypotheses, provenance, and line-by-line source map.",
+    "S-unit/support, character/reciprocity, involution/parity, Hall/capacity/flow, rank/determinant/forest, additive-charge, or target-language aliases.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation, and root release.",
+    "Promotion of bounded diagnostics, rational anti-generalizations, exact arithmetic, hashes, package validation, or agent agreement to a universal conclusion."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-HEIGHT-NORMALIZATION",
+      "predicate": "Exact Q replay of (1,2,2) and rotations has d=5 and m=23/5,37/5,29/5, with q/c pairs [(0,28/5),(14/5,-18/5),(6/5,-18/5)], [(0,-32/5),(-8/5,-32/5),(-14/5,42/5)], and [(0,-24/5),(-6/5,34/5),(8/5,-24/5)]. Denominator clearing and projective rescaling change unnormalized local terms but not primitive heights. Cyclic multiplier identities persist without integer-prime essentiality; rational cards are anti-generalizations, not target witnesses.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-TAG-ARCHIMEDEAN-ORIENTATION",
+      "predicate": "Exact Q replay of (1,1,3) rotations has d=5 and m=19/5,31/5,49/5. Cyclic multiplier/product-formula quantities survive rerooting, while which position could carry original-minimum orientation changes. Thus tag_0 may justify x_r>=m only for an actual typed minimum; it cannot manufacture a strict height margin or make cancellation provenance essential.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-SOURCE-BEFORE-FUTURE-DATA",
+      "predicate": "For m=16k+11, q=(0,8k+6,2k+2), c=(16k+12,-16k-10), the second exact prefix equation is 4q_2=3q_1+c_1. Ratios and cross determinants vary with unbounded k; no source-only pre-future upper proximity or fixed coefficient-height theorem follows. Choosing k=ell-1 also creates arbitrary odd ell in q_2 outside the input factors. Prefixes are not returns, so this attacks the proposed hypothesis map rather than Collatz.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-EXACT-HEIGHT-DIAGNOSTIC",
+      "predicate": "Exact 34-step odd-only replay from 47 ends at 23 with q_34=-24 and is not a return. Its nonzero q support is {2,3,5,7,11,13,17,19,29,31,37,43,53,59,101,131,139,167,193,199,397}; c takes 48,-46,-234,-610 with support {2,3,5,13,23,61}. Local cancellation and output ratios vary across many primes. No numerical logarithmic sign is used: every sign/nonzero comparison is exact rational arithmetic, so there is no uncertified decimal margin to promote. Complete retention supplies no uniform lower>upper conflict.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-COEFFICIENT-HEIGHT-GROWTH",
+      "predicate": "For m=2^N-1 through the valuation-one prefix, q_j=2^(N-j)(3^j-2^j). Source numerators, denominators, prime supports, and logarithmic heights grow with N and j; fixed constants, bounded exception tables, or coefficient heights independent of p/N are unavailable. The family supplies arbitrarily long valid prefixes, not cyclic returns, and defeats any alleged uniform margin whose lower-bound constants ignore source-height growth.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-LOCAL-HEIGHT-DECODER",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1) and early cancellation structure but next valuations diverge (2 versus 5). Five-step q supports are {2,3,5} versus {2,3,5,11}, and c supports {2,3,5,17} versus {2,3,11,37,149}. A bounded local-height encoder collides incompatible lifts; retaining all later source data repairs losslessness but erases theorem advantage and gives no smaller-target decoder.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ZERO-DEPENDENCE-C2",
+      "predicate": "Terminal (2) and proper power (2,2)->(2) have q=0 and c=0 at their terminalized boundaries, so local ratios/logarithms are undefined. Same-sign terms, U+V=0, beta=0, beta=1, multiplicative dependence, repeated/single-prime cases, rotations, all-ones prefixes, and C2 empty/nonempty branches require separate types. Omitting them invalidates, rather than completes, an effective lower-bound theorem.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-DELETION-NORMALIZATION-MARGIN-ANTI-ALIAS-SUITE",
+      "predicate": "A loses its object when cancellation/place data are deleted but survives deletion of tag_0 and has no cross-position target law. B survives deletion of cancellation provenance, integer-prime data, and local typing. C survives rational clearing/projective rescaling and has no quantitative theorem. D needs I1/I2 but not tag_0 or kappa. Removing an Archimedean lower bound leaves identities only; removing certified margin leaves no admissible strict inequality; removing exception handling invalidates all cards. Character/support/parity/capacity/rank/determinant/forest/charge aliases were excluded. No card passes all deletion, normalization, exact-margin, arbitrary-p, and target-lift predicates.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only AHL-R14-A/B/C/D, not every Archimedean, local-height, product-formula, Diophantine-approximation, or uniform-family mechanism.",
+    "The exact cyclic multiplier identity and compatible bounds are narrow author-side candidate lemmas; they do not force rejection, contradiction, or descent.",
+    "The 47, 7/23, 16k+11, and 2^N-1 traces are bounded or prefix diagnostics; rational words are anti-generalizations; none is an in-scope nontrivial exact-return counterexample.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that a product formula, local cancellation depth, elementary logarithmic bound, or named linear-form theorem creates a contradiction without identical-object bounds and a certified strict margin.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, agent agreement, Lean, or solver output is independent mathematical verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R14-01 remains open for a total reversible source-generated local/global height object with exact field, places, normalized absolute values, signs, zeros, units, denominators, ramification/projective scale, tag and exception semantics, and arbitrary-p totality.",
+    "OBL-UFR-R14-02 remains open for a fully stated effective Archimedean or linear-form lower bound whose every hypothesis is derived and whose certified exact lower bound exceeds a source upper bound on the identical normalized object using integer-prime data, tag_0, and two essential nonlocal dependencies.",
+    "OBL-UFR-R14-03 remains open for converting a genuine strict separation into an internal source contradiction or strictly smaller valid target under an explicit well-founded measure or typed terminal exception.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, N8, N1, N4, F1-X, F1, F0, and R remain open.",
+    "HYP-UFR-R15-PRIME-CANCELLATION-UNBOUNDED-CANCELLATION-PROFILE-WELL-QUASI-ORDER-EMBEDDING-OBSTRUCTION is only a proposed sibling for controller classification; it has no present evidence or route authority."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R14-01-SOURCE-GENERATED-LOCAL-GLOBAL-HEIGHT-OBJECT-CORRECTNESS",
+          "OBL-UFR-R14-02-UNAVOIDABLE-INTEGER-TAG-NONLOCAL-EFFECTIVE-HEIGHT-SEPARATION",
+          "OBL-UFR-R14-03-HEIGHT-SEPARATION-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r13 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package identity replay passed"
+      },
+      {
+        "id": "LEM-C-UFR-R14-01/02/03/04",
+        "status": "candidate-complete author-side identities and non-separation barriers; no target closure"
+      },
+      {
+        "id": "OBL-UFR-R14-01-SOURCE-GENERATED-LOCAL-GLOBAL-HEIGHT-OBJECT-CORRECTNESS",
+        "status": "open universally; author-side REF for AHL-R14-A/B/C/D as survivors"
+      },
+      {
+        "id": "OBL-UFR-R14-02-UNAVOIDABLE-INTEGER-TAG-NONLOCAL-EFFECTIVE-HEIGHT-SEPARATION",
+        "status": "open; no applicable full theorem plus certified incompatible margin"
+      },
+      {
+        "id": "OBL-UFR-R14-03-HEIGHT-SEPARATION-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+        "status": "open; no r14 target decoder or internal contradiction"
+      },
+      {
+        "id": "BR-UFR-R14-05-HEIGHT-SEPARATION-TO-UNIFORM-REJECTION",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "DEF-C. For each r and odd prime ell with nonzero 3q_r,c_r of opposite sign, let h=min(v_ell(3q_r),v_ell(c_r)), U=3q_r/ell^h, V=c_r/ell^h, kappa=v_ell(U+V), and alpha=-U/V in Q_{>0}; zero, same-sign, and U+V=0 events are separately typed. K_source=Q, |.|_infinity is usual and |z|_ell=ell^{-v_ell(z)}; places are infinity and all primes dividing numerator/denominator of alpha or 1-alpha, with omitted places contributing zero. h(alpha)=sum_v log max(1,|alpha|_v)=log max(|U/g|,|V/g|), g=gcd(U,V), and the product formula sum_v log|alpha|_v=0. I1 is incoming q_r with its signed prime digits; I2 is c_r=(3-2^b_r)m+1 with b_r and m provenance. Exact source law: |1-alpha|=|U+V|/|V|=ell^kappa |w|/|V| for integer w not divisible by ell. The strongest source-only Archimedean lower bound is the elementary height-sized |1-alpha|>=1/|V| when alpha!=1; no source upper bound strictly below it is forced. A Baker-type label would add no applicable theorem until nonzero/dependence/coefficients/heights/exceptions and constants are supplied, and those data grow with U,V. The 16k+11 family and the 47 trace show arbitrary output arithmetic rather than uniform proximity to one. Rescaling before primitive normalization changes the apparent gap; after normalization the exact identity is invariant and noncontradictory. Deleting cancellation provenance or place labels destroys the card, but deleting tag_0 does not; no two nonlocal cross-position dependencies or target decoder arise. First failed predicate: NO_SOURCE_DERIVED_UPPER_BOUND_AND_NO_CERTIFIED_LOWER_GREATER_THAN_UPPER. Author-side REF as a survivor, not a universal no-go; exact arithmetic is discovery evidence only.",
+      "id": "AHL-R14-A-LOCAL-CANCELLATION-RATIO-HEIGHT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "LEM-C candidate identity. For an exact nonterminal cyclic return, Z_source={x_0,...,x_(p-1),2^A/3^p}; K_source=Q; places for 2^A/3^p are infinity, 2, and 3 with normalized absolute values. Multiplying 2^(b_r)x_(r+1)=3x_r+1 gives 2^A/3^p=product_r(1+1/(3x_r)), hence L=A log 2-p log 3=sum_r log(1+1/(3x_r))>0. I1 is the cyclic endpoint/product telescoping; I2 is the full ordered state family with tag_0 and x_r>=m. Exact upper law L<=sum_r 1/(3x_r)<=p/(3m). Exact effective lower law needs no external theorem: d=2^A-3^p is a positive integer, so L=log(1+d/3^p)>=d/2^A>=2^{-A}. Combining yields only m<=p*2^A/3, an exact necessary bound compatible with arbitrary A,p and not a contradiction. A stronger linear-form theorem would still have coefficient-dependent bounds and no source lower bound on m that creates a uniform reversed inequality. Cancellation digits, integer-prime labels, U,V,kappa, and local place typing can all be deleted without changing this law, so required deletion tests fail despite tag_0 being used in the upper bound. Terminal (2), proper powers, and rotations need separate typing. First failed predicate: EXACT_BOUNDS_COMBINE_TO_A_COMPATIBLE_SIZE_BOUND_NOT_STRICT_INCOMPATIBILITY_AND_CANCELLATION_DATA_NONESSENTIAL. Candidate-complete author-side algebraic identities only; no target closure.",
+      "id": "AHL-R14-B-CYCLIC-ARCHIMEDEAN-MULTIPLIER-IDENTITY",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. With d=2^A-3^p>0 and exact cyclic numerators B_r=d x_r, use projective points z_r=[B_r:d m]=[x_r:m] in P^1(Q), primitive-normalized at all places. K_source=Q; places are infinity and primes dividing B_r d m; local height is log max(|B_r|_v,|dm|_v) with the standard Q normalization, and H_source is the corresponding projective height. I1 is exact-return integrality d|B_r for every r; I2 is original-minimum orientation x_r>m for 1<=r<p. The source gives z_0=[1:1] and for r>0 the Archimedean ratio x_r/m>1, while the product formula only balances numerator and denominator valuations. It supplies neither a uniform upper proximity to one nor a lower separation conflicting with source data. Any rational nonzero difference B_r-dm=d(x_r-m) has elementary size at least d, but its height grows with B_r and dm and the inequality is compatible. Clearing d or projectively rescaling preserves z_r and erases the claimed integer-prime cancellation provenance; retaining unnormalized scale makes the separation normalization-dependent. Rational (1,2,2) cards expose denominator-place behavior without integer returns, and rotations alter orientation while projective heights persist. First failed predicate: PRODUCT_FORMULA_IS_TAUTOLOGICAL_AND_NO_IDENTICAL_OBJECT_UPPER_LOWER_CONFLICT_EXISTS. Tag_0 and two dependencies type the object, but cancellation kappa is nonessential and no decoder/descent is furnished.",
+      "id": "AHL-R14-C-DENOMINATOR-NUMERATOR-PROJECTIVE-HEIGHT-BALANCE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. For distinct typed positions r,s with nonzero q_r,q_s,c_r,c_s and chosen positive sign branch, define beta_(r,s)=q_r c_s/(q_s c_r) in Q_{>0} and Lambda=log beta. K_source=Q; places are infinity and all primes in the four factors; local heights and h(beta) use primitive numerator/denominator normalization. I1 is the ordered r-block affine/cancellation data; I2 is the separately ordered s-block data. The exact numerator of 1-beta is D=q_s c_r-q_r c_s over q_s c_r. If D!=0, exact arithmetic gives |1-beta|>=1/|q_s c_r|, a height-sized lower bound; if D=0 then Lambda=0 and every nonzero linear-form theorem is inapplicable. The affine equations do not force an upper bound on |D| or |1-beta|, multiplicative independence is not established, signs and zeros vary, and theorem constants/heights consume any proposed gap. The 7/23 shared-prefix collision shows bounded local beta data do not decode future transitions; complete source retention restores distinction without quantitative advantage. Rescaling cancels only after exact primitive normalization. Deleting either I1 or I2 destroys beta, but integer-prime kappa and tag_0 are not essential to the lower bound, and no target lift follows. First failed predicate: CROSS_POSITION_SOURCE_DOES_NOT_FORCE_PROXIMITY_NONVANISHING_OR_A_CERTIFIED_INCOMPATIBLE_MARGIN. Author-side REF as survivor.",
+      "id": "AHL-R14-D-CROSS-POSITION-MULTIPLICATIVE-DETERMINANT-GAP",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for identity/package replay and r14 classification. Preserve r01-r14, the exact cyclic multiplier identity and compatible necessary bound, every normalization/height obstruction, and all open target nodes. Proposed genuinely different sibling for controller classification: HYP-UFR-R15-PRIME-CANCELLATION-UNBOUNDED-CANCELLATION-PROFILE-WELL-QUASI-ORDER-EMBEDDING-OBSTRUCTION, testing a source-faithful unbounded cancellation-profile embedding and minimal-bad-sequence reduction rather than local/global heights, linear forms, S-unit support, reciprocity, parity, capacity, rank, forest, determinant, or additive charge. Do not pause and do not route to compiler.",
+    "valid": true
+  }
+}

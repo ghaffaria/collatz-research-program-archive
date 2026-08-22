@@ -1,0 +1,116 @@
+{
+  "errors": [],
+  "schema_version": "collatz-p2-scout-validation/v1",
+  "scout_count": 6,
+  "scouts": [
+    {
+      "agent_message_count": 1,
+      "completed_external_action_items": 0,
+      "errors": [],
+      "lens_id": "number-theory-discrete-dynamics",
+      "memo_id": "P2-S01-v1",
+      "memo_markdown_words": 543,
+      "scout_id": "S01",
+      "status": "PASS",
+      "thread_id": "019fd139-0f09-7e12-a14e-6762fe17f6b2",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 141174,
+        "output_tokens": 5763,
+        "reasoning_output_tokens": 2682
+      }
+    },
+    {
+      "agent_message_count": 1,
+      "completed_external_action_items": 0,
+      "errors": [],
+      "lens_id": "dynamical-systems-lyapunov-termination",
+      "memo_id": "P2-S02-v1",
+      "memo_markdown_words": 517,
+      "scout_id": "S02",
+      "status": "PASS",
+      "thread_id": "019fd139-0f0d-7311-819c-edbdbd1bb31e",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 141194,
+        "output_tokens": 7874,
+        "reasoning_output_tokens": 4655
+      }
+    },
+    {
+      "agent_message_count": 1,
+      "completed_external_action_items": 0,
+      "errors": [],
+      "lens_id": "two-adic-modular-analysis",
+      "memo_id": "P2-S03-v1",
+      "memo_markdown_words": 643,
+      "scout_id": "S03",
+      "status": "PASS",
+      "thread_id": "019fd139-0f01-7191-bfa0-c3bcd6356214",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 141183,
+        "output_tokens": 5122,
+        "reasoning_output_tokens": 1850
+      }
+    },
+    {
+      "agent_message_count": 1,
+      "completed_external_action_items": 0,
+      "errors": [],
+      "lens_id": "graph-theory-inverse-trees",
+      "memo_id": "P2-S04-v1",
+      "memo_markdown_words": 707,
+      "scout_id": "S04",
+      "status": "PASS",
+      "thread_id": "019fd13c-d66a-7291-968a-11409914e30e",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 141148,
+        "output_tokens": 5720,
+        "reasoning_output_tokens": 2460
+      }
+    },
+    {
+      "agent_message_count": 1,
+      "completed_external_action_items": 0,
+      "errors": [],
+      "lens_id": "probability-drift-large-deviations",
+      "memo_id": "P2-S05-v1",
+      "memo_markdown_words": 606,
+      "scout_id": "S05",
+      "status": "PASS",
+      "thread_id": "019fd13c-d6cc-7b63-a0d5-e0d8ba2a8611",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 141172,
+        "output_tokens": 6360,
+        "reasoning_output_tokens": 2961
+      }
+    },
+    {
+      "agent_message_count": 1,
+      "completed_external_action_items": 0,
+      "errors": [],
+      "lens_id": "formal-methods-obligation-design",
+      "memo_id": "P2-S06-v1",
+      "memo_markdown_words": 672,
+      "scout_id": "S06",
+      "status": "PASS",
+      "thread_id": "019fd13c-d615-7b92-b77e-4a7a0261dd89",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 141189,
+        "output_tokens": 5806,
+        "reasoning_output_tokens": 2401
+      }
+    }
+  ],
+  "status": "PASS"
+}

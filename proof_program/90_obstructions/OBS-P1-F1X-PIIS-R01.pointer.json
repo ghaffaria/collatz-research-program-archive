@@ -1,0 +1,38 @@
+{
+  "schema_version": "collatz-obstruction-pointer/v1",
+  "pointer_id": "OBS-P1-F1X-PIIS-R01",
+  "status": "active-obstruction-set-with-one-unaudited-survivor",
+  "scope": "P1 F1-X positive-integer image separator triage r01. The entries reject the listed bounded, compactness, coarse-cylinder, distributional, and quantifier-losing mechanisms. They do not refute the exact-cylinder survivor, the remaining unbounded-excess cut, checkpoint totality, or F1-X.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/obstruction_ledger.json",
+    "size_bytes": 4594,
+    "sha256": "b0d850c67ae302a53a14bf0d26da87dcb19c722d3b1c12c0d9e018cae9aae2c6"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/08_manifest/manifest.json",
+    "sha256": "9951cb795b9298c2cb033415cd752978dbd45bf303616d3120625decb6307099"
+  },
+  "entry_ids": [
+    "OBSX-PIIS-R01-01",
+    "OBSX-PIIS-R01-02",
+    "OBSX-PIIS-R01-03",
+    "OBSX-PIIS-R01-04",
+    "OBSX-PIIS-R01-05",
+    "OBSX-PIIS-R01-06",
+    "OBSX-PIIS-R01-07",
+    "OBSX-PIIS-R01-08",
+    "OBSX-PIIS-R01-09",
+    "OBSX-PIIS-R01-10",
+    "OBS-PIIS-R01-11",
+    "OBS-PIIS-R01-12"
+  ],
+  "survivor_id": "R01-EXACT-CYLINDER-CARRY-EXCESS",
+  "survivor_status": "candidate-complete author-side; independent audit absent",
+  "decisive_open_cut": "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE",
+  "root_state": {
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open"
+  },
+  "recorded_at_utc": "2026-08-06T17:38:25Z"
+}

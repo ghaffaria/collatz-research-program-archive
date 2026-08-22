@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "peer_review_verified": false,
+      "source_id": "AC-S01",
+      "status": "PREPRINT",
+      "verification_basis": "arXiv abstract and version history"
+    },
+    {
+      "doi_status": "TO_BE_ASSIGNED_ON_SOURCE_PAGE",
+      "peer_review_verified": false,
+      "source_id": "AC-S02",
+      "status": "ONLINE_PRELIMINARY_ARTICLE",
+      "verification_basis": "article metadata and page text"
+    },
+    {
+      "peer_review_verified": false,
+      "source_id": "AC-S03",
+      "status": "WEB_VISUALIZATION",
+      "verification_basis": "site landing page"
+    }
+  ],
+  "schema_version": "collatz-publication-status-ledger/v1"
+}
+

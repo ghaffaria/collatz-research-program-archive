@@ -1,0 +1,224 @@
+{
+  "assumptions": [
+    "Prompt-locked raw/odd-only map semantics, exact cyclic candidate formulas, exact-return typing, q/c equations, cancellation signs/zeros/units/kappa, tag_0, terminal/proper-power/rotation/C2 types, and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r11 package is the immediate mathematical handoff; r01-r11 claims remain at exact scopes and statuses.",
+    "Prompt candidates are not assumed integral or returning; universal mechanisms are tested conditionally on an in-scope exact integer return.",
+    "The exact elementary Legendre-symbol definitions and displayed quadratic reciprocity correction are used only inside author-side candidate derivations; no external audit or proof verdict is imported.",
+    "All r12 computations and derivations are discovery-side observations, candidate lemmas, obstructions, or author-side REF decisions pending independent review."
+  ],
+  "bridge_deficits": [
+    "No exact-return theorem forces every required foreign-prime carrier to be a unit; zero symbols appear in source-computable bounded diagnostics and sparse branches lack two distinct primes.",
+    "Local ell-adic complementarity U+V=0 mod ell^j supplies no relation for the same carriers modulo a different actual prime q.",
+    "Quadratic reciprocity exactly rewrites the same product; no independent source law derived a conflicting nontrivial class from integrality, tag_0, and two separately essential nonlocal incidences.",
+    "The prime-label reciprocal cycle has theorem advantage only for prime congruences and discards the signed normalized-unit cancellation data required by the route.",
+    "Higher-character restriction loses actual primes/conductors and has no arbitrary-unbounded-p coverage or complete correction-factor theorem.",
+    "No character product replays the affine constant-one recurrence, integrality, positivity, original minimum, terminal/proper-power/rotation/C2 types, or decodes a strictly smaller valid target."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R12-01-TOTALIZED-LEGENDRE-FACTOR-RECIPROCITY: for odd prime q and nonzero signed integer z=(-1)^eps 2^a product_s s^nu, chi_q(z)=0 when q|z; otherwise chi_q(-1)^eps chi_q(2)^a product_(s!=q)(chi_s(q)(-1)^((s-1)(q-1)/4))^nu. Candidate-complete author-side exact transform, conditional on the explicitly stated elementary quadratic reciprocity law; no independent audit or target connection.",
+    "LEM-C-UFR-R12-02-ZERO-ABSORPTION-BARRIER: a product of totalized Legendre symbols lies in {0,+1,-1}; any nonunit carrier forces class 0, and deleting zero factors or restricting to a unit subset changes the typed object unless an independent source theorem justifies the restriction. Candidate-complete author-side monoid observation.",
+    "LEM-C-UFR-R12-03-IDENTICAL-PRODUCT-RECIPROCITY-BARRIER: a correctly applied reciprocity transform of a fully typed product evaluates the identical product. It cannot alone force a distinct class; any contradiction requires a separate exact-return source law with all correction factors retained. Candidate-complete author-side logical decomposition.",
+    "BR-UFR-R12-04-RECIPROCITY-TO-UNIFORM-REJECTION remains open: OBL-UFR-R12-01 AND OBL-UFR-R12-02 AND OBL-UFR-R12-03 would imply the program cut only with total typed carriers/incidences, an independent integer/tag/two-incidence source class distinct from the exact reciprocity class, and an internal contradiction or target-preserving descent. No r12 card closes these premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R12-PRIME-CANCELLATION-CROSS-PRIME-RECIPROCITY-SYMBOL-OBSTRUCTION": "author-side REF for five exact r12 representations; hypothesis class not universally refuted",
+    "LEM-C-UFR-R12-01/02/03": "candidate-complete author-side at exact narrow scopes; no target closure",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches": "open",
+    "OBL-UFR-R12-01/02/03": "open at required total/universal/target-connection scopes"
+  },
+  "excluded_scope": [
+    "Any character, carrier, incidence, orientation, or token subset chosen after desired symbol values, future return, target rejection, full-core membership, source-minimum truth beyond tag_0, or solver output.",
+    "Any zero-symbol deletion, fixed auxiliary prime alphabet/conductor/window, reciprocal-edge parity alias, logarithmic additive-charge rewrite, or Hall/rank/flow/determinant/forest/capacity deficit rewritten multiplicatively.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation, and root release.",
+    "Promotion of bounded diagnostics, rational anti-generalizations, exact arithmetic, hashes, package validation, or reciprocity theorem names to a universal conclusion."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-CROSS-PRIME-TOTALITY",
+      "predicate": "Exact replay of rotations of b=(1,2,2) gives cancellation-digit sizes 0,1,0; the sole nonempty rotation has one prime label ell=7 and therefore no directed incidence between distinct actual primes. Every proposed nontrivial cross-prime product is empty/identity, undefined, or obtained by adding forbidden auxiliary primes. Denominator-cleared rational shapes retain the local equations and expose failure of integer-prime and tag essentiality; these are anti-generalizations, not integer target witnesses.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-TAG-ORIENTATION",
+      "predicate": "Exact replay of rotations of b=(1,1,3) gives cancellation-digit sizes 1,0,0; the only digit is ell=5. Cyclic rerooting changes which card is nonempty but never supplies two actual changing primes or two nonlocal incidences. A reciprocity product cannot acquire a forced nontrivial class from tag orientation alone.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-NO-CROSS-PRIME-PREFIX",
+      "predicate": "For m=16k+11, q=(0,8k+6,2k+2) and c=(16k+12,-16k-10); at k=0 the first two steps create no positive odd-prime cancellation digit. Thus no local prefix theorem forces two separately essential cross-position/cross-prime incidences or a nontrivial source symbol. This is a prefix obstruction, not a return.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-CHARACTER-ZERO-DIAGNOSTIC",
+      "predicate": "Exact 34-step replay from 47 has 41 digits, 37 positive-kappa events, and 20 actual odd primes. For the deterministic next-distinct-prime U-transport X (41 incidences), Legendre values contain 8 zeros, 13 pluses, and 20 minuses, so the monoid product is 0. The normalized -U/V holonomy has 9 zeros, 17 pluses, 15 minuses, product 0. A reciprocal prime-label cycle has product -1 but discards U,V and cancellation depth. These are bounded non-return diagnostics only.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-NO-FIXED-CONDUCTOR",
+      "predicate": "For m=2^N-1 the first N-1 odd-only valuations are one. Fixed prime alphabets, conductors, residue windows, bounded incidence depth, bounded correction tables, and fixed character state cannot cover arbitrary finite unbounded p or the source-generated prime support. None of the r12 cards supplies an unbounded uniform source-class theorem.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-SYMBOL-DECODER",
+      "predicate": "Starts 7 and 23 share valuations (1,1) and first cancellation event (5,1,1), then next valuations diverge (2 versus 5). In five-step replay start 7 has only prime 5 and no cross-prime incidence, whereas start 23 has primes 5 and 11 and two cyclic cross-prime incidences. Bounded symbol decoders collide incompatible lifts; exact source retention repairs decoding without theorem advantage.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-REPEATED-PRIME-C2",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones, zero boundaries, and repeated/single-prime cards have D empty or no distinct-prime incidence. Empty products equal the identity and cannot force the required nontrivial source class or two essential incidences. Rotation, primitive/proper-power, terminal, and C2 empty/nonempty branches therefore require separate total typing and cannot be repaired with fabricated primes.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-EIGHT-DELETION-AND-ANTI-ALIAS-SUITE",
+      "predicate": "Across R12-A/B/C/D/E: deleting cancellation units defeats A/C/D but leaves B prime-label parity; deleting integer data is survived by rational clearing in B and leaves no source law elsewhere; deleting tag reroots or orientation-neutralizes the products; deleting I1 or I2 removes no independently forced factor because source forcing is absent; deleting cross-prime interaction or characters destroys the definitions but not a target theorem; deleting reciprocity signs makes transformed formulas invalid; retaining them yields equality, not a distinct class. No card passes all deletions, unit/zero typing, identical-product comparison, source forcing, and target lift.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only CRS-R12-A/B/C/D/E, not every multiplicative character, reciprocity invariant, cancellation method, or the target node.",
+    "The three narrow candidate lemmas are author-side transform/typing/logical results and do not force a source class or target contradiction.",
+    "The 47 and 7/23 computations and 16k+11 family are bounded/prefix obstructions; rational words are anti-generalizations; none is a full target counterexample.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that quadratic reciprocity by itself creates a contradiction; when correctly applied here it is an identical-product transform.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, agent agreement, Lean, or solver output is independent verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R12-01 remains open for a total source-computable cross-prime multiplicative symbol object with actual changing primes, signed normalized-unit carriers, all zero/nonunit/conductor/orientation cases, identical source/reciprocity products, arbitrary-p typing, and a decoder.",
+    "OBL-UFR-R12-02 remains open: every in-scope exact return must independently force a source class distinct from the exact reciprocity class using integer-prime data, tag_0, and two separately essential nonlocal incidences.",
+    "OBL-UFR-R12-03 remains open: turn a genuine mismatch into an internal source contradiction or strictly smaller valid target under an explicit well-founded measure or typed terminal exception.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, N8, N1, N4, F1-X, F1, F0, and R remain open.",
+    "HYP-UFR-R13-PRIME-CANCELLATION-S-UNIT-SUPPORT-ESCAPE-OBSTRUCTION is only a proposed sibling for controller classification; it has no present evidence or route authority."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R12-01-CROSS-PRIME-RECIPROCITY-SYMBOL-OBJECT-CORRECTNESS",
+          "OBL-UFR-R12-02-UNAVOIDABLE-INTEGER-TAG-NONLOCAL-RECIPROCITY-MISMATCH",
+          "OBL-UFR-R12-03-RECIPROCITY-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r11 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package identity replay passed"
+      },
+      {
+        "id": "LEM-C-UFR-R12-01/02/03",
+        "status": "candidate-complete author-side transform/zero/logical barriers; no target closure"
+      },
+      {
+        "id": "OBL-UFR-R12-01-CROSS-PRIME-RECIPROCITY-SYMBOL-OBJECT-CORRECTNESS",
+        "status": "open universally; author-side REF for CRS-R12-A/B/C/D/E"
+      },
+      {
+        "id": "OBL-UFR-R12-02-UNAVOIDABLE-INTEGER-TAG-NONLOCAL-RECIPROCITY-MISMATCH",
+        "status": "open universally; no r12 source-class forcing"
+      },
+      {
+        "id": "OBL-UFR-R12-03-RECIPROCITY-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+        "status": "open universally; no r12 target decoder/descent"
+      },
+      {
+        "id": "BR-UFR-R12-04-RECIPROCITY-TO-UNIFORM-REJECTION",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "D*=D, ordered by (r,ell,j) from tag_0. For each digit d choose e(d), the first later cyclic digit with Prime(e)!=Prime(d); X_A={(d,e(d))} when defined. Prime(d)=ell. Carrier z(d)=U_(ell,r), an exact signed normalized-unit integer at its own ell-level. For actual q=Prime(e), chi_q(a)=0 if q|a and otherwise the Legendre symbol a^((q-1)/2) in {+1,-1}. sigma(d,e)=chi_q(U_d), and R_source is the ordered product in the multiplicative monoid {0,+1,-1}; it is a group product only under a separately required all-carriers-unit theorem. Factor U_d=(-1)^eps 2^a product_s s^nu. R_reciprocity replaces each nonzero factor by chi_q(-1)^eps chi_q(2)^a product_(s!=q)[chi_s(q)(-1)^((s-1)(q-1)/4)]^nu, and is 0 when q|U_d. This is an exact same-product quadratic-reciprocity rewrite with every zero/sign factor retained. The 47 diagnostic has eight zero symbols; filtering them changes the typed product. Even on unit cards reciprocity returns the same class and no exact-return law forces a different nontrivial source class. Two separate incidences are not universally total on empty/single-prime branches. First failure: OBJECT_CORRECTNESS_UNIT_AND_INCIDENCE_TOTALITY_FALSE; independently SOURCE_CLASS_FORCING_FALSE and TARGET_LIFT_FALSE. DEF-C/LEM-C transform; author-side REF as survivor; computation non-TCB.",
+      "id": "CRS-R12-A-NEXT-DISTINCT-PRIME-LEGENDRE-TRANSPORT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Let P* be distinct actual primes occurring in D, ordered by the first tagged digit. For adjacent cyclic p_i,p_(i+1), X_B contains both directed incidences and z(p)=p. sigma(p,q)=chi_q(p), always a unit for p!=q. R_source=product_i chi_q(p)chi_p(q). The frozen reciprocity statement is chi_q(p)chi_p(q)=(-1)^((p-1)(q-1)/4), so R_reciprocity is exactly the corresponding correction-sign product on the identical paired-edge object. The 47 prefix gives -1 on this bounded cycle. However U,V, kappa levels, cancellation sides, and signed residues never enter the value: replacing each digit by its prime label leaves the mechanism unchanged. Orientation and tag rerooting also disappear because both directions are included. Thus cancellation provenance, tag_0, and two directed incidences are not separately essential, and the sign is congruence bookkeeping rather than an exact-return-forced contradiction. First failure: SIGNED_NORMALIZED_UNIT_CARRIER_REQUIREMENT_FALSE; also DELETE_CANCELLATION and DELETE_TAG fail, SOURCE_DISTINCT_CLASS_FALSE, TARGET_LIFT_FALSE. Exact QR identity candidate; author-side REF; non-TCB.",
+      "id": "CRS-R12-B-RECIPROCAL-PRIME-LABEL-CYCLE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "D*=D with the same source order. For each next-distinct-prime incidence (d,e), q=Prime(e) and the carrier is the exact ordered pair (U_d,V_d). Define sigma(d,e)=0 if q divides U_d V_d; otherwise chi_q(-U_d)*chi_q(V_d)^(-1). R_source is the ordered monoid product. The local cancellation fact ell^j | U_d+V_d gives this ratio class +1 only modulo the own prime ell=Prime(d), not modulo the changing foreign prime q. Applying multiplicativity and quadratic reciprocity to the numerator and denominator yields an exact factor rewrite R_reciprocity, but supplies no cross-position equality or forced class. The 47 diagnostic has nine zero factors and product 0; deleting zeros or restricting D* after observing unit status changes the object. First failure: FOREIGN_PRIME_SOURCE_LAW_FALSE; also UNIT_TOTALITY_FALSE, I1_I2_ESSENTIALITY_UNFORCED, and TARGET_CONNECTION_FALSE. Local complementarity anti-analogy recorded; author-side REF; non-TCB.",
+      "id": "CRS-R12-C-FOREIGN-PRIME-COMPLEMENT-RATIO-HOLONOMY",
+      "status": "REJECTED"
+    },
+    {
+      "description": "D*=D. Name I1(d)=(d,e_plus(d)), where e_plus is the next tagged digit at a distinct prime, and I2(d)=(d,e_minus(d)), the previous tagged digit at a distinct prime. Set X_D=X_U disjoint-union X_V. On X_U use z=U_d and sigma=chi_(Prime(e_plus))(U_d); on X_V use z=V_d and sigma=chi_(Prime(e_minus))(V_d). R_source is their ordered product with zero absorption. R_reciprocity factors every signed carrier and applies the exact Legendre reciprocity sign separately; the two products are identical by construction. Both incidence families are explicit but not separately essential: no exact-return equation connects a foreign-prime U character to the next digit or a foreign-prime V character to the previous digit, and removing either leaves another unforced product rather than destroying a contradiction. Zero symbols occur in bounded source data, while sparse cards have neither family. First failure: UNAVOIDABLE_INTEGER_TAG_TWO_INCIDENCE_SOURCE_CLASS_FALSE; also ZERO_TOTALITY, DELETE_I1/I2, and TARGET_LIFT fail. DEF-C; author-side REF; non-TCB.",
+      "id": "CRS-R12-D-TWO-FAMILY-U-V-RECIPROCITY-HOLONOMY",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For each actual prime q congruent 1 mod 4, choose the least primitive root g_q and define the computable quartic character chi4_q(g_q^a)=i^a, with chi4_q(0)=0. D* retains only digits whose target conductor prime q is 1 mod 4 and whose signed U carrier is a unit; X_E uses next/previous distinct eligible conductors as two incidence families. A quartic reciprocity transform additionally needs primary Gaussian associates and all ramified/sign/unit factors. The actual 47 prime set contains eleven primes congruent 3 mod 4 and nine congruent 1 mod 4; terminal, single-prime, and arbitrary cards may have no eligible conductor. Restricting to eligible primes silently drops source digits and does not characterize a total admissible image; no frozen exact-return law makes the omitted factors neutral. Extending to all odd primes is not this character and no higher reciprocity statement was derived for the full typed set. First failure: ARBITRARY_SOURCE_TOTALITY_AND_COVERAGE_FALSE; also CONDUCTOR_CORRECTION_INCOMPLETE, DELETION_ESSENTIALITY_UNPROVED, SOURCE_CLASS_FALSE, TARGET_LIFT_FALSE. Exploratory DEF-C stopped at semantic gate; author-side REF; non-TCB.",
+      "id": "CRS-R12-E-QUARTIC-ACTUAL-PRIME-CHARACTER-SUBSYSTEM",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for identity/package replay and r12 classification. Preserve r01-r12, all exact zero/unit/reciprocity obstructions, and every open target node. Proposed genuinely different sibling for controller classification: HYP-UFR-R13-PRIME-CANCELLATION-S-UNIT-SUPPORT-ESCAPE-OBSTRUCTION, testing a source-generated S-unit equation and primitive-divisor/support-escape law rather than characters, reciprocity, involution, parity, capacity, determinant, forest, or additive charge. Do not pause and do not route to compiler.",
+    "valid": true
+  }
+}

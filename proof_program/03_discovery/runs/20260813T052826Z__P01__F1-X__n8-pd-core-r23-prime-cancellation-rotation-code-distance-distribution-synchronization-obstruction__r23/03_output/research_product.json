@@ -1,0 +1,272 @@
+{
+  "assumptions": [
+    "The only conditional source is exactly the prompt-typed nonterminal odd-positive-integer cyclic return; no existence or absence assumption is promoted.",
+    "The fixed grammar uses ordinary exact integers/rationals and unit-cost Hamming or Levenshtein conventions stated on each card; no hidden padding or favorable alignment is allowed.",
+    "The r22 package and narrow NO_GO_MATHEMATICAL boundary are imported only through its identity-valid qualified-validator handoff.",
+    "No external coding theorem is imported; finite matrices and cut bounds use exact comparison and elementary edit operations only."
+  ],
+  "bridge_deficits": [
+    "No card makes exact recurrence, odd integrality, strict root and actual-prime cancellation indispensable to a nonartificial same-code metric restriction.",
+    "No exact source law with explicit constants forces lower separation, forbidden distances, low overlap, bounded lists, comma-free decoding or another predicate incompatible with the universal close-cut behavior.",
+    "Raw symbol Hamming distances depend on self-delimiting integer lengths, delimiters and cut alignment; parsed semantic projections lose exact decoder information.",
+    "Long valuation-one prefixes give constant parsed rotation distance and unbounded list size, defeating any argument based only on bounded local records; closure would need a new nonlocal theorem.",
+    "No coding theorem is imported with verbatim statement, provenance, metric/alphabet/length hypotheses, finite constants, equality cases and complete arbitrary-p source map; theorem_provenance=NOT_IMPORTED.",
+    "No same-code bounds cross: all generic Hamming/edit/list inequalities considered permit the observed distance distributions.",
+    "No collision, edit cost, Hamming weight, code length, overlap or list size decodes to a strictly smaller prompt-typed target under a standard well-founded measure."
+  ],
+  "bridge_lemmas": [
+    "OBS-R23-01-CANONICAL-FINITE-ALPHABET-SERIALIZATION: the Sigma={0,1,2,3} grammar and complete typed record table are total and exactly decodable for every finite prompt-typed source; candidate-complete definition audit, not a theorem advantage.",
+    "OBS-R23-02-EXACT-ROTATION-DISTANCE-DIAGNOSTICS: the displayed 122/113 raw Hamming, edit and parsed-field matrices are exact finite diagnostics; they show no incompatible bounds.",
+    "LEM-C-UFR-R23-03-ONE-DEFECT-ROOTED-ROTATION-LIST: one root marker plus one exceptional valuation gives p parsed rotations pairwise distance 4 and list size p at radius 4; scoped obstruction for long valid prefixes, not closed cycles.",
+    "LEM-C-UFR-R23-04-ADJACENT-RECORD-CUT-EDIT-BOUND: d_edit(R_0...R_(p-1),R_1...R_(p-1)R_0)<=2|R_0| and therefore some adjacent cut pair has relative distance at most 2/p; author-side candidate-complete elementary derivation.",
+    "OBS-R23-05-PRIME-INCIDENCE-DECODER-GAP: coarse prime incidence can be empty/constant while full typed records are lossless but metrically unconstrained.",
+    "BR-UFR-R23-06-CODE-CONFLICT-TO-FAMILY-REJECTION: candidate bridge schema requiring OBL-UFR-R23-01/02/03 jointly; all premises remain open and no survivor instantiates it."
+  ],
+  "claim_statuses": {
+    "CODE-R23-A": "REF by serialization/alignment artifacts, lossy semantic projection and constant-distance one-defect rotation lists",
+    "CODE-R23-B": "REF by universal adjacent-cut edit upper bound without an incompatible source lower bound or target decoder",
+    "CODE-R23-C": "REF by incidence decoder gap, constant/empty event tables, padding artifacts and absent prime-essential conflict",
+    "HYP-UFR-R23-PRIME-CANCELLATION-ROTATION-CODE-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-OBSTRUCTION": "REF at author-side scope of the three frozen cards; narrow zero-survivor result, not an independent verdict or universal coding-theory no-go",
+    "audit_route_authorized": "false",
+    "compiler_route_authorized": "false",
+    "integration_started": "false",
+    "machine_ready_obligation": "false",
+    "p3_admissible": "false",
+    "p3_started": "false",
+    "theorem_provenance": "NOT_IMPORTED for every external coding/list/synchronization theorem; displayed finite matrices and elementary cut bounds are candidate-derived"
+  },
+  "excluded_scope": [
+    "P2/P3 integration, compilation, certificate verification, independent audit, readiness assessment, formalization, proof-state mutation and root release.",
+    "Random codes, sampled distance distributions, asymptotic coding bounds, fixed-period/rate/distance searches, appended checksums/synchronization strings, private prime blocks and favorable cut selection.",
+    "Any claim that rational pseudocycles or nonclosed prefixes are positive-integer cycles, or that prefix rotation behavior is itself a closed-source theorem.",
+    "Any universal no-go for coding, synchronization, distance-distribution or list-decoding methods beyond CODE-R23-A/B/C as frozen."
+  ],
+  "falsifiers": [
+    {
+      "id": "F-R23-01-RATIONAL-122-AND-ROTATIONS",
+      "predicate": "For b=(1,2,2), d=5 and rational states (23,37,29)/5, the canonical state-record serialization has length 223. Its three record-cut rotations have raw-symbol Hamming matrix [[0,103,95],[103,0,105],[95,105,0]] and edit matrix [[0,44,44],[44,0,44],[44,44,0]], while the parsed (root,b) projection has off-diagonal distance 4. All are compatible; integrality is detected only by decoder validation, not by the metric. Rotations test root placement and show raw distance is grammar/alignment sensitive.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23-02-ROTATED-113-ROOT-LOSS",
+      "predicate": "For b=(1,1,3), d=5 and ordered rational states (19,31,49)/5, the length-223 raw rotations have Hamming matrix [[0,109,129],[109,0,113],[129,113,0]], edit off-diagonal 48, and parsed (root,b) off-diagonal 4. Unrooted valuation rotations have distance 2 although only one rooting has the minimum tag. Root/index fields separate words by label rather than recurrence; erasing them loses root recovery.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23-03-16K11-UNBOUNDED-LENGTH",
+      "predicate": "For every k>=0, m=16k+11 gives q=(0,8k+6,2k+2) and c=(16k+12,-16k-10) on the first two exact steps. Canonical integer and prime-event field lengths grow with log k and prime support may change. No fixed block length, rate, relative distance, radius, padding amount, or theorem constant follows from the source; choosing alignment after seeing future records is circular.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23-04-47-NONCLOSURE",
+      "predicate": "The exact odd-only trace from 47 has 34 steps to 23 rather than 47. Closure rejection occurs before a cyclic code is admitted. A near-return word, cut-distance table, or synchronization score from this trace is outside the exact source image and cannot support a cycle obstruction.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23-05-2NMINUS1-ONE-DEFECT-ROTATION-LIST",
+      "predicate": "For m=2^N-1 the first N valuations are 1. In the parsed rooted valuation stress word (root-bit,b) with one later exceptional valuation, all p=N+1 cyclic cuts are pairwise Hamming distance 4: two one-hot root disagreements plus two one-hot exceptional-position disagreements. Thus relative distance is 4/p and every radius-4 list contains all p cuts. Restoring full state/history makes the projection lossless only by adding unbounded serialization whose raw distance is encoding-dependent; closure would require a new theorem.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23-06-7-23-PREFIX-AND-PRIME-INCIDENCE-COLLISION",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1) but continue with valuations 2 and 5. Exact q/c odd-prime-support incidence for the displayed three records is [0,1,1] for 7, with rotation distances 2, and [1,1,1] for 23, with all rotation distances 0. Coarse incidence loses units, values and future decoding; restoring complete histories removes the collision but supplies no source-forced prime-essential separation.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23-07-EXCEPTION-BRANCH-SUITE",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones, rotations, zero/same-sign/terminal/undefined cancellation, repeated/single-prime, prime renaming, C2 empty/nonempty, boundary, small-period, delimiter and padding branches were tested. Rootless proper-power rotations coincide; root/index fields add only artifact distance; empty or time-constant prime tables collapse; no branch-complete code contradiction results.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23-08-DELETION-CIRCULARITY-ANTI-ALIAS",
+      "predicate": "Deleting source compiler, root/order, actual-prime typing, metric/distance distribution, separation, overlap/list side, uniform theorem/constants, artifact accounting, exception control, or target bridge separately destroys any implication. Removing coding vocabulary leaves only serialized recurrence, prefix matching/finite-state syntax, affine divisibility, prime labels or a code-statistic assertion, all presentation-only or r01-r22 aliases.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "The exact decoder is obtained by complete serialization; much of the semantic data do not participate nonartificially in the metric.",
+    "The one-defect rotation-list statement is an exact author-side candidate result about a valid unbounded prefix stress family, not a hypothetical closed nonterminal source.",
+    "The adjacent-cut edit bound applies to every concatenated record code and is an obstruction to separation, not a contradiction with source closure.",
+    "Exact diagnostic execution checked finite matrices and elementary formulas but is not independent mathematical verification.",
+    "No survivor, imported uniform theorem chain, finite machine-ready obligation, exact target descent, proof candidate, compiler route or audit route exists."
+  ],
+  "nonclaims": [
+    "No Collatz theorem, nontrivial-cycle absence, canonical-core emptiness, or root implication is established or refuted.",
+    "No theorem of coding theory, synchronization or list decoding is established, imported, or independently audited by this discovery package.",
+    "Validator acceptance and exact computation attest only package/diagnostic predicates, not mathematical correctness.",
+    "The zero-survivor decision concerns only CODE-R23-A/B/C and closes no program node."
+  ],
+  "open_obligations": [
+    "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER",
+    "OBL-UFR-R23-02-UNIFORM-SOURCE-FORCED-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-CONFLICT",
+    "OBL-UFR-R23-03-CODE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION",
+    "OBL-UFR-R22-01/02/03; OBL-UFR-R21-01/02/03; OBL-UFR-R20-01/02/03; OBL-UFR-R19-01/02/03 remain open.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION; OBL-PD-R01-CANONICAL-CORE-EMPTY; OBL-N8-R01-PERIODIC-DIVISIBILITY; OBL-N8-R01-APERIODIC-IMAGE; N8; N1; N4; F1-X; F1; F0; R."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER",
+          "OBL-UFR-R23-02-UNIFORM-SOURCE-FORCED-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-CONFLICT",
+          "OBL-UFR-R23-03-CODE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "semantics": "candidate AND implication; all premises remain open",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "OBS-R23-01-CANONICAL-FINITE-ALPHABET-SERIALIZATION",
+          "OBS-R23-02-EXACT-ROTATION-DISTANCE-DIAGNOSTICS",
+          "LEM-C-UFR-R23-03-ONE-DEFECT-ROOTED-ROTATION-LIST",
+          "LEM-C-UFR-R23-04-ADJACENT-RECORD-CUT-EDIT-BOUND",
+          "OBS-R23-05-PRIME-INCIDENCE-DECODER-GAP"
+        ],
+        "semantics": "author-side exact diagnostic and obstruction evidence only; no exact-cycle rejection or target implication",
+        "to": "r23 representation tournament"
+      },
+      {
+        "from": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "program edge remains open and is not established here",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      }
+    ],
+    "nodes": [
+      {
+        "dependencies": [],
+        "id": "OBS-R23-01-CANONICAL-FINITE-ALPHABET-SERIALIZATION",
+        "proposition": "The stated Sigma={0,1,2,3} grammar is total and self-delimiting for all finite source records; complete labels give exact decode/replay, but metric advantage is not implied.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [
+          "OBS-R23-01-CANONICAL-FINITE-ALPHABET-SERIALIZATION"
+        ],
+        "id": "OBS-R23-02-EXACT-ROTATION-DISTANCE-DIAGNOSTICS",
+        "proposition": "The frozen 122/113 Hamming/edit/parsed-field matrices follow by exact finite comparison and show compatibility rather than contradiction.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "LEM-C-UFR-R23-03-ONE-DEFECT-ROOTED-ROTATION-LIST",
+        "proposition": "A rooted parsed word with one root marker and one exceptional valuation has p rotations pairwise field-Hamming distance 4, relative distance 4/p and radius-4 list size p.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [
+          "OBS-R23-01-CANONICAL-FINITE-ALPHABET-SERIALIZATION"
+        ],
+        "id": "LEM-C-UFR-R23-04-ADJACENT-RECORD-CUT-EDIT-BOUND",
+        "proposition": "For every concatenated p-record word, some adjacent record-boundary rotations have edit distance at most 2|W|/p; no content assumption is used.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "OBS-R23-05-PRIME-INCIDENCE-DECODER-GAP",
+        "proposition": "Prime incidence may be empty or time-constant and loses values/units; full typed serialization restores decode but supplies no forced metric restriction.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER",
+        "proposition": "Produce a total exact compiler and decoder whose metric, root, recurrence, integrality and actual-prime semantics participate decisively rather than as external labels.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER"
+        ],
+        "id": "OBL-UFR-R23-02-UNIFORM-SOURCE-FORCED-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-CONFLICT",
+        "proposition": "Prove explicit incompatible same-code separation and overlap/list bounds for arbitrary finite unbounded p, encoded length, height and prime support, with imported theorem chain and exact checker.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER",
+          "OBL-UFR-R23-02-UNIFORM-SOURCE-FORCED-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-CONFLICT"
+        ],
+        "id": "OBL-UFR-R23-03-CODE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION",
+        "proposition": "Lift a same-code conflict or collision to all-source contradiction or strict descent to a smaller prompt-typed target under a standard well-founded measure.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R19/R20/R21/R22",
+        "proposition": "All previously preserved residue-sheaf, transfer-operator, semialgebraic/SOS and additive/Freiman obligations remain open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER",
+          "OBL-UFR-R23-02-UNIFORM-SOURCE-FORCED-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-CONFLICT",
+          "OBL-UFR-R23-03-CODE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "proposition": "Reject every prompt-typed nonterminal exact cyclic source or produce a strictly smaller valid standard target.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "proposition": "Canonical-core emptiness remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "proposition": "N8 periodic-divisibility branch remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "proposition": "N8 aperiodic-image branch remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "proposition": "Every downstream program target remains open; proof_candidate=none and root release is forbidden.",
+        "status": "open"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "REJECTED. Object: over fixed Sigma={0,1,2,3}, compile each exact source record using the frozen self-delimiting grammar and form the p record-boundary rotations C_A, retaining cut multiplicity and original root/index fields. All raw words contain the same record multiset and have equal total length; Hamming alignment begins at the declared cut. Parsing any word, sorting by r, and replaying recurrence/integrality/positivity/closure and the complete actual-prime table is an exact decoder. Full pairwise raw Hamming and parsed field-distance enumerators are finite-checkable. The exact 122/113 matrices show that raw distance is dominated by variable-length serialization/alignment. Projecting to semantic (root,b) fields removes this artifact but loses states, primes and exact decoding. For the one-defect long-prefix stress word, all p rooted parsed rotations have pairwise distance exactly 4, so relative distance tends to zero and the radius-4 list has size p. Proper powers collapse rootless rotations. No exact source law supplies an incompatible lower-separation or forbidden-distance bound for closed sources, and no imported coding theorem is mapped. First failed predicate: OBL-UFR-R23-02 same-code source-forced crossing with explicit arbitrary-p constants.",
+      "id": "CODE-R23-A-ROOTED-CYCLIC-ROTATION-HAMMING-DISTANCE-DISTRIBUTION",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. Object: use the same exact lossless record stream but equip all legal record-boundary cuts with ordinary unit-cost Levenshtein distance; delimiters are retained and charged, with no appended comma, checksum, synchronization string or outer code. Exact decoder and malformed rejection are as in A. Candidate lemma LEM-C-UFR-R23-03: for W=R_0...R_(p-1), d_edit(W,R_1...R_(p-1)R_0)<=2|R_0| by deleting and reinserting R_0; minimizing over cuts gives d_min/|W|<=2/p because min|R_r|<=|W|/p. Hence arbitrary unbounded p defeats every uniform positive relative edit-distance or fixed synchronization-delay inference on all cuts. Exact 122 and 113 cut matrices have off-diagonal 44 and 48 respectively and satisfy the deletion/insertion bounds; the numbers do not conflict with any independently forced lower bound. Delimiters can guarantee parsing but that is grammar, not recurrence. A close pair does not decode to a contradiction or smaller target. First failed predicate: one source-forced synchronization property incompatible with the universal close-cut bound on the same lossless words.",
+      "id": "CODE-R23-B-SELF-SYNCHRONIZING-RECORD-CUT-EDIT-DISTANCE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. Object: the lossless code contains a sorted self-delimiting actual-prime header and every time/prime branch record (identity, sign, zero/defined tag, a,g,h,U,V,kappa, root and multiplicity). A parsed binary incidence/error projection uses coordinates (time, sorted actual prime, branch field), with absent events zero; rotations shift time rows and Hamming counts differing coordinates. The full grammar decodes exactly, but the binary metric projection forgets unbounded values and normalized units. Padding each prime/value into private fixed-width blocks is source-dependent artificial redundancy. Exact 7/23 diagnostics show a time-constant prime-3 incidence table can have all rotation distances zero, whereas [0,1,1] has distance 2; neither pattern yields a contradiction. Full typed records restore decoding but no source theorem forces separation, overlap, bounded lists or a prime-essential distance enumerator, and prime deletion leaves recurrence semantics. First failed predicate: one nondecorative actual-prime same-code conflict retaining exact decoding without private-block artifact.",
+      "id": "CODE-R23-C-ACTUAL-PRIME-EVENT-INCIDENCE-ERROR-PATTERN",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Route the frozen identity-valid r23 package to collatzproof for narrow NO_GO_MATHEMATICAL classification and selection of one genuinely different versioned r24 sibling. Ordinary zero-survivor discovery is not a pause; compiler/auditor routing is unauthorized.",
+    "valid": true
+  }
+}

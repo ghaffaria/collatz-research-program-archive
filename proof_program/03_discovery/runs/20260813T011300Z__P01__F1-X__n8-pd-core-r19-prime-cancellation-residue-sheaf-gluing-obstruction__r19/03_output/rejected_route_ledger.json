@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "id": "SH-R19-A-EXACT-RESIDUE-RECURRENCE-PRESHEAF",
+      "reason": "Rejected because an exact source already supplies a compatible global section; the construction is an inverse-limit alias and lacks a positive-standard admissible-image theorem.",
+      "witness": "Componentwise source reductions commute with every refinement; (-1 mod n)_n is compatible but not positive."
+    },
+    {
+      "id": "SH-R19-B-ACTUAL-PRIME-CANCELLATION-TORSOR-COCYCLE",
+      "reason": "Rejected because transition functions compiled from global source trivializations form a coboundary; nonzero quotients lose source semantics or are circular.",
+      "witness": "g_ij=h_j h_i^(-1)=delta(h)_ij, hence the explicit Cech class vanishes."
+    },
+    {
+      "id": "SH-R19-C-MIXED-RESIDUE-ARCHIMEDEAN-POSITIVITY-DESCENT",
+      "reason": "Rejected because the infinite-place component replays the original positive integer source and no computed obstruction or strict smaller-target measure results.",
+      "witness": "Exact representatives plus their residues are already one effective global section; removing representatives reopens the profinite lift gap."
+    },
+    {
+      "id": "SH-R19-D-ROOT-LABELLED-CYCLIC-ARC-AFFINE-HOLONOMY",
+      "reason": "Rejected because nonidentity affine holonomy does not obstruct the fixed-point section required by source closure; root and prime labels either glue or are lost.",
+      "witness": "W(x_0)=x_0 while d>0 implies W is nonidentity."
+    },
+    {
+      "id": "ALIAS-R19-GENERIC-SHEAF-COHOMOLOGY-SLOGAN",
+      "reason": "Dropped because no typed site, source compiler, coefficient object, computed class, theorem provenance or target implication was supplied.",
+      "witness": "Deleting terminology leaves no mathematical predicate."
+    },
+    {
+      "id": "ALIAS-R19-RAW-RESIDUE-INVERSE-SYSTEM",
+      "reason": "Dropped as a finite-quotient/nonstandard compactness alias without positive-integral lift.",
+      "witness": "Compatible finite sections admit profinite points outside the positive diagonal."
+    },
+    {
+      "id": "ALIAS-R19-OBSTRUCTION-DEFINED-AS-CYCLE-FAILURE",
+      "reason": "Dropped as circular because the class is selected by the desired rejection instead of computed before it.",
+      "witness": "The coefficient/object changes with the truth of the target."
+    },
+    {
+      "id": "ALIAS-R19-MODULUS-DEPENDENT-LOCAL-WITNESSES",
+      "reason": "Dropped because separately chosen witnesses do not form one compatible section or uniform source rejection.",
+      "witness": "Witness time and section may grow or change with the modulus."
+    },
+    {
+      "id": "ALIAS-R19-CHARACTER-RECIPROCITY-SUNIT-HEIGHT",
+      "reason": "Dropped as r12-r14 content with gluing vocabulary added but no new restriction/descent interaction.",
+      "witness": "Deleting the site leaves the same character, support or height invariant."
+    },
+    {
+      "id": "ALIAS-R19-DECORATIVE-INFINITE-PLACE",
+      "reason": "Dropped because an infinity label without exact maps adds no admissible-image theorem; with exact representatives it merely restates the source.",
+      "witness": "No strict target descent or nontrivial class remains."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

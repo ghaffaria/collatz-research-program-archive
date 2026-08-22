@@ -1,0 +1,89 @@
+{
+  "quick_validation_is_structural_only": true,
+  "schema_version": "collatz-skill-inventory/v1",
+  "skills": [
+    {
+      "changed_in_refresh": false,
+      "codex_installed_path": "[LOCAL_USER_HOME]/.codex/skills/the-mind-of-a-mathematician",
+      "codex_installed_tree_sha256": "430561272f7784c5757f7b0820068906ac84c4cf26d542507fe3e5bd9efc1165",
+      "codex_source_installed_identical": true,
+      "hermes_delivery": "direct external_dirs reference to source_of_truth",
+      "ownership": "project-owned",
+      "skill": "the-mind-of-a-mathematician",
+      "source_file_count": 8,
+      "source_of_truth": "[LOCAL_PROJECT_ROOT]/codex_skills/the-mind-of-a-mathematician",
+      "source_tree_sha256": "430561272f7784c5757f7b0820068906ac84c4cf26d542507fe3e5bd9efc1165"
+    },
+    {
+      "changed_in_refresh": false,
+      "codex_installed_path": "[LOCAL_USER_HOME]/.codex/skills/collatz-proof-auditor",
+      "codex_installed_tree_sha256": "7ed1af69700e759b88c311f6e271b9475e4a929334dc6f19c32996797fe7a160",
+      "codex_source_installed_identical": true,
+      "hermes_delivery": "direct external_dirs reference to source_of_truth",
+      "ownership": "project-owned",
+      "skill": "collatz-proof-auditor",
+      "source_file_count": 4,
+      "source_of_truth": "[LOCAL_PROJECT_ROOT]/codex_skills/collatz-proof-auditor",
+      "source_tree_sha256": "7ed1af69700e759b88c311f6e271b9475e4a929334dc6f19c32996797fe7a160"
+    },
+    {
+      "changed_in_refresh": false,
+      "codex_installed_path": "[LOCAL_USER_HOME]/.codex/skills/collatz-proof-readiness-assessor",
+      "codex_installed_tree_sha256": "b27400bb201f38db4bdc9564d883c5ed6c34c3ee82bf43f4961ff76e0964c46f",
+      "codex_source_installed_identical": true,
+      "hermes_delivery": "direct external_dirs reference to source_of_truth",
+      "ownership": "project-owned",
+      "skill": "collatz-proof-readiness-assessor",
+      "source_file_count": 3,
+      "source_of_truth": "[LOCAL_PROJECT_ROOT]/codex_skills/collatz-proof-readiness-assessor",
+      "source_tree_sha256": "b27400bb201f38db4bdc9564d883c5ed6c34c3ee82bf43f4961ff76e0964c46f"
+    },
+    {
+      "changed_in_refresh": false,
+      "codex_installed_path": "[LOCAL_USER_HOME]/.codex/skills/collatz-certificate-verifier",
+      "codex_installed_tree_sha256": "3a43b23260c2699d36bedb9d1f47ef71e4f71d4f397d57d695695365b7b4923f",
+      "codex_source_installed_identical": true,
+      "hermes_delivery": "direct external_dirs reference to source_of_truth",
+      "ownership": "project-owned",
+      "skill": "collatz-certificate-verifier",
+      "source_file_count": 3,
+      "source_of_truth": "[LOCAL_PROJECT_ROOT]/codex_skills/collatz-certificate-verifier",
+      "source_tree_sha256": "3a43b23260c2699d36bedb9d1f47ef71e4f71d4f397d57d695695365b7b4923f"
+    },
+    {
+      "changed_in_refresh": false,
+      "codex_installed_path": "[LOCAL_USER_HOME]/.codex/skills/compile-proof-obligation",
+      "codex_installed_tree_sha256": "6c0f9536bb609c441a396dc2c91be2252f2497e4c305bb181b1eab6c02197b3a",
+      "codex_source_installed_identical": true,
+      "hermes_delivery": "direct external_dirs reference to source_of_truth",
+      "ownership": "project-owned",
+      "skill": "compile-proof-obligation",
+      "source_file_count": 11,
+      "source_of_truth": "[LOCAL_PROJECT_ROOT]/codex_skills/compile-proof-obligation",
+      "source_tree_sha256": "6c0f9536bb609c441a396dc2c91be2252f2497e4c305bb181b1eab6c02197b3a"
+    },
+    {
+      "changed_in_refresh": true,
+      "codex_installed_path": "[LOCAL_USER_HOME]/.codex/skills/collatz-literature-intake",
+      "codex_installed_tree_sha256": "bf07ec34601e7919abe9597c350628a4b1e47e5caf7f67c62cd9c65198e1e147",
+      "codex_source_installed_identical": true,
+      "hermes_delivery": "direct external_dirs reference to source_of_truth",
+      "ownership": "project-owned",
+      "skill": "collatz-literature-intake",
+      "source_file_count": 3,
+      "source_of_truth": "[LOCAL_PROJECT_ROOT]/codex_skills/collatz-literature-intake",
+      "source_tree_sha256": "bf07ec34601e7919abe9597c350628a4b1e47e5caf7f67c62cd9c65198e1e147"
+    },
+    {
+      "changed_in_refresh": true,
+      "codex_installed_path": null,
+      "codex_source_installed_identical": null,
+      "hermes_delivery": "direct external_dirs reference to source_of_truth",
+      "ownership": "project-governance-owned",
+      "skill": "collatz-autonomous-proof-loop",
+      "source_file_count": 6,
+      "source_of_truth": "[LOCAL_PROJECT_ROOT]/proof_program/00_governance/automation/skills/collatz-autonomous-proof-loop",
+      "source_tree_sha256": "009c54b84654dbd16a2b6f1f5c3147aa14a2544f0dac3637bcb02717ee75cefa"
+    }
+  ]
+}

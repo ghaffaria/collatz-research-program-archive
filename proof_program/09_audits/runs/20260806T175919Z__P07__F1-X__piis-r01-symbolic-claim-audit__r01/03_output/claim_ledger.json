@@ -1,0 +1,278 @@
+{
+  "schema_version": "collatz-p7-claim-ledger/v1",
+  "run_id": "20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01",
+  "package_outcome": "AUDIT_PARTIAL_PASS_EXACT_FAILURES",
+  "map_lock": {
+    "raw": "C(n)=n/2 if even; C(n)=3n+1 if odd",
+    "audited": "terminalized odd-only map; stop at first state 1"
+  },
+  "claims": [
+    {
+      "id": "C1/BL-PIIS-R01-01",
+      "exact_statement_audited": "For every realizable finite exact valuation prefix of length j>=1, 2^A_j m_j=3^j n+B_j and the positive odd starts having that terminalized exact prefix are precisely n congruent to r_j modulo M_j=2^(A_j+1), where r_j=((2^A_j-B_j)(3^j)^(-1)) mod M_j.",
+      "sources": [
+        {
+          "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/research_product.md",
+          "sha256": "a0da90eb352bbb3456447afdca5d15bc85ce55f9d16c12c55f52876dda83f5b4",
+          "location": "44-63, 86-89",
+          "authoritative_quote": "Candidate bridge `BL-PIIS-R01-01` says that the starts with this exact valuation prefix are exactly `n congruent to r_j mod M_j`."
+        },
+        {
+          "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/research_product.json",
+          "sha256": "360429cbc35efa393326b393c5f4696d860148bef232ce9e345a69afa0879c9f",
+          "location": "bridge_lemmas/proof_obligation_dag",
+          "authoritative_quote": "BL-PIIS-R01-01 (candidate-complete author-side): for a length-j exact valuation word, M_j=2^(A_j+1) and r_j=((2^A_j-B_j)*(3^j)^(-1)) mod M_j characterize one exact cylinder n congruent to r_j modulo M_j; the extra factor 2 records that m_j is odd and prevents coarse divisibility-only collisions."
+        },
+        {
+          "path": "00_governance/prompts/P7_P1_F1X_IMAGE_SEPARATOR_R01_SYMBOLIC_AUDIT_LAUNCH_PROMPT_FA.md",
+          "sha256": "48cfee5d14c8cf66bae8d6f86f182580e8007ce492feb00b00b7cd427ac4f92f",
+          "location": "sections 4-6",
+          "authoritative_quote": "The positive odd starts having exactly that valuation prefix are claimed to be precisely the single congruence class: 3^j*n+B_j == 2^A_j (mod 2^(A_j+1)), n == r_j (mod M_j), r_j=((2^A_j-B_j)*(3^j)^(-1)) mod M_j."
+        }
+      ],
+      "domain": "positive odd starts; realizable length-j valuation words; j>=1",
+      "quantifiers": "for every realizable word, for every positive odd start n",
+      "map": "terminalized odd-only map; state 1 stops",
+      "assumptions": [
+        "a_i>=1",
+        "B_0=0 and B_(i+1)=3B_i+2^A_i",
+        "odd inverses modulo powers of two exist"
+      ],
+      "symbolic_derivation": "Induction proves the affine identity. Necessity of the final congruence follows from odd m_j. Conversely the final congruence propagates backwards modulo 2^(A_k+1) and enforces every prescribed valuation for the totalized algebraic recurrence.",
+      "exact_counterexample": {
+        "word": [
+          4,
+          2
+        ],
+        "A_2": 6,
+        "B_2": 19,
+        "M_2": 128,
+        "r_2": 5,
+        "realizing_start": {
+          "n": 133,
+          "states": [
+            133,
+            25,
+            19
+          ],
+          "valuations": [
+            4,
+            2
+          ]
+        },
+        "terminal_shadow": {
+          "n": 5,
+          "states_before_stop": [
+            5,
+            1
+          ],
+          "reason": "n=5 is congruent to 5 mod 128 but has no second valuation under terminal semantics"
+        }
+      },
+      "translation_losses": [
+        "the congruence does not record whether m_k=1 for some k<j"
+      ],
+      "strongest_surviving_formulation": "The identity holds for every genuine prefix. The congruence class exactly realizes the totalized algebraic word. Under terminal semantics, intersect the class with m_k!=1 for every 0<=k<j.",
+      "status": "AUDIT_SCOPE_CORRECTION",
+      "first_exact_failed_predicate": "CONGRUENCE_CLASS_EQUALS_TERMINALIZED_EXACT_PREFIX_SET",
+      "severity": "P1",
+      "claimed_implication_to_collatz": "none; no target-reaching edge"
+    },
+    {
+      "id": "C2/BL-PIIS-R01-02",
+      "exact_statement_audited": "For an infinite compatible nested chain of C1 exact cylinders, x is the exact-itinerary image of one fixed positive odd integer n iff the least nonnegative residues r_j eventually stabilize at n.",
+      "sources": [
+        {
+          "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/research_product.md",
+          "sha256": "a0da90eb352bbb3456447afdca5d15bc85ce55f9d16c12c55f52876dda83f5b4",
+          "location": "61-64, 88-90",
+          "authoritative_quote": "Candidate bridge `BL-PIIS-R01-02` says that `x` is a positive integer `n` exactly when the least residues `r_j` eventually stabilize at `n`."
+        },
+        {
+          "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/research_product.json",
+          "sha256": "360429cbc35efa393326b393c5f4696d860148bef232ce9e345a69afa0879c9f",
+          "location": "bridge_lemmas/proof_obligation_dag",
+          "authoritative_quote": "BL-PIIS-R01-02 (candidate-complete author-side): nested exact cylinders define one x in Z_2; x is a positive integer n exactly when their least nonnegative residues r_j eventually stabilize at n, because M_j tends to infinity."
+        },
+        {
+          "path": "00_governance/prompts/P7_P1_F1X_IMAGE_SEPARATOR_R01_SYMBOLIC_AUDIT_LAUNCH_PROMPT_FA.md",
+          "sha256": "48cfee5d14c8cf66bae8d6f86f182580e8007ce492feb00b00b7cd427ac4f92f",
+          "location": "sections 4-6",
+          "authoritative_quote": "x is the exact-itinerary image of one fixed positive odd integer n if and only if the least nonnegative residues r_j eventually stabilize at that n."
+        }
+      ],
+      "domain": "infinite compatible nested chains with M_j tending to infinity; fixed positive odd n",
+      "quantifiers": "for every compatible chain, there exists one fixed n iff eventual stabilization",
+      "map": "terminalized odd-only map; contrasted with totalized algebraic recurrence",
+      "assumptions": [
+        "M_j divides M_(j+1)",
+        "r_(j+1) congruent to r_j modulo M_j",
+        "a_i>=1"
+      ],
+      "symbolic_derivation": "M_j tends to infinity. Pure Z_2 diagonal positive-integer membership is equivalent to eventual least-residue stabilization. An actual infinite nonterminal fixed-start itinerary implies stabilization.",
+      "exact_counterexample": {
+        "word": "(4,2,2,...) ",
+        "least_residues": "r_j=5 for every j",
+        "fixed_integer": 5,
+        "terminal_event": "m_1=1",
+        "finite_realizability": "each finite word is realized nonterminally by a sufficiently large lift 5+tM_j"
+      },
+      "mandatory_all_ones_test": {
+        "word": "(1,1,1,...)",
+        "M_j": "2^(j+1)",
+        "r_j": "2^(j+1)-1",
+        "limit": "-1 in Z_2",
+        "stabilizes": false
+      },
+      "translation_losses": [
+        "diagonal positive-integer membership does not imply infinite terminalized-itinerary membership"
+      ],
+      "strongest_surviving_formulation": "Eventual stabilization iff the Z_2 limit is a fixed positive integer and iff that integer generates the word under the totalized algebraic recurrence. Add m_k!=1 for all k for an infinite terminalized itinerary.",
+      "status": "AUDIT_SCOPE_CORRECTION",
+      "first_exact_failed_predicate": "STABILIZATION_IMPLIES_INFINITE_TERMINALIZED_EXACT_ITINERARY",
+      "severity": "P1",
+      "claimed_implication_to_collatz": "image bridge only; no checkpoint or F1-X implication"
+    },
+    {
+      "id": "C3/LEM-PIIS-R01-03",
+      "exact_statement_audited": "For every fixed positive odd start n, either some terminal state m_j=1 is reached, or the nondecreasing integer sequence E_j=A_j-j is unbounded.",
+      "sources": [
+        {
+          "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/research_product.md",
+          "sha256": "a0da90eb352bbb3456447afdca5d15bc85ce55f9d16c12c55f52876dda83f5b4",
+          "location": "92-104, 146-152",
+          "authoritative_quote": "LEM-PIIS-R01-03: For every fixed positive odd start n, either the terminal state 1 is reached, or E_j=A_j-j is unbounded."
+        },
+        {
+          "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/research_product.json",
+          "sha256": "360429cbc35efa393326b393c5f4696d860148bef232ce9e345a69afa0879c9f",
+          "location": "bridge_lemmas/proof_obligation_dag",
+          "authoritative_quote": "LEM-PIIS-R01-03 (candidate-complete author-side): for every fixed positive odd start, either the terminal state 1 is hit or E_j=A_j-j is unbounded. If E_j were bounded, a_i-1 would eventually be zero, so a tail would have a_i=1; L such steps give m_(t+L)+1=3^L(m_t+1)/2^L and hence 2^L divides m_t+1 for every L, impossible for positive m_t."
+        },
+        {
+          "path": "00_governance/prompts/P7_P1_F1X_IMAGE_SEPARATOR_R01_SYMBOLIC_AUDIT_LAUNCH_PROMPT_FA.md",
+          "sha256": "48cfee5d14c8cf66bae8d6f86f182580e8007ce492feb00b00b7cd427ac4f92f",
+          "location": "sections 4-6",
+          "authoritative_quote": "For every fixed positive odd start n, either some terminal state m_j=1 is reached, or the nondecreasing integer sequence E_j=A_j-j is unbounded."
+        }
+      ],
+      "domain": "all fixed positive odd starts",
+      "quantifiers": "for every fixed n, terminality or unboundedness",
+      "map": "terminalized odd-only map",
+      "assumptions": [
+        "nonterminal trajectory is infinite",
+        "a_i>=1",
+        "exact integer arithmetic"
+      ],
+      "symbolic_derivation": "E_(j+1)-E_j=a_j-1>=0. Bounded nondecreasing integer E stabilizes, forcing an all-one valuation tail. Then m_(t+L)+1=3^L(m_t+1)/2^L, so 2^L divides fixed m_t+1 for all L, impossible.",
+      "adversarial_tests": {
+        "cycles": "no exception; bounded E would force the impossible all-one tail",
+        "2^N-1": "arbitrarily long finite all-one prefixes do not give one fixed infinite counterexample"
+      },
+      "translation_losses": [],
+      "strongest_surviving_formulation": "The statement holds exactly as audited on fixed positive odd starts.",
+      "status": "AUDIT_PASS",
+      "first_exact_failed_predicate": null,
+      "severity": null,
+      "claimed_implication_to_collatz": "excludes only bounded-E infinite nonterminal fixed starts"
+    },
+    {
+      "id": "C4/BL-PIIS-R01-04",
+      "exact_statement_audited": "For A_j=j+E_j, 3^j 2^A_j>10^j iff 2^E_j>(5/3)^j.",
+      "sources": [
+        {
+          "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/research_product.md",
+          "sha256": "a0da90eb352bbb3456447afdca5d15bc85ce55f9d16c12c55f52876dda83f5b4",
+          "location": "106-116, 170-173",
+          "authoritative_quote": "3^j*2^A_j>10^j iff 3^j*2^(j+E_j)>10^j iff 2^E_j>(5/3)^j."
+        },
+        {
+          "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/research_product.json",
+          "sha256": "360429cbc35efa393326b393c5f4696d860148bef232ce9e345a69afa0879c9f",
+          "location": "bridge_lemmas/proof_obligation_dag",
+          "authoritative_quote": "BL-PIIS-R01-04 (candidate-complete author-side identity): checkpoint activation at j is exactly 3^j*2^(j+E_j)>10^j, equivalently 2^E_j>(5/3)^j; therefore mere unboundedness of E_j does not imply activation."
+        },
+        {
+          "path": "00_governance/prompts/P7_P1_F1X_IMAGE_SEPARATOR_R01_SYMBOLIC_AUDIT_LAUNCH_PROMPT_FA.md",
+          "sha256": "48cfee5d14c8cf66bae8d6f86f182580e8007ce492feb00b00b7cd427ac4f92f",
+          "location": "sections 4-6",
+          "authoritative_quote": "3^j * 2^A_j > 10^j iff 3^j * 2^(j+E_j) > 10^j iff 2^E_j > (5/3)^j."
+        }
+      ],
+      "domain": "every finite exact prefix at j>=1",
+      "quantifiers": "for every admissible j",
+      "map": "identity independent of transition continuation",
+      "assumptions": [
+        "A_j=j+E_j",
+        "positive exact integer/rational factors"
+      ],
+      "symbolic_derivation": "Substitute A_j=j+E_j and divide the positive inequality by 6^j.",
+      "mandatory_periodic_separation": {
+        "word": "(1,1,3)^infinity",
+        "E_(3t)": "2t",
+        "three_step_ratio": "108/125",
+        "all_prefixes_subcritical": true,
+        "two_adic_rational": "19/5",
+        "fixed_positive_integer_realizability_assumed": false
+      },
+      "translation_losses": [],
+      "strongest_surviving_formulation": "The equivalence holds exactly; it supplies no implication from unbounded E to checkpoint activation.",
+      "status": "AUDIT_PASS",
+      "first_exact_failed_predicate": null,
+      "severity": null,
+      "claimed_implication_to_collatz": "none without a separate rate theorem"
+    },
+    {
+      "id": "N5_AND_N6_IMPLIES_N7",
+      "exact_statement_audited": "N5 positive-integer image separator AND N6 terminality-or-unbounded-E imply N7 no fixed positive integer has an infinite nonterminal exact itinerary with bounded E.",
+      "sources": [
+        {
+          "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/research_product.md",
+          "sha256": "a0da90eb352bbb3456447afdca5d15bc85ce55f9d16c12c55f52876dda83f5b4",
+          "location": "177-197",
+          "authoritative_quote": "N5 AND N6 => N7 [candidate author-side]."
+        },
+        {
+          "path": "03_discovery/runs/20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01/03_output/research_product.json",
+          "sha256": "360429cbc35efa393326b393c5f4696d860148bef232ce9e345a69afa0879c9f",
+          "location": "bridge_lemmas/proof_obligation_dag",
+          "authoritative_quote": "N7-BOUNDED-EXCESS-BAD-IMAGE-EXCLUSION: No fixed positive integer has an infinite nonterminal exact itinerary with bounded E_j."
+        },
+        {
+          "path": "00_governance/prompts/P7_P1_F1X_IMAGE_SEPARATOR_R01_SYMBOLIC_AUDIT_LAUNCH_PROMPT_FA.md",
+          "sha256": "48cfee5d14c8cf66bae8d6f86f182580e8007ce492feb00b00b7cd427ac4f92f",
+          "location": "sections 4-6",
+          "authoritative_quote": "N5-POSITIVE-INTEGER-IMAGE-SEPARATOR AND N6-NEW-UNBOUNDED-STATE-INVARIANT => N7-BOUNDED-EXCESS-BAD-IMAGE-EXCLUSION."
+        }
+      ],
+      "domain": "fixed positive odd starts; abstract chains only after an image bridge",
+      "quantifiers": "universal over fixed positive odd starts",
+      "map": "terminalized odd-only map",
+      "assumptions": [
+        "C3/N6",
+        "corrected terminal-aware N5 only when starting from an abstract chain"
+      ],
+      "symbolic_derivation": "C3/N6 alone contradicts a fixed positive odd infinite nonterminal itinerary with bounded E. Conjoining N5 preserves the implication but is not minimal.",
+      "dependency_deletion_test": {
+        "remove_N5": "N7 still follows directly from N6",
+        "role_of_N5": "translate an abstract compatible chain to a fixed positive integer, with terminal condition repaired"
+      },
+      "translation_losses": [
+        "N7 must say positive odd start unless a preprocessing bridge is added",
+        "N5 is redundant for fixed-start N7"
+      ],
+      "strongest_surviving_formulation": "Minimal fixed-start edge: N6 => N7 on positive odd starts. Corrected N5 is separately needed only for abstract-chain image translation.",
+      "status": "AUDIT_SCOPE_CORRECTION",
+      "first_exact_failed_predicate": "DEPENDENCY_AND_DOMAIN_ANNOTATION_IS_NOT_MINIMAL_OR_EXACT",
+      "severity": "P2",
+      "claimed_implication_to_collatz": "none; N8 and N1 remain open"
+    }
+  ],
+  "fixed_open_nodes": [
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+    "N1-CHECKPOINT-TOTALITY",
+    "F1-X",
+    "F1",
+    "R"
+  ]
+}

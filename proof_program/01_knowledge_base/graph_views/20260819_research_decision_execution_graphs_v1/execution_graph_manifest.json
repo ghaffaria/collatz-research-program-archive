@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "objective": "Represent the current W2 controller's bounded sequential research workflow without changing or executing it",
+  "limits": {
+    "max_parallel_tasks": 1,
+    "max_scientific_sessions": 20,
+    "max_stage_attempts": 2,
+    "max_runtime_seconds_per_task": 1800,
+    "provider_usage_stop_percent": 75.0
+  },
+  "authority": "derived_projection_not_executable_authority",
+  "observed_state": "FOCUSED_OPERATIONAL_HOLD",
+  "nodes": [
+    {"id":"s01a","kind":"retriever","purpose":"Independently salvage the structural lens","reads":["RAW_REPORTS/STRUCTURAL_PROOF/**","FOCUSED_BRIDGE_CONTRACT_V1.json","DECISION-0035*.md"],"writes":["results/S01A_SALVAGE_STRUCTURAL_RESULT.json"],"inputs":["19 structural reports"],"outputs":["structural salvage ledger"],"success":"required result schema validates and canonical hash is recorded","timeout_seconds":1800,"max_attempts":2,"side_effect":"workspace_write"},
+    {"id":"s01b","kind":"retriever","purpose":"Independently salvage the arithmetic-dynamics lens","reads":["RAW_REPORTS/ARITHMETIC_DYNAMICS_BRIDGE/**","FOCUSED_BRIDGE_CONTRACT_V1.json","DECISION-0035*.md"],"writes":["results/S01B_SALVAGE_ARITHMETIC_RESULT.json"],"inputs":["19 arithmetic reports"],"outputs":["arithmetic salvage ledger"],"success":"required result schema validates and canonical hash is recorded","timeout_seconds":1800,"max_attempts":2,"side_effect":"workspace_write"},
+    {"id":"s01c","kind":"retriever","purpose":"Independently salvage the computational-falsification lens","reads":["RAW_REPORTS/COMPUTATIONAL_FALSIFICATION/**","FOCUSED_BRIDGE_CONTRACT_V1.json","DECISION-0035*.md"],"writes":["results/S01C_SALVAGE_COMPUTATIONAL_RESULT.json"],"inputs":["19 computational reports"],"outputs":["computational salvage ledger"],"success":"required result schema validates and canonical hash is recorded","timeout_seconds":1800,"max_attempts":2,"side_effect":"workspace_write"},
+    {"id":"s01d","kind":"retriever","purpose":"Independently salvage the formal-logic lens","reads":["RAW_REPORTS/FORMAL_LOGIC_AUDIT/**","FOCUSED_BRIDGE_CONTRACT_V1.json","DECISION-0035*.md"],"writes":["results/S01D_SALVAGE_LOGIC_RESULT.json"],"inputs":["19 logic reports"],"outputs":["logic salvage ledger"],"success":"required result schema validates and canonical hash is recorded","timeout_seconds":1800,"max_attempts":2,"side_effect":"workspace_write"},
+    {"id":"s02","kind":"reviewer","purpose":"Independently audit the four salvage ledgers against raw bytes","reads":["results/S01A_SALVAGE_STRUCTURAL_RESULT.json","results/S01B_SALVAGE_ARITHMETIC_RESULT.json","results/S01C_SALVAGE_COMPUTATIONAL_RESULT.json","results/S01D_SALVAGE_LOGIC_RESULT.json","RAW_REPORTS/**"],"writes":["results/S02_SALVAGE_AUDIT_RESULT.json"],"inputs":["four salvage ledgers","raw report bytes"],"outputs":["audited salvage ledger"],"success":"scope-correct audit result validates and contains no candidate packets","timeout_seconds":1800,"max_attempts":2,"side_effect":"workspace_write"},
+    {"id":"s03","kind":"planner","purpose":"Run an obstruction-first tournament between exactly Route A and Route B","reads":["results/S01A_SALVAGE_STRUCTURAL_RESULT.json","results/S01B_SALVAGE_ARITHMETIC_RESULT.json","results/S01C_SALVAGE_COMPUTATIONAL_RESULT.json","results/S01D_SALVAGE_LOGIC_RESULT.json","results/S02_SALVAGE_AUDIT_RESULT.json"],"writes":["results/S03_TWO_ROUTE_TOURNAMENT_RESULT.json"],"inputs":["audited salvage"],"outputs":["exactly two route packets"],"success":"two packets satisfy statement, falsifier, theorem advantage and provenance validation","timeout_seconds":1800,"max_attempts":2,"side_effect":"workspace_write"},
+    {"id":"s04","kind":"worker","purpose":"Develop only the Route A counterexample compiler","reads":["results/S01A_SALVAGE_STRUCTURAL_RESULT.json","results/S01B_SALVAGE_ARITHMETIC_RESULT.json","results/S01C_SALVAGE_COMPUTATIONAL_RESULT.json","results/S01D_SALVAGE_LOGIC_RESULT.json","results/S02_SALVAGE_AUDIT_RESULT.json","results/S03_TWO_ROUTE_TOURNAMENT_RESULT.json"],"writes":["results/S04_COUNTEREXAMPLE_ROUTE_RESULT.json"],"inputs":["Route A packet"],"outputs":["zero or one Route A packet"],"success":"route result validates or explicitly returns NO_SURVIVOR","timeout_seconds":1800,"max_attempts":2,"side_effect":"workspace_write"},
+    {"id":"s05","kind":"worker","purpose":"Develop only the Route B renewal-rank competitor","reads":["results/S01A_SALVAGE_STRUCTURAL_RESULT.json","results/S01B_SALVAGE_ARITHMETIC_RESULT.json","results/S01C_SALVAGE_COMPUTATIONAL_RESULT.json","results/S01D_SALVAGE_LOGIC_RESULT.json","results/S02_SALVAGE_AUDIT_RESULT.json","results/S03_TWO_ROUTE_TOURNAMENT_RESULT.json","results/S04_COUNTEREXAMPLE_ROUTE_RESULT.json"],"writes":["results/S05_RENEWAL_RANK_ROUTE_RESULT.json"],"inputs":["Route B packet","prior canonical results"],"outputs":["zero or one Route B packet"],"success":"route result validates or explicitly returns NO_SURVIVOR","timeout_seconds":1800,"max_attempts":2,"side_effect":"workspace_write"},
+    {"id":"s06","kind":"synthesizer","purpose":"Integrate only if a genuine cross-route bridge exists, otherwise preserve bypass","reads":["results/S01*.json","results/S02_SALVAGE_AUDIT_RESULT.json","results/S03_TWO_ROUTE_TOURNAMENT_RESULT.json","results/S04_COUNTEREXAMPLE_ROUTE_RESULT.json","results/S05_RENEWAL_RANK_ROUTE_RESULT.json"],"writes":["results/S06_INTERDISCIPLINARY_BRIDGE_RESULT.json"],"inputs":["both developed routes","audit"],"outputs":["zero or one integrated packet"],"success":"integration result validates or explicitly returns NO_GENUINE_INTEGRATION","timeout_seconds":1800,"max_attempts":2,"side_effect":"workspace_write"},
+    {"id":"s07","kind":"reviewer","purpose":"Independently audit the entire frozen chain and select at most one future route","reads":["results/S01*.json","results/S02_SALVAGE_AUDIT_RESULT.json","results/S03_TWO_ROUTE_TOURNAMENT_RESULT.json","results/S04_COUNTEREXAMPLE_ROUTE_RESULT.json","results/S05_RENEWAL_RANK_ROUTE_RESULT.json","results/S06_INTERDISCIPLINARY_BRIDGE_RESULT.json"],"writes":["results/S07_FINAL_AUDIT_RESULT.json"],"inputs":["frozen canonical chain"],"outputs":["final limited audit verdict"],"success":"audit result validates while proof state constants remain unchanged","timeout_seconds":1800,"max_attempts":2,"side_effect":"workspace_write"}
+  ],
+  "edges": [
+    {"source":"s01a","target":"s01b","type":"depends_on"},
+    {"source":"s01b","target":"s01c","type":"depends_on"},
+    {"source":"s01c","target":"s01d","type":"depends_on"},
+    {"source":"s01d","target":"s02","type":"depends_on"},
+    {"source":"s02","target":"s03","type":"depends_on"},
+    {"source":"s03","target":"s04","type":"depends_on"},
+    {"source":"s04","target":"s05","type":"depends_on"},
+    {"source":"s05","target":"s06","type":"depends_on"},
+    {"source":"s06","target":"s07","type":"depends_on"}
+  ],
+  "evidence": {
+    "source": "FOCUSED_BRIDGE_CONTRACT_V1.json plus w2_focused_controller.py",
+    "observed_at": "2026-08-19T09:25:40.753369Z",
+    "valid_from": "2026-08-17T07:46:46.460206Z",
+    "valid_to": null,
+    "content_hash": "sha256:91db7b0422636aa8e0124dfd45708782dd94041bb545f3295a7489617811ae0f"
+  }
+}

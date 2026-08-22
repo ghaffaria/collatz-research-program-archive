@@ -1,0 +1,70 @@
+{
+  "schema_version": "collatz-p7-audit-manifest/v1",
+  "fixture_id": "20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01",
+  "semantic_lineage": "P07/F1-X/piis-r01-symbolic-claim-audit/r01",
+  "package_outcome": "AUDIT_PARTIAL_PASS_EXACT_FAILURES",
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "size_bytes": 7899,
+      "sha256": "64ef0e1a94e6ee71cc18828f22201528e9da9b63d884e046742544c630eff966"
+    },
+    {
+      "path": "01_contract/audit_contract.md",
+      "size_bytes": 2687,
+      "sha256": "fd03d6a7fa7863f864b580981edcced778bd2d708360024cd547ca86ab3b1b78"
+    },
+    {
+      "path": "03_output/audit_report.md",
+      "size_bytes": 11405,
+      "sha256": "402158452bc39845f1a5f7e82a08d0d0cba14e29b246b4aa5a9af734e5f397c7"
+    },
+    {
+      "path": "03_output/claim_ledger.json",
+      "size_bytes": 16070,
+      "sha256": "df2a273e6b8e1947db1eb188dfabd91d976467a6eda899998603512a1d2a5f22"
+    },
+    {
+      "path": "03_output/findings.json",
+      "size_bytes": 3106,
+      "sha256": "caf62077b7092eed81f29ab6a86745cf8d09eec8830f2e34e63d76f17a2c3433"
+    },
+    {
+      "path": "05_tests/validation.json",
+      "size_bytes": 2692,
+      "sha256": "d165fee4a20de6dcdd51b1b093f713b18ce055fd1190b48542372a57debc0957"
+    },
+    {
+      "path": "06_logs/commands.md",
+      "size_bytes": 4618,
+      "sha256": "146b492872c734212b6a27f9a7b0c2337683cd94bb330271ee1a4a3c7ae2cb4a"
+    },
+    {
+      "path": "07_environment/environment.json",
+      "size_bytes": 1129,
+      "sha256": "74711999101c83459bb04a6ba2c090efa0213fcf42c0f058c5e9c6a8fa79539f"
+    },
+    {
+      "path": "09_handoff/handoff.json",
+      "size_bytes": 4266,
+      "sha256": "eab28cc77bee0ffe7d4d13def19db3da88248e08c0b86194e27671463920428c"
+    }
+  ],
+  "entry_count": 9,
+  "content_size_bytes": 53872,
+  "maximum_canonical_run_bytes": 67108864,
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest and is excluded from manifest ledger"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "created after freeze and binds manifest, sidecar, modes, source identities, and exact file set"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "collatz-program-closure-handoff/v1",
+  "run_id": "20260821T164127Z__P09__program-closure-publication-finalization__r01",
+  "publication_decision": "ARTICLE_REDUCED_TO_SURVIVING_NOVEL_RESULTS",
+  "paper_status": "READY_FOR_HUMAN_REVIEW",
+  "submission_status": "NOT_SUBMITTED",
+  "hermes_status": "HERMES_STOPPED_AND_PRESERVED",
+  "proof_candidate": "none",
+  "root_claim_changed": false,
+  "root_claim_status": "OPEN",
+  "release_manifest_sha256": "3232cb9ec003b4d1ad79743ca4fe10ee9e0fba2bbe54db35073da5deb7f7c0be",
+  "literature_manifest_sha256": "0b1b7d33661d5c3a3e17c1eb284ab6300ba0b7f519962caa75bcbcf7987ba346",
+  "next_owner": "RESPONSIBLE_HUMAN_AUTHOR_AND_EXTERNAL_MATHEMATICAL_REFEREE",
+  "dispatch_authority": false,
+  "resume_authority": false
+}

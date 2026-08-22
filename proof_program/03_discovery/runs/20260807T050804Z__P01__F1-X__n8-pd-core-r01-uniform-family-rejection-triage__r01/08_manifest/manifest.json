@@ -1,0 +1,65 @@
+{
+  "schema_version": "collatz-p1-fixture-manifest/v1",
+  "fixture_id": "20260807T050804Z__P01__F1-X__n8-pd-core-r01-uniform-family-rejection-triage__r01",
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "size_bytes": 535,
+      "sha256": "3c7111e2d4afce85908a85bba3378f5d9a5f3d20677fe9a9ee135b8f01e0be3f"
+    },
+    {
+      "path": "00_input/visibility_ledger.json",
+      "size_bytes": 23103,
+      "sha256": "0c2e744af416a96d70af8ce20ab96b4dd2c55eb97f571ecb1d4abd0d3b8a5ca5"
+    },
+    {
+      "path": "01_contract/role_control.md",
+      "size_bytes": 1889,
+      "sha256": "087206b81679e056125628a48ef216b3b2d5361e2b90c21f71ded5034aed7831"
+    },
+    {
+      "path": "01_contract/target_card_identity.json",
+      "size_bytes": 313,
+      "sha256": "557f5781559d2097649003691e8afe818227c857a23447ace1819c2e21e0619a"
+    },
+    {
+      "path": "03_output/research_product.json",
+      "size_bytes": 15137,
+      "sha256": "af07bfd6380b0bd9ddf43f23985076fdd36c790df7f33a360925004cfc2210c1"
+    },
+    {
+      "path": "03_output/research_product.md",
+      "size_bytes": 15724,
+      "sha256": "3af94199e1c21ce7a88ae743c4a09ab862f79c2ddb22ca62bbbf84694409d784"
+    },
+    {
+      "path": "03_output/obstruction_ledger.json",
+      "size_bytes": 3457,
+      "sha256": "67090c34766be1b584053fe5e96810f0cbfa99eca51fe12e7b49e4412b8cd0f9"
+    },
+    {
+      "path": "03_output/rejected_route_ledger.json",
+      "size_bytes": 3958,
+      "sha256": "84d2edc88b89b86a0f2ccd6fb6ecc6e72a113a37289a4e9d54213b9ad40b1e51"
+    },
+    {
+      "path": "09_handoff/checkpoint_ledger.json",
+      "size_bytes": 1052,
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d"
+    }
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest and is excluded from manifest ledger"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "created after content identity computation; binds manifest plus sidecar"
+    }
+  ]
+}

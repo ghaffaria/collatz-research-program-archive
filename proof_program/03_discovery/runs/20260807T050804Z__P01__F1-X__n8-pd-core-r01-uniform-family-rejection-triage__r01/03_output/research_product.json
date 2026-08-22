@@ -1,0 +1,238 @@
+{
+  "assumptions": [
+    "Raw C and terminal state 1, the exact odd-only deterministic semantics, and A_i/B_i/d definitions are prompt-locked.",
+    "C1-C3 and the conditional C1/C2/uniform-rejection edge are imported only with the fixed P7/P8 exact scope and hashes.",
+    "The prompt-congruent candidate family S_p is distinguished from the fixed auditor's all-odd threshold set; the former is the m=3 mod 4 subfamily, and max(empty) is never formed.",
+    "All novel algebra and computations remain author-side candidate/observation material."
+  ],
+  "bridge_deficits": [
+    "No cross-period recurrence preserves or reflects the complete deterministic word, C2 branch, divisibility, primitivity, b_0=1, and all strict prefix minima while decreasing a well-founded quantity.",
+    "No non-circular local-charge decomposition or strict positivity theorem was constructed; using Delta_j itself merely restates the target predicates.",
+    "No frozen explicit linear-form theorem plus pointwise state bridge excludes all arbitrary unbounded periods.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION and every downstream node remain open."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R01-01-CROSS-PERIOD-CARRY: a_(p+q)=a_p+a_q-delta with delta in {0,1}, rho_(p+q)=rho_p rho_q/2^delta, and E_(p+q)(m)=E_p(m)E_q(m+2p); exact but target-disconnected.",
+    "LEM-C-UFR-R01-02-ORDERED-SLACK-IDENTITY: Delta_j=B_j-(2^A_j-3^j)m=2^A_j(m_j-m), with Delta_(j+1)=3Delta_j+2^A_j(1-(2^b_j-3)m); exact but equivalent to the retained prefix/return predicates.",
+    "BR-UFR-R02-03-CHARGE-TO-UNIFORM-REJECTION (candidate bridge only): an exact decomposition of B-dm into nonnegative local charges with one strict charge on every primitive nonterminal candidate would contradict exact return B-dm=0."
+  ],
+  "claim_statuses": {
+    "C1/C2/C3": "imported fixed AUDIT_PASS at exact scopes; not re-audited",
+    "HYP-UFR-R02-PRIMITIVE-CHARGE-DECOMPOSITION": "HYP sibling route, not constructed",
+    "LEM-C-UFR-R01-01-CROSS-PERIOD-CARRY": "LEM-C candidate-complete author-side identity; route REF",
+    "LEM-C-UFR-R01-02-ORDERED-SLACK-IDENTITY": "LEM-C candidate-complete author-side identity; route REF as restatement",
+    "N8/F1-X/F1/F0/R": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "open",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "OBL open decisive cut",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY": "open",
+    "OBL-UFR-R02-01/02": "OBL open sibling obligations",
+    "UFR-R01-CROSS-PERIOD-THRESHOLD-COCYCLE": "REF author-side",
+    "UFR-R02-FIRST-SURPLUS-ORDERED-SLACK": "REF author-side",
+    "UFR-R03-VARIABLE-MODULUS-ORDERED-CARRY": "REF author-side",
+    "UFR-R04-PRIMITIVE-NECKLACE-PERIOD-INDUCTION": "REF author-side",
+    "UFR-R05-UNBOUNDED-MEMORY-WORD-RANK": "REF author-side",
+    "UFR-R06-LINEAR-FORM-AND-ENVELOPE-GAP": "REF author-side"
+  },
+  "excluded_scope": [
+    "Any period cap, finite global candidate set, compactness premise, quantified induction step, no-cycle theorem, external Diophantine estimate, solver/Lean result, or finite-to-infinite lifting theorem not frozen in the inputs.",
+    "P2, P3, integration, obligation freezing, compilation, verification, audit execution, readiness, formalization, external review, global state/registry mutation, and root release.",
+    "Every implication from bounded p<=14 or p<=200 evidence to arbitrary unbounded p."
+  ],
+  "falsifiers": [
+    {
+      "id": "ENVELOPE-TAIL",
+      "predicate": "Exact E_70(3)<2<=E_71(3), monotonicity in p at fixed m=3, and 1<rho_p<2 trigger against every envelope-only all-period rejection; m=3 passes the envelope for all p>=71.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "PROJECTION-NONDECODER",
+      "predicate": "The exact target projection (p,m)=(71,3) passes the envelope but follows 3->5->1 with valuations 1,4 and does not return at 71; necessary projected membership cannot be decoded as a full core.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-SCANS",
+      "predicate": "The fixed p<=14 word scan and the freshly replayed p<=200 start scan have zero core candidates but no period bound or finite-to-infinite lifting theorem; any universal promotion fails.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "EMPTY-THRESHOLD",
+      "predicate": "The exact empty period list through 200 is handled only by direct period exclusion; any route forming max(empty), importing a default maximum, or erasing the C2 branch split fails.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-RATIONAL-NEGATIVE",
+      "predicate": "w=(2), rotations of (1,1,3), and all-ones respectively trigger bare divisibility/terminal, positivity-or-unchanged-rotation, and sign-loss failures.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "PROPER-POWER-PRIMITIVITY",
+      "predicate": "w=(2,2) has d=B=7 and descends to terminal w=(2); a primitive restriction without exact descent and lift data fails, while primitive words themselves remain unexcluded.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-RUN-AND-DROP-DIVERGENCE",
+      "predicate": "2^N-1 has N-1 exact valuation-one steps for arbitrary N, while 7 and 23 share initial valuations 1,1 but have different next valleys; bounded memory, globally bounded blocks, and run-only ranks fail.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "VARIABLE-MODULUS-ORDER-AND-TARGET-BOUNDARY",
+      "predicate": "Zero-sum/divisibility projections lose d sign, B>d, minimum order, and full lifting while the modulus varies with unbounded (A,p); all downstream nodes and release gates remain separately open.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "All six tested representations fail before survivor admission; zero survivors is the mathematical result of this tournament, not a refutation of the open node.",
+    "The two exact new identities are coordinate or recurrence facts without a target-closing theorem advantage.",
+    "The p<=200 replay covers 11,974 candidates only; it has no universal force and no independent certificate package.",
+    "The sibling charge hypothesis is a requirement specification, not a constructed object or lemma."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, either N8 branch, N8, checkpoint totality, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that exact arithmetic, absence of bounded witnesses, package validation, hashes, author judgment, or agent agreement is verification.",
+    "No survivor, proof candidate, machine-ready obligation, certificate, formalization, independent audit verdict for new claims, readiness promotion, external review, or release is asserted."
+  ],
+  "open_obligations": [
+    "OBL-UFR-R02-01-PRIMITIVE-CHARGE-DECOMPOSITION: construct an exact local decomposition of B-dm with totality and no target oracle.",
+    "OBL-UFR-R02-02-STRICT-CHARGE-POSITIVITY: prove nonnegativity and one strict charge for every primitive nonterminal prompt candidate while preserving all hostile cases.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION for arbitrary finite unbounded p.",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY and every downstream open node."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "C1/LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+          "C2/LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported AUDIT_PASS conditional AND edge only; open premise and conclusion remain open",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-UFR-R02-01-PRIMITIVE-CHARGE-DECOMPOSITION",
+          "OBL-UFR-R02-02-STRICT-CHARGE-POSITIVITY"
+        ],
+        "semantics": "candidate sibling AND implication; both inputs open and no current survivor",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited BL-PD-R01-01..03"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "A2/BL-N8-R01-02",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "semantics": "imported conditional AND edge; both branch exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "C1/LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+        "status": "imported AUDIT_PASS at exact necessary-envelope scope"
+      },
+      {
+        "id": "C2/LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+        "status": "imported AUDIT_PASS per separately fixed p, with empty/nonempty semantics"
+      },
+      {
+        "id": "C3/LEM-PD-CORE-R01-03-INITIAL-ONE-RUN-CONGRUENCE",
+        "status": "imported AUDIT_PASS auxiliary only"
+      },
+      {
+        "id": "LEM-C-UFR-R01-01-CROSS-PERIOD-CARRY",
+        "status": "candidate-complete author-side elementary identity; route-stopped, no target implication"
+      },
+      {
+        "id": "LEM-C-UFR-R01-02-ORDERED-SLACK-IDENTITY",
+        "status": "candidate-complete author-side algebraic identity; route-stopped as exact restatement"
+      },
+      {
+        "id": "OBL-UFR-R02-01-PRIMITIVE-CHARGE-DECOMPOSITION",
+        "status": "open sibling-route obligation; no charge constructed"
+      },
+      {
+        "id": "OBL-UFR-R02-02-STRICT-CHARGE-POSITIVITY",
+        "status": "open sibling-route obligation; must exclude terminal/proper-power zero cases without assuming target"
+      },
+      {
+        "id": "BR-UFR-R02-03-CHARGE-TO-UNIFORM-REJECTION",
+        "status": "candidate bridge statement only; depends on OBL-UFR-R02-01/02"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive cut; no status change"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open sibling"
+      },
+      {
+        "id": "N8/N4/N1/N2/N3/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; root release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "Source: arbitrary (p,m) plus the complete deterministic word and all core predicates. Target: (a_p,rho_p,E_p,M_p) with exact concatenation identities a_(p+q)=a_p+a_q-delta, rho_(p+q)=rho_p rho_q/2^delta, delta in {0,1}, and E_(p+q)(m)=E_p(m)E_q(m+2p). Promised advantage: induction/renormalization across periods. Information lost by the threshold projection: word order, return, divisibility, primitivity, and prefix minima. First failed predicate: STRICT_UNIFORM_THEOREM_ADVANTAGE/BRIDGE_VIABILITY, because both carry values occur and neither a nonempty child threshold nor a rejected child lifts through concatenation; ENVELOPE-TAIL and PROJECTION-NONDECODER trigger. Status author-side REF.",
+      "id": "UFR-R01-CROSS-PERIOD-THRESHOLD-COCYCLE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Lossless source/target augmentation by q_j=2^A_j-3^j and Delta_j=B_j-q_j m=2^A_j(m_j-m), with exact recurrence. Promised advantage: first-surplus or excursion separation. Information loss: none, but the promised positivity theorem is exactly Delta_j>0 for j<p and Delta_p=0, i.e. the original strict-prefix and return predicates. First failed predicate: STRICT_ADVANTAGE; the coordinate system restates the open node and supplies no independent charge or well-founded order. Status author-side REF.",
+      "id": "UFR-R02-FIRST-SURPLUS-ORDERED-SLACK",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source: full word; target: residues modulo d=2^A-3^p, suffix carries, and local 2/3-adic congruences, with Archimedean sign/order annotations proposed for lifting. Exact advantage: d|B becomes a zero-sum/carry identity. Information lost in the modular projection: d sign, B>d, minimum order, and deterministic positive-integer image; retaining all annotations restores the source problem. First failed predicate: MODEL_TO_OBJECT_LIFT/BRIDGE_VIABILITY, triggered by terminal and all-ones witnesses and the unbounded word-dependent modulus. Status author-side REF.",
+      "id": "UFR-R03-VARIABLE-MODULUS-ORDERED-CARRY",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source: ordered core words; target: primitive necklaces with exact concatenation B_(uv)=3^q B_u+2^A_u B_v and rotation transforms. Promised advantage: minimal-period descent. Information lost by quotienting: distinguished minimum start, b_0=1, transformed B, and prefix order. First failed predicate: QUANTIFIED_PERIOD_CHANGING_STEP; (2,2)->(2) handles only proper powers, rotations of (1,1,3) change B, and no smaller primitive full core is constructed from a primitive word. Status author-side REF.",
+      "id": "UFR-R04-PRIMITIVE-NECKLACE-PERIOD-INDUCTION",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source: exact valuation words and deterministic starts; target: a pushdown/rewrite state retaining complete run/drop history, with a proposed ordinal or lexicographic rank. Promised advantage: pointwise well-founded rejection. Information loss can be avoided only with unbounded memory. First failed predicate: TOOL_CORRECTNESS/WELL_FOUNDED_DECREASE; no rank was constructed, 2^N-1 defeats bounded blocks, and 7 versus 23 defeats run-only transitions. Defining the rank by future return would be an oracle. Status author-side REF.",
+      "id": "UFR-R05-UNBOUNDED-MEMORY-WORD-RANK",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source: full positive exact-return word; target: A log 2-p log 3=sum log(1+1/(3m_i)) plus exact rational d/3^p and the C1 envelope. Promised advantage: an explicit lower bound incompatible with every candidate minimum. Information lost by the analytic projection: divisibility, word order, primitivity, and pointwise prefix minima. First failed predicate: FROZEN_DEPENDENCY_AND_POINTWISE_BRIDGE; no named frozen lower-bound theorem or independent state/period inequality is available, and importing one without hypotheses repeats the preserved unnamed-linear-form failure. Status author-side REF.",
+      "id": "UFR-R06-LINEAR-FORM-AND-ENVELOPE-GAP",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Preserve all six rejected r01 representations and ten hostile slots; return the unchanged open cut to collatzproof with sibling hypothesis HYP-UFR-R02-PRIMITIVE-CHARGE-DECOMPOSITION. Any r02 must construct a non-circular exact charge before rerunning the tournament; never edit this frozen r01.",
+    "valid": true
+  }
+}

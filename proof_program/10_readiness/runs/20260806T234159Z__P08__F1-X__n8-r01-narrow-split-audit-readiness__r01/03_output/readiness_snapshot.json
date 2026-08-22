@@ -1,0 +1,428 @@
+{
+  "assessed_at_utc": "2026-08-06T23:41:59Z",
+  "assessment_limits": [
+    "No branch exclusion or N8 proof was attempted",
+    "No P7 reaudit or repair was performed",
+    "No certificate verification because no certificate exists",
+    "No discovery, integration, compilation, formalization, external review, or root release was performed",
+    "Prior P8 package used only as an immutable portfolio baseline",
+    "Identity replay is provenance only"
+  ],
+  "assurance_axes": {
+    "community_status": "unassessed; no specialist acceptance evidence imported",
+    "logical_audit": "fixed prior local audit plus one independent audit at four exact N8 r01 predicates; both branch exclusions and root chain remain open",
+    "machine_assurance": "no certificate, solver proof, formalization, or kernel check; bounded exact regressions are falsification only",
+    "peer_review": "absent/unassessed",
+    "publication_maturity": "frozen readiness package only; no root manuscript or proof candidate",
+    "reproducibility": "P7 and prior P8 packages replayed exactly; no complete proof-candidate or diverse implementation replay",
+    "theorem_strength": "valid local symbolic results; no universal target-reaching theorem"
+  },
+  "authority": "portfolio readiness, AND/OR DAG, decisive-open-cut, and release-gate assessment only; no root release authority",
+  "certificate_present": false,
+  "certificate_verifier_required": false,
+  "decisive_open_cut": {
+    "conditional_target": "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "cut_type": "AND conjunction; both conjuncts are necessary for the fixed conditional N8 edge",
+    "evidence_present": false,
+    "nodes": [
+      "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+      "OBL-N8-R01-APERIODIC-IMAGE"
+    ],
+    "state": "open",
+    "strict_subobligation_selected_for_next_question": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "strongest_survivor_without_cut": "N7 remains the strongest target-adjacent valid local result; A1-A3 and the conditional edge refine N8 without proving either branch exclusion or N8.",
+    "why_earliest": "A1, forward A2, and typed A3 are valid local results. The fixed evidence proves neither universal branch exclusion. Both are required before the audited conditional edge can close N8, and N8 is required before N1 and the active F route can advance."
+  },
+  "exact_next_owner_question": "Can every exact positive returning tuple emitted by A2 be excluded for arbitrary unbounded period p, while retaining positivity, odd integrality x>1, copied exact valuations/nonterminality, and 3^p*2^A<=10^p, without assuming a period bound or a reverse decoder?",
+  "external_review_present": false,
+  "external_root_release_gate_reached": false,
+  "fixed_boundary": {
+    "F0": "open",
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "formalization_present": false,
+  "hostile_scope_tests": {
+    "(1,1,3)^infinity": "subcritical complete-block ratio with rational state 19/5, not an integer witness; scope test only",
+    "(3,1,1)": "only complete block is subcritical; no rotated-prefix strengthening",
+    "(4,2)": "terminal shadow n=5 is removed at length 2 while n=133 remains; scope test only",
+    "(4,2,2,...)": "residue stabilization does not supply all-stage nonterminality; scope test only",
+    "2^N-1": "arbitrarily long prefixes use varying starts; scope test only",
+    "7 versus 23": "same residue class, different valuation prefixes; every lift stays explicit",
+    "all-ones": "inverse limit -1 in Z_2 is not one positive stabilized start; scope test only",
+    "terminal period (2)": "x=1, excluded only by all-stage nonterminality/x>1"
+  },
+  "literature_cutoff": "Frozen local portfolio through the fixed controller launch snapshot; network and new literature search forbidden.",
+  "maturity_scale": {
+    "claim_scoped_usage": {
+      "conditional-theorem": [
+        "ROUTE-F",
+        "F2-STRONG-INDUCTION",
+        "EDGE/BL-N8-R01-03-AND-TO-N8"
+      ],
+      "empirical-result": [],
+      "independently-reproduced-review-ready": [
+        "INDEPENDENT-CLEAN-REPLAY"
+      ],
+      "machine-checked-statement-and-tcb-audited": [
+        "FORMALIZATION-AND-TCB-AUDIT"
+      ],
+      "observation-or-analogy": [],
+      "peer-reviewed-and-community-accepted": [
+        "PEER-REVIEW",
+        "COMMUNITY-ACCEPTANCE"
+      ],
+      "precise-conjecture": [
+        "R-RAW-COLLATZ",
+        "F0-MAP-EQUIVALENCE",
+        "F1-FIRST-DESCENT",
+        "F1X-SCOPED-DESCENT",
+        "N1-CHECKPOINT-TOTALITY",
+        "N4-SCOPED-DOMAIN-COVERAGE",
+        "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+        "F1X-TO-F1-COVERAGE",
+        "ROUTE-E",
+        "E1-NO-NONTRIVIAL-CYCLE",
+        "E2-NO-UNBOUNDED-NONPERIODIC",
+        "ROUTE-D",
+        "REFUTED-PURE-CONGRUENCE-TERMINAL-PREFIX",
+        "REFUTED-STABILIZATION-ALONE",
+        "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "OBL-N8-R01-APERIODIC-IMAGE"
+      ],
+      "proof-candidate-no-known-gap-in-initial-audit": [],
+      "proof-candidate-open-obligations": [
+        "N2-CHECKPOINT-TO-ODD-DESCENT",
+        "N3-ODD-TO-RAW-SIMULATION",
+        "E0-FAILURE-MODE-EXHAUSTION",
+        "INDEPENDENT-ROOT-AUDIT",
+        "MANUSCRIPT-RELEASE-PACKAGE",
+        "ROOT-RELEASE-GATE",
+        "STRATEGY-BLOCKED-BOUNDED-FINITE-STATE"
+      ],
+      "reproducible-finite-computation": [
+        "FINITE-REGRESSION-EVIDENCE",
+        "CERTIFICATE-REPLAY"
+      ],
+      "valid-local-lemma": [
+        "R02-C1-TOTALIZED-EXACT-CYLINDER",
+        "R02-C2-TERMINAL-FINITE-CYLINDER",
+        "R02-C3-DIAGONAL-STABILIZATION",
+        "R02-C4-INFINITE-TERMINALIZED-IMAGE",
+        "ALL-STAGE-NONTERMINAL-MASK",
+        "N5A-Z2-DIAGONAL-MEMBERSHIP",
+        "N5B-INFINITE-TERMINALIZED-IMAGE",
+        "N5A-N5B-TRANSLATION",
+        "N6-UNBOUNDED-STATE-INVARIANT",
+        "N7-BOUNDED-EXCESS-EXCLUSION",
+        "A1/BL-N8-R01-01",
+        "A2/BL-N8-R01-02",
+        "A3/BL-N8-R01-03-SPLIT"
+      ]
+    },
+    "labels_in_order": [
+      "observation-or-analogy",
+      "precise-conjecture",
+      "empirical-result",
+      "reproducible-finite-computation",
+      "valid-local-lemma",
+      "conditional-theorem",
+      "proof-candidate-open-obligations",
+      "proof-candidate-no-known-gap-in-initial-audit",
+      "machine-checked-statement-and-tcb-audited",
+      "independently-reproduced-review-ready",
+      "peer-reviewed-and-community-accepted"
+    ],
+    "portfolio_maximum_not_used_as_root_distance": true,
+    "root_label": "precise-conjecture",
+    "strongest_local_label": "valid-local-lemma"
+  },
+  "minimal_next_actions": [
+    {
+      "action": "obstruction-first discovery on the unbounded-period tuple family, preserving A2 forward-only scope and without using the p<=12 scan as universal evidence",
+      "owner_after_controller_classification": "collatzmind",
+      "priority": 1,
+      "target_node": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+    }
+  ],
+  "node_count": 45,
+  "package_outcome": "READINESS_OPEN_CUT_N8_R01_BRANCH_EXCLUSIONS",
+  "proof_obligation_dag": {
+    "dependency_deletion": {
+      "delete_A1": "A1 is an exact recoding but not an input to the fixed conditional N8 edge; deleting it does not prove or refute either branch.",
+      "delete_A2": "the periodic source-to-tuple bridge disappears, so the periodic exclusion cannot contradict every periodic witness and N8 does not follow",
+      "delete_A3": "the exhaustive typed case split is unavailable; no complete periodic/aperiodic contradiction reaches N8",
+      "delete_F1X": "the selected scoped descent route cannot reach F1",
+      "delete_F1_or_F0": "Route F cannot reach R",
+      "delete_N2_or_N3": "the checkpoint-to-raw target implication is not established",
+      "delete_N4": "all lifts 16q+r are not covered; N1 and F1-X do not follow",
+      "delete_N7": "the bounded-excess bad-image branch survives; N1 does not follow",
+      "delete_N8": "the unbounded-but-subcritical branch survives; N1 does not follow",
+      "delete_R": "root release gate cannot pass",
+      "delete_aperiodic_obligation": "the aperiodic branch survives; N8 does not follow",
+      "delete_both_branch_obligations": "the exact earliest decisive open cut remains fully open",
+      "delete_periodic_obligation": "the periodic branch survives; N8 does not follow"
+    },
+    "edges": [
+      {
+        "from": [
+          "ROUTE-F",
+          "ROUTE-E",
+          "ROUTE-D"
+        ],
+        "semantics": "OR",
+        "to": "R-RAW-COLLATZ"
+      },
+      {
+        "from": [
+          "F0-MAP-EQUIVALENCE",
+          "F1-FIRST-DESCENT",
+          "F2-STRONG-INDUCTION"
+        ],
+        "semantics": "AND",
+        "to": "ROUTE-F"
+      },
+      {
+        "from": [
+          "F1X-SCOPED-DESCENT",
+          "F1X-TO-F1-COVERAGE"
+        ],
+        "semantics": "AND coverage/reduction",
+        "to": "F1-FIRST-DESCENT"
+      },
+      {
+        "from": [
+          "N1-CHECKPOINT-TOTALITY",
+          "N2-CHECKPOINT-TO-ODD-DESCENT",
+          "N3-ODD-TO-RAW-SIMULATION",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "semantics": "AND implication",
+        "to": "F1X-SCOPED-DESCENT"
+      },
+      {
+        "from": [
+          "N7-BOUNDED-EXCESS-EXCLUSION",
+          "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "semantics": "AND implication",
+        "to": "N1-CHECKPOINT-TOTALITY"
+      },
+      {
+        "from": [
+          "N6-UNBOUNDED-STATE-INVARIANT"
+        ],
+        "semantics": "direct implication on fixed positive odd starts; minimal edge",
+        "to": "N7-BOUNDED-EXCESS-EXCLUSION"
+      },
+      {
+        "from": [
+          "N5A-Z2-DIAGONAL-MEMBERSHIP",
+          "ALL-STAGE-NONTERMINAL-MASK",
+          "R02-C1-TOTALIZED-EXACT-CYLINDER"
+        ],
+        "semantics": "equivalence; independent translation branch",
+        "to": "N5B-INFINITE-TERMINALIZED-IMAGE"
+      },
+      {
+        "from": [
+          "E0-FAILURE-MODE-EXHAUSTION",
+          "E1-NO-NONTRIVIAL-CYCLE",
+          "E2-NO-UNBOUNDED-NONPERIODIC"
+        ],
+        "semantics": "AND",
+        "to": "ROUTE-E"
+      },
+      {
+        "from": [
+          "R-RAW-COLLATZ",
+          "INDEPENDENT-ROOT-AUDIT",
+          "INDEPENDENT-CLEAN-REPLAY",
+          "MANUSCRIPT-RELEASE-PACKAGE",
+          "PEER-REVIEW"
+        ],
+        "semantics": "AND release gate",
+        "to": "ROOT-RELEASE-GATE"
+      },
+      {
+        "from": [
+          "A2/BL-N8-R01-02",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "semantics": "AND conditional implication under the independently audited A3 exhaustive split",
+        "status": "conditional; both branch exclusions open",
+        "to": "N8-SUBCRITICAL-UNBOUNDED-IMAGE"
+      }
+    ],
+    "machine_attachment_chain": [
+      "artifact schema/frozen instance: no certificate artifact present",
+      "domain/state coverage: N4 open; all 16q+r lifts remain explicit",
+      "transition/encoding soundness: prior local C1/C2 and new A2 pass only at recorded scopes",
+      "inequality soundness: A1 recoding local; N2 target implication unaudited",
+      "exact certificate replay: not applicable to symbolic packet",
+      "terminal/well-founded bridge: all-stage masks local; F2/F0 root bridges open",
+      "lifting: both branch exclusions, N8, and N4 open",
+      "final implication: F1-X, F1, F0, and R open"
+    ],
+    "new_n8_refinement": {
+      "conditional_edge": {
+        "from": [
+          "A2/BL-N8-R01-02",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "semantics": "AND conditional implication under the independently audited A3 exhaustive split",
+        "status": "conditional; both branch exclusions open",
+        "to": "N8-SUBCRITICAL-UNBOUNDED-IMAGE"
+      },
+      "periodic_support": "A2 forward compiler only",
+      "split": "A3 gives EVENTUALLY_PERIODIC OR NOT_EVENTUALLY_PERIODIC for one retained source witness"
+    },
+    "prior_edges_preserved_exact": true,
+    "root_edge": "OR",
+    "target_path_trace": [
+      "A2/BL-N8-R01-02 + OBL-N8-R01-PERIODIC-DIVISIBILITY + OBL-N8-R01-APERIODIC-IMAGE => N8-SUBCRITICAL-UNBOUNDED-IMAGE [conditional; both OBL open]",
+      "N7-BOUNDED-EXCESS-EXCLUSION + N8-SUBCRITICAL-UNBOUNDED-IMAGE + N4-SCOPED-DOMAIN-COVERAGE => N1-CHECKPOINT-TOTALITY [N8,N4 open]",
+      "N1 + N2 + N3 + N4 => F1X-SCOPED-DESCENT [open/claimed dependencies]",
+      "F1X-SCOPED-DESCENT + F1X-TO-F1-COVERAGE => F1-FIRST-DESCENT [open]",
+      "F0 + F1 + F2 => ROUTE-F => R [open]"
+    ]
+  },
+  "release_gate": [
+    {
+      "evidence": "frozen target card and explicit raw/terminalized conventions",
+      "gate": "exact root statement and map conventions",
+      "verdict": "PASS"
+    },
+    {
+      "evidence": "F, E, and D exposed; no route logically closed",
+      "gate": "explicit complete AND/OR route",
+      "verdict": "PASS_AS_DAG_ONLY"
+    },
+    {
+      "evidence": "both N8 branch exclusions, N8, N4, N2, N3, F1-X, F1, F0, and R remain open",
+      "gate": "no unresolved fatal or major core issue",
+      "verdict": "FAIL"
+    },
+    {
+      "evidence": "certificate_present=false; verifier non-applicability adds no mathematical strength",
+      "gate": "machine certificate replay",
+      "verdict": "NOT_APPLICABLE_CURRENT_SYMBOLIC_PACKET"
+    },
+    {
+      "evidence": "no formalization or kernel artifact",
+      "gate": "statement/formalization/TCB audit",
+      "verdict": "FAIL"
+    },
+    {
+      "evidence": "one independent symbolic audit at the four exact N8 r01 predicates; root chain open",
+      "gate": "independent mathematical audit",
+      "verdict": "PASS_LOCAL_ONLY_FAIL_ROOT"
+    },
+    {
+      "evidence": "fixed packages replay exactly; no complete proof-candidate replay",
+      "gate": "independent clean replay",
+      "verdict": "PASS_PACKAGE_IDENTITY_ONLY_FAIL_ROOT"
+    },
+    {
+      "evidence": "readiness package is not a root manuscript",
+      "gate": "frozen proof manuscript and artifact release package",
+      "verdict": "FAIL"
+    },
+    {
+      "evidence": "branch obligations, translation losses, and nonclaims explicit",
+      "gate": "limitations and unresolved issues disclosed",
+      "verdict": "PASS"
+    },
+    {
+      "evidence": "none imported",
+      "gate": "external peer review",
+      "verdict": "UNKNOWN_NO_EVIDENCE"
+    },
+    {
+      "evidence": "none imported",
+      "gate": "specialist-community acceptance",
+      "verdict": "UNKNOWN_NO_EVIDENCE"
+    },
+    {
+      "evidence": "proof_candidate=none; R open",
+      "gate": "root release",
+      "verdict": "FAIL"
+    }
+  ],
+  "root_release_gate": "FAIL",
+  "root_status": "OPEN",
+  "routes": {
+    "conditional": [
+      "ROUTE-F conditional on F0,F1,F2",
+      "N8 conditional on A2 and both branch exclusions under A3 split",
+      "N1-to-F1X conditional on N1,N2,N3,N4"
+    ],
+    "live": [
+      {
+        "bottleneck_frontier": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "N4-SCOPED-DOMAIN-COVERAGE",
+          "N2-CHECKPOINT-TO-ODD-DESCENT",
+          "N3-ODD-TO-RAW-SIMULATION",
+          "F1X-TO-F1-COVERAGE",
+          "F0-MAP-EQUIVALENCE"
+        ],
+        "earliest_selected_cut": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "route": "F first descent / active N8 split branch",
+        "state": "open",
+        "strongest_survivor": "N7 bounded-excess exclusion plus A1/A2/A3 local N8 refinements"
+      },
+      {
+        "decisive_open_cut": [
+          "E1-NO-NONTRIVIAL-CYCLE",
+          "E2-NO-UNBOUNDED-NONPERIODIC"
+        ],
+        "route": "E failure modes",
+        "state": "open",
+        "strongest_survivor": "route decomposition only; cycle exclusion alone is insufficient"
+      }
+    ],
+    "no_candidate": [
+      "ROUTE-D"
+    ],
+    "refuted": [
+      "REFUTED-PURE-CONGRUENCE-TERMINAL-PREFIX",
+      "REFUTED-STABILIZATION-ALONE"
+    ],
+    "strategy_blocked": [
+      "STRATEGY-BLOCKED-BOUNDED-FINITE-STATE"
+    ]
+  },
+  "run_id": "20260806T234159Z__P08__F1-X__n8-r01-narrow-split-audit-readiness__r01",
+  "schema_version": "collatz-p8-n8-r01-readiness-snapshot/v1",
+  "semantic_lineage": "P08/F1-X/n8-r01-narrow-split-audit-readiness/r01",
+  "source_cutoff_utc": "2026-08-06T23:13:39Z",
+  "strongest_currently_supported_result": "The prior fixed portfolio preserves N7 as a valid local bounded-excess exclusion for every fixed positive odd start. The new fixed P7 audit additionally establishes A1 exact budget recoding, the forward A2 eventually-periodic compiler, the typed A3 exhaustive split, and the conditional branch-exclusions-to-N8 edge at their exact local scopes. Neither branch exclusion nor N8 is established.",
+  "strongest_result_class": "valid-local-result",
+  "target": {
+    "equivalence_status": "F0 remains a separately open exact step-simulation and terminal-equivalence obligation",
+    "raw_map": "C(n)=n/2 if n is even; C(n)=3n+1 if n is odd",
+    "root": "forall n in Z_{>0}, exists k>=0 such that C^k(n)=1",
+    "terminalized_odd_only": "S(m)=(3m+1)/2^{v2(3m+1)} for odd m>1, stopped at first state 1"
+  },
+  "task_id": "t_72991bed",
+  "verifier_report_status": "not_applicable_symbolic_packet_no_certificate"
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "collatz-derived-graph-source-provenance/v1",
+  "projection_date": "2026-08-19",
+  "hash_algorithm": "sha256",
+  "sources": [
+    {"path":"[LOCAL_PROJECT_ROOT]/proof_program/00_governance/automation/workshops/FOCUSED_BRIDGE_CONTRACT_V1.json","size":4621,"sha256":"91db7b0422636aa8e0124dfd45708782dd94041bb545f3295a7489617811ae0f","scope":"canonical W2 contract"},
+    {"path":"[LOCAL_PROJECT_ROOT]/proof_program/00_governance/decisions/DECISION-0035-w2-focused-counterexample-renewal-roadmap.md","size":4891,"sha256":"9279690e00525f6623135f1c17fbe5952a71babf0dfde2f6d9afb26bfd2c72ca","scope":"W2 decision and gates"},
+    {"path":"[LOCAL_PROJECT_ROOT]/proof_program/00_governance/automation/workshops/WORKSHOP_LIVE_STATUS.json","size":1481,"sha256_at_observation":"785762ea8001602c3fbf8e2ad6d768e8c36b15938889ca08ffc0118e6d9e4f20","mutable":true,"observed_at":"2026-08-19T09:25:40.753369Z","captured_snapshot":"OBSERVED_RUNTIME_STATE.json","scope":"live status; expected to drift when updater refreshes checked_at_utc"},
+    {"path":"[LOCAL_PROJECT_ROOT]/proof_program/00_governance/automation/workshops/ACTIVE_W1_CYCLE.json","size":1470,"sha256_at_observation":"468df9fb76e83ac01410c064ecb31bdd84bf61d7e4b22aa91874e10d3e5f82a8","mutable":true,"observed_at":"2026-08-19T09:25:40.753369Z","captured_snapshot":"OBSERVED_RUNTIME_STATE.json","scope":"active W2 state and hold reason"},
+    {"path":"[LOCAL_PROJECT_ROOT]/proof_program/00_governance/automation/workshops/scripts/w2_focused_controller.py","size":24839,"sha256":"453a4d92be6ba3a2e12de29807dcb75bd013b23104de66d42c19606025eec556","scope":"controller topology and validation"},
+    {"path":"[LOCAL_PROJECT_ROOT]/proof_program/00_governance/automation/workshops/scripts/prepare_w2_focused_workshop.py","size":9845,"sha256":"d1cc404f852a24e574d6b08e8baecf0757fbc052dbfb9eed24d6d57508183ef8","scope":"preflight, initialization and locking"},
+    {"path":"[LOCAL_PROJECT_ROOT]/proof_program/00_governance/automation/workshops/runs/20260817T074450Z__W02__focused-bridge-workshop__r02/03_output/FOCUSED_TASK_LEDGER.json","size":6515,"sha256":"1fd70076595393a6802344b9d1cd84cffa56ede344209b4d290bdac747b65c6f","scope":"task materialization and canonical stage records"},
+    {"path":"[LOCAL_PROJECT_ROOT]/proof_program/00_governance/automation/workshops/runs/20260817T072847Z__W02__focused-bridge-workshop__r01/03_output/PRELAUNCH_FAILURE_RECORD.json","size":647,"sha256":"8b1b33a14dec74e52a8c352d09f1253912c6e2bfdd778336f9c0360c20592a3a","scope":"prelaunch collision and versioned repair"},
+    {"path":"[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260817T074450Z__W02__focused-bridge-workshop__r02/02_workers/S03_TWO_ROUTE_TOURNAMENT-A02/S03_TWO_ROUTE_TOURNAMENT_RESULT.json","size":56699,"sha256":"f1ddf884bba957f99bba681883eed15611c8be76122c857ce787aeb75a7cc33f","scope":"author-side S03 attempt 2; non-canonical"}
+  ]
+}

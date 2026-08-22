@@ -1,0 +1,67 @@
+{
+  "calibrated_verdict": "proof-candidate-no-gap-found-in-this-audit",
+  "claim_statuses": {
+    "C1/LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE": "AUDIT_PASS",
+    "C2/LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND": "AUDIT_PASS",
+    "C3/LEM-PD-CORE-R01-03-INITIAL-ONE-RUN-CONGRUENCE": "AUDIT_PASS",
+    "EDGE/PD-CORE-R01-UNIFORM-REJECTION-TO-CANONICAL-EMPTY": "AUDIT_PASS"
+  },
+  "counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  },
+  "findings": [],
+  "first_exact_failed_predicates": {},
+  "fixed_boundary": {
+    "F0": "open",
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "open",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "next_route": "return fixed narrow audit pass to collatzproof; controller may route only fixed evidence to readiness",
+  "no_actionable_findings": true,
+  "package_outcome": "AUDIT_PASS_NARROW_PD_CORE_R01_ENVELOPE_LEMMAS",
+  "pass_evidence": [
+    {
+      "evidence": "a_p existence/direction, imported product scope, distinct odd packing, decreasing positive factors, and projection loss all checked",
+      "id": "PASS-C1"
+    },
+    {
+      "evidence": "strict decrease, limit, rho_p>1, empty/nonempty branch, exact termination, finite M_p, and m=3 mod 4 checked",
+      "id": "PASS-C2"
+    },
+    {
+      "evidence": "closed recurrence, base/indexing, power-of-two divisibility, and auxiliary-only scope checked",
+      "id": "PASS-C3"
+    },
+    {
+      "evidence": "typed empty/nonempty branch, every unbounded p, deterministic full-predicate coverage, and explicit open premise retained",
+      "id": "PASS-EDGE"
+    }
+  ],
+  "residual_risks": [
+    "no proof-assistant formalization",
+    "no second independent auditor",
+    "arbitrary p remains unbounded",
+    "uniform-family rejection may retain the full core-emptiness difficulty",
+    "bounded regressions and matched author counts have no universal force"
+  ],
+  "run_id": "20260807T031557Z__P07__F1-X__n8-pd-core-r01-envelope-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-pd-core-r01-envelope-findings/v1",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "C1 is a valid necessary envelope for every full core; C2 gives an exact finite candidate set for each separately fixed p (or excludes that p); C3 is a valid auxiliary run congruence; the conditional AND edge is sound while uniform rejection and core emptiness remain open."
+}

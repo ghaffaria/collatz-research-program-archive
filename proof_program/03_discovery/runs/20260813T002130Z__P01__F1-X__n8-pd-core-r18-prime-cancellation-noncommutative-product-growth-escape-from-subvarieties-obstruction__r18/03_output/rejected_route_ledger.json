@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "id": "NC-R18-A-AFFINE-RECURRENCE-BOREL-COCYCLE",
+      "reason": "Rejected because exact recurrence realizability is confined to a solvable Borel and omits actual-prime data; noncommutativity is insufficient for product-growth hypotheses.",
+      "witness": "M(1)M(2) != M(2)M(1), yet both and every source product are upper triangular."
+    },
+    {
+      "id": "NC-R18-B-ACTUAL-PRIME-LOCAL-SL2-GENERATOR-PRODUCT",
+      "reason": "Rejected because all-prime retention creates varying unbounded group factors while source constraints do not force generation or cover proper subgroups; finite residue facts lack an integral decoder.",
+      "witness": "Single/repeated event types can remain unipotent or Borel; selecting a favorable prime deletes other actual-prime identities."
+    },
+    {
+      "id": "NC-R18-C-RETURN-INCIDENCE-ESCAPE-CONFINEMENT",
+      "reason": "Rejected because source confinement concerns one endpoint word while escape concerns a product set, so the purported conclusions are not incompatible on the same object/range.",
+      "witness": "W fixes x0, but source letters need not stabilize x0 and product-set escape permits W as an exceptional element."
+    },
+    {
+      "id": "NC-R18-D-INJECTIVE-SOURCE-LABELLED-FREE-WORD",
+      "reason": "Rejected because exact source return yields no free-group identity or independently derived small-set confinement; forcing one is circular.",
+      "witness": "The rational return diagnostics have nonempty reduced token words despite exact projective return."
+    },
+    {
+      "id": "ALIAS-R18-GENERIC-EXPANDER-GROWTH-ESCAPE-SLOGAN",
+      "reason": "Dropped because no exact source compiler, theorem statement, provenance, constants or hypothesis map was attached.",
+      "witness": "provenance_status=NOT_IMPORTED and density/generation unproved."
+    },
+    {
+      "id": "ALIAS-R18-POST-HOC-FAVORABLE-PRIME-OR-QUOTIENT",
+      "reason": "Dropped as circular and lossy because a favorable expanding component would be selected after source data and would not retain every actual prime.",
+      "witness": "The all-prime product exposes varying support; one-factor projection deletes labels."
+    },
+    {
+      "id": "ALIAS-R18-DECORATIVE-NONTRIANGULAR-BLOCK",
+      "reason": "Dropped because no source equation forces the added block or supplies a decoder; deleting it leaves the solvable affine cocycle unchanged.",
+      "witness": "DELETE-NONCOMMUTATIVITY removes only decoration and not source semantics."
+    },
+    {
+      "id": "ALIAS-R18-RANDOM-WALK-MOST-WORDS-ESCAPE",
+      "reason": "Dropped because a typical-word conclusion cannot reject one adversarial exact source word.",
+      "witness": "Exceptional returned words are compatible with mixing or escape in measure."
+    },
+    {
+      "id": "ALIAS-R18-FINITE-QUOTIENT-COLLISION-OR-ESCAPE",
+      "reason": "Dropped because no exact lift reconstructs integral recurrence, positivity, root/tag or actual-prime cancellation data.",
+      "witness": "Distinct source data can share bounded residue images."
+    },
+    {
+      "id": "ALIAS-R18-GALOIS-REPRESENTATION-OR-TRACE-DETERMINANT",
+      "reason": "Dropped as an r17 or earlier rank/determinant/character alias rather than the mandatory new mechanism.",
+      "witness": "Deleting labels leaves prior arithmetic-geometric or affine invariants."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

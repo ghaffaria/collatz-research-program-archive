@@ -1,0 +1,118 @@
+{
+  "records": [
+    {
+      "limitations": [
+        "multiple P0/P1 claim defects",
+        "about 1014 claimed scripts absent from source bundle"
+      ],
+      "sha256": "d53cdec3aa8d744b51d5893ce21be0096fb4619218fb27a8ba8dba7bdaa4c215",
+      "source_id": "SRC-CHANG-V6-PDF",
+      "status": "reproducibility unavailable for unpublished scripts",
+      "version": "v6"
+    },
+    {
+      "limitations": [
+        "no supporting scripts in bundle"
+      ],
+      "sha256": "815f9ce9c46c0962c2ac8ebbc2afa39a8f8d6d92562c7affe3ee80fe1b20fd8d",
+      "source_id": "SRC-CHANG-V6-SOURCE",
+      "status": "source bytes frozen",
+      "version": "v6"
+    },
+    {
+      "limitations": [
+        "not independent evidence"
+      ],
+      "sha256": "f7fc549961da8b48df1109cf4dec6a870f226ef1884bc154160078daf9520bd6",
+      "source_id": "SRC-USER-GUIDE",
+      "status": "hash-pinned",
+      "version": null
+    },
+    {
+      "limitations": [
+        "counts are time-sensitive",
+        "site acceptance is not automatic theorem truth"
+      ],
+      "sha256": "da078f658537437620e194673b7cc02235ad98c37c48b85bee9f9d5e8e52bbca",
+      "source_id": "SRC-CC-HOME",
+      "status": "HTML snapshot frozen",
+      "version": "live snapshot"
+    },
+    {
+      "limitations": [
+        "workflow does not validate any particular claim by itself"
+      ],
+      "sha256": "a57f79eb894afd44ea1681471fd0a509ca0e92136ce0511a9c5257fa4e98d3b5",
+      "source_id": "SRC-CC-METHOD",
+      "status": "HTML snapshot frozen",
+      "version": "live snapshot"
+    },
+    {
+      "limitations": [
+        "exact Lean 4.24.0 unavailable",
+        "default build excludes Modular.lean Real/log theorem"
+      ],
+      "sha256": "4e7d17e036d9d80dd4f91831d669566131c9495d5ebc6881ea87808f8d90f493",
+      "source_id": "SRC-TULI-REPO",
+      "status": "Python replay complete; exact-pin Lean replay failed",
+      "version": "0fbb610e524101d1ad9ab413b61b223e57636e5c"
+    },
+    {
+      "limitations": [
+        "not universal",
+        "full computation not locally replayed"
+      ],
+      "sha256": "764fd732ad79545e71440f74bf738bf315b479eb404f68bae2c3b109785a5d06",
+      "source_id": "SRC-BARINA-PAPER",
+      "status": "published method/code inspected; full run not independently replayed",
+      "version": "version of record"
+    },
+    {
+      "limitations": [
+        "upstream drift after cited commit",
+        "missing full completion maps and external sieve pin"
+      ],
+      "sha256": "74623d1284741b1e8ae4a4336329e34c5c63d8fc8a84f04dac4cc414e2d28e5d",
+      "source_id": "SRC-BARINA-CODE",
+      "status": "small blocks replayed only",
+      "version": "326638d25c11f5849e9a7dc029f68fcf65afef79 (paper-cited 53c2a0608075d6fe3f10cc6eeeaf50e400c86338)"
+    },
+    {
+      "limitations": [
+        "not universal convergence"
+      ],
+      "sha256": "62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e",
+      "source_id": "SRC-TAO",
+      "status": "primary PDF frozen",
+      "version": "arXiv source"
+    },
+    {
+      "limitations": [
+        "not universal convergence"
+      ],
+      "sha256": "2b9c296a05541c5b52f63482a09982519546eba36f581bddd853af6ca014bf89",
+      "source_id": "SRC-TERRAS",
+      "status": "primary PDF frozen",
+      "version": "official PDF"
+    },
+    {
+      "limitations": [
+        "Chang omits citation and hypotheses/specialization"
+      ],
+      "sha256": "c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1",
+      "source_id": "SRC-LAURENT",
+      "status": "primary source frozen; Chang bridge not reproduced",
+      "version": "official PDF"
+    },
+    {
+      "limitations": [
+        "not a proof and not source for Chang-specific bridges"
+      ],
+      "sha256": "5fd6d7318b66a1387470cd068f3cbd0e7e5fcd6349a452bbe8103263647a4d1a",
+      "source_id": "SRC-LAGARIAS",
+      "status": "snapshot frozen",
+      "version": "web snapshot"
+    }
+  ],
+  "schema_version": 1
+}

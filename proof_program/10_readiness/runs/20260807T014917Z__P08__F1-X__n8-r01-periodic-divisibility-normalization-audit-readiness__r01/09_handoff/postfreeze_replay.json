@@ -1,0 +1,184 @@
+{
+  "checks": {
+    "both_n8_branch_exclusions_open": true,
+    "budget_pass": true,
+    "canonical_core_emptiness_open": true,
+    "credential_marker_scan_pass": true,
+    "directories_0555": true,
+    "exact_final_file_set": true,
+    "exactly_five_new_nodes": true,
+    "exactly_one_new_conditional_edge": true,
+    "external_root_release_gate_not_reached": true,
+    "files_0444": true,
+    "final_regular_file_count_13": true,
+    "global_state_and_registries_unchanged": true,
+    "immutable_request_mode_0444": true,
+    "initial_failed_replay_preserved_in_non_evidence_scratch": true,
+    "manifest_entries_match": true,
+    "manifest_sidecar_binds": true,
+    "n8_and_target_nodes_open": true,
+    "no_hardlinks": true,
+    "no_symlinks": true,
+    "prior_45_nodes_preserved_exact": true,
+    "prior_edges_preserved_exact": true,
+    "proof_candidate_none": true,
+    "request_schema_and_contract_validation": true,
+    "root_release_gate_fail": true,
+    "unique_node_ids_50": true,
+    "utf8_text_only": true
+  },
+  "entries_replayed": [
+    {
+      "match": true,
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "3f905d53240151cabe1d55a5041a01d98a82fcee8fd24845d2e05be9b7283962",
+      "size_bytes": 47813
+    },
+    {
+      "match": true,
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "01_contract/readiness_contract.md",
+      "sha256": "5fccc5f257bb73ee86b8b893719135e8711c10c78637b8822626afe824fc483f",
+      "size_bytes": 2277
+    },
+    {
+      "match": true,
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "03_output/decisive_open_cut.json",
+      "sha256": "83a6530eedc90fa32ea055bcd3efe89cbaac43c693d0ee5d4c10b273a5c1258e",
+      "size_bytes": 2540
+    },
+    {
+      "match": true,
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "03_output/node_ledger.json",
+      "sha256": "4b9093329945eb34c2556cc480502055f389cea708fd801ff81fedad3bcbd88e",
+      "size_bytes": 96692
+    },
+    {
+      "match": true,
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "03_output/readiness_report.md",
+      "sha256": "d17375ea68f1b5e11f15bba6fbd334b3389ac3743357d149bc227656fb172ef9",
+      "size_bytes": 10316
+    },
+    {
+      "match": true,
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "03_output/readiness_snapshot.json",
+      "sha256": "0142e9efefd35f6b14b2499a0f69eadce7253bddedf1d45c40fd7d078878f94c",
+      "size_bytes": 20372
+    },
+    {
+      "match": true,
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "05_tests/validation.json",
+      "sha256": "391c2477a3fea8ca59457d75db5e630087a092507658664c1a5d920fedfaf580",
+      "size_bytes": 1187
+    },
+    {
+      "match": true,
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "06_logs/commands.md",
+      "sha256": "c110498e208fa3c0d98fa1b4a154b81942e10c776a57dae5153df3cfb79f54fc",
+      "size_bytes": 1426
+    },
+    {
+      "match": true,
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "07_environment/environment.json",
+      "sha256": "91b8af5d2d0cbb30a55a5c421b2cfc67941b85a233e3a3ad8430796be023f2f0",
+      "size_bytes": 592
+    },
+    {
+      "match": true,
+      "mode_octal": "0444",
+      "nlink": 1,
+      "path": "09_handoff/handoff.json",
+      "sha256": "a38fae7bbbaf03fb2e4174e3746f761abe04d7ff905ec6160d8a4d5285c0e49f",
+      "size_bytes": 7441
+    }
+  ],
+  "expected_final_file_set": [
+    "00_input/input_identity_replay.json",
+    "01_contract/readiness_contract.md",
+    "03_output/decisive_open_cut.json",
+    "03_output/node_ledger.json",
+    "03_output/readiness_report.md",
+    "03_output/readiness_snapshot.json",
+    "05_tests/validation.json",
+    "06_logs/commands.md",
+    "07_environment/environment.json",
+    "08_manifest/manifest.json",
+    "08_manifest/manifest.sha256",
+    "09_handoff/handoff.json",
+    "09_handoff/postfreeze_replay.json"
+  ],
+  "expected_final_regular_file_count": 13,
+  "external_root_release_gate_reached": false,
+  "fixed_boundary": {
+    "F0": "open",
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "open",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "global_state_or_registry_written": false,
+  "manifest_sha256": "9686397cb384be97ebec2b65a9c17dcdda32ace54b29900403f59e437a90e200",
+  "manifest_sidecar_sha256": "2a2723b71e44ba971d96dfc00b8a293eeb79e4e8d9a6cbffd37eabe9d19679c1",
+  "package_outcome": "READINESS_OPEN_CUT_PD_R01_CANONICAL_CORE_EMPTY",
+  "proof_candidate": "none",
+  "replayed_at_utc": "2026-08-07T01:53:33Z",
+  "request_path": "00_governance/automation/runtime/requests/p8-f1x-n8-pd-r01-canonical-core-open-cut-t_5508f41b.json",
+  "request_schema_details": {
+    "action_continue": true,
+    "controller_assignee": true,
+    "controller_prompt_identity": true,
+    "controller_skill": true,
+    "evidence_unique": true,
+    "next_task_exact_properties": true,
+    "predecessor_task_id": true,
+    "reason_code": true,
+    "request_id_pattern": true,
+    "root_exact_properties": true,
+    "runtime_bound": true,
+    "schema_version": true,
+    "turn_bound": true
+  },
+  "request_sha256": "26b0a926be2242f281de20a7dab5ae0107a08babbb594a0a7422f8a2e3439228",
+  "result": "PASS",
+  "root_release_gate": "FAIL",
+  "run_id": "20260807T014917Z__P08__F1-X__n8-r01-periodic-divisibility-normalization-audit-readiness__r01",
+  "schema_version": "collatz-p8-pd-r01-postfreeze-replay/v1",
+  "superseded_initial_replay": {
+    "initial_false_predicates": [
+      "exact_final_file_set",
+      "final_regular_file_count_13"
+    ],
+    "initial_result": "FAIL",
+    "preserved_non_evidence_path": "98_scratch/not_evidence/20260807T014917Z_initial_failed_postfreeze_replay_preserved.json",
+    "reason": "The initial replay evaluated the expected final file set before creating its own excluded postfreeze_replay.json, so exactly the self-presence and final-count predicates were false. This fresh replay reads the actual final frozen package.",
+    "sha256": "38fd08a3510b5fa30721b2d4fb7f724841d1e4ae0b19ca26e764e1ae98b64f19"
+  },
+  "validation_scope": "fresh identity, containment, modes, exact final file set, DAG preservation, request validity, outcome, and fixed boundaries only; not mathematical correctness"
+}

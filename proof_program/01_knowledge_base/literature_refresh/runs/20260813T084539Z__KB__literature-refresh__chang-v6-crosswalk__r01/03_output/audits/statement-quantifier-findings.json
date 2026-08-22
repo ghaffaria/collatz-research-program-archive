@@ -1,0 +1,234 @@
+{
+  "schema": "collatz-literature-refresh.statement-quantifier-findings.v1",
+  "audit_time_utc": "2026-08-13T08:40:36Z",
+  "auditor_role": "independent-statement-domain-quantifier",
+  "canonical_project_mutated": false,
+  "verdict": "incomplete",
+  "confidence": "high-on-statement-level-P0-findings",
+  "inputs": [
+    {
+      "path": "[LOCAL_USER_HOME]/Downloads/2603.11066v6.pdf",
+      "sha256": "d53cdec3aa8d744b51d5893ce21be0096fb4619218fb27a8ba8dba7bdaa4c215"
+    },
+    {
+      "path": "/private/tmp/collatz-literature-refresh.tC8558/chang-v6.txt",
+      "sha256": "743bf3b48a3f5f551f0146f8497f6ef7636017859742f8ec190e7d27abe2f9c9"
+    },
+    {
+      "path": "[LOCAL_USER_HOME]/.codex/attachments/ca801ada-71a0-4042-8f76-de4ad8560dfd/pasted-text.txt",
+      "sha256": "f7fc549961da8b48df1109cf4dec6a870f226ef1884bc154160078daf9520bd6"
+    }
+  ],
+  "map_lock": {
+    "raw": "C(n)=n/2 if even; C(n)=3n+1 if odd on positive integers",
+    "odd_only": "T(n)=(3n+1)/2^v2(3n+1) on positive odd integers",
+    "warning": "Lift-averaged finite transition operators and the Haar 2-adic extension are different objects from one deterministic positive-integer orbit."
+  },
+  "findings": [
+    {
+      "id": "SQ-P0-001",
+      "severity": "P0",
+      "verdict": "refuted",
+      "claim": "Theorem C.52: Haar-almost every point visits only finitely many BF cylinders B_k.",
+      "location": {
+        "paper_pages": "183",
+        "extract_lines": "10958-10976"
+      },
+      "failure": "Under the theorem's own measure-preserving ergodicity premise, each positive-measure B_k is visited with positive asymptotic frequency almost surely. The countable intersection over k still has full measure, so K(n) is infinite almost surely. The proof applies Borel-Cantelli to time-unions A_k without bounding mu(A_k); actually mu(A_k)=1.",
+      "impact": "C.52 and the claimed Haar non-restartability conclusion are reversed.",
+      "repair": "architecture-invalid"
+    },
+    {
+      "id": "SQ-P0-002",
+      "severity": "P0",
+      "verdict": "incomplete",
+      "claim": "Theorem 9.143: summable exceptional probabilities along one fixed deterministic orbit imply that orbit reaches 1.",
+      "location": {
+        "paper_pages": "93-94",
+        "extract_lines": "5785-5818"
+      },
+      "failure": "No orbit-level probability space is defined. Expected episode length, expected negative bit drift, and a law of large numbers for an ensemble do not force the realized behavior of the selected deterministic orbit.",
+      "impact": "Blocks Theorem 9.143, dependent Theorem 9.144, and Appendix C's claimed density-1 convergence bridge.",
+      "repair": "new-bridge-required"
+    },
+    {
+      "id": "SQ-P0-003",
+      "severity": "P0",
+      "verdict": "incomplete",
+      "claim": "Theorem 10.15: Carry Independence Conjecture implies the full Collatz conjecture.",
+      "location": {
+        "paper_pages": "107-108",
+        "extract_lines": "6660-6668"
+      },
+      "failure": "CIC excludes only infinite valuation words entirely in {1,2}. An arbitrary divergent orbit or cycle may contain valuations at least 3. Exiting the restricted grammar is not convergence to 1.",
+      "impact": "Route B is not a full-problem reduction.",
+      "repair": "architecture-invalid"
+    },
+    {
+      "id": "SQ-P0-004",
+      "severity": "P0",
+      "verdict": "refuted",
+      "claim": "Conjecture 12.2 is equivalent to the R_r<1 condition of Theorem 12.1.",
+      "location": {
+        "paper_pages": "140",
+        "extract_lines": "8437-8481"
+      },
+      "failure": "R_r<1 is not equivalent to c'=-log2(R_r)<c0. R_r=2 satisfies c'<c0 but not R_r<1; R_r=1/16 satisfies R_r<1 but not c'<c0.",
+      "impact": "The advertised sole open conjecture does not imply the stated main-reduction hypothesis.",
+      "repair": "local-fix-with-full-downstream-recheck"
+    },
+    {
+      "id": "SQ-P0-005",
+      "severity": "P0",
+      "verdict": "incomplete",
+      "claim": "Theorem 10.9: a nontrivial natural point in C_infinity necessarily yields a divergent orbit.",
+      "location": {
+        "paper_pages": "106-107",
+        "extract_lines": "6603-6615"
+      },
+      "failure": "The proof excludes periodicity only below a finite verified bound. A hypothetical nontrivial cycle above that bound is an unexcluded third branch.",
+      "impact": "The dichotomy and Route B dependency chain are incomplete.",
+      "repair": "new-bridge-required"
+    },
+    {
+      "id": "SQ-P1-006",
+      "severity": "P1",
+      "verdict": "refuted",
+      "claim": "Corollary 10.5: there are 2*3^(D-1) compatible valuation words at depth D.",
+      "location": {
+        "paper_pages": "106",
+        "extract_lines": "6527-6576"
+      },
+      "counterexample": "At D=2, the only possible binary words are (1,1),(1,2),(2,1),(2,2), and all four are realized; the formula gives 6.",
+      "failure": "The proof conflates word symbols, safe lift residues, unequal-modulus cylinders, and Haar mass. Two distinct safe residues both extend by valuation symbol 1.",
+      "impact": "Invalidates the stated word count and downstream uses of that combinatorial object.",
+      "repair": "scope-reduction"
+    },
+    {
+      "id": "SQ-P1-007",
+      "severity": "P1",
+      "verdict": "incomplete",
+      "claim": "Theorem C.24 gives a nonvacuous Haar-a.e. stopping bound on positive integers in B_k.",
+      "location": {
+        "paper_pages": "166-167",
+        "extract_lines": "9945-9972"
+      },
+      "failure": "Positive integers are Haar-null. A mu-a.e. statement on B_k cap N is vacuous, and real log-size/stopping observables are not defined on generic 2-adic points as used.",
+      "impact": "No positive-integer stopping-time conclusion follows.",
+      "repair": "new-bridge-required"
+    },
+    {
+      "id": "SQ-P1-008",
+      "severity": "P1",
+      "verdict": "incomplete",
+      "claim": "Cylinder-averaged spectral contraction yields unconditional density-1 convergence to 1.",
+      "location": {
+        "paper_pages": "159-167,182",
+        "extract_lines": "9489-9518,10018-10037,10862-10918"
+      },
+      "failure": "The bridge routes through invalid Theorems 9.143-9.144. Lift-averaged finite-state contraction does not control each deterministic seed, and the paper itself acknowledges the cylinder-to-pointwise gap.",
+      "impact": "The strongest advertised unconditional result is unsupported by the displayed implication chain.",
+      "repair": "new-bridge-required"
+    },
+    {
+      "id": "SQ-P1-009",
+      "severity": "P1",
+      "verdict": "not-a-formal-claim",
+      "claim": "Theorems 13.1-13.2 exhaust every known framework and show no simpler reduction exists.",
+      "location": {
+        "paper_pages": "141-143",
+        "extract_lines": "8510-8574,8643-8652"
+      },
+      "failure": "The universe of frameworks and terms irreducible/simpler are undefined and time-dependent. Many listed paradigms are expressly inapplicable, tautological, empirical, or finite rather than density-1 convergence theorems.",
+      "impact": "The list is a survey ledger, not a mathematical exhaustion or no-go theorem.",
+      "repair": "scope-reduction"
+    },
+    {
+      "id": "SQ-P1-010",
+      "severity": "P1",
+      "verdict": "incomplete",
+      "claim": "Theorem 10.12 proves deterministic infinite class-3 recurrence and a survival probability for a fixed orbit.",
+      "location": {
+        "paper_pages": "107",
+        "extract_lines": "6634-6651"
+      },
+      "failure": "The all-L congruence is reported verified only through L=7; a bound tied to n0's initial bit length is reused after orbit growth; and probability 1/2 is an ensemble lift statement, not a property of a fixed visit.",
+      "impact": "The fixed-orbit recurrence/probability theorem is unsupported as stated.",
+      "repair": "new-bridge-required"
+    },
+    {
+      "id": "SQ-P2-011",
+      "severity": "P2",
+      "verdict": "incomplete",
+      "claim": "Theorem 9.154's proof directly gives the exponential natural-density bound.",
+      "location": {
+        "paper_pages": "96-97",
+        "extract_lines": "5962-6027"
+      },
+      "failure": "The proof discards a countable union of finite blockwise exceptions without a uniform tail/limit argument. Such a repair may exist, but is not supplied.",
+      "impact": "Proof is incomplete as written; scoped conclusion may be repairable.",
+      "repair": "local-fix"
+    },
+    {
+      "id": "SQ-P2-012",
+      "severity": "P2",
+      "verdict": "incomplete",
+      "claim": "The natural-density-zero divergent set and Hausdorff dimension approximately 0.68 are established for all candidate divergent integers.",
+      "location": {
+        "paper_pages": "1,106,118,143",
+        "extract_lines": "42-51,6591-6601,7090-7108,8610-8622"
+      },
+      "failure": "The exact survivor set changes between finite-prefix, all-{1,2} grammar, and C_div descriptions; the body calls one dimension analysis heuristic, while later calculations depend on the miscounted grammar. Coverage of every divergent integer is not proved.",
+      "impact": "Do not import as an established theorem.",
+      "repair": "new-bridge-required"
+    },
+    {
+      "id": "SQ-P2-013",
+      "severity": "P2",
+      "verdict": "not-a-formal-claim",
+      "claim": "The phrase 630 formal results denotes machine-checked formalization and the work has external peer-review status.",
+      "location": {
+        "paper_pages": "1,5,143",
+        "extract_lines": "33-51,311-317,8655-8660"
+      },
+      "failure": "No proof-assistant artifact is identified in the paper; many entries are observations/sketches. External review is self-reported and is not journal peer review.",
+      "impact": "Provenance and evidence class must be downgraded.",
+      "repair": "scope-reduction"
+    }
+  ],
+  "mersenne_test": {
+    "statement": "For n_N=2^N-1, T^j(n_N)=3^j*2^(N-j)-1 for 0<=j<N, giving N-1 initial odd-only steps with valuation 1 and strict growth.",
+    "paper_location": {
+      "paper_pages": "142",
+      "extract_lines": "8583-8590"
+    },
+    "independent_finite_check": "Passed for 2<=N<=12; symbolic induction is immediate.",
+    "conclusion": "Finite extinction and any fixed-block uniform descent certificate are impossible; finite-level witnesses must not be conflated with one fixed positive integer in an infinite intersection."
+  },
+  "strongest_surviving_result": {
+    "verdict": "valid-local-result",
+    "statement": "For each fixed finite odd-only valuation word, the starting values form an exact dyadic cylinder with finite-dimensional product density; and the Mersenne family realizes arbitrarily long all-valuation-1 increasing prefixes.",
+    "does_not_establish": [
+      "convergence of every positive integer",
+      "density-1 convergence to 1",
+      "emptiness of a Haar-null survivor set",
+      "exhaustion of mathematical proof paradigms"
+    ]
+  },
+  "report_assessment": {
+    "role": "source-discovery-and-crosswalk-guide-only",
+    "supported": [
+      "Chang author-claimed counts and explicit non-proof disclaimer",
+      "need to separate arXiv from peer review",
+      "need to separate formal-result terminology from proof-assistant checking",
+      "recommendation for independent crosswalk and audit"
+    ],
+    "not_verified_in_this_role": [
+      "repository reproducibility and Lean claims",
+      "Barina computation",
+      "relative project maturity",
+      "negative claim that no other public architecture exists"
+    ]
+  },
+  "dissent": "This audit does not assert that all 630 numbered items are false. It isolates decisive statement-level failures and preserves scoped local algebraic results. Machine-dependent claims remain for the independent verifier/code roles."
+}

@@ -1,0 +1,30 @@
+== syntax validate_p1_artifact_package.py ==
+SYNTAX_PASS
+== syntax build_neutral_fixtures.py ==
+SYNTAX_PASS
+== syntax validate_r03_qualification.py ==
+SYNTAX_PASS
+== positive_complete_fixture ==
+{"fixture_or_package": "positive_complete", "manifest_sha256": "400b6f8e72afde7b5bc4e710d3648efd29a5f605375d621397279c1b05cd0927", "manifest_sidecar_sha256": "b9747873e5b89bf8d673e3c7a46290312e92fb646cb734698f2bc10ed0089f38", "predicate": "ALL_PREDICATES_PASS", "regular_file_count": 12, "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "ACCEPT"}
+== missing_mandatory_file_fixture ==
+{"detail": "03_output/obstruction_ledger.json", "fixture_or_package": "negative_missing_mandatory_file", "predicate": "MISSING_MANDATORY_FILE", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}
+== empty_required_section_fixture ==
+{"detail": "03_output/research_product.md#Bridge Status", "fixture_or_package": "negative_empty_required_section", "predicate": "EMPTY_REQUIRED_SECTION", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}
+== wrong_falsifier_cardinality_fixture ==
+{"detail": "observed=7", "fixture_or_package": "negative_wrong_falsifier_cardinality", "predicate": "FALSIFIER_CARDINALITY", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}
+== representation_cardinality_below_3_fixture ==
+{"detail": "observed=2", "fixture_or_package": "negative_representation_below_min", "predicate": "REPRESENTATION_CARDINALITY", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}
+== representation_cardinality_above_6_fixture ==
+{"detail": "observed=7", "fixture_or_package": "negative_representation_above_max", "predicate": "REPRESENTATION_CARDINALITY", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}
+== survivor_cardinality_above_2_fixture ==
+{"detail": "observed=3", "fixture_or_package": "negative_survivor_above_max", "predicate": "SURVIVOR_CARDINALITY", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}
+== oversize_file_fixture ==
+{"detail": "03_output/research_product.md: 8388609>8388608", "fixture_or_package": "negative_oversize_file", "predicate": "FILE_SIZE_LIMIT_EXCEEDED", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}
+== manifest_identity_mismatch_fixture ==
+{"detail": "header", "fixture_or_package": "negative_manifest_identity_mismatch", "predicate": "MANIFEST_SCHEMA_INVALID", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}
+== symlink_or_nonregular_node_fixture ==
+{"detail": "symlink forbidden: 03_output/obstruction_ledger.json", "fixture_or_package": "r03-t_dda60f41-nonregular", "predicate": "NONREGULAR_NODE", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}
+== unfinished_checkpoint_fixture ==
+{"detail": "package_validated=IN_PROGRESS", "fixture_or_package": "negative_unfinished_checkpoint", "predicate": "CHECKPOINT_UNFINISHED", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}
+== postfreeze_replay_mismatch_fixture ==
+{"detail": "header", "fixture_or_package": "negative_postfreeze_replay_mismatch", "predicate": "MANIFEST_SCHEMA_INVALID", "schema_version": "collatz-p1-artifact-validator-result/v1", "verdict": "REJECT"}

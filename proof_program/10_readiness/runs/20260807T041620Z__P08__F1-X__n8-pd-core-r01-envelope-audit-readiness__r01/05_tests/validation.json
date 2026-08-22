@@ -1,0 +1,99 @@
+{
+  "check_count": 21,
+  "checks": [
+    {
+      "predicate": "preflight_identity_replay",
+      "status": "PASS"
+    },
+    {
+      "predicate": "prior_node_count_50",
+      "status": "PASS"
+    },
+    {
+      "predicate": "prior_nodes_preserved_deep_equal",
+      "status": "PASS"
+    },
+    {
+      "predicate": "exactly_four_added_nodes",
+      "status": "PASS"
+    },
+    {
+      "predicate": "total_54_unique_nodes",
+      "status": "PASS"
+    },
+    {
+      "predicate": "prior_11_edges_preserved_deep_equal",
+      "status": "PASS"
+    },
+    {
+      "predicate": "exactly_one_new_edge",
+      "status": "PASS"
+    },
+    {
+      "predicate": "C3_auxiliary_not_new_edge_premise",
+      "status": "PASS"
+    },
+    {
+      "predicate": "canonical_core_record_unchanged_open",
+      "status": "PASS"
+    },
+    {
+      "predicate": "uniform_family_rejection_open",
+      "status": "PASS"
+    },
+    {
+      "predicate": "periodic_branch_open",
+      "status": "PASS"
+    },
+    {
+      "predicate": "aperiodic_branch_open",
+      "status": "PASS"
+    },
+    {
+      "predicate": "N8_and_target_chain_open",
+      "status": "PASS"
+    },
+    {
+      "predicate": "proof_candidate_none",
+      "status": "PASS"
+    },
+    {
+      "predicate": "root_release_gate_fail",
+      "status": "PASS"
+    },
+    {
+      "predicate": "external_root_release_gate_not_reached",
+      "status": "PASS"
+    },
+    {
+      "predicate": "certificate_absent",
+      "status": "PASS"
+    },
+    {
+      "predicate": "verifier_not_applicable",
+      "status": "PASS"
+    },
+    {
+      "predicate": "exactly_one_next_owner_question",
+      "status": "PASS"
+    },
+    {
+      "predicate": "outcome_open_cut",
+      "status": "PASS"
+    },
+    {
+      "predicate": "no_percent_symbol_in_report",
+      "status": "PASS"
+    }
+  ],
+  "fresh_prior_edge_prefix_canonical_sha256": "c437354fa640b302f6546a45666fc29500e44bca42a220d055b3da5cf227248f",
+  "fresh_prior_prefix_canonical_sha256": "ca916d70782b472b97034ee06ebf7c07f843f11fafa36cfe05513d6d953d6163",
+  "mathematical_scope": "portfolio preservation, dependency typing, state and gate consistency only; no re-audit or proof of an open node",
+  "prior_edges_canonical_sha256": "c437354fa640b302f6546a45666fc29500e44bca42a220d055b3da5cf227248f",
+  "prior_nodes_canonical_sha256": "ca916d70782b472b97034ee06ebf7c07f843f11fafa36cfe05513d6d953d6163",
+  "result": "PASS",
+  "run_id": "20260807T041620Z__P08__F1-X__n8-pd-core-r01-envelope-audit-readiness__r01",
+  "schema_version": "collatz-p8-pd-core-r01-envelope-validation/v1",
+  "task_id": "t_02c13756",
+  "validated_at_utc": "2026-08-07T04:16:20Z"
+}

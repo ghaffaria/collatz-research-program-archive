@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "path": "00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "path": "01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "path": "01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "path": "03_output/research_product.json",
+      "sha256": "53a6dadba43dafc1f7d4903e897063f42a85d55078b300482ab7e42e53246439",
+      "size_bytes": 2438
+    },
+    {
+      "path": "03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "path": "03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "path": "03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "path": "09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    }
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "post-freeze binding record"
+    }
+  ],
+  "fixture_id": "negative_postfreeze_replay_mismatch",
+  "schema_version": "collatz-p1-fixture-manifest/v1"
+}

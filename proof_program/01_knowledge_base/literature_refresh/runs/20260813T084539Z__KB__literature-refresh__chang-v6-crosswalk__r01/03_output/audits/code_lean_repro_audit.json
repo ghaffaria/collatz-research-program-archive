@@ -1,0 +1,357 @@
+{
+  "schema": "collatz-code-lean-repro-audit-v1",
+  "sealed_at_utc": "2026-08-13T09:07:47Z",
+  "role": "independent code/Lean/reproducibility auditor",
+  "mode": {
+    "canonical_project": "read-only",
+    "scratch_writes_only": true,
+    "networked_installs": false,
+    "repository_instructions_followed": false
+  },
+  "protocols": [
+    "collatz-certificate-verifier",
+    "collatz-proof-auditor"
+  ],
+  "inputs": [
+    {
+      "id": "tuliomarchetto-pinned",
+      "path": "/private/tmp/collatz-literature-refresh.tC8558/tuliomarchetto-collatz",
+      "commit": "0fbb610e524101d1ad9ab413b61b223e57636e5c",
+      "tree": "aa99ceb37ffc50d5fbecf6fdeccb3ed5e22d1b63",
+      "archive_sha256": "ef1f88cc52613c8f8bc51dfcdbc2988b847b85530d607c2afcdb169058ba56f6",
+      "tracked_blobs": 62,
+      "tracked_blob_bytes": 1035831,
+      "detached_clean": true
+    },
+    {
+      "id": "barina-current-pinned",
+      "path": "/private/tmp/collatz-literature-refresh.tC8558/xbarin02-collatz",
+      "commit": "326638d25c11f5849e9a7dc029f68fcf65afef79",
+      "tree": "21f47c3cec5b3afa1a05816495f6eb0b7bd5e3b4",
+      "archive_sha256": "8364fc91797e054a91465546918051a327813102903364219e647707857460b1",
+      "tracked_blobs": 161,
+      "tracked_blob_bytes": 628856,
+      "detached_clean": true
+    },
+    {
+      "id": "barina-paper-cited-pin",
+      "source_repository": "/private/tmp/collatz-literature-refresh.tC8558/xbarin02-collatz",
+      "extracted_path": "/private/tmp/collatz-literature-refresh.tC8558/build-xbarin-53c2a06",
+      "commit": "53c2a0608075d6fe3f10cc6eeeaf50e400c86338",
+      "tree": "82b9731dcd5108298a2fb2085ba1d76c837de6f5",
+      "archive_sha256": "ad233d023da27e1919bb17d8d2950c84aaaf4c8b35a7a135d9e35fee00d1ca5d",
+      "commit_date": "2025-01-16T09:03:36+01:00",
+      "tracked_blobs": 128,
+      "tracked_blob_bytes": 277861
+    },
+    {
+      "id": "barina-official-springer-html-snapshot",
+      "path": "/private/tmp/collatz-literature-refresh.tC8558/web-snapshots/barina-springer.html",
+      "sha256": "810ade2704a9c24cd6053b700f4b2881b4b23a46ec119e5729cc047f1074e56a",
+      "doi": "10.1007/s11227-025-07337-0"
+    }
+  ],
+  "verdicts": {
+    "tuli_lean_arithmetic": {
+      "proof_auditor": "machine-checked-stated-theorem",
+      "certificate_verifier": "reproducibility-failure",
+      "reason": "Exact natural-number arithmetic theorem built under Lean 4.23.0 and 4.32.2, but declared Lean 4.24.0 was unavailable."
+    },
+    "tuli_python_replayed_scope": {
+      "proof_auditor": "verified-finite-computation",
+      "scope": "104 zero-fixture tests and R1-R9 package outputs only"
+    },
+    "tuli_repository_cycle_checker": {
+      "certificate_verifier": "arithmetic-valid-semantics-unproved",
+      "reason": "Decisive continued fractions use Decimal beyond exact q<=100000 checks; independent rational interval checker supports the decisive prefix."
+    },
+    "barina_2pow71_source_package": {
+      "certificate_verifier": "reproducibility-failure",
+      "proof_auditor": "valid-local-result",
+      "qualification": "The latter describes the peer-reviewed published finite result in the literature, not an independently replayed full computation in this audit."
+    },
+    "barina_small_cpu_blocks": {
+      "proof_auditor": "verified-finite-computation",
+      "scope": "three unsieved CPU blocks only"
+    },
+    "universal_collatz": {
+      "proof_auditor": "incomplete",
+      "reason": "No audited artifact supplies a universal theorem or a bridge above the finite frontier."
+    }
+  },
+  "claims": [
+    {
+      "id": "L1",
+      "normalized": "For all natural j,m with m>=1, n=2^(j+1)m-1 is positive odd, T(n)=3*2^j*m-1, n and T(n) have residue 2^j-1 modulo 2^j, and n<T(n).",
+      "map": "T(n)=n/2 for even n, (3n+1)/2 for odd n",
+      "status": "machine-checked-stated-theorem",
+      "excludes": [
+        "universal Collatz proof",
+        "all possible Lyapunov functions",
+        "default-build acceptance of the Real/log theorem"
+      ]
+    },
+    {
+      "id": "B71",
+      "normalized": "For every natural n with 1<=n<2^71, some raw Collatz iterate equals 1.",
+      "status_in_literature": "peer-reviewed published finite result",
+      "status_in_this_replay": "reproducibility-failure",
+      "not_universal": true
+    },
+    {
+      "id": "CYCLE71",
+      "normalized": "Conditional on B71, a nontrivial cycle has at least 65470613320 odd steps.",
+      "status": "conditional-result",
+      "not_cycle_exclusion": true,
+      "not_divergence_exclusion": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "CR-01",
+      "severity": "P1",
+      "artifact": "Barina paper-cited package",
+      "finding": "No production completion map, per-unit records, logs, immutable run manifest, or full frontier coverage certificate is tracked.",
+      "impact": "Full B71 replay is reproducibility-failure."
+    },
+    {
+      "id": "CR-02",
+      "severity": "P1",
+      "artifact": "Barina production dependency",
+      "finding": "Production depends on a separate collatz-sieve repository and map bytes obtained through unpinned live git clone/pull.",
+      "impact": "Sieve data provenance and coverage semantics are not frozen."
+    },
+    {
+      "id": "CR-03",
+      "severity": "P2",
+      "artifact": "Barina server",
+      "finding": "set_complete is called before duplicate checksum/mxoffset disagreement is tested; mismatch is logged and stored values are overwritten.",
+      "impact": "Ledger robustness gap; no observed production mismatch, therefore no refutation."
+    },
+    {
+      "id": "CR-04",
+      "severity": "P2",
+      "artifact": "Tuli cycle checker",
+      "finding": "Decimal-generated CF terms exceed the q<=100000 exact-check cutoff; decisive q is 65470613321.",
+      "impact": "Repository certificate exactness gap; independent rational interval replay supports the prefix."
+    },
+    {
+      "id": "CR-05",
+      "severity": "P2",
+      "artifact": "Tuli Lean",
+      "finding": "Declared Lean 4.24.0 unavailable; adjacent installed versions pass.",
+      "impact": "Exact-pin reproducibility-failure."
+    },
+    {
+      "id": "CR-06",
+      "severity": "P2",
+      "artifact": "Tuli Lean CI/scope",
+      "finding": "CI has no Lean job; default target excludes Mathlib-dependent Modular.lean.",
+      "impact": "Only the imported arithmetic target was machine checked in this audit."
+    },
+    {
+      "id": "CR-07",
+      "severity": "P2",
+      "artifact": "Barina tests/CI",
+      "finding": "Travis compiles only; 39 shell scripts with 507 verify calls are fail-open on comparison failure.",
+      "impact": "Process exit zero is not evidence that test expectations passed."
+    },
+    {
+      "id": "CR-08",
+      "severity": "P2",
+      "artifact": "Barina full-run TCB",
+      "finding": "Server accepts whitelisted checksums without recomputing tasks; full trust spans clients, sieves, orchestration, hardware, and absent state records.",
+      "impact": "Supplied package is not an independently checkable full certificate."
+    },
+    {
+      "id": "CR-09",
+      "severity": "P3",
+      "artifact": "Tuli licensing",
+      "finding": "Root MIT license conflicts with Apache-2.0 Lean headers and CC-BY-4.0 README prose.",
+      "impact": "Redistribution/provenance repair required."
+    },
+    {
+      "id": "CR-10",
+      "severity": "P3",
+      "artifact": "Tuli provenance/CI",
+      "finding": "DEPOSIT status is stale relative to DOI-bearing files; GitHub Actions are tagged, not commit-pinned.",
+      "impact": "Provenance drift and supply-chain weakness."
+    },
+    {
+      "id": "CR-11",
+      "severity": "P3",
+      "artifact": "Barina portability",
+      "finding": "Apple Clang build needs explicit GMP paths and removal of GNU ld --as-needed; eight C89 long-long warnings fail under -Werror.",
+      "impact": "Portability issue, not arithmetic failure."
+    },
+    {
+      "id": "CR-12",
+      "severity": "P3",
+      "artifact": "Barina repository drift",
+      "finding": "Later GPU pow3 change exists, but exact n=0..20 modular checks found no cited-pin counterexample.",
+      "impact": "Recorded as drift only, not evidence against B71."
+    }
+  ],
+  "executions": {
+    "tuli_tests": {
+      "python": "3.13.9",
+      "pytest_available": false,
+      "harness_sha256": "80664736e3c03a4b0fd5694ed113ad539dfb36f79cd76f6a767ee947509fb6a5",
+      "log_sha256": "edcb79a3b56acf578ff847648734fd833ccd976a877688b00e076cab0112330c",
+      "discovered": 104,
+      "passed": 104,
+      "failed": 0
+    },
+    "tuli_reproduce": {
+      "exit_code": 0,
+      "log_sha256": "10a76caf9cb9c82c373a9555e122bd58c043ce9194e8cbdcd6d71fe318b344f3",
+      "reported_elapsed_seconds": 7.2,
+      "reported_result": "All quoted results reproduced exactly"
+    },
+    "tuli_cf_interval": {
+      "checker_sha256": "69b7debe12951230f0c6bf343cec22db7a983523efb76bba8a321fe0af505fb3",
+      "log_sha256": "3ba1be0e59cf39e4a688ba5fbc665268d6faed72a3c8a681c881f09f255c210f",
+      "method": "exact Fraction atanh-series intervals",
+      "series_terms_per_log": 160,
+      "certified_cf_terms": 30,
+      "decisive_convergents": [
+        [9809721694, 6189245291],
+        [10439860591, 6586818670],
+        [103768467013, 65470613321],
+        [217976794617, 137528045312]
+      ],
+      "passed": true
+    },
+    "lean": {
+      "declared_toolchain": "leanprover/lean4:v4.24.0",
+      "declared_toolchain_available": false,
+      "successful_toolchains": [
+        "leanprover/lean4:v4.23.0",
+        "leanprover/lean4:v4.32.2"
+      ],
+      "build_jobs": 5,
+      "build_log_sha256": "b85945e1c1d9430164575c7d01e44a0c37beab1d169a9a9f2329d607d79eaab1",
+      "axiom_probe_sha256": "2dea2c7f541dce4bb2539ba0244d1822dba354420e32b38892ac9c3469037bbd",
+      "axiom_log_sha256": "7df4f0e68be325c110ceea9573881bbd2480341674642abcf15fa0a482028465",
+      "reported_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "forbidden_placeholder_scan_hits": 0,
+      "modular_real_theorem_built": false
+    },
+    "barina_cpu_build": {
+      "compiler": "Apple Clang 21",
+      "gmp": "6.3.0",
+      "exit_code": 0,
+      "build_log_sha256": "7764a3f0707ab98355984f5c67a0b6b2d7ed369313804e67a68bfffa0ba55ef5",
+      "binary_sha256": "5cbe0c40d14ddf5c332c68464086e9b211f0d5c4bfec407b24844b376b61f33a",
+      "warnings": 8,
+      "werror_exit_code": 2,
+      "werror_log_sha256": "76b9c1b299484dd9f7bad3a80a766ccf5db7d1304b4d311d38585cef1ae65e22"
+    },
+    "barina_small_replay": {
+      "checker_sha256": "3323f891670fd6343488643f740b490da29a5f4f97d821586cfd4eb763292ad8",
+      "log_sha256": "a8bcc95a1a3d44c63079b0f63a2edef2f1e2afd25058fa4133ffa6099d255e16",
+      "cases": [
+        {
+          "task": 0,
+          "task_size": 16,
+          "tested": 16384,
+          "checksum": 97365,
+          "maximum": 296639576,
+          "maximum_offset": 60975,
+          "match": true
+        },
+        {
+          "task": 1,
+          "task_size": 16,
+          "tested": 16384,
+          "checksum": 97557,
+          "maximum": 1241055674,
+          "maximum_offset": 47847,
+          "match": true
+        },
+        {
+          "task": 0,
+          "task_size": 20,
+          "tested": 262144,
+          "checksum": 1563595,
+          "maximum": 45119577824,
+          "maximum_offset": 1042431,
+          "match": true
+        }
+      ]
+    },
+    "barina_fail_open_test": {
+      "printed_failed_lines": 13,
+      "exit_code": 0,
+      "log_sha256": "014f6580fefa55a24342a43ed75fd9f6fe38a80cdc48abfe1f41bf572217dfd6"
+    }
+  },
+  "acceptance_theorems": {
+    "lean": "If the Lean kernel accepts the exact imported source and definitions, the stated natural-number propositions follow in Lean's logic and standard library. This does not imply universal Collatz or the excluded Real/log theorem.",
+    "barina": "If every work unit 0..2^31-1 of size 2^40 is covered by sound worker and sieve semantics with a correct duplicate-safe complete ledger and correct arithmetic/overflow handling, then every n<2^71 first descends and converges by strong induction. The required full-run records are absent here."
+  },
+  "tcb": {
+    "tuli_python": [
+      "pinned Python source",
+      "CPython 3.13.9 and standard library",
+      "OS and filesystem",
+      "scratch audit harness",
+      "human validation of algorithm-to-claim semantics",
+      "Decimal for repository cycle path"
+    ],
+    "tuli_lean": [
+      "pinned Lean source and definitions",
+      "Lean elaborator and kernel",
+      "Lean standard library",
+      "actual 4.23.0 and 4.32.2 toolchains",
+      "OS and filesystem",
+      "propext",
+      "Quot.sound"
+    ],
+    "barina_full_run": [
+      "cited CPU/GPU/OpenCL source",
+      "compilers, linker, GMP, OpenCL runtime, drivers, hardware",
+      "sieve generator and exact map bytes",
+      "client/network/orchestration",
+      "server acceptance logic",
+      "assignment, completion, checksum, mxoffset and overflow records",
+      "persistent storage and record preservation",
+      "full coverage",
+      "paper reporting and independent review"
+    ]
+  },
+  "explicit_exclusions": [
+    "universal Collatz proof",
+    "full independent replay of n<2^71",
+    "inference from finite 2^71 frontier to all positive integers",
+    "universal cycle exclusion",
+    "divergence exclusion",
+    "Lean Real/log theorem build",
+    "exact Lean 4.24.0 replay",
+    "GPU/OpenCL replay",
+    "sieve generator/map verification",
+    "production server/network/hardware validation"
+  ],
+  "recommended_repairs": {
+    "tuli": [
+      "Replay exact Lean 4.24.0 in content-addressed offline CI and add a required Lean job.",
+      "Pin Mathlib and build/import Modular.lean before claiming its Real/log theorem as machine checked.",
+      "Replace decisive Decimal CF computation with a self-contained rational interval certificate/checker.",
+      "Repair MIT/Apache-2.0/CC-BY-4.0 conflict and reconcile deposit status.",
+      "Pin GitHub Actions by commit SHA and publish artifact hashes."
+    ],
+    "barina": [
+      "Publish immutable full-run environment, source, compiler, runtime, hardware, sieve commit and map hashes.",
+      "Publish completion bitmap and per-unit records with hashes or Merkle root plus an independent exact coverage checker.",
+      "Publish an independent selected/full-unit and sieve-soundness verifier.",
+      "Reject mismatching duplicates before completion; preserve both records and recompute.",
+      "Make test comparison failures nonzero and run all fixtures in locked CI.",
+      "Keep paper-cited pin provenance separate from current-head inventory and state finite scope."
+    ]
+  },
+  "external_effects": [],
+  "canonical_files_modified": []
+}

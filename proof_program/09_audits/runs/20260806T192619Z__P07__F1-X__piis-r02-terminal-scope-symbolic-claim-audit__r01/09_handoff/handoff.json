@@ -1,0 +1,106 @@
+{
+  "TCB": [
+    "frozen source bytes and SHA-256 identities",
+    "exact symbolic integer algebra",
+    "standard inverse-limit equality over cofinal powers of two"
+  ],
+  "assumptions": [
+    "a_i>=1 and exact integer arithmetic",
+    "state 1 is terminal only in Layer B",
+    "compatible cofinal cylinder chain",
+    "fixed positive odd n when terminal semantics are asserted",
+    "all-stage nonterminality is independent of diagonal membership"
+  ],
+  "branch": "F1-X",
+  "calibrated_verdict": "proof-candidate-no-gap-found-in-this-audit",
+  "claim_statuses": {
+    "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION": "AUDIT_PASS",
+    "N6_TO_N7_MINIMAL_FIXED_START_EDGE": "AUDIT_PASS",
+    "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER": "AUDIT_PASS",
+    "R02-C2/BL-PIIS-R02-02-TERMINAL-AWARE-EXACT-CYLINDER": "AUDIT_PASS",
+    "R02-C3/BL-PIIS-R02-03-DIAGONAL-STABILIZATION": "AUDIT_PASS",
+    "R02-C4/BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE": "AUDIT_PASS"
+  },
+  "evidence_type": "independent symbolic exact-integer derivation plus bounded falsification/regression; no certificate or formalization",
+  "exact_downstream_question": "Classify the fixed outcome AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE. Route only this fixed narrow pass to readiness assessment under the governed loop; preserve N8, checkpoint totality, N4, F1-X, F1, R, proof_candidate=none, and root_release_gate=FAIL.",
+  "failed_claim_ids": [],
+  "fixed_boundary": {
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N8": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "narrow_claim": "Independent symbolic audit only of the four terminal-scope r02 candidates, minimal fixed-start N6=>N7, and separate N5A/N5B abstract-chain translation.",
+  "next_owner": "collatzproof",
+  "next_owner_skill": "collatz-autonomous-proof-loop",
+  "next_phase": "controller classification; fixed narrow audit pass is eligible for readiness assessment only",
+  "node_ids": [
+    "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER",
+    "R02-C2/BL-PIIS-R02-02-TERMINAL-AWARE-EXACT-CYLINDER",
+    "R02-C3/BL-PIIS-R02-03-DIAGONAL-STABILIZATION",
+    "R02-C4/BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE",
+    "N6_TO_N7_MINIMAL_FIXED_START_EDGE",
+    "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION"
+  ],
+  "non_TCB": [
+    "author finite scans as universal evidence",
+    "independent bounded regressions as universal evidence",
+    "agent agreement",
+    "package identity validator as mathematical evidence"
+  ],
+  "open_bridges": [
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+    "N1-CHECKPOINT-TOTALITY",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "F1-X",
+    "F1",
+    "R"
+  ],
+  "output_identities": [
+    {
+      "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+      "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+      "size_bytes": 9701
+    },
+    {
+      "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/findings.json",
+      "sha256": "3a12a9700afd5b83d26ee32b70b968c8f028a637f1bdd8ecbe2f941d4e2a587e",
+      "size_bytes": 2740
+    },
+    {
+      "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+      "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+      "size_bytes": 16133
+    },
+    {
+      "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/05_tests/validation.json",
+      "sha256": "36f5011227a6f896723a9225437e9435289d0300c6fafafe1d97c7b89e9b8aeb",
+      "size_bytes": 2678
+    }
+  ],
+  "package_outcome": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE",
+  "parent_run_ids": [
+    "20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02"
+  ],
+  "phase": "P7",
+  "rejected_or_blocked_routes": [
+    "stabilization without all-stage nonterminality",
+    "pure congruence as terminalized prefix without the k<j mask",
+    "unbounded E as checkpoint-rate theorem",
+    "minimum-representative or finite-horizon lifting",
+    "any target promotion from finite regression"
+  ],
+  "root_release_authority": false,
+  "run_id": "20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-piis-r02-audit-handoff/v1",
+  "semantic_lineage": "P07/F1-X/piis-r02-terminal-scope-symbolic-claim-audit/r01",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "At the frozen positive-word, compatible-chain, and fixed-positive-odd scopes, R02-C1 through R02-C4, minimal N6=>N7, and the separately typed N5A/N5B translation survive. N8 and every target-reaching node remain open.",
+  "task_id": "t_2f1cf076"
+}

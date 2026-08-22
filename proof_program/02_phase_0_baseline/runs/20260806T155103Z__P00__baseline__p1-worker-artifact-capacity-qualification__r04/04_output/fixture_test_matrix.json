@@ -1,0 +1,201 @@
+{
+  "derived_result": "PASS",
+  "fixtures": [
+    {
+      "actual": {
+        "predicate": "ALL_PREDICATES_PASS",
+        "verdict": "ACCEPT"
+      },
+      "actual_exit_code": 0,
+      "expected": {
+        "predicate": "ALL_PREDICATES_PASS",
+        "verdict": "ACCEPT"
+      },
+      "expected_exit_code": 0,
+      "fixture_id": "positive_complete",
+      "matrix_label": "positive_complete_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "MISSING_MANDATORY_FILE",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "MISSING_MANDATORY_FILE",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_missing_mandatory_file",
+      "matrix_label": "missing_mandatory_file_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "EMPTY_REQUIRED_SECTION",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "EMPTY_REQUIRED_SECTION",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_empty_required_section",
+      "matrix_label": "empty_required_section_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "FALSIFIER_CARDINALITY",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "FALSIFIER_CARDINALITY",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_wrong_falsifier_cardinality",
+      "matrix_label": "wrong_falsifier_cardinality_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "REPRESENTATION_CARDINALITY",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "REPRESENTATION_CARDINALITY",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_representation_below_min",
+      "matrix_label": "representation_cardinality_below_3_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "REPRESENTATION_CARDINALITY",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "REPRESENTATION_CARDINALITY",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_representation_above_max",
+      "matrix_label": "representation_cardinality_above_6_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "SURVIVOR_CARDINALITY",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "SURVIVOR_CARDINALITY",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_survivor_above_max",
+      "matrix_label": "survivor_cardinality_above_2_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "FILE_SIZE_LIMIT_EXCEEDED",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "FILE_SIZE_LIMIT_EXCEEDED",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_oversize_file",
+      "matrix_label": "oversize_file_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "MANIFEST_IDENTITY_MISMATCH",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "MANIFEST_IDENTITY_MISMATCH",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_manifest_identity_mismatch",
+      "matrix_label": "manifest_identity_mismatch_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "NONREGULAR_NODE",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "NONREGULAR_NODE",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_symlink_or_nonregular",
+      "matrix_label": "symlink_or_nonregular_node_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "CHECKPOINT_UNFINISHED",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "CHECKPOINT_UNFINISHED",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_unfinished_checkpoint",
+      "matrix_label": "unfinished_checkpoint_fixture",
+      "result": "PASS"
+    },
+    {
+      "actual": {
+        "predicate": "POSTFREEZE_REPLAY_MISMATCH",
+        "verdict": "REJECT"
+      },
+      "actual_exit_code": 2,
+      "expected": {
+        "predicate": "POSTFREEZE_REPLAY_MISMATCH",
+        "verdict": "REJECT"
+      },
+      "expected_exit_code": 2,
+      "fixture_id": "negative_postfreeze_replay_mismatch",
+      "matrix_label": "postfreeze_replay_mismatch_fixture",
+      "result": "PASS"
+    }
+  ],
+  "generated_at_utc": "2026-08-06T15:56:22.014033Z",
+  "schema_version": "collatz-p0-artifact-capacity-fixture-matrix/v1",
+  "source_syntax": [
+    {
+      "path": "02_source/validate_p1_artifact_package.py",
+      "result": "PASS"
+    },
+    {
+      "path": "02_source/build_neutral_fixtures.py",
+      "result": "PASS"
+    },
+    {
+      "path": "02_source/validate_r04_qualification.py",
+      "result": "PASS"
+    }
+  ]
+}

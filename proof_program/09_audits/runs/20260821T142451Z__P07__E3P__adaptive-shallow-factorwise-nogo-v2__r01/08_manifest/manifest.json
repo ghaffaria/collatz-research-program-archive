@@ -1,0 +1,3 @@
+{"schema_version":"collatz-run-manifest/v1","run_id":"20260821T142451Z__P07__E3P__adaptive-shallow-factorwise-nogo-v2__r01","exclusions":["08_manifest/manifest.json","08_manifest/manifest.sha256"],"files":[
+{"path":"03_output/AUDIT_REPORT.md","size":12697,"sha256":"3928337eb0b7f74d44bf52429efb4afb4165c24a40ef00a60017c56efdd7ecdf"},
+{"path":"09_handoff/handoff.json","size":587,"sha256":"99f7a1546743fb3feed6a70ad96e985894af90e8c825e6ac7633c41991ce39d4"}]}

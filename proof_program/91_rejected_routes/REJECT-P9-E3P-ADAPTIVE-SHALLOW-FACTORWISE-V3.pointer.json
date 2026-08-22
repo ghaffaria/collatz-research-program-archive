@@ -1,0 +1,31 @@
+{
+  "schema_version": "collatz-rejected-route-pointer/v1",
+  "pointer_id": "REJECT-P9-E3P-ADAPTIVE-SHALLOW-FACTORWISE-V3",
+  "status": "killed-exact-subclass-with-narrow-survivors",
+  "scope": "Reject further attempts to close E3P by combining only the displayed Route-D envelope with finitely many independently sorted actual-integer survival products of maximum depth L whenever 2^(L+1) <= ln(p+1)/(4 ln 2). Preserve exact joint cycle predicates and deeper or unbounded-state methods as live routes.",
+  "canonical_bytes": {
+    "path": "11_iteration_cycles/runs/20260821T144815Z__P09__E3P__adaptive-shallow-factorwise-kill-subclass__r01/03_output/REJECTED_SUBCLASS_DECISION.md",
+    "size_bytes": 842,
+    "sha256": "f39d3e83811ce76fe9ee8b8891a88bdb350e88dd234eecd032b4047bbc886f86"
+  },
+  "manifest": {
+    "path": "11_iteration_cycles/runs/20260821T144815Z__P09__E3P__adaptive-shallow-factorwise-kill-subclass__r01/08_manifest/manifest.json",
+    "sha256": "3daf4d23dd75edb740754d8a343d4041d50a7d3ba82a56da6d6b64b8df4032b4"
+  },
+  "rejected_subclass": [
+    "Route-D rho_p versus E_p(m) used only as a factorwise necessary-condition envelope",
+    "any finite family of independently sorted actual-integer survival products with maximum depth L under the theorem threshold",
+    "adaptive shallow variants that remain inside the same independent necessary-condition relaxation"
+  ],
+  "prohibited_revival_without_new_method": [
+    "another parameter scan inside the killed shallow factorwise subclass",
+    "promotion of the local no-go theorem to exclusion of a positive cycle",
+    "promotion of finite regression checks to proof of the theorem, E3P, E3A, or R"
+  ],
+  "surviving_routes": [
+    "an exact joint cycle predicate retaining closure, divisibility, cyclic order, reconstruction, valuation, distinctness, and primitive-return constraints",
+    "synchronized depth L=p or genuinely unbounded-depth state",
+    "a fresh coverage theorem mapping every nonterminal positive cycle to a witness of the exact joint predicate"
+  ],
+  "recorded_at_utc": "2026-08-21T14:53:38Z"
+}

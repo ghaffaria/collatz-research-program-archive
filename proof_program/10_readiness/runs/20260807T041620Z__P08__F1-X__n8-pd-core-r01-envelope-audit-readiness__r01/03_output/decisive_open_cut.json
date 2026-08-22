@@ -1,0 +1,56 @@
+{
+  "bottleneck_frontier": [
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "N2-CHECKPOINT-TO-ODD-DESCENT",
+    "N3-ODD-TO-RAW-SIMULATION",
+    "F1X-TO-F1-COVERAGE",
+    "F0-MAP-EQUIVALENCE"
+  ],
+  "conditional_edge": {
+    "from": [
+      "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+      "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+      "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+    ],
+    "semantics": "AND conditional implication with C2 empty/nonempty threshold-set semantics; C3 is auxiliary and not a premise",
+    "status": "AUDIT_PASS as a conditional implication only; uniform-family rejection and canonical-core emptiness remain open",
+    "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+  },
+  "cut_scope": "earliest strict open sub-obligation on the selected active periodic canonical-core path",
+  "cut_semantics": "open AND premise of the exact audited C1/C2/uniform-rejection conditional edge",
+  "downstream_open_nodes": [
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "N1-CHECKPOINT-TOTALITY",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "F1X-SCOPED-DESCENT",
+    "F1-FIRST-DESCENT",
+    "F0-MAP-EQUIVALENCE",
+    "R-RAW-COLLATZ"
+  ],
+  "exact_next_owner_question": "Can the arbitrary-unbounded-period candidate families left by C1 and C2 be rejected uniformly—that is, for every p>=2, with an empty S_p excluding that period directly and every candidate odd m congruent to 3 modulo 4 with 3<=m<=M_p in the nonempty branch failing at least one full canonical-core predicate—without assuming a period cap or promoting any bounded scan to universal evidence?",
+  "exact_next_owner_question_count": 1,
+  "node": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+  "not_performed": [
+    "prove, assume, refute, or search uniform-family rejection",
+    "prove, assume, refute, or search canonical-core emptiness",
+    "promote a bounded scan or per-fixed-p finite set to universal evidence",
+    "prove either N8 branch exclusion or N8"
+  ],
+  "package_outcome": "READINESS_OPEN_CUT_PD_CORE_R01_UNIFORM_FAMILY_REJECTION",
+  "route_return": "Return this fixed readiness open cut to collatzproof for governed discovery rerouting; readiness does not dispatch discovery directly.",
+  "run_id": "20260807T041620Z__P08__F1-X__n8-pd-core-r01-envelope-audit-readiness__r01",
+  "schema_version": "collatz-p8-pd-core-r01-envelope-decisive-open-cut/v1",
+  "selected_next_question_node": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+  "state": "open",
+  "strongest_surviving_result_without_cut": "C1, C2, and C3 remain valid local lemmas; prior P1-P4 normalization and N7 remain valid local results; no target-reaching theorem survives.",
+  "task_id": "t_02c13756",
+  "why_earliest_on_selected_active_path": "C1 and C2 are fixed AUDIT_PASS at exact local scope; C3 is auxiliary; uniform rejection over arbitrary unbounded p is the first necessary premise not established."
+}

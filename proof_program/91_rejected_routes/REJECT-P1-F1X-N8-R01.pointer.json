@@ -1,0 +1,35 @@
+{
+  "schema_version": "collatz-rejected-route-pointer/v1",
+  "pointer_id": "REJECT-P1-F1X-N8-R01",
+  "status": "rejected-mechanism-set",
+  "scope": "The listed N8 r01 mechanisms are rejected as target-closing universal routes at the fixed-start, all-stage nonterminal, every-j scope. The periodic/aperiodic split is not rejected, but remains unaudited author-side candidate material and closes neither branch.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260806T212732Z__P01__F1-X__n8-subcritical-unbounded-image-triage__r01/03_output/rejected_route_ledger.json",
+    "size_bytes": 2288,
+    "sha256": "a2d90a9ad011f28a51dc7b334dba087d1cdddf9b2061068b1e702a9e4a25f36b"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260806T212732Z__P01__F1-X__n8-subcritical-unbounded-image-triage__r01/08_manifest/manifest.json",
+    "sha256": "1d5e316a4ad96338e811f696bf02a04ae35ef105411c11bc5251338ff8dee95e"
+  },
+  "entry_ids": [
+    "RR-N8-R01-BEATTY-BUDGET-ONLY",
+    "RR-N8-R01-CYLINDER-CARRY-AS-CLOSURE",
+    "RR-N8-R01-REAL-RATE-COCYCLE",
+    "RR-N8-R01-BLOCK-AVERAGE-PROMOTION",
+    "RR-N8-R01-NORMALIZED-RESIDUE-CONVERGENCE",
+    "RR-N8-R01-INHERITED-KILLED-FAMILY"
+  ],
+  "prohibited_revival_without_new_hypothesis": [
+    "varying-start finite-prefix compactness promoted to one fixed positive orbit",
+    "ambient compatible-word or Z_2 image arguments without fixed-positive realizability",
+    "pure congruence or stabilization without an independent terminal mask",
+    "unbounded excess promoted to an exponential checkpoint rate",
+    "block-average, limsup, density, or subsequence control promoted to every-j control",
+    "minimum-representative or one-successor residue reasoning",
+    "cylinder-carry nonquiescence that merely renames N8",
+    "finite-state plus bounded correction plus globally bounded block length",
+    "distributional or bounded-computation promotion to universality"
+  ],
+  "recorded_at_utc": "2026-08-06T21:57:38Z"
+}

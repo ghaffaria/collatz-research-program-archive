@@ -1,0 +1,130 @@
+{
+  "P3_started": false,
+  "admissible_for_P3_integration": false,
+  "common_manifest_sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1",
+  "integration_possibility": "likely unavailable on current bytes: P1 has no survivor and P2 primarily contains parallel obstructions; genuine interaction/deletion testing was not run and remains P3-only.",
+  "integration_started": false,
+  "missing_required_component": {
+    "P1_outcome_artifacts": [
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/03_output/no_survivor.md",
+        "sha256": "e3bdb0b43794384eac8e2131aafe109f39065c93491c6a8af2ad7970e4aaeb5b",
+        "size_bytes": 636
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/09_handoff/handoff.json",
+        "sha256": "85ae073caf52666da1fa30db0de97daa469e50594a6feb207bd9ab34eb14660f",
+        "size_bytes": 11797
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/08_manifest/manifest.json",
+        "sha256": "806533bff06b3db95048870d0c6f06da44f394cd1020b3f0e77bc1349f7607ae",
+        "size_bytes": 14781
+      }
+    ],
+    "P1_survivor_packets": []
+  },
+  "reason": "P1 survivor set is empty; the mandatory P1-survivor component of the authoritative P3 input schema cannot be populated.",
+  "required_future_outcome_if_no_interaction": "versioned no-genuine-integration-bypass, only after explicit P3 authorization",
+  "review_only_hash_pinned_candidate_packet": {
+    "P2_audit": [
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/02_source/audit_response.json",
+        "sha256": "0f5372a8bfcdfd95ab3cdb38265103f237055684fdc6f04056578c3131ea106b",
+        "size_bytes": 17422
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/independent_audit_report.md",
+        "sha256": "33daaf15ac051664f70389eb6e0673740bb76b2ac05983dde59cdb209e30cbd3",
+        "size_bytes": 2892
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/corrected_scope_ledger.md",
+        "sha256": "d539d6045e4837cfe61b664b99a8d63732271ff99033acf46bebefe2419d5c0e",
+        "size_bytes": 1306
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/audit_seal.json",
+        "sha256": "ec2010ed83c6eecb0f9a7fc8d749e23c95bba063288cda1755915d30a4db26b1",
+        "size_bytes": 10208
+      }
+    ],
+    "P2_raw_memos": [
+      {
+        "artifact": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S01.md",
+          "sha256": "25bf9e90514955aa701005c75312724157f8c8449152f867256de94d60d10f92",
+          "size_bytes": 7405
+        },
+        "memo_id": "P2-S01-v1"
+      },
+      {
+        "artifact": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S02.md",
+          "sha256": "78aea4e7436ef7a702cef5c1aa3b0755163056339fc5ef8381a821c0f3f28238",
+          "size_bytes": 7470
+        },
+        "memo_id": "P2-S02-v1"
+      },
+      {
+        "artifact": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S03.md",
+          "sha256": "efcb2f3b975dca682b5769d95f6c1400821f4ba298aca29854c9e5cf0af06b28",
+          "size_bytes": 8592
+        },
+        "memo_id": "P2-S03-v1"
+      },
+      {
+        "artifact": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S04.md",
+          "sha256": "a9d4a919294e253fc145420008206c1a1256e218e55d5f15193cdf899e5b1d1a",
+          "size_bytes": 9143
+        },
+        "memo_id": "P2-S04-v1"
+      },
+      {
+        "artifact": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S05.md",
+          "sha256": "46e630f09d66cde78f0ad8cf70bfac167d9a2914b0e8168a28c42ecb15d413c8",
+          "size_bytes": 8465
+        },
+        "memo_id": "P2-S05-v1"
+      },
+      {
+        "artifact": {
+          "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S06.md",
+          "sha256": "a78db828e65f3d0d83588b6dbe814023734f2583044d1c1a7d082de83f1d2336",
+          "size_bytes": 8861
+        },
+        "memo_id": "P2-S06-v1"
+      }
+    ],
+    "P2_synthesis": [
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/non_collapsing_synthesis.md",
+        "sha256": "7c30483b696f5993596dd3b0653acc504dedeeeabe228db6be1fbcecfe9fe91d",
+        "size_bytes": 3433
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/dissent_matrix.md",
+        "sha256": "ee491050cc108b93d7f8f3faa6b78f56854ce51b3667abe49aee1a594941a63e",
+        "size_bytes": 1700
+      },
+      {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis_successor/synthesis_packet_v2.json",
+        "sha256": "7b4951c6fd7b0703a354af40f4d5ff4f069831548d35782725915439edd38a09",
+        "size_bytes": 12602
+      }
+    ],
+    "open_obligations": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/open_obligations.md",
+      "sha256": "6011cfdf261152ecc745b35af925771eaea307d87781ac2172f158407531cbed",
+      "size_bytes": 1622
+    },
+    "purpose": "only if a future user explicitly authorizes P3 admission/bypass review; not authorization to integrate"
+  },
+  "root_release_gate": "FAIL",
+  "root_theorem": "open",
+  "schema_version": "collatz-p3-input-proposal/v1",
+  "status": "NO_ADMISSIBLE_P3_INTEGRATION_INPUT"
+}

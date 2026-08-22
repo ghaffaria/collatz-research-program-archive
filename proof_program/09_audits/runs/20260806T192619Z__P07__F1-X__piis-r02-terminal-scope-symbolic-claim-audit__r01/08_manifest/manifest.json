@@ -1,0 +1,70 @@
+{
+  "content_size_bytes": 55970,
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "6f4dbe0b2c143b3df45cbfa7b175132ce949b881d488746207a1b537fecefed7",
+      "size_bytes": 10984
+    },
+    {
+      "path": "01_contract/audit_contract.md",
+      "sha256": "bbb0d8c81b5ad1cbc9bc783b32c933d6969ffc4c79c7ffe76dc622cb5dd75092",
+      "size_bytes": 2625
+    },
+    {
+      "path": "03_output/audit_report.md",
+      "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+      "size_bytes": 9701
+    },
+    {
+      "path": "03_output/claim_ledger.json",
+      "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+      "size_bytes": 16133
+    },
+    {
+      "path": "03_output/findings.json",
+      "sha256": "3a12a9700afd5b83d26ee32b70b968c8f028a637f1bdd8ecbe2f941d4e2a587e",
+      "size_bytes": 2740
+    },
+    {
+      "path": "05_tests/validation.json",
+      "sha256": "36f5011227a6f896723a9225437e9435289d0300c6fafafe1d97c7b89e9b8aeb",
+      "size_bytes": 2678
+    },
+    {
+      "path": "06_logs/commands.md",
+      "sha256": "81837000fa87b85e6ceabebdc1d55d74ed760dee25f074365b266ff8f6d97e18",
+      "size_bytes": 5034
+    },
+    {
+      "path": "07_environment/environment.json",
+      "sha256": "3450de858483f8898b2a07bb054a093e227307ea820ccd95aeabc63ce38a98df",
+      "size_bytes": 1139
+    },
+    {
+      "path": "09_handoff/handoff.json",
+      "sha256": "d350f316d57ea889cc490d569bff6395d9d0802055b3f93588cc1908b4f5bec8",
+      "size_bytes": 4936
+    }
+  ],
+  "entry_count": 9,
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest and is excluded from manifest ledger"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "created after freeze and binds manifest, sidecar, modes, source identities, and exact file set"
+    }
+  ],
+  "fixture_id": "20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01",
+  "maximum_canonical_run_bytes": 67108864,
+  "package_outcome": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE",
+  "schema_version": "collatz-p7-piis-r02-audit-manifest/v1",
+  "semantic_lineage": "P07/F1-X/piis-r02-terminal-scope-symbolic-claim-audit/r01"
+}

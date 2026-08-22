@@ -1,0 +1,222 @@
+{
+  "assumptions": [
+    "Prompt-locked raw/odd-only map semantics, exact cyclic candidate formulas, exact-return typing, q/c equations, cancellation signs/zeros/units/kappa, tag_0, terminal/proper-power/rotation/C2 types, and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r10 package is the immediate mathematical handoff; r01-r10 claims remain at exact scopes and statuses.",
+    "Prompt candidates are not assumed integral or returning; universal mechanisms are tested conditionally on an in-scope exact integer return.",
+    "All r11 computations and derivations are discovery-side observations, candidate lemmas, obstructions, or author-side REF decisions pending independent review."
+  ],
+  "bridge_deficits": [
+    "No exact-return law was found that forces nonzero parity of typed cancellation digits while using integer-prime data, tag_0, and two separately essential nonlocal incidences.",
+    "Local signed-unit complementarity occurs inside each addition and does not supply a source-defined cross-position involution with preserved weights.",
+    "Every total involution reduces parity to its fixed points; no source theorem makes all allowed fixed points neutral while independently forcing odd total parity.",
+    "Boundary augmentation either breaks source/pair functional identity or duplicates the source weight into an identically even augmented object.",
+    "Creation/use pairing reduces to unmatched-neighborhood or Hall/capacity deficiency and is excluded as an r10/r03 alias.",
+    "No pairing deletion or parity mismatch replays affine recurrence, integrality, positivity, original minimum, terminal/proper-power/rotation/C2 typing, and a strictly smaller well-founded target card."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R11-01-LOCAL-SIGNED-UNIT-COMPLEMENTARITY: for every cancellation digit d=(ell,r,j), positive kappa implies ell^j divides U_(ell,r)+V_(ell,r), hence U congruent to -V modulo ell^j at that local digit. Candidate-complete author-side exact local algebra; it pairs two input sides within one addition, not two distinct source digits or positions.",
+    "LEM-C-UFR-R11-02-FINITE-INVOLUTION-FIXED-POINT-PARITY: for a finite D*, total involution iota, and omega:D*->Z/2 constant on two-cycles, sum_D* omega equals sum_Fix(iota) omega. Thus neutral fixed points force even total parity. Candidate-complete author-side finite identity; an exact enumeration of 7,689 involution/weight cases for sizes 0 through 8 was only a regression check, not its authority.",
+    "LEM-C-UFR-R11-03-PARITY-MISMATCH-BARRIER: if P_source and P_pair are proved identical on the same typed object and pair cancellation gives P_pair=0, then all remaining mathematical leverage lies in an independent exact-return derivation P_source=1. The involution alone cannot generate that derivation; assigning odd fixed weight contradicts neutral-fixed-point premises rather than source typing. Candidate-complete author-side logical decomposition.",
+    "BR-UFR-R11-04-PAIRING-PARITY-TO-UNIFORM-REJECTION remains open: OBL-UFR-R11-01 AND OBL-UFR-R11-02 AND OBL-UFR-R11-03 would imply the program cut only with a source-computable advantageous object, unavoidable integer/tag/two-incidence oddness, exact even-pair identity, and target-preserving contradiction or descent; no r11 card closes these premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R11-PRIME-CANCELLATION-PAIRING-PARITY-OBSTRUCTION": "author-side REF for five exact r11 representations; hypothesis class not universally refuted",
+    "LEM-C-UFR-R11-01/02/03": "candidate-complete author-side at exact narrow scopes; no target closure",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches": "open",
+    "OBL-UFR-R11-01/02/03": "open at required advantageous/universal/target-connection scopes"
+  },
+  "excluded_scope": [
+    "Any involution chosen after desired parity, future return, target rejection, full-core membership, source-minimum truth beyond tag_0, or solver output.",
+    "Any pairing of only an already-even subset with untyped remainder, local side-swap dressed as nonlocal pairing, odd unmatched-set/Hall/rank/flow/determinant/forest/capacity alias, fixed resource, or lossless source relabeling without theorem advantage.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation, and root release.",
+    "Promotion of bounded diagnostics, rational anti-generalizations, exact arithmetic, enumeration, hashes, or package validation to a universal conclusion."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-DIGIT-PARITY",
+      "predicate": "Exact rational replay gives D-cardinalities 0,1,0 for the three rotations of b=(1,2,2); denominator clearing preserves the local complementary-residue and dependency shapes. Thus pairability/parity based only on local cancellation typing is not rotation-stable or integer-specific. These rational cards are anti-generalizations, not integer target witnesses.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-TAG-REROOTING",
+      "predicate": "Exact replay of the rotations of b=(1,1,3) gives D-cardinalities 1,0,0. A tag-rooted reflection or prime-order reversal changes fixed-point data under rerooting; tag_0 imports the original-minimum convention but does not itself force odd source parity or neutral fixed points.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-SPARSE-PAIRING",
+      "predicate": "For m=16k+11, q=(0,8k+6,2k+2) and c=(16k+12,-16k-10); at k=0 the first two steps create no positive odd-prime cancellation digit under the exact typed calculation. Hence two distinct nonlocal pairing incidences and a nonzero source class are not forced by the local prefix. This is a prefix obstruction, not a return.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-ODD-SINGLETON-DIAGNOSTIC",
+      "predicate": "Exact 34-step replay from 47 produced 37 positive-kappa events and 41 cancellation digits, hence odd raw digit parity, with 31 fresh-prime events over 19 primes and 15 primes occurring at only one fresh event. Any same-prime/reversal pairing needs nonneutral fixed or boundary tokens; the observation is bounded and non-universal, not an exact-return witness.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-NO-FIXED-PAIR-RESOURCE",
+      "predicate": "For m=2^N-1 the first N-1 odd-only valuations are one. Fixed prime alphabets, windows, reflection states, bounded pairing memory, bounded corrections, or fixed incidence depth cannot support arbitrary finite unbounded p. No r11 card supplies an unbounded uniform source-oddness theorem and target lift.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-PAIR-DECODER",
+      "predicate": "Starts 7 and 23 share valuations (1,1) and the same first positive cancellation event (ell,r,j)=(5,1,1), then their next valuations diverge (2 versus 5). Pairings based on bounded valuation/event labels collide incompatible lifts; retaining exact q,c,units and states approaches lossless source reconstruction without target advantage.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ROTATION-ZERO-C2",
+      "predicate": "Terminal (2) and proper power (2,2)->(2) have D empty in exact replay; all-ones, rotations, q_0=q_p=0 and other zero boundaries, and C2 empty/nonempty branches require separate typing. Empty or sparse branches do not force a nonzero source parity, two nonlocal incidences, or a smaller target; boundary augmentation cannot manufacture these facts.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-SEVEN-DELETION-AND-ANTI-ALIAS-SUITE",
+      "predicate": "DELETE-CANCELLATION destroys only provenance-based labels, not generic involutions; DELETE-INTEGER is survived by rational clearing in A/B/D/E; DELETE-TAG reroots A/D/E and only defines B; deleting I1 or I2 leaves no forced pair law; DELETE-PAIRING turns A/E into bucket/cardinality counts; DELETE-PARITY-WEIGHT leaves an unweighted matching; C is Hall/capacity alias. No card passes all deletions, functional identity, source oddness, pair evenness, and target lift.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only PPO-R11-A/B/C/D/E, not every involution, parity invariant, cancellation method, or the target node.",
+    "The three narrow candidate lemmas are author-side local/finite/logical results and do not force source oddness or a target contradiction.",
+    "The 47 and 7/23 computations and 16k+11 family are bounded/prefix obstructions; rational words are anti-generalizations; none is a full target counterexample.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that validator acceptance, hashes, exact arithmetic, enumeration, bounded diagnostics, agent agreement, Lean, or solver output is independent verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R11-01 remains open for an exact source-computable total involution with complete fixed-point/source/decoder typing and strict theorem advantage over a lossless ledger or matching.",
+    "OBL-UFR-R11-02 remains open: every in-scope exact return must force the same functional to be nonzero from integer-prime cancellation data, tag_0, and two separately essential nonlocal incidences while pair cancellation makes it zero.",
+    "OBL-UFR-R11-03 remains open: turn the mismatch into internal source contradiction or a strictly smaller valid target under an explicit well-founded measure or typed terminal exception.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, N8, N1, N4, F1-X, F1, F0, and R remain open.",
+    "HYP-UFR-R12-PRIME-CANCELLATION-CROSS-PRIME-RECIPROCITY-SYMBOL-OBSTRUCTION is only a proposed sibling for independent controller classification; it has no present evidence or route authority."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R11-01-TYPED-CANCELLATION-DIGIT-PAIRING-OBJECT-CORRECTNESS",
+          "OBL-UFR-R11-02-UNAVOIDABLE-INTEGER-TAG-NONLOCAL-PARITY-MISMATCH",
+          "OBL-UFR-R11-03-PARITY-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r10 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package identity replay passed"
+      },
+      {
+        "id": "LEM-C-UFR-R11-01/02/03",
+        "status": "candidate-complete author-side local algebra/finite identity/logical barrier"
+      },
+      {
+        "id": "OBL-UFR-R11-01-TYPED-CANCELLATION-DIGIT-PAIRING-OBJECT-CORRECTNESS",
+        "status": "open advantageous universal object; source-computable involutions exist but functional/typing advantage fails"
+      },
+      {
+        "id": "OBL-UFR-R11-02-UNAVOIDABLE-INTEGER-TAG-NONLOCAL-PARITY-MISMATCH",
+        "status": "open universally; author-side REF for PPO-R11-A/B/C/D/E"
+      },
+      {
+        "id": "OBL-UFR-R11-03-PARITY-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+        "status": "open universally; author-side REF for PPO-R11-A/B/C/D/E"
+      },
+      {
+        "id": "BR-UFR-R11-04-PAIRING-PARITY-TO-UNIFORM-REJECTION",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "Source is the complete exact-return tuple and D*=D. For d=(ell,r,j), define the exact key K(d)=(ell,j,h_(ell,r)+j,[U_(ell,r)] mod ell^j,[V_(ell,r)] mod ell^j,sign(U),sign(V),terminal/proper-power/rotation/C2 type). In each finite K-bucket, order positions tag-cyclically and pair consecutive digits; an odd final digit is fixed. This gives a total source-computable involution. Let omega be any K-measurable Z/2 weight, so every two-cycle cancels and total parity is the sum of fixed-point weights. Local cancellation proves U+V=0 mod ell^j, but it gives no cross-position law making every bucket even, no law making all fixed weights neutral, and no source theorem forcing a nonzero total through tag_0 plus two essential incidences. The 47 prefix has many singleton fresh-prime buckets and odd |D|=41; this is consistent local creation, not a return contradiction. First failure: UNAVOIDABLE_NONZERO_SOURCE_PARITY_FALSE; also FIXED_POINT_NEUTRALITY_UNFORCED, I1_I2_UNFORCED, and TARGET_CONNECTION_ABSENT. DEF-C and LEM-C local involution identity; author-side REF as a survivor; non-TCB.",
+      "id": "PPO-R11-A-SAME-PRIME-LEVEL-COMPLEMENT-BUCKET-PAIRING",
+      "status": "REJECTED"
+    },
+    {
+      "description": "D* is D augmented by explicitly typed boundary mirror tokens. The tag-rooted reflection rho(r)=-r mod p seeks a digit with the same (ell,j,output level) and swapped complementary signed-unit signature; canonical multiplicity indices pair matching mirrors, and every missing mirror receives a distinct boundary token. The reverse map is declared on each created pair, hence iota is a total fixed-point-free involution. With omega=1 on actual digits and 0 on boundaries, actual-boundary pairs do not cancel, so PAIR PARITY fails. Giving a boundary token the actual digit's weight restores pair cancellation only by changing the functional from source-digit parity to parity of an artificially doubled augmentation, which is identically even and survives deletion of integer-prime data. Reflection does not preserve exact q,c,unit, or local-equation typing under rotations of rational (1,2,2)/(1,1,3). First failure: SOURCE_AND_PAIR_FUNCTIONAL_IDENTITY_FALSE; also INTEGER_ESSENTIALITY_FALSE, I1_I2_ARTIFICIAL, and NO_TARGET_LIFT. Exact finite augmentation DEF-C; route author-side REF; non-TCB.",
+      "id": "PPO-R11-B-TAG-REFLECTION-SIGNED-UNIT-MIRROR",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For each d=(ell,r,j), retain its creation incidence I1 at output level h+j and search tag-cyclically for the first later input-side incidence I2 carrying ell^j; a deterministic greedy rule pairs mutually available creation/use digits and pairs every remainder with a typed boundary token. This is finite and source-computable after the full source ledger is retained, and pair reversal makes iota involutive. However an input-side use is not generally another cancellation digit, multiple creations compete for uses, and fresh-prime digits have no earlier/later cancellation partner. The decisive datum becomes the number of unmatched neighborhoods/boundaries, exactly the Hall/capacity deficiency mechanism forbidden as an r11 alias. If boundary weights are neutral, nonneutral unmatched source digits violate pair cancellation; if copied, source parity is doubled away. First failure: CAPACITY_ALIAS_REJECTION; also SAME_TYPED_OBJECT_FALSE, PAIR_CANCELLATION_OR_SOURCE_IDENTITY_FALSE, and TARGET_CONNECTION_FALSE. Author-side REF before survivor testing; non-TCB.",
+      "id": "PPO-R11-C-CREATION-NEXT-USE-BOUNDARY-PAIRING",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For each odd prime ell, list all ell-digits tag-cyclically as d_0,...,d_(n_ell-1), with complete source labels retained, and set iota(d_k)=d_(n_ell-1-k). This is an exact total involution; its unique central element is fixed when n_ell is odd. Candidate omega is a Z/2 character of signed normalized-unit residues, cancellation level, and a named cross-position provenance bit. Tag reversal does not preserve these labels, so omega(d)=omega(iota(d)) is not forced. Symmetrizing omega pairwise makes two-cycles cancel but leaves arbitrary central fixed weights, while declaring them neutral erases exactly the possible nonzero source term. Rational denominator clearing and cyclic rerooting preserve/reorder the prime lists without supplying integer or tag essentiality. First failure: PAIR_WEIGHT_INVARIANCE_FALSE; also FIXED_POINT_NEUTRALITY_UNFORCED, SOURCE_ODDNESS_UNFORCED, and NO_TARGET_LIFT. DEF-C; author-side REF; non-TCB.",
+      "id": "PPO-R11-D-PRIME-ORBIT-TAG-REVERSAL",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Order D by the complete lossless tuple (ell,j,r,h,U,V,q_r,c_r,output level,all source types), pair adjacent entries, and fix the final entry if |D| is odd. This is total, source-computable, and avoids future/target oracles. A proposed omega using whether two named nonlocal incidences cross tag_0 is not invariant under arbitrary adjacent pairing. Redefining omega pair by pair to be equal forces even two-cycles by construction; setting the final weight to zero makes total parity identically zero, whereas setting it to one merely renames odd cardinality/unmatched-set deficiency. DELETE-CANCELLATION, DELETE-INTEGER, DELETE-TAG, DELETE-I1/I2, and DELETE-PARITY-WEIGHT expose that the pairing itself has no theorem advantage. No deletion of a digit decodes a smaller valid Collatz card. First failure: PAIRING_INTERACTION_NOT_MATHEMATICALLY_FORCED; also CARDINALITY_MATCHING_ALIAS, SOURCE_PARITY_UNFORCED, and TARGET_LIFT_FALSE. Author-side REF; non-TCB.",
+      "id": "PPO-R11-E-LOSSLESS-LEXICOGRAPHIC-ADJACENT-PAIRING",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for identity/package replay and classification. Preserve r01-r11, all local r11 obstructions, and every open target node. A genuinely different candidate sibling for controller classification is HYP-UFR-R12-PRIME-CANCELLATION-CROSS-PRIME-RECIPROCITY-SYMBOL-OBSTRUCTION: test an exact multiplicative reciprocity law on signed unit residues across changing odd primes, not an involution, unmatched-set count, Hall/rank/flow/determinant/forest/capacity deficit, or additive scalar charge. Do not pause and do not route to compiler.",
+    "valid": true
+  }
+}

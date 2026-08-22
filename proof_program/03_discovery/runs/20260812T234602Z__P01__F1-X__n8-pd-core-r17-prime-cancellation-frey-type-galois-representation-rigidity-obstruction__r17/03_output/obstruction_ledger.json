@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "detail": "E_(p,A) depends only on p,A,d and loses valuation order, root/tag, states, q/c, and actual-prime cancellation data.",
+      "id": "OBSX-R17-PERIOD-SLACK-CURVE-COMPRESSION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Words (1,2,2) and (1,1,3) both map to y^2=x(x-27)(x+5) although their rooted rational source data differ.",
+      "id": "OBSX-R17-RATIONAL-WORD-CURVE-COLLISION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The rational pseudocycle produces a nonsingular integral curve, so object existence does not encode source integrality.",
+      "id": "OBSX-R17-NONSINGULAR-OBJECT-WITHOUT-INTEGER-TARGET",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Displayed Delta/c4 do not supply minimal discriminant, conductor exponents, reduction types, or local inertial data.",
+      "id": "OBSX-R17-DISPLAYED-NOT-MINIMAL-LOCAL-DATA",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Actual cancellation primes in state/q/c data can be absent from the curve discriminant and hence are invisible to the proposed local representation.",
+      "id": "OBSX-R17-SOURCE-PRIMES-ABSENT-FROM-DISCRIMINANT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "d and its prime support vary without a uniform bound over arbitrary p,A; no uniform downstream theorem is supplied.",
+      "id": "OBSX-R17-UNBOUNDED-CONDUCTOR-SUPPORT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The deterministic residual-prime policy has no uniform irreducibility result or reducible/CM/dihedral/exceptional/small-image classification.",
+      "id": "OBSX-R17-RESIDUAL-IRREDUCIBILITY-UNCONTROLLED",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No verbatim theorem statement, theorem number, excluded-prime ledger, or complete hypothesis map is imported for any deep arithmetic-geometry step.",
+      "id": "OBSX-R17-EXTERNAL-THEOREM-PROVENANCE-ABSENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No two independently justified local/global classifications are proved disjoint for every source and every exception branch.",
+      "id": "OBSX-R17-LOCAL-TYPES-NOT-INCOMPATIBLE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The bounded-dimensional quotient erases decisive source data; keeping the data makes presentation length grow with p.",
+      "id": "OBSX-R17-CYCLE-VARIETY-QUOTIENT-LOSS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The fixed-word cycle fiber reduces to the known linear recurrence/determinant normal form and supplies no new arithmetic-geometric rigidity.",
+      "id": "OBSX-R17-NORMAL-FORM-ALIAS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No contradiction covers every source and no smaller valid target with strict standard well-founded decrease is decoded.",
+      "id": "OBSX-R17-NO-TARGET-BRIDGE",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

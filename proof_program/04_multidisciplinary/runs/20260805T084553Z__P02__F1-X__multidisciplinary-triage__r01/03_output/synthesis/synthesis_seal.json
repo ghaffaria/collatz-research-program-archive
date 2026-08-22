@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/agreements.md",
+      "sha256": "adecd8d44e8aad5f3e20166f7907004b49c10ee4b368ceffd5fda2a13873b9eb",
+      "size_bytes": 1065
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/blocked_rejected_ideas.md",
+      "sha256": "b99e1bfe1c5c23baf1d4a8f5c512f5efe2f20c6bee7f1070c2ff8bb66df14386",
+      "size_bytes": 813
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/bridge_deficits.md",
+      "sha256": "444a3080dd6d843270f6e8e77f6c1f27b4f5a1b9b85939ae9befa9fe48a54244",
+      "size_bytes": 1268
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/claim_preservation_check.md",
+      "sha256": "5a923e95b7762f8854ad94c5ce6b8a917c0b7f37ab2a664b7bf353619ead81fa",
+      "size_bytes": 933
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/conflicts.md",
+      "sha256": "ec7326d8afde099666ca39b8e0f2f294b211d8fb5274b0b60b95d064b96080ac",
+      "size_bytes": 1248
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/dissent_matrix.md",
+      "sha256": "ee491050cc108b93d7f8f3faa6b78f56854ce51b3667abe49aee1a594941a63e",
+      "size_bytes": 1700
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/distinct_definitions.md",
+      "sha256": "72a6e3918ff1136037dab5dba60a8faed56a3ffb31f448df651f547d4f34f33b",
+      "size_bytes": 887
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/integration_possibility.md",
+      "sha256": "14fdf37daae13fc41dff27962e272388d2efe5a755b888402acfa8df4c4decef",
+      "size_bytes": 965
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/memo_inventory.json",
+      "sha256": "b391d5242a13b14baaff3793134c5576567e75e346b49ec877a0308c1f6a9321",
+      "size_bytes": 2398
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/negative_results.md",
+      "sha256": "3b51751a893b4cca4974e309bc6c2321c5337d39f6bbe2fc3a1e07eea14f4a7b",
+      "size_bytes": 1476
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/non_collapsing_synthesis.md",
+      "sha256": "7c30483b696f5993596dd3b0653acc504dedeeeabe228db6be1fbcecfe9fe91d",
+      "size_bytes": 3433
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/p3_input_proposal.md",
+      "sha256": "f9492a105db3081dfc112c3b1129370a2a6f00c638664d0ccf7933757002cb78",
+      "size_bytes": 829
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/priority_comparison.md",
+      "sha256": "cc995c3f322cbb7e0b330d88185eb11be6e81dcd91ae1684eb0b0141ce723fb6",
+      "size_bytes": 1295
+    },
+    {
+      "path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/02_source/synthesis_response.json",
+      "sha256": "305f4b3a1e05e3b25c769a8610d9f6d4004469ad703e85cba8df8f6e5cfd681a",
+      "size_bytes": 18896
+    }
+  ],
+  "immutable_after_seal": true,
+  "schema_version": "collatz-p2-synthesis-seal/v1",
+  "sealed_at_utc": "2026-08-05T09:38:15Z"
+}

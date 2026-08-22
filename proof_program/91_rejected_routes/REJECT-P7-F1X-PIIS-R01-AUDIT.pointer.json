@@ -1,0 +1,39 @@
+{
+  "schema_version": "collatz-rejected-route-pointer/v1",
+  "pointer_id": "REJECT-P7-F1X-PIIS-R01-AUDIT",
+  "status": "rejected-frozen-formulations-with-narrow-survivors",
+  "scope": "Reject the frozen C1 pure-congruence terminalized-prefix equality, C2 stabilization-alone infinite-terminalized-itinerary biconditional, and inflated N5 AND N6 dependency annotation. Preserve the audited local survivors and permit only a fresh terminal-aware author revision.",
+  "canonical_bytes": {
+    "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/findings.json",
+    "size_bytes": 3106,
+    "sha256": "caf62077b7092eed81f29ab6a86745cf8d09eec8830f2e34e63d76f17a2c3433"
+  },
+  "audit_report": {
+    "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/audit_report.md",
+    "size_bytes": 11405,
+    "sha256": "402158452bc39845f1a5f7e82a08d0d0cba14e29b246b4aa5a9af734e5f397c7"
+  },
+  "manifest": {
+    "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/08_manifest/manifest.json",
+    "sha256": "613a4c245fda8a6b4dd0d778e5556704e88da81f481d704b193817ab68d73420"
+  },
+  "rejected_claim_ids": [
+    "C1/BL-PIIS-R01-01-AS-FROZEN",
+    "C2/BL-PIIS-R01-02-AS-FROZEN",
+    "N5_AND_N6_IMPLIES_N7-AS-INFLATED-LEDGER"
+  ],
+  "prohibited_revival_without_new_revision": [
+    "a pure congruence class equals a terminalized exact-prefix set without excluding earlier terminal shadows",
+    "eventual residue stabilization alone implies an infinite terminalized itinerary",
+    "N5 is a necessary dependency for fixed-start N7",
+    "N7 is stated over all positive integers without an explicit odd-start or preprocessing bridge",
+    "partial audit is promoted to readiness, compiler, certificate verification, N8, checkpoint totality, or F1-X"
+  ],
+  "surviving_claims": [
+    "C3/LEM-PIIS-R01-03 on fixed positive odd starts",
+    "C4/BL-PIIS-R01-04 as an exact identity",
+    "direct N6=>N7 on fixed positive odd starts",
+    "terminal-aware C1 and all-stage-nonterminal C2 remain eligible only as fresh author formulations"
+  ],
+  "recorded_at_utc": "2026-08-06T18:21:34Z"
+}

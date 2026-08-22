@@ -1,0 +1,36 @@
+{
+  "schema_version": "collatz-obstruction-pointer/v1",
+  "pointer_id": "OBS-P7-F1X-PIIS-R01-AUDIT",
+  "status": "active-audited-terminal-semantics-counterexamples",
+  "scope": "The P7 r01 independent symbolic audit refutes only the frozen terminalized set equality in C1 and the frozen stabilization-to-infinite-terminalized-itinerary implication in C2. It does not refute the affine identity, terminal-aware cylinder correction, pure Z_2 stabilization criterion, C3, C4, N7 on fixed positive odd starts, N8, checkpoint totality, or F1-X.",
+  "canonical_bytes": {
+    "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/findings.json",
+    "size_bytes": 3106,
+    "sha256": "caf62077b7092eed81f29ab6a86745cf8d09eec8830f2e34e63d76f17a2c3433"
+  },
+  "claim_ledger": {
+    "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+    "size_bytes": 16070,
+    "sha256": "df2a273e6b8e1947db1eb188dfabd91d976467a6eda899998603512a1d2a5f22"
+  },
+  "manifest": {
+    "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/08_manifest/manifest.json",
+    "sha256": "613a4c245fda8a6b4dd0d778e5556704e88da81f481d704b193817ab68d73420"
+  },
+  "entry_ids": [
+    "F-P7-PIIS-001",
+    "F-P7-PIIS-002",
+    "F-P7-PIIS-003"
+  ],
+  "exact_counterexamples": [
+    "word (4,2), r=5 mod 128: n=133 realizes two steps but congruent n=5 terminates after one step",
+    "compatible chain (4,2,2,...) has stabilized residues r_j=5 while n=5 terminates at m_1=1"
+  ],
+  "decisive_open_cut": "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE",
+  "root_state": {
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open"
+  },
+  "recorded_at_utc": "2026-08-06T18:21:34Z"
+}

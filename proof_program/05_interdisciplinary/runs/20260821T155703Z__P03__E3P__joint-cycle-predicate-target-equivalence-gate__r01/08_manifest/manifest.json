@@ -1,0 +1,24 @@
+{
+  "schema_version": "collatz-run-manifest/v1",
+  "run_id": "20260821T155703Z__P03__E3P__joint-cycle-predicate-target-equivalence-gate__r01",
+  "exclusions": ["08_manifest/manifest.json", "08_manifest/manifest.sha256"],
+  "external_dependencies": [
+    {"path": "03_discovery/runs/20260821T154353Z__P01__E3P__joint-cycle-predicate-theorem-design__r01/08_manifest/manifest.json", "sha256": "11fcc0b0561d16eb1f708d1d15f1f776f08e0c2812f05cb79fee09d25705f04b"},
+    {"path": "11_iteration_cycles/runs/20260821T144815Z__P09__E3P__adaptive-shallow-factorwise-kill-subclass__r01/08_manifest/manifest.json", "sha256": "3daf4d23dd75edb740754d8a343d4041d50a7d3ba82a56da6d6b64b8df4032b4"}
+  ],
+  "files": [
+    {"path": "00_input/INPUT_MANIFEST.json", "size": 601, "sha256": "b12c224b9100fff266534480a2dad54cb4c3dc7dc689854598780ef5535a7e22"},
+    {"path": "01_contract/P3_REVIEW_BRIEF.md", "size": 2393, "sha256": "151b63499b68ad0af9b0686ab9c2d15bf919b08c64d96c59d17d987cfb0845c7"},
+    {"path": "03_output/FINAL_GATE_REPORT_FA.md", "size": 6589, "sha256": "100d3c08fe05da57e1e0ed71a5889134f9d6cbcdff5177e4648d3d181e1f4a02"},
+    {"path": "03_output/FINAL_SCOPE_AUDIT.md", "size": 12650, "sha256": "2b87f1102d243e1c7e76169a9c5fbe687dc21e414471b99b550bd71ea996583e"},
+    {"path": "03_output/KILL_CANDIDATES_DOSSIER.md", "size": 1280, "sha256": "e982e89c6324e2c75b421a05c0a0fcd2960586ae1018df6d0fa603ef39e99d33"},
+    {"path": "03_output/P3_GATE_SYNTHESIS_CANDIDATE-v1.md", "size": 8277, "sha256": "1ebee259dd8e8a037f0de096d823b46be4177cd46f3b893cf0b0709743603e50"},
+    {"path": "03_output/reviews/ALL_P_THEOREM_ADVANTAGE_AUDIT.md", "size": 13568, "sha256": "f5d7e70bccc4fc7a08399e2d9e057e67a22c3dba04ee5e1b7ef4a46a8c9f0f98"},
+    {"path": "03_output/reviews/ARITHMETIC_FALSIFIER_AUDIT.md", "size": 8183, "sha256": "9f2906777d2dfe493d9b613671f9ea3f01cddd2da60928a1a4087dda4ea1988a"},
+    {"path": "03_output/reviews/TARGET_EQUIVALENCE_AUDIT.md", "size": 12577, "sha256": "5194215735df8322dae0656591fa27a20364f95f023783c89987a2f1eb03ca74"},
+    {"path": "06_logs/ROLE_AND_INDEPENDENCE_LOG.md", "size": 624, "sha256": "049a014ee4b9393e9c8cff4c76242089baaac3ad1f7ce14d4c605d2bdded8fd9"},
+    {"path": "09_handoff/E3A_HANDOFF.md", "size": 1945, "sha256": "fcc70e7803a58493f80298d951a2d754be1160723ea4a54b0aa55299f9a0097d"},
+    {"path": "09_handoff/handoff.json", "size": 928, "sha256": "f1f81fb9dde1c61843b925cbcca9f7c8af2a7d5b5e2e1ed819010553ba43e0f2"},
+    {"path": "09_handoff/open_obligations.md", "size": 372, "sha256": "733eaf1776fa9cb2afef1d67479b33ebc1dbb81860203ea912274ac1c7b23ded"}
+  ]
+}

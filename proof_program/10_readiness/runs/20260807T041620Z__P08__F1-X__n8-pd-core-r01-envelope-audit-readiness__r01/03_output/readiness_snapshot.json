@@ -1,0 +1,522 @@
+{
+  "assessed_at_utc": "2026-08-07T04:16:20Z",
+  "assessment_limits": [
+    "Read-only assessment of frozen predecessor mathematics; only a fresh P8 package and one governed request are authorized outputs",
+    "No uniform-family rejection proof or search was attempted",
+    "No canonical-core emptiness proof or search was attempted",
+    "No C1-C3 or conditional-edge reaudit, repair, or reinterpretation was performed",
+    "No branch exclusion, N8 proof, discovery, integration, compilation, verification, formalization, external review, or root release was performed",
+    "No certificate verification because no certificate exists",
+    "Prior P8 package used only as an immutable 50-node portfolio baseline",
+    "Identity replay establishes provenance only",
+    "No global state or registry mutation is authorized"
+  ],
+  "assurance_axes": {
+    "community_status": "unassessed; no specialist-community acceptance evidence imported",
+    "logical_audit": "one fixed independent symbolic audit passes C1, C2, C3, and the exact conditional edge only; every universal bridge and root chain remains open",
+    "machine_assurance": "no certificate, solver proof, formalization, or kernel check; verifier is not applicable to this symbolic packet; bounded regressions are falsification only",
+    "peer_review": "absent/unassessed; no external peer-review evidence imported",
+    "publication_maturity": "frozen readiness package only; no root manuscript, proof-candidate package, or release candidate",
+    "reproducibility": "fixed P7 and prior P8 package identities replayed exactly; no second mathematical audit, complete proof-candidate replay, or diverse implementation replay",
+    "theorem_strength": "valid local symbolic results only; no universal target-reaching theorem"
+  },
+  "authority": "portfolio readiness, AND/OR DAG, decisive-open-cut, and release-gate assessment only; no root release authority",
+  "certificate_present": false,
+  "certificate_verifier_required": false,
+  "decisive_open_cut": {
+    "conditional_edge": {
+      "from": [
+        "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+        "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+        "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      ],
+      "semantics": "AND conditional implication with C2 empty/nonempty threshold-set semantics; C3 is auxiliary and not a premise",
+      "status": "AUDIT_PASS as a conditional implication only; uniform-family rejection and canonical-core emptiness remain open",
+      "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+    },
+    "cut_scope": "earliest strict open sub-obligation on the selected active periodic canonical-core path",
+    "downstream_open_conjunction": [
+      "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+      "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+      "OBL-N8-R01-APERIODIC-IMAGE"
+    ],
+    "evidence_present": false,
+    "exact_next_owner_question": "Can the arbitrary-unbounded-period candidate families left by C1 and C2 be rejected uniformly—that is, for every p>=2, with an empty S_p excluding that period directly and every candidate odd m congruent to 3 modulo 4 with 3<=m<=M_p in the nonempty branch failing at least one full canonical-core predicate—without assuming a period cap or promoting any bounded scan to universal evidence?",
+    "node": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+    "state": "open",
+    "strongest_survivor_without_cut": "C1, C2, and C3 remain valid local lemmas; P1-P4 normalization and N7 remain the strongest prior local results.",
+    "why_earliest": "C1 and C2 are audited at exact local scope, while C3 is auxiliary. The next necessary premise is uniform rejection over arbitrary unbounded p; per-fixed-p finiteness and bounded scans do not close it."
+  },
+  "external_review_present": false,
+  "external_root_release_gate_reached": false,
+  "fixed_boundary": {
+    "F0": "open",
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "open",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "formalization_present": false,
+  "hostile_scope_tests": {
+    "(1,1,3) and rotations": "positive rational noncores with transformed B=19,31,49; projection cannot decode a core",
+    "(2,2)": "descends to terminal (2); proper-power normalization does not prove emptiness",
+    "(p,m)=(71,3)": "projection nondecoder witness",
+    "2^N-1": "arbitrarily long valuation-one increasing prefixes; C3 supplies no run bound",
+    "E_70(3)<2<=E_71(3)": "envelope is not an all-period sieve",
+    "all-ones": "negative denominator/state despite divisibility",
+    "block budget": "derived and nonexclusionary",
+    "bounded scans": "p<=14, p<=200, and word scans have no universal force",
+    "empty threshold set": "excludes that period directly; max(empty) is forbidden",
+    "forward A2": "loses preperiod and supplies no reverse decoder",
+    "p=1": "empty but supplies no bound on p>=2",
+    "starts 7 and 23": "lifting and prefix differences remain explicit",
+    "terminal (2)": "x=1 and excluded by B>d/nonterminality; not evidence of core emptiness"
+  },
+  "literature_cutoff": "Frozen local portfolio through the exact controller launch snapshot; network and new literature search forbidden.",
+  "maturity_scale": {
+    "claim_scoped_usage": {
+      "conditional-theorem": [
+        "ROUTE-F",
+        "F2-STRONG-INDUCTION",
+        "EDGE/BL-N8-R01-03-AND-TO-N8"
+      ],
+      "empirical-result": [],
+      "independently-reproduced-review-ready": [
+        "INDEPENDENT-CLEAN-REPLAY"
+      ],
+      "machine-checked-statement-and-tcb-audited": [
+        "FORMALIZATION-AND-TCB-AUDIT"
+      ],
+      "observation-or-analogy": [],
+      "peer-reviewed-and-community-accepted": [
+        "PEER-REVIEW",
+        "COMMUNITY-ACCEPTANCE"
+      ],
+      "precise-conjecture": [
+        "R-RAW-COLLATZ",
+        "F0-MAP-EQUIVALENCE",
+        "F1-FIRST-DESCENT",
+        "F1X-SCOPED-DESCENT",
+        "N1-CHECKPOINT-TOTALITY",
+        "N4-SCOPED-DOMAIN-COVERAGE",
+        "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+        "F1X-TO-F1-COVERAGE",
+        "ROUTE-E",
+        "E1-NO-NONTRIVIAL-CYCLE",
+        "E2-NO-UNBOUNDED-NONPERIODIC",
+        "ROUTE-D",
+        "REFUTED-PURE-CONGRUENCE-TERMINAL-PREFIX",
+        "REFUTED-STABILIZATION-ALONE",
+        "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "OBL-N8-R01-APERIODIC-IMAGE",
+        "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      ],
+      "proof-candidate-no-known-gap-in-initial-audit": [],
+      "proof-candidate-open-obligations": [
+        "N2-CHECKPOINT-TO-ODD-DESCENT",
+        "N3-ODD-TO-RAW-SIMULATION",
+        "E0-FAILURE-MODE-EXHAUSTION",
+        "INDEPENDENT-ROOT-AUDIT",
+        "MANUSCRIPT-RELEASE-PACKAGE",
+        "ROOT-RELEASE-GATE",
+        "STRATEGY-BLOCKED-BOUNDED-FINITE-STATE"
+      ],
+      "reproducible-finite-computation": [
+        "FINITE-REGRESSION-EVIDENCE",
+        "CERTIFICATE-REPLAY"
+      ],
+      "valid-local-lemma": [
+        "R02-C1-TOTALIZED-EXACT-CYLINDER",
+        "R02-C2-TERMINAL-FINITE-CYLINDER",
+        "R02-C3-DIAGONAL-STABILIZATION",
+        "R02-C4-INFINITE-TERMINALIZED-IMAGE",
+        "ALL-STAGE-NONTERMINAL-MASK",
+        "N5A-Z2-DIAGONAL-MEMBERSHIP",
+        "N5B-INFINITE-TERMINALIZED-IMAGE",
+        "N5A-N5B-TRANSLATION",
+        "N6-UNBOUNDED-STATE-INVARIANT",
+        "N7-BOUNDED-EXCESS-EXCLUSION",
+        "A1/BL-N8-R01-01",
+        "A2/BL-N8-R01-02",
+        "A3/BL-N8-R01-03-SPLIT",
+        "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+        "BL-PD-R01-02-BUDGET-REDUNDANCY",
+        "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+        "BL-PD-R01-04-CANONICAL-EQUIVALENCE",
+        "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+        "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+        "LEM-PD-CORE-R01-03-INITIAL-ONE-RUN-CONGRUENCE"
+      ]
+    },
+    "conditional_theorem_edges": [
+      "EDGE/PD-CORE-R01-UNIFORM-REJECTION-TO-CANONICAL-EMPTY at audited exact scope"
+    ],
+    "labels_in_order": [
+      "observation-or-analogy",
+      "precise-conjecture",
+      "empirical-result",
+      "reproducible-finite-computation",
+      "valid-local-lemma",
+      "conditional-theorem",
+      "proof-candidate-open-obligations",
+      "proof-candidate-no-known-gap-in-initial-audit",
+      "machine-checked-statement-and-tcb-audited",
+      "independently-reproduced-review-ready",
+      "peer-reviewed-and-community-accepted"
+    ],
+    "portfolio_maximum_not_used_as_root_distance": true,
+    "root_label": "precise-conjecture",
+    "strongest_local_label": "valid-local-lemma"
+  },
+  "minimal_next_actions": [
+    {
+      "action": "obstruction-first discovery of uniform full-predicate rejection across arbitrary finite unbounded period, preserving C2 empty/nonempty semantics and every hostile case",
+      "exact_question": "Can the arbitrary-unbounded-period candidate families left by C1 and C2 be rejected uniformly—that is, for every p>=2, with an empty S_p excluding that period directly and every candidate odd m congruent to 3 modulo 4 with 3<=m<=M_p in the nonempty branch failing at least one full canonical-core predicate—without assuming a period cap or promoting any bounded scan to universal evidence?",
+      "owner_after_controller_classification": "collatzmind",
+      "priority": 1,
+      "target_node": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+    }
+  ],
+  "package_outcome": "READINESS_OPEN_CUT_PD_CORE_R01_UNIFORM_FAMILY_REJECTION",
+  "proof_obligation_dag": {
+    "dependency_deletion": {
+      "delete_BL_PD_R01_01": "Exact arithmetic reconstruction disappears, so the fixed conditional periodic-exclusion edge cannot be used.",
+      "delete_BL_PD_R01_02": "The source budget reconstruction disappears; the exact audited edge and reverse source predicate package are incomplete.",
+      "delete_BL_PD_R01_03": "No primitive/minimum canonical representative with q/i lifts remains, so the canonical-core reduction is unavailable.",
+      "delete_BL_PD_R01_04": "The standalone bidirectional existence-equivalence theorem disappears; the separately imported conditional edge remains only at its own audited scope and cannot be strengthened.",
+      "delete_C1_distinct_state_envelope": "The candidate-minimum envelope input disappears; the new canonical-core conditional edge cannot be used.",
+      "delete_C2_per_period_finite_minimum": "The exact empty/nonempty branch and per-fixed-p candidate set disappear; uniform-family rejection is no longer typed over a complete candidate family.",
+      "delete_C3_initial_one_run_congruence": "Only auxiliary pruning disappears; the exact new conditional edge remains because C3 is deliberately not a necessary premise.",
+      "delete_F0": "Raw/odd-only terminal equivalence is absent; Route F cannot reach R.",
+      "delete_F1": "Route F cannot reach R.",
+      "delete_F1X": "The scoped descent route cannot contribute to universal F1.",
+      "delete_F2": "The well-founded strong-induction bridge is absent; Route F cannot reach R.",
+      "delete_N1": "Checkpoint totality is unavailable; the active F1-X implication fails.",
+      "delete_N2": "Checkpoint events are not transferred to odd-only descent; F1-X fails.",
+      "delete_N3": "Odd-only descent is not simulated under raw C; F1-X fails.",
+      "delete_N4": "All scoped residue lifts are not covered; neither N1 nor F1-X follows.",
+      "delete_N7": "The bounded-excess bad-image branch survives; N1 does not follow.",
+      "delete_N8": "The unbounded-but-subcritical branch survives; N1 does not follow.",
+      "delete_R": "No root theorem exists to satisfy the release gate.",
+      "delete_aperiodic_obligation": "The aperiodic branch survives; N8 does not follow.",
+      "delete_canonical_core_emptiness": "Even with C1, C2, and the open uniform premise typed, periodic divisibility exclusion remains unavailable.",
+      "delete_forward_A2": "The periodic source-witness-to-tuple compiler disappears, so periodic tuple exclusion cannot contradict every periodic N8 witness.",
+      "delete_periodic_obligation": "The periodic branch survives; N8 does not follow.",
+      "delete_uniform_family_rejection": "This earliest strict selected sub-obligation is absent; canonical-core emptiness and the full downstream target path remain open."
+    },
+    "edges": [
+      {
+        "from": [
+          "ROUTE-F",
+          "ROUTE-E",
+          "ROUTE-D"
+        ],
+        "semantics": "OR",
+        "to": "R-RAW-COLLATZ"
+      },
+      {
+        "from": [
+          "F0-MAP-EQUIVALENCE",
+          "F1-FIRST-DESCENT",
+          "F2-STRONG-INDUCTION"
+        ],
+        "semantics": "AND",
+        "to": "ROUTE-F"
+      },
+      {
+        "from": [
+          "F1X-SCOPED-DESCENT",
+          "F1X-TO-F1-COVERAGE"
+        ],
+        "semantics": "AND coverage/reduction",
+        "to": "F1-FIRST-DESCENT"
+      },
+      {
+        "from": [
+          "N1-CHECKPOINT-TOTALITY",
+          "N2-CHECKPOINT-TO-ODD-DESCENT",
+          "N3-ODD-TO-RAW-SIMULATION",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "semantics": "AND implication",
+        "to": "F1X-SCOPED-DESCENT"
+      },
+      {
+        "from": [
+          "N7-BOUNDED-EXCESS-EXCLUSION",
+          "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "semantics": "AND implication",
+        "to": "N1-CHECKPOINT-TOTALITY"
+      },
+      {
+        "from": [
+          "N6-UNBOUNDED-STATE-INVARIANT"
+        ],
+        "semantics": "direct implication on fixed positive odd starts; minimal edge",
+        "to": "N7-BOUNDED-EXCESS-EXCLUSION"
+      },
+      {
+        "from": [
+          "N5A-Z2-DIAGONAL-MEMBERSHIP",
+          "ALL-STAGE-NONTERMINAL-MASK",
+          "R02-C1-TOTALIZED-EXACT-CYLINDER"
+        ],
+        "semantics": "equivalence; independent translation branch",
+        "to": "N5B-INFINITE-TERMINALIZED-IMAGE"
+      },
+      {
+        "from": [
+          "E0-FAILURE-MODE-EXHAUSTION",
+          "E1-NO-NONTRIVIAL-CYCLE",
+          "E2-NO-UNBOUNDED-NONPERIODIC"
+        ],
+        "semantics": "AND",
+        "to": "ROUTE-E"
+      },
+      {
+        "from": [
+          "R-RAW-COLLATZ",
+          "INDEPENDENT-ROOT-AUDIT",
+          "INDEPENDENT-CLEAN-REPLAY",
+          "MANUSCRIPT-RELEASE-PACKAGE",
+          "PEER-REVIEW"
+        ],
+        "semantics": "AND release gate",
+        "to": "ROOT-RELEASE-GATE"
+      },
+      {
+        "from": [
+          "A2/BL-N8-R01-02",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "semantics": "AND conditional implication under the independently audited A3 exhaustive split",
+        "status": "conditional; both branch exclusions open",
+        "to": "N8-SUBCRITICAL-UNBOUNDED-IMAGE"
+      },
+      {
+        "from": [
+          "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+          "BL-PD-R01-02-BUDGET-REDUNDANCY",
+          "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+        ],
+        "semantics": "AND conditional implication; P4 records the audited bidirectional existence equivalence",
+        "status": "AUDIT_PASS as conditional implication only; canonical-core emptiness remains open",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+          "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "AND conditional implication with C2 empty/nonempty threshold-set semantics; C3 is auxiliary and not a premise",
+        "status": "AUDIT_PASS as a conditional implication only; uniform-family rejection and canonical-core emptiness remain open",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      }
+    ],
+    "machine_attachment_chain": [
+      "artifact schema/frozen instance: no certificate artifact present",
+      "domain/state coverage: C1/C2 cover only already-assumed cores and per-fixed-p candidates; uniform all-p rejection remains open",
+      "transition/encoding soundness: fixed symbolic audits apply only at recorded local scope",
+      "inequality soundness: C1 rational envelope audited; no all-period sieve follows",
+      "exact certificate replay: not applicable to symbolic packet",
+      "terminal/well-founded bridge: C3 is prefix-only; F2/F0 root bridges remain separately exposed",
+      "lifting: uniform rejection, canonical-core emptiness, both N8 branches, N8, and N4 open",
+      "final implication: F1-X, F1, F0, and R open"
+    ],
+    "new_edge_count": 1,
+    "pd_core_r01_envelope_refinement": {
+      "C2_empty_branch": "empty S_p excludes that period directly; M_p exists only in the nonempty branch",
+      "C3_role": "auxiliary only; not a necessary premise of the conditional edge",
+      "audited_lemma_nodes": [
+        "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+        "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+        "LEM-PD-CORE-R01-03-INITIAL-ONE-RUN-CONGRUENCE"
+      ],
+      "conditional_edge": {
+        "from": [
+          "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+          "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "AND conditional implication with C2 empty/nonempty threshold-set semantics; C3 is auxiliary and not a premise",
+        "status": "AUDIT_PASS as a conditional implication only; uniform-family rejection and canonical-core emptiness remain open",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      "open_uniform_node": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+      "period_scope": "arbitrary finite unbounded p>=2"
+    },
+    "pd_r01_refinement": {
+      "P4_role": "bidirectional existence equivalence only; not an extra edge node",
+      "canonical_core_period_scope": "arbitrary finite unbounded p>=2",
+      "conditional_edge": {
+        "from": [
+          "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+          "BL-PD-R01-02-BUDGET-REDUNDANCY",
+          "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+        ],
+        "semantics": "AND conditional implication; P4 records the audited bidirectional existence equivalence",
+        "status": "AUDIT_PASS as conditional implication only; canonical-core emptiness remains open",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      }
+    },
+    "prior_edge_count": 11,
+    "prior_edges_preserved_exact": true,
+    "root_edge": "OR",
+    "target_path_trace": [
+      "C1 AND C2 AND OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION [open] => OBL-PD-R01-CANONICAL-CORE-EMPTY [open]",
+      "OBL-PD-R01-CANONICAL-CORE-EMPTY AND audited BL-PD-R01-01/02/03 => OBL-N8-R01-PERIODIC-DIVISIBILITY [open]",
+      "A2/BL-N8-R01-02 AND OBL-N8-R01-PERIODIC-DIVISIBILITY AND OBL-N8-R01-APERIODIC-IMAGE => N8-SUBCRITICAL-UNBOUNDED-IMAGE [open]",
+      "N7-BOUNDED-EXCESS-EXCLUSION AND N8-SUBCRITICAL-UNBOUNDED-IMAGE AND N4-SCOPED-DOMAIN-COVERAGE => N1-CHECKPOINT-TOTALITY [open]",
+      "N1-CHECKPOINT-TOTALITY AND N2-CHECKPOINT-TO-ODD-DESCENT AND N3-ODD-TO-RAW-SIMULATION AND N4-SCOPED-DOMAIN-COVERAGE => F1X-SCOPED-DESCENT [open]",
+      "F1X-SCOPED-DESCENT AND F1X-TO-F1-COVERAGE => F1-FIRST-DESCENT [open]",
+      "F0-MAP-EQUIVALENCE AND F1-FIRST-DESCENT AND F2-STRONG-INDUCTION => ROUTE-F => R-RAW-COLLATZ [open]"
+    ]
+  },
+  "release_gate": [
+    {
+      "evidence": "frozen P0 target card; raw map, odd-only local convention, and terminal state explicit",
+      "gate": "exact root statement and map conventions",
+      "verdict": "PASS"
+    },
+    {
+      "evidence": "F, E, and D exposed; no route logically closed",
+      "gate": "explicit complete AND/OR route",
+      "verdict": "PASS_AS_DAG_ONLY"
+    },
+    {
+      "evidence": "uniform-family rejection, canonical-core emptiness, both N8 branches, N8, N4, N2, N3, F1-X, F1, F0, and R remain open",
+      "gate": "no unresolved fatal or major core issue",
+      "verdict": "FAIL"
+    },
+    {
+      "evidence": "certificate_present=false; verifier non-applicability adds no mathematical strength",
+      "gate": "machine certificate replay",
+      "verdict": "NOT_APPLICABLE_CURRENT_SYMBOLIC_PACKET"
+    },
+    {
+      "evidence": "no formalization or kernel artifact",
+      "gate": "statement/formalization/TCB audit",
+      "verdict": "FAIL"
+    },
+    {
+      "evidence": "one independent symbolic audit for C1-C3 and the conditional edge; no root-chain audit or second independent audit",
+      "gate": "independent mathematical audit",
+      "verdict": "PASS_LOCAL_ONLY_FAIL_ROOT"
+    },
+    {
+      "evidence": "fixed P7 and prior P8 package identities replayed; no complete proof-candidate or diverse mathematical replay",
+      "gate": "independent clean replay",
+      "verdict": "PASS_PACKAGE_IDENTITY_ONLY_FAIL_ROOT"
+    },
+    {
+      "evidence": "this readiness package is not a root manuscript or proof candidate",
+      "gate": "frozen proof manuscript and artifact release package",
+      "verdict": "FAIL"
+    },
+    {
+      "evidence": "arbitrary unbounded p, hostile cases, translation losses, open branches, and nonclaims explicit",
+      "gate": "limitations and unresolved issues disclosed",
+      "verdict": "PASS"
+    },
+    {
+      "evidence": "none imported",
+      "gate": "external peer review",
+      "verdict": "UNKNOWN_NO_EVIDENCE"
+    },
+    {
+      "evidence": "none imported",
+      "gate": "specialist-community acceptance",
+      "verdict": "UNKNOWN_NO_EVIDENCE"
+    },
+    {
+      "evidence": "proof_candidate=none; R open; external root-release gate not reached",
+      "gate": "root release",
+      "verdict": "FAIL"
+    }
+  ],
+  "root_release_gate": "FAIL",
+  "root_status": "OPEN",
+  "routes": {
+    "conditional": [
+      "ROUTE-F conditional on F0,F1,F2",
+      "canonical-core emptiness conditional on C1,C2 and uniform-family rejection",
+      "periodic exclusion conditional on BL-PD-R01-01/02/03 and canonical-core emptiness",
+      "N8 conditional on A2 and both branch exclusions under the audited A3 split",
+      "N1-to-F1X conditional on N1,N2,N3,N4"
+    ],
+    "live": [
+      {
+        "route": "F first descent / active N8 periodic canonical-core subpath",
+        "route_level_bottleneck_frontier": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+          "N4-SCOPED-DOMAIN-COVERAGE",
+          "N2-CHECKPOINT-TO-ODD-DESCENT",
+          "N3-ODD-TO-RAW-SIMULATION",
+          "F1X-TO-F1-COVERAGE",
+          "F0-MAP-EQUIVALENCE"
+        ],
+        "selected_subroute_decisive_cut": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "state": "open",
+        "strongest_survivor": "C1-C3 plus prior P1-P4 periodic normalization and N7 bounded-excess exclusion"
+      },
+      {
+        "decisive_open_cut": [
+          "E1-NO-NONTRIVIAL-CYCLE",
+          "E2-NO-UNBOUNDED-NONPERIODIC"
+        ],
+        "route": "E failure modes",
+        "state": "open",
+        "strongest_survivor": "route decomposition only; cycle exclusion alone is insufficient"
+      }
+    ],
+    "no_candidate": [
+      "ROUTE-D"
+    ],
+    "refuted": [
+      "REFUTED-PURE-CONGRUENCE-TERMINAL-PREFIX",
+      "REFUTED-STABILIZATION-ALONE"
+    ],
+    "strategy_blocked": [
+      "STRATEGY-BLOCKED-BOUNDED-FINITE-STATE"
+    ]
+  },
+  "run_id": "20260807T041620Z__P08__F1-X__n8-pd-core-r01-envelope-audit-readiness__r01",
+  "schema_version": "collatz-p8-pd-core-r01-envelope-readiness-snapshot/v1",
+  "semantic_lineage": "P08/F1-X/n8-pd-core-r01-envelope-audit-readiness/r01",
+  "source_cutoff_utc": "2026-08-07T03:32:14Z",
+  "strongest_currently_supported_result": "The fixed independent P7 audit establishes C1 as a necessary rational envelope for every already-assumed full core, C2 as an exact finite candidate-minimum reduction for each separately fixed p (or exclusion of that one p), C3 as an auxiliary initial-run congruence, and the exact C1 AND C2 AND uniform-rejection conditional edge. The prior portfolio preserves P1-P4 periodic normalization and N7 as target-adjacent valid local results. Uniform-family rejection, canonical-core emptiness, both N8 branch exclusions, and every target-reaching theorem remain open.",
+  "strongest_result_class": "valid-local-result",
+  "target": {
+    "equivalence_status": "F0 remains a separately open exact step-simulation and terminal-equivalence obligation in this portfolio; no local odd-only lemma bypasses it",
+    "raw_map": "C(n)=n/2 if n is even; C(n)=3n+1 if n is odd",
+    "root": "forall n in Z_{>0}, exists k>=0 such that C^k(n)=1",
+    "terminal_convention": "state 1 is terminal; it is excluded from every nonterminal canonical core",
+    "terminalized_odd_only": "S(m)=(3m+1)/2^{v2(3m+1)} for odd m>1, stopped at first state 1"
+  },
+  "task_id": "t_02c13756",
+  "verifier_report_status": "not_applicable_symbolic_packet_no_certificate"
+}

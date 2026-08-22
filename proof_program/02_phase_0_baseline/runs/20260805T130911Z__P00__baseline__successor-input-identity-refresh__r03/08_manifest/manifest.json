@@ -1,0 +1,390 @@
+{
+  "canonical_run_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03",
+  "common_brief": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/COMMON_BRIEF-v1.md",
+    "sha256": "e8da6423bdf7fbc34eeb624dc31f48f7bbc1d2abfe9b68f51b8cf853f47b2eec",
+    "size_bytes": 3109
+  },
+  "common_input_manifest": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+    "sha256": "f0a292a64cfc7dc47cc91bb3f9f3cd51413a3c1b697afec20e6a158d90795d1d",
+    "size_bytes": 21542
+  },
+  "created_at_utc": "2026-08-05T13:09:11Z",
+  "entries": [
+    {
+      "path": "00_input/current_live_state_inventory.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "ddde60af07769773a91ec6deb3f8cb1fa8c2377067391197a51cf75a1f7496af",
+      "size_bytes": 2219
+    },
+    {
+      "path": "00_input/downstream_run_inventory.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "582465bb7b955b8b375cc05481a53b965415ff36e6608665420708e97b3db49b",
+      "size_bytes": 606
+    },
+    {
+      "path": "00_input/immutable_snapshot_inventory.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "8f16b3b273d6f65317b6d75ed8d17a344342dc8ea50b424490786e2afe31db22",
+      "size_bytes": 3490
+    },
+    {
+      "path": "00_input/predecessor_replay_classification.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "3e572ed1fb5087713b4c56f202706dd644ce47ec83de91ab9ab58ccd0621aa64",
+      "size_bytes": 39471
+    },
+    {
+      "path": "00_input/run_id_collision_check.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "57549cc900ab2e0191a1e907f5765c8c3d2c125b62a5ff0c3b99c7b406f24b56",
+      "size_bytes": 633
+    },
+    {
+      "path": "00_input/snapshot_attempt_ledger.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "0659a78ef6512e28c3c1b2e913a2855794a2fe7d8e835090b2d1fa53a8d40148",
+      "size_bytes": 8975
+    },
+    {
+      "path": "00_input/source_identity_replay.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "e6088d80e6e958a836a00248f84b4d684839601dc6cf924a42a72cc3620d6da3",
+      "size_bytes": 6203
+    },
+    {
+      "path": "00_input/state_snapshot/attempt-01/CURRENT_STATE.md",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "626de7d2610bb137e6799647c4e88d7f34f9ff631e6cb71eb232b21daa354208",
+      "size_bytes": 2295
+    },
+    {
+      "path": "00_input/state_snapshot/attempt-01/branch_registry.jsonl",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "d5493e9943f9b4f928cba92abda14fc9e930286100643c2c9830b04472b1f74a",
+      "size_bytes": 9172
+    },
+    {
+      "path": "00_input/state_snapshot/attempt-01/phase_registry.jsonl",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "0dc333aaeae4af62c5567b09cfed606da9beb3b54b90fe45390b67e6959f9a0d",
+      "size_bytes": 11537
+    },
+    {
+      "path": "00_input/state_snapshot/attempt-01/program_state.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "970c6ae71f68a45f3681f51788fa651dc3b80b7777a4777ec8103c1ef59b319b",
+      "size_bytes": 1981
+    },
+    {
+      "path": "00_input/successor_replay_critical_inputs.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "b20bc1ea2e7dc29581288c74e51119f558ef7aced6e8e12e7805f0e5f6972506",
+      "size_bytes": 20788
+    },
+    {
+      "path": "00_input/target_card_provenance_ledger.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "aa1ba4676be1d7da0bde3a900644be4bc503c7e5eee08915442b9e73c755d466",
+      "size_bytes": 2547
+    },
+    {
+      "path": "00_input/the_mind_tree_identity.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "94892fb8dcc5b9710432ec5e289d431aae9c4fb9984d8e85b0a45194f69609f6",
+      "size_bytes": 5652
+    },
+    {
+      "path": "00_input/upstream_identity_replay.json",
+      "scope": "frozen input, identity replay or immutable state snapshot",
+      "sha256": "febcaf260567e39d9b78e8f5afca2a3bb8df9b0551dcab36f3f266e83ad8cf0f",
+      "size_bytes": 28334
+    },
+    {
+      "path": "01_contract/authoritative_schema_and_policy.md",
+      "scope": "frozen run contract or detached validation boundary",
+      "sha256": "f2241936e93a2ff0678b5250fd717c59c2072f57990f503f95bd811bfa4e494d",
+      "size_bytes": 2870
+    },
+    {
+      "path": "01_contract/detached_readonly.sb",
+      "scope": "frozen run contract or detached validation boundary",
+      "sha256": "b3318b2f4484927acef794956ce5dc4db91135c8f77250ba48a49e50f678687f",
+      "size_bytes": 104
+    },
+    {
+      "path": "01_contract/detached_validation_contract.json",
+      "scope": "frozen run contract or detached validation boundary",
+      "sha256": "af6ca2b4d7d196a3783673602f6f60aca3141a44efb0fb85eb547fdbc6f3c28f",
+      "size_bytes": 3648
+    },
+    {
+      "path": "01_contract/external_gate_attestation_contract.json",
+      "scope": "frozen run contract or detached validation boundary",
+      "sha256": "bcf7483e97d05a3e1aabe4606b41373bac6f51c1b823783deb83119600cccc1c",
+      "size_bytes": 2737
+    },
+    {
+      "path": "01_contract/phase_0_refresh_contract.md",
+      "scope": "frozen run contract or detached validation boundary",
+      "sha256": "9937ec24dddbe6efe6dffba5956ea3e3714fc78abd6e0e4db38a2789e7d5a6a8",
+      "size_bytes": 4430
+    },
+    {
+      "path": "01_contract/run_record.md",
+      "scope": "frozen run contract or detached validation boundary",
+      "sha256": "52d09219d7df3aa6cfa6edb06bbae83b9dea184badb0d3f4dfad2856b73edf64",
+      "size_bytes": 796
+    },
+    {
+      "path": "02_source/build_handoff.py",
+      "scope": "author-side reproducibility source; not mathematical proof code",
+      "sha256": "eb1b6fd45af88aa4ceb28440f4c775393a553faa6fba3caefbf6515591262d6f",
+      "size_bytes": 12568
+    },
+    {
+      "path": "02_source/build_manifest.py",
+      "scope": "author-side reproducibility source; not mathematical proof code",
+      "sha256": "3cc993d25103d785fbf14d71c7ac6716dda0cf795d85c4ffdb03d8940bee83bd",
+      "size_bytes": 8109
+    },
+    {
+      "path": "02_source/build_refresh_artifacts.py",
+      "scope": "author-side reproducibility source; not mathematical proof code",
+      "sha256": "64f48b652876d76b0620d1c897a7711f6e93b2a206ad23d28cbe2a8281666c72",
+      "size_bytes": 36867
+    },
+    {
+      "path": "02_source/capture_state_snapshot.py",
+      "scope": "author-side reproducibility source; not mathematical proof code",
+      "sha256": "f8a38296aa67355e6b39ce5ea1466faecb9bedfdd450a3bf6e27c440cbe183d3",
+      "size_bytes": 12421
+    },
+    {
+      "path": "03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+      "scope": "operational identity assessment, policy application or frozen target card",
+      "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+      "size_bytes": 3294
+    },
+    {
+      "path": "03_output/identity_refresh_assessment.md",
+      "scope": "operational identity assessment, policy application or frozen target card",
+      "sha256": "fa4cb0de8713c2b0cc6c965e907e69b7a1ea154a031022a6234c1a66b7dd8a54",
+      "size_bytes": 1146
+    },
+    {
+      "path": "03_output/replay_scope_application_note.md",
+      "scope": "operational identity assessment, policy application or frozen target card",
+      "sha256": "e4e33a15b8c796dcdc7f754061b8ab186a57f61a3a443b9d126a0ff6887fa6ca",
+      "size_bytes": 1307
+    },
+    {
+      "path": "03_output/transition_authorization_assessment.md",
+      "scope": "operational identity assessment, policy application or frozen target card",
+      "sha256": "dc76e4ff58928a2d2ed5f6a394c772f1ee252e48ac3cec36e36fdf988d4c171a",
+      "size_bytes": 2468
+    },
+    {
+      "path": "05_tests/prefreeze_attempt01/prefreeze_validation.json",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "095aa4ec9f6338df3f435f6eba9a26b7fb5d0cce09c22c4977684973bb436d30",
+      "size_bytes": 1834
+    },
+    {
+      "path": "05_tests/prefreeze_attempt01/recursive_successor_input_validation.json",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "9bbf41b36c9b0c244aafefcf17eeccf8379a803b795ddf4472972d8899d8adae",
+      "size_bytes": 29485
+    },
+    {
+      "path": "05_tests/prefreeze_attempt02/prefreeze_validation.json",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "8c54a0b5831386129fbc43e65c3370a2e420633cb1e983a1eca2c731ad24dbae",
+      "size_bytes": 1947
+    },
+    {
+      "path": "05_tests/prefreeze_attempt02/recursive_successor_input_validation.json",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "9b9dd855c8ae819624768368dda05fd2df7df36cf9effa975c7c396fb7b5a215",
+      "size_bytes": 52161
+    },
+    {
+      "path": "05_tests/prefreeze_attempt03/prefreeze_validation.json",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "95de0b42acb0420d72f0d2c7425304ed465c17d191b91e8061f0fd6f84e2e99a",
+      "size_bytes": 1947
+    },
+    {
+      "path": "05_tests/prefreeze_attempt03/recursive_successor_input_validation.json",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "bf903939e5387a43b196e0f48e549f09bba644702f97c3136e5941a551f447e8",
+      "size_bytes": 52160
+    },
+    {
+      "path": "05_tests/prefreeze_attempt04/prefreeze_validation.json",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "d963040366990d1dc7f20995a3178e253c31bea2883d6f8d2416a6ed2ba2b920",
+      "size_bytes": 1947
+    },
+    {
+      "path": "05_tests/prefreeze_attempt04/recursive_successor_input_validation.json",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "a32639f342d5e5b4d470b12a2e263fd64e6e11370fec1c6973faad46f1ecedeb",
+      "size_bytes": 52197
+    },
+    {
+      "path": "05_tests/prefreeze_validation.json",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "1f049481c9b6ac175cb402902e9b965ab5e4bcd03bbeb259d30d8e8894a2d0e7",
+      "size_bytes": 1927
+    },
+    {
+      "path": "05_tests/recursive_successor_input_validation.json",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "4f7f64fafefe8e87979349ea6623412a13610584c31797cbfd9898a7d4c75c12",
+      "size_bytes": 52157
+    },
+    {
+      "path": "05_tests/validate_successor_input.py",
+      "scope": "prefreeze, recursive or detached-checker validation evidence",
+      "sha256": "667ebea010d062e28ee8d00d80f34f8510c18e47df4f209e48d4f5389f8a9bc3",
+      "size_bytes": 76784
+    },
+    {
+      "path": "06_logs/commands.jsonl",
+      "scope": "commands, failures and retries",
+      "sha256": "8c47671b8016f4ac551333a0b249cb33d39d281f604ac0c5a966208cb4dfbec7",
+      "size_bytes": 5802
+    },
+    {
+      "path": "06_logs/failures.md",
+      "scope": "commands, failures and retries",
+      "sha256": "b1b16bf8490aca308fac4bb052fccec5b396ce911f2293767818217afbabf97b",
+      "size_bytes": 1985
+    },
+    {
+      "path": "06_logs/retries.md",
+      "scope": "commands, failures and retries",
+      "sha256": "42a7a61e573626c39521064564e014d55f15d8ec30422b26c932a51a23185bfb",
+      "size_bytes": 1063
+    },
+    {
+      "path": "07_environment/environment_isolation_capability_probe.json",
+      "scope": "environment and read-only isolation capability evidence",
+      "sha256": "efa114c4c9d0758d32910478fd42574491d09097eb498b29295873d03c9f16d1",
+      "size_bytes": 1933
+    },
+    {
+      "path": "07_environment/platform_snapshot.txt",
+      "scope": "environment and read-only isolation capability evidence",
+      "sha256": "0be5aa69bdf3769f34cf6194c4f642f0524d08d455045aff893a26bdd9d76f40",
+      "size_bytes": 450
+    },
+    {
+      "path": "09_handoff/COMMON_BRIEF-v1.md",
+      "scope": "successor envelope, handoff, open obligations or neutral gate candidate",
+      "sha256": "e8da6423bdf7fbc34eeb624dc31f48f7bbc1d2abfe9b68f51b8cf853f47b2eec",
+      "size_bytes": 3109
+    },
+    {
+      "path": "09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+      "scope": "successor envelope, handoff, open obligations or neutral gate candidate",
+      "sha256": "f0a292a64cfc7dc47cc91bb3f9f3cd51413a3c1b697afec20e6a158d90795d1d",
+      "size_bytes": 21542
+    },
+    {
+      "path": "09_handoff/GATE_CANDIDATE.md",
+      "scope": "successor envelope, handoff, open obligations or neutral gate candidate",
+      "sha256": "5da0e56df4b992b0a16def7fe6a9e5d4646683f0ea6cb23b749e8f50f238381d",
+      "size_bytes": 1548
+    },
+    {
+      "path": "09_handoff/handoff.json",
+      "scope": "successor envelope, handoff, open obligations or neutral gate candidate",
+      "sha256": "df4586a06830c97b09b22279a3f40a7075cdf784f32c76fb9641cca511396cda",
+      "size_bytes": 11590
+    },
+    {
+      "path": "09_handoff/open_obligations.md",
+      "scope": "successor envelope, handoff, open obligations or neutral gate candidate",
+      "sha256": "f68a544e17edc6306e97b59496a692548edc6a38d47545675121e92fa58ead1f",
+      "size_bytes": 1261
+    }
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by detached sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "sidecar excluded because it binds manifest.json"
+    }
+  ],
+  "file_count": 50,
+  "finalized_at_utc": "2026-08-05T13:39:05.110872Z",
+  "forbidden_content_attestation": {
+    "cache_or_build_nodes": [],
+    "hardlinks_in_run": [],
+    "new_P1_P2_P3_P4_or_downstream_outputs_in_entries": false,
+    "nonregular_nodes": [],
+    "opaque_binary_files": [],
+    "proof_generator_solver_lean_certificate_audit_or_readiness_outputs_in_entries": false,
+    "scan_performed": true,
+    "symlinks_in_run": []
+  },
+  "gate_candidate": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/GATE_CANDIDATE.md",
+    "sha256": "5da0e56df4b992b0a16def7fe6a9e5d4646683f0ea6cb23b749e8f50f238381d",
+    "size_bytes": 1548
+  },
+  "handoff": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/handoff.json",
+    "sha256": "df4586a06830c97b09b22279a3f40a7075cdf784f32c76fb9641cca511396cda",
+    "size_bytes": 11590
+  },
+  "hash_algorithm": "SHA-256",
+  "layout_directories": [
+    "00_input",
+    "01_contract",
+    "02_source",
+    "03_output",
+    "04_certificate",
+    "05_tests",
+    "06_logs",
+    "07_environment",
+    "08_manifest",
+    "09_handoff"
+  ],
+  "mathematical_claim": "none-new; F1-X, F1 and R remain open",
+  "parent_run_ids": [
+    "20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+    "20260805T084552Z__P01__F1-X__mechanism-triage__r01",
+    "20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01"
+  ],
+  "path_basis": "relative to canonical_run_path",
+  "phase": "P0-successor-input-identity-refresh",
+  "predecessor_gate_attestation_sha256": "fb161fe3252e38d68e84143a813d7a02222ceb4332537173af741c225eb9705d",
+  "predecessor_manifest_sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f",
+  "prefreeze_validation": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/05_tests/prefreeze_validation.json",
+    "sha256": "1f049481c9b6ac175cb402902e9b965ab5e4bcd03bbeb259d30d8e8894a2d0e7",
+    "size_bytes": 1927
+  },
+  "previous_current_state_sha256": "626de7d2610bb137e6799647c4e88d7f34f9ff631e6cb71eb232b21daa354208",
+  "previous_program_state_sha256": "970c6ae71f68a45f3681f51788fa651dc3b80b7777a4777ec8103c1ef59b319b",
+  "repair_scope": "operational successor input identity refresh only; no mathematical status change",
+  "run_id": "20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03",
+  "schema_version": "collatz-phase-run-manifest/v1",
+  "snapshot_bundle_sha256": "bbb5d909146d7d60ed2f83d763e686767cacb4774f4cf96e140c15d5a0ebca7f",
+  "status_at_manifest_time": "PENDING_DETACHED_GATE",
+  "target_card": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+    "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+    "size_bytes": 3294
+  },
+  "task_id": "OBJ-002A-P0-SUCCESSOR-INPUT-IDENTITY-REFRESH",
+  "total_size_bytes": 611497
+}

@@ -1,0 +1,330 @@
+{
+  "claims": [
+    {
+      "adversarial_tests": [
+        "i=0 and i=p suffix endpoints",
+        "terminal w=(2)",
+        "rational w=(1,1,3)",
+        "all-ones/all-two",
+        "97,655-word exact regression"
+      ],
+      "assumptions": [
+        "d=2^A-3^p>0",
+        "d divides B",
+        "B>d",
+        "b_i>=1"
+      ],
+      "claimed_implication_to_collatz": "none",
+      "dependencies": [
+        "exact affine recurrence",
+        "suffix offset identity",
+        "gcd(odd d,2^A_i)=1",
+        "deterministic odd-only successor"
+      ],
+      "domain": "positive ordered words; p>=1 arbitrary and unbounded across the family; exact integers/rationals",
+      "evidence_type": "independent symbolic exact-integer derivation; bounded regression is falsification only",
+      "exact_statement_audited": "For every positive ordered word of arbitrary finite p>=1, d>0, d|B, and B>d imply x=B/d and all reconstructed m_i are positive odd integers >1, satisfy exact valuations b_i, and return exactly at p.",
+      "first_exact_failed_predicate": null,
+      "id": "P1/BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+      "map": "ordered odd-only valuations induced by raw C(n)=n/2 if even and C(n)=3n+1 if odd",
+      "quantifiers": "for every p>=1 and every positive ordered word satisfying the three arithmetic premises; for every 0<=i<=p",
+      "severity": null,
+      "source": {
+        "authoritative_quote": "Assume d>0,d|B,B>d; suffix composition and coprimality make every m_i integral; recurrence gives oddness, exact valuation, nonterminality, and return.",
+        "location": "research_product.md lines 339-370",
+        "path": "03_discovery/runs/20260807T001245Z__P01__F1-X__n8-r01-periodic-divisibility-triage__r01/03_output/research_product.md",
+        "sha256": "d9eb1160ef02faea3d1cce47e6747eef261b5e005fa14bf8e793283c048c59dc"
+      },
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "Valid arithmetic roundtrip lemma at the exact selected periodic word domain.",
+      "symbolic_derivation": "Suffix composition makes each numerator divisible by 2^A_i; d|B and coprimality add d. Positivity is termwise. Recurrence forces odd states and exact valuations. dx=B gives return; a state 1 would propagate around the deterministic return and force x=1.",
+      "terminal_convention": "state 1 is terminal and excluded at every represented cycle state",
+      "translation_losses_and_lift_data": [
+        "none within one ordered block",
+        "does not identify an N8 preperiod or an arbitrary Collatz start"
+      ]
+    },
+    {
+      "adversarial_tests": [
+        "TERMINAL-PERIOD",
+        "BUDGET-NONEXCLUSION",
+        "97,655 exact rational product identities"
+      ],
+      "assumptions": [
+        "P1 predicates",
+        "positive closed state product"
+      ],
+      "claimed_implication_to_collatz": "none; no cycle exclusion",
+      "dependencies": [
+        "exact transition product",
+        "m_i>=3"
+      ],
+      "domain": "P1 reconstructed positive odd exact cycles with all states >1",
+      "evidence_type": "independent symbolic product cancellation",
+      "exact_statement_audited": "Every reconstructed nontrivial positive exact returning cycle satisfies 3^p*2^A<=10^p; the budget is derived and supplies no independent exclusion.",
+      "first_exact_failed_predicate": null,
+      "id": "P2/BL-PD-R01-02-BUDGET-REDUNDANCY",
+      "map": "same exact odd-only returning block",
+      "quantifiers": "for every such finite cycle and arbitrary p>=1",
+      "severity": null,
+      "source": {
+        "authoritative_quote": "The reciprocal product and m_i>=3 derive the block inequality after exact positive nonterminal return.",
+        "location": "research_product.md lines 372-374 and 78-104",
+        "path": "03_discovery/runs/20260807T001245Z__P01__F1-X__n8-r01-periodic-divisibility-triage__r01/03_output/research_product.md",
+        "sha256": "d9eb1160ef02faea3d1cce47e6747eef261b5e005fa14bf8e793283c048c59dc"
+      },
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "Valid derived-budget lemma; strict inequality is available but is not exclusion.",
+      "symbolic_derivation": "Cancel the positive cyclic state product to obtain 2^A=3^p product(1+1/(3m_i)); bound each factor by 10/9. Equality would force every m_i=3, incompatible with successor 3->5.",
+      "terminal_convention": "all cycle states are nonterminal, hence odd integers >=3",
+      "translation_losses_and_lift_data": [
+        "none",
+        "inequality direction is only cycle=>budget"
+      ]
+    },
+    {
+      "adversarial_tests": [
+        "(2,2) versus (2)",
+        "1,020 proper powers including (1,2,3)^3",
+        "rotation B=19,31,49",
+        "primitive repeated-state regression",
+        "minimum uniqueness ordering"
+      ],
+      "assumptions": [
+        "exact return and valuations",
+        "positive word",
+        "P1/P2 when starting from arithmetic core"
+      ],
+      "claimed_implication_to_collatz": "none",
+      "dependencies": [
+        "exact affine iterate identity",
+        "unique factorization 2^C!=3^r",
+        "determinism",
+        "finite primitive-root and cyclic-rotation operations"
+      ],
+      "domain": "exact positive nonterminal returning ordered words of arbitrary finite unbounded p",
+      "evidence_type": "independent symbolic exact algebra and combinatorics",
+      "exact_statement_audited": "Every proper-power exact returning word descends to its primitive root with predicates retained; a primitive exact cycle has distinct states, a unique minimum rotation, b_0=1, exact transformed B, strict prefix-minimum inequalities, and finite rotation/power lifts.",
+      "first_exact_failed_predicate": null,
+      "id": "P3/BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+      "map": "same deterministic exact odd-only cycle",
+      "quantifiers": "for every such word; repeated finite descent until primitive; every rotation index and every 1<=j<p",
+      "severity": null,
+      "source": {
+        "authoritative_quote": "If w=u^q, the one-u affine fixed point already returns; primitive cycles have distinct states and a unique minimum; rotate with B^(i)=(3^iB+B_i d)/2^A_i.",
+        "location": "research_product.md lines 376-398",
+        "path": "03_discovery/runs/20260807T001245Z__P01__F1-X__n8-r01-periodic-divisibility-triage__r01/03_output/research_product.md",
+        "sha256": "d9eb1160ef02faea3d1cce47e6747eef261b5e005fa14bf8e793283c048c59dc"
+      },
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "Valid primitive/minimum canonicalization without a period bound.",
+      "symbolic_derivation": "alpha!=1 makes the fixed point of f^q equal the fixed point of f in both slope ranges. A repeated state forces a proper cyclic valuation period and hence a proper-power word. Unique minimum gives b_0=1 and strict inequalities. The rotation formula equals d m_i.",
+      "terminal_convention": "nonterminality copies to the primitive block and rotations",
+      "translation_losses_and_lift_data": [
+        "traversal multiplicity q deleted but recorded",
+        "rotation index i deleted but recorded",
+        "repeat and inverse rotate provide exact finite lifts"
+      ]
+    },
+    {
+      "adversarial_tests": [
+        "P-EQUALS-ONE",
+        "UNBOUNDED-P",
+        "ROTATION-LIFT",
+        "TARGET-BOUNDARY"
+      ],
+      "assumptions": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "claimed_implication_to_collatz": "none; only conditional selected periodic exclusion when core emptiness is separately assumed",
+      "dependencies": [
+        "exact return dx=B",
+        "p=1 source impossibility",
+        "proper-power descent",
+        "minimum rotation",
+        "P1/P2 reverse reconstruction"
+      ],
+      "domain": "source selected periodic tuple family p>=1; target canonical core p>=2",
+      "evidence_type": "independent bidirectional symbolic implication audit",
+      "exact_statement_audited": "A selected periodic-obligation counterexample exists iff the primitive minimum-normalized arithmetic core is nonempty, for arbitrary unbounded period.",
+      "first_exact_failed_predicate": null,
+      "id": "P4/BL-PD-R01-04-CANONICAL-EQUIVALENCE",
+      "map": "same exact odd-only block; target is a canonical representation, not a different dynamics",
+      "quantifiers": "existence over arbitrary finite unbounded p and positive ordered words in each direction",
+      "severity": null,
+      "source": {
+        "authoritative_quote": "BL-01 through BL-03 map every source counterexample to a canonical core; conversely BL-01 decodes and BL-02 derives the budget.",
+        "location": "research_product.md lines 400-402 and 447-469",
+        "path": "03_discovery/runs/20260807T001245Z__P01__F1-X__n8-r01-periodic-divisibility-triage__r01/03_output/research_product.md",
+        "sha256": "d9eb1160ef02faea3d1cce47e6747eef261b5e005fa14bf8e793283c048c59dc"
+      },
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "Valid selected-periodic existence equivalence only.",
+      "symbolic_derivation": "Forward derives d|B,B>d from return and x>1, excludes p=1, then descends and rotates. Reverse applies P1 and P2 to the core; the core itself is a source witness with trivial lift data.",
+      "terminal_convention": "source and reconstructed target cycle exclude state 1 at every represented state",
+      "translation_losses_and_lift_data": [
+        "forward records q and i",
+        "reverse may take q=1 and i=0",
+        "no A2 preperiod or reverse tuple-to-N8 decoder"
+      ]
+    },
+    {
+      "adversarial_tests": [
+        "AND semantics",
+        "open-premise deletion test",
+        "target-boundary deletion test"
+      ],
+      "assumptions": [
+        "P1 AUDIT_PASS",
+        "P2 AUDIT_PASS",
+        "P3 AUDIT_PASS",
+        "canonical-core emptiness OPEN"
+      ],
+      "claimed_implication_to_collatz": "none; downstream branch conjunction and other nodes remain open",
+      "dependencies": [
+        "P4 equivalence"
+      ],
+      "domain": "selected periodic tuple family only",
+      "evidence_type": "independent implication audit",
+      "exact_statement_audited": "P1 AND P2 AND P3 AND OBL-PD-R01-CANONICAL-CORE-EMPTY implies OBL-N8-R01-PERIODIC-DIVISIBILITY.",
+      "first_exact_failed_predicate": null,
+      "id": "EDGE/PD-R01-CANONICAL-EMPTY-TO-PERIODIC-EXCLUSION",
+      "map": "same exact odd-only returning block",
+      "quantifiers": "universal exclusion obtained by contradiction from the existence equivalence; period remains unbounded",
+      "severity": null,
+      "source": {
+        "authoritative_quote": "BL-PD-R01-01 AND BL-PD-R01-02 AND BL-PD-R01-03 AND canonical-core emptiness => selected periodic obligation.",
+        "location": "research_product.md lines 487-497",
+        "path": "03_discovery/runs/20260807T001245Z__P01__F1-X__n8-r01-periodic-divisibility-triage__r01/03_output/research_product.md",
+        "sha256": "d9eb1160ef02faea3d1cce47e6747eef261b5e005fa14bf8e793283c048c59dc"
+      },
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "Valid conditional AND edge; selected periodic obligation remains open.",
+      "symbolic_derivation": "If a source counterexample existed, P4 would produce a core, contradicting the separately assumed emptiness. The implication does not establish that premise.",
+      "terminal_convention": "preserved by P1/P4",
+      "translation_losses_and_lift_data": [
+        "none beyond P4 finite q/i data"
+      ]
+    }
+  ],
+  "dag": {
+    "edges": [
+      {
+        "from": [
+          "BL-PD-R01-01",
+          "BL-PD-R01-02",
+          "BL-PD-R01-03",
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+        ],
+        "status": "AUDIT_PASS as conditional implication; emptiness premise open",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "A2/BL-N8-R01-02",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "status": "imported AUDIT_PASS conditional edge; both exclusions open",
+        "to": "N8-SUBCRITICAL-UNBOUNDED-IMAGE"
+      },
+      {
+        "from": [
+          "N7-BOUNDED-EXCESS-EXCLUSION",
+          "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "status": "conditional edge only",
+        "to": "N1-CHECKPOINT-TOTALITY"
+      },
+      {
+        "from": [
+          "N1",
+          "N2",
+          "N3",
+          "N4"
+        ],
+        "status": "open/unaudited",
+        "to": "F1-X"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "A2/BL-N8-R01-02",
+        "status": "imported AUDIT_PASS; forward compiler only"
+      },
+      {
+        "id": "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+        "status": "AUDIT_PASS; valid local result"
+      },
+      {
+        "id": "BL-PD-R01-02-BUDGET-REDUNDANCY",
+        "status": "AUDIT_PASS; valid local result; nonexclusionary"
+      },
+      {
+        "id": "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+        "status": "AUDIT_PASS; valid local result"
+      },
+      {
+        "id": "BL-PD-R01-04-CANONICAL-EQUIVALENCE",
+        "status": "AUDIT_PASS; valid local result"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open; excluded from audit attempt"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open sibling"
+      },
+      {
+        "id": "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N7-BOUNDED-EXCESS-EXCLUSION",
+        "status": "valid local result; imported fixed prior scope"
+      },
+      {
+        "id": "N4-SCOPED-DOMAIN-COVERAGE",
+        "status": "open"
+      },
+      {
+        "id": "N1-CHECKPOINT-TOTALITY",
+        "status": "open"
+      },
+      {
+        "id": "N2/N3/F1-X/F1/F0/R",
+        "status": "open/unaudited downstream"
+      }
+    ]
+  },
+  "fixed_open_nodes": [
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N8",
+    "N4",
+    "N1",
+    "N2",
+    "N3",
+    "F1-X",
+    "F1",
+    "F0",
+    "R"
+  ],
+  "map_lock": {
+    "odd_only": "m_(i+1)=(3m_i+1)/2^v2(3m_i+1) on represented nonterminal odd states",
+    "raw": "C(n)=n/2 if even; C(n)=3n+1 if odd",
+    "terminal": "state 1 is terminal and excluded throughout the represented cycle"
+  },
+  "package_outcome": "AUDIT_PASS_NARROW_PD_R01_NORMALIZATION",
+  "run_id": "20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-pd-r01-claim-ledger/v1"
+}

@@ -1,0 +1,223 @@
+{
+  "assumptions": [
+    "Prompt-locked raw/odd-only map semantics, exact cyclic candidate formulas, exact-return typing, q/c equations, cancellation signs/zeros/units/kappa, tag_0, terminal/proper-power/rotation/C2 types, and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r09 package is the immediate mathematical handoff; r01-r09 claims remain at exact scopes and statuses.",
+    "Prompt candidates are not assumed integral or returning; every universal mechanism is tested conditionally on an in-scope exact integer return.",
+    "All r10 computations and derivations are discovery-side observations, candidate lemmas, obstructions, or author-side REF decisions pending independent review."
+  ],
+  "bridge_deficits": [
+    "No exact return law forces a nonempty odd-prime cancellation cut, two distinct nonlocal incidences, repeated-prime providers, or row dependence in every typed arbitrary-period branch.",
+    "The only universally exact scalar interval capacity identity found is equality cap=dem; strict local deficits are definitional cancellation digits, not global cut interaction.",
+    "Strict Hall/rank/determinant deficiency is arithmetically compatible with the exact source and therefore supplies neither an internal contradiction nor a forbidden typing condition.",
+    "Rational denominator clearing preserves the tested capacity and dependency shapes, so integer-prime arithmetic is not deletion-essential for CCD-A/B/D/E.",
+    "Tag-rooted ordering and cut selection reroot under cyclic rotation; the original-minimum truth is imported rather than used by the capacity mechanism.",
+    "No deficit, row dependency, determinant valuation, or deletion of an event cut decodes a strictly smaller valid Collatz target card while replaying recurrence, integrality, positivity, minimum, terminal/proper-power/rotation/C2 types, and arbitrary unbounded p."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R10-01-TYPED-CANCELLATION-DIGIT-LEDGER: for each finite exact card, expanding every positive kappa_(ell,r) into tokens (ell,r,j), 1<=j<=kappa, with exact signed-unit and output-level incidences gives a finite pre-orientation ledger; candidate-complete author-side definition/correctness only when the full source typing is retained, with no strict theorem advantage.",
+    "LEM-C-UFR-R10-02-INTERVAL-VALUATION-FLOW-BALANCE: for every admitted nonzero-q interval and odd ell, alpha_u+sum G_r=alpha_v+sum L_r. Candidate-complete author-side telescoping identity; it forces equality rather than positive deficiency and survives cancellation deletion.",
+    "LEM-C-UFR-R10-03-FRESH-PRIME-HALL-DEFICIENCY-NONSPECIFICITY: a positive-kappa event with a=g=0 has no earlier same-prime provider under CCD-B and hence singleton Hall deficiency, but this is compatible with exact addition and survives rational denominator clearing. Candidate-complete author-side anti-connection.",
+    "LEM-C-UFR-R10-04-CYCLIC-RECURRENCE-DETERMINANT: det(M_b)=(-1)^(p-1)(2^A-3^p). Candidate-complete author-side algebraic identity; rotation invariant and target-disconnected.",
+    "BR-UFR-R10-05-CAPACITY-DEFICIT-TO-UNIFORM-REJECTION remains open: OBL-UFR-R10-01 AND OBL-UFR-R10-02 AND OBL-UFR-R10-03 would supply a symbolic bridge only if the deficit is unavoidable, deletion-sensitive, and target-preserving; no r10 card closes these premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R10-PRIME-CANCELLATION-CUT-CAPACITY-DEFICIT": "author-side REF for five exact r10 representations; hypothesis class not universally refuted",
+    "LEM-C-UFR-R10-01/02/03/04": "candidate-complete author-side at exact narrow scopes; no target closure",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches": "open",
+    "OBL-UFR-R10-01/02/03": "open at required advantageous/universal/target-connection scopes"
+  },
+  "excluded_scope": [
+    "Any forest chosen before capacity, chronological acyclicity, repeated-prime pigeonhole, local sums/averages as a global theorem, fixed resources, or source-retaining relabeling as target advantage.",
+    "Any target/future-return/full-core/minimum-truth/desired-sign/solver oracle, period cap, fixed prime set/modulus/window, bounded correction, or unpinned imported theorem.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation, and root release.",
+    "Promotion of bounded diagnostics, rational anti-generalizations, exact arithmetic, hashes, package validation, Lean/solver status, or author judgment to a universal conclusion."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-AND-DENOMINATOR-CLEARING",
+      "predicate": "For b=(1,2,2), d=5 and x=(23/5,37/5,29/5), q=(0,14/5,6/5,0). Multiplication by 5 gives exact gap triples (0,28,14),(14,-18,6),(6,-18,0); the other rotations give (0,-32,-8),(-8,-32,-14),(-14,42,0) and (0,-24,-6),(-6,34,8),(8,-24,0). Local deficit, Hall, congruence-rank, flow, and determinant shapes survive. Thus CCD-A/B/D/E fail integer-prime deletion; this is an anti-generalization, not an integer target witness.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-AND-ORIGINAL-MINIMUM-REROOTING",
+      "predicate": "For rotations of b=(1,1,3), rooted q lists are (0,12/5,6,0), (0,18/5,-12/5,0), and (0,-6,-18/5,0). Tag_0 is needed to state rooted positivity, but Hall order, congruence rank, interval balance, and determinant data reroot or permute. CCD-B/C/D/E therefore do not make tag_0 essential; CCD-A uses it only to label subsets.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-SPARSE-CANCELLATION-CAPACITY",
+      "predicate": "The exact prefix m=16k+11 has q=(0,8k+6,2k+2) and c=(16k+12,-16k-10). At k=0 q_2=2, so odd-prime cancellation channels and repeated-prime providers can be absent or sparse. No source law forces two distinct nonlocal incidences or a two-cut incompatibility. This is a local/prefix obstruction, not a return.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-FRESH-PRIME-CREATION",
+      "predicate": "Exact replay of 34 odd-only steps from 47 found 37 positive-kappa events and 19 distinct freshly-created odd primes {5,7,11,13,17,19,29,31,37,43,53,59,101,131,139,167,193,199,397}. Fresh-prime singleton Hall deficits are abundant but consistent, while repeated-provider and bounded-prime capacity premises fail. This is a typed non-universal prefix diagnostic only.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-NO-FIXED-CUT-RESOURCE",
+      "predicate": "For m=2^N-1 the first N-1 odd-only valuations are one. Hence no fixed prime alphabet, modulus, window, number of cut states, bounded correction, or globally bounded incidence depth supports arbitrary finite unbounded p. The five systems are p-dependent, but none derives a uniform strict interactive deficit and target lift from this family.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-LOSSY-CAPACITY-DECODER",
+      "predicate": "Starts 7 and 23 share odd-only valuations (1,1) and then diverge (2 versus 5). Any cut/rank system retaining only bounded valuation, support, capacity, or event type collides incompatible lifts. Retaining exact units and states restores decoding by approaching a lossless source ledger, without target advantage.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ALL-ONES-ROTATION-ZERO-C2",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones words, cyclic rotations, q_0=q_p=0 and other zero boundaries, and C2 empty/nonempty branches require separate types. Short/terminal/proper-power branches need not contain any positive odd-prime cancellation event or two distinct nonlocal incidences. Null incidences or automatic boundary demands manufacture rather than force deficit.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-SIX-DELETION-SUITE",
+      "predicate": "DELETE-CANCELLATION leaves CCD-C balance and CCD-E matrix capacities; DELETE-INTEGER is survived by rational clearing in A/B/D/E; DELETE-TAG reroots B/C/D/E and only relabels A; DELETE-I1 and DELETE-I2 separately are absent, replaceable, or rank/determinant-inessential in all cards; DELETE-CUT-INTERACTION leaves A singleton sums, C telescoping, and proper-block E. No card passes all deletions, strict inevitability, and target lift.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only CCD-R10-A/B/C/D/E, not every possible capacity invariant, cancellation method, or the target node.",
+    "The four narrow candidate lemmas are author-side local/algebraic or anti-connection results and do not force a global deficit.",
+    "The 47 computation and 16k+11 family are bounded/prefix obstructions, while rational words are anti-generalizations; none is a full target counterexample.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, agent agreement, Lean, or solver output is independent verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R10-01 remains open for a strictly advantageous finite event/cut/capacity/demand object with exact total decoder and all source types, not a lossless source ledger.",
+    "OBL-UFR-R10-02 remains open: force a strict tag-sensitive cut deficit for every in-scope exact return using integer-prime cancellation provenance, cut interaction, and two separately essential nonlocal incidences.",
+    "OBL-UFR-R10-03 remains open: turn such a deficit into an internal typing contradiction or a strictly smaller valid target card under an explicit well-founded measure or typed terminal exception.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, and every downstream node remain open.",
+    "HYP-UFR-R11-PRIME-CANCELLATION-PAIRING-PARITY-OBSTRUCTION is a proposed genuinely different sibling only; it must define an exact pairing/involution and deletion-sensitive parity obstruction before target connection."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R10-01-CANCELLATION-CUT-CAPACITY-OBJECT-CORRECTNESS",
+          "OBL-UFR-R10-02-UNAVOIDABLE-STRICT-CUT-CAPACITY-DEFICIT",
+          "OBL-UFR-R10-03-DEFICIT-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r09 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package identity replay passed"
+      },
+      {
+        "id": "LEM-C-UFR-R10-01/02/03/04",
+        "status": "candidate-complete author-side narrow definition/algebra/anti-connection claims"
+      },
+      {
+        "id": "OBL-UFR-R10-01-CANCELLATION-CUT-CAPACITY-OBJECT-CORRECTNESS",
+        "status": "open advantageous total-decoder version; lossless ledger only"
+      },
+      {
+        "id": "OBL-UFR-R10-02-UNAVOIDABLE-STRICT-CUT-CAPACITY-DEFICIT",
+        "status": "open universally; author-side REF for CCD-R10-A/B/C/D/E"
+      },
+      {
+        "id": "OBL-UFR-R10-03-DEFICIT-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+        "status": "open universally; author-side REF for CCD-R10-A/B/C/D/E"
+      },
+      {
+        "id": "BR-UFR-R10-05-CAPACITY-DEFICIT-TO-UNIFORM-REJECTION",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "Source is the complete exact-return tuple (b,x,q,c,tag_0 and all terminal/proper-power/rotation/C2 types). For each nonzero sum and odd prime ell define h,U,V,kappa exactly as prompt-locked; tokens are e=(ell,r,j), 1<=j<=kappa, with two local signed-unit incidences U->e,V->e and output incidence e->(ell,r+1,h+j). The finite cut family is every tag-indexed subset S of event tokens. cap(K_S)=sum_{e in S} h_e and dem(K_S)=sum_{e in S}(h_e+1), ordered in Z, so def=|S|>0 whenever S is nonempty. The source-annotated decoder is total only by retaining all q,c,U,V and types. This is an exact pre-orientation scalar system, but its 'deficit' is inserted one local cancellation digit at a time: DELETE-CUT-INTERACTION leaves it unchanged, no cross-position incidence is used, and exact return does not force a nonterminal odd-prime event in every typed branch. Rational denominator clearing preserves the same positive local deficits. First failures: CUT_INTERACTION_ESSENTIAL_FALSE, I1_I2_ABSENT, INTEGER_ESSENTIAL_FALSE, TARGET_CONNECTION_ABSENT. DEF-C with narrow local correctness; author-side REF as a survivor; non-TCB.",
+      "id": "CCD-R10-A-LOCAL-CANCELLATION-LEVEL-CUT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For each cancellation digit e=(ell,r,j), left demand tokens L are all such e. Right provider tokens P are earlier tag-rooted occurrences of an ell-adic output level at a distinct position s whose exact signed residue is compatible with the input unit at r; incidence I(s,r,ell,j) is present only when the retained unit congruence modulo ell^j holds. Cuts are all W subset L; cap(W)=|N(W)|, dem(W)=|W|, def(W)=|W|-|N(W)|. A singleton freshly-created prime (a=g=0,kappa>0) has strict Hall deficiency because P is empty, but this records legitimate local addition rather than a contradiction. Exact return does not force two provider-demand incidences, repeated primes, or a two-position Hall witness; the 47 prefix has 37 positive-kappa events and 19 distinct freshly-created odd primes. Denominator-cleared rational (1,2,2) has the same singleton phenomenon, and tag deletion merely cyclically reorders providers. Deleting I1 or I2 is often harmless or the incidences do not exist. No deficient matching decodes a smaller valid target card. First failures: TWO_NONLOCAL_INCIDENCES_UNFORCED, INTEGER_ESSENTIAL_FALSE, TAG_ESSENTIAL_FALSE, DEFICIT_TO_TARGET_FALSE. Exact finite Hall object DEF-C; singleton observation LEM-C; route author-side REF; non-TCB.",
+      "id": "CCD-R10-B-PRIME-PROVENANCE-HALL-DEFICIENCY",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For a fixed odd ell and each tag-rooted internal interval I=[u,v] with nonzero q_u,...,q_v, put alpha_r=v_ell(q_r), G_r=max(0,alpha_(r+1)-alpha_r), and L_r=max(0,alpha_r-alpha_(r+1)). Event tokens retain the exact local cancellation provenance producing each G_r. The cut family is all such finite intervals. Define cap(I)=alpha_u+sum_(u<=r<v)G_r and dem(I)=alpha_v+sum_(u<=r<v)L_r. Exact telescoping gives cap(I)=dem(I), hence def(I)=0 for every admitted interval. Zero/tag boundaries are separately typed and do not create a strict inequality. The system has exact source semantics but cancellation provenance is dispensable once alpha is retained; DELETE-CANCELLATION and DELETE-CUT-INTERACTION preserve equality. Full cyclic rerooting erases tag dependence, while rational clearing and rotations preserve the balance. First failure: UNAVOIDABLE_STRICT_DEFICIT_FALSE identically; also CANCELLATION_ESSENTIAL_FALSE and NO_TARGET_LIFT. Candidate-complete balance identity LEM-C; capacity route author-side REF; non-TCB.",
+      "id": "CCD-R10-C-TAG-INTERVAL-PRIME-VALUATION-FLOW",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For each prime ell and J=max_r kappa_(ell,r), expand every retained normalized signed unit U_(ell,r),V_(ell,r) and output carry through J base-ell digits. Rows over F_ell are (i) local digit-addition/carry equations for e=(ell,r,j), and (ii) exact cross-position identity rows linking an output digit to its later input occurrence; typed zero rows are excluded. Let M_ell be the resulting finite matrix. Cuts are row sets K containing the named tag-separating row and, when available, two distinct cross-position rows I1,I2. cap(K)=rank_Fell M_ell[K,*], dem(K)=|K|, def(K)=|K|-rank. Strict deficit is precisely row dependence, but solvability of the source equations neither forces such dependence for the restricted two-incidence cut family nor turns dependence into inconsistency; a dependent congruence system may have the exact source as a solution. Rational denominator clearing preserves the row pattern after rescaling by units, rotation permutes rows/columns, and deleting one chosen cross-row can leave rank deficiency unchanged. Retaining all unit digits repairs decoding at source-reconstruction cost. First failures: STRICT_RANK_DEFICIENCY_UNFORCED, INTEGER_AND_TAG_ESSENTIALITY_FALSE, I1_I2_NONREPLACEABILITY_FALSE, TARGET_CONNECTION_FALSE. Exact finite representable-matroid DEF-C; global route author-side REF; arithmetic kernel only, no certificate and non-TCB.",
+      "id": "CCD-R10-D-SIGNED-UNIT-CONGRUENCE-MATROID-RANK",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Let M_b be the p by p cyclic recurrence matrix with -3 on the diagonal, 2^(b_r) in column r+1 (mod p) of row r, so M_b q=c and det(M_b)=(-1)^(p-1)(2^A-3^p). Event tokens annotate rows with all exact ell-adic units and kappa. Cuts are the full cyclic matrix and all tag-rooted contiguous principal row/column blocks. For nonzero block determinant D_K define cap_ell(K)=v_ell(D_K), dem_ell(K)=sum of kappa_(ell,r) over event rows in K, with lexicographic comparison over the finite sorted prime support; def=dem-cap componentwise. For proper contiguous blocks det=(-3)^|K|, while the full determinant is the rotation-invariant d. Positive component deficits can occur, but they merely say right-hand-side cancellation exceeds determinant valuation; linear systems over integers permit this and no contradiction follows. Local blocks delete cut interaction, full determinant deletes tag sensitivity, rational clearing preserves M_b, and I1/I2 are row annotations not determinant-essential. No determinant deficit preserves a smaller Collatz card. First failures: STRICT_DEFICIT_NOT_CONTRADICTORY, TAG_ESSENTIAL_FALSE, I1_I2_ESSENTIAL_FALSE, TARGET_LIFT_FALSE. Determinant identity LEM-C; route author-side REF; non-TCB.",
+      "id": "CCD-R10-E-CYCLIC-RECURRENCE-DETERMINANT-VALUATION-CUT",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for package/classification replay. Preserve all r01-r10 branches and route a genuinely different r11 sibling: HYP-UFR-R11-PRIME-CANCELLATION-PAIRING-PARITY-OBSTRUCTION, testing an exact involutive pairing/parity obstruction on cancellation digits rather than a forest or scalar/rank/flow/determinant capacity deficit. Do not pause and do not route to compiler.",
+    "valid": true
+  }
+}

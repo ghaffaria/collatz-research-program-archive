@@ -1,0 +1,178 @@
+{
+  "file_count": 33,
+  "files": [
+    {
+      "path": "00_input/SCOPE_AND_CUTOFF.md",
+      "sha256": "8e0a125d56b5b39d0f22fc4eed270ae8c9391261dda9af866f99eca666f012ec",
+      "size": 1200
+    },
+    {
+      "path": "01_queries/arxiv_cycle_product.atom",
+      "sha256": "ef87a449bf654494cde8999607d018c2750db3143e06f2e6a4b4e5d7021c83c3",
+      "size": 3989
+    },
+    {
+      "path": "01_queries/arxiv_finite_state.atom",
+      "sha256": "d99ba86ca39037c2aab269a200bf2ec0162b23fe6c1aac0f9416f0cc269800a9",
+      "size": 11208
+    },
+    {
+      "path": "01_queries/arxiv_mersenne.atom",
+      "sha256": "ef0d8b573beb7ce77d4d05695b2036202501cf071dd4e1a8456a18207fe8c5de",
+      "size": 9339
+    },
+    {
+      "path": "01_queries/arxiv_survival.atom",
+      "sha256": "5a04edae07c8fe0aa39b3461b5f194dccc0093c8ba5a805eb875ffe75583e869",
+      "size": 749
+    },
+    {
+      "path": "01_queries/crossref_cycle_product.json",
+      "sha256": "5c2193ee55e71e2413755b341541d4ddea39cd18c317e2910e294daddbf96834",
+      "size": 180601
+    },
+    {
+      "path": "01_queries/crossref_finite_state_nogo.json",
+      "sha256": "f9de815f6374e2a0ee0f086eee4b4d3f285a0544e8afc5a98cabbf00421395d5",
+      "size": 195426
+    },
+    {
+      "path": "01_queries/crossref_survival_sorted.json",
+      "sha256": "e6e860c807fd14b2f35c18af93b907ff5976ee98b8629816de3f39db9584ce06",
+      "size": 139347
+    },
+    {
+      "path": "02_sources/bohm_sontacchi_1978_cycles.pdf",
+      "sha256": "aa5591bc3bb504a2edfc42dbb19ade98beb63ba6ec3a00f356699e8d161de8d0",
+      "size": 373523
+    },
+    {
+      "path": "02_sources/brox_2000_few_descents.pdf",
+      "sha256": "87af604f8633382219843027dc46b70e300b5027cceab58e5515374632f5feed",
+      "size": 213119
+    },
+    {
+      "path": "02_sources/cerda_bennassar_2026_2adic_survival_sets.pdf",
+      "sha256": "89645875d2382850d97ddbd0e8986e201ed77f94100040bcbeb7f44b7804f0ac",
+      "size": 403683
+    },
+    {
+      "path": "02_sources/garner_1981_collatz_algorithm.pdf",
+      "sha256": "b06cb245eeb1753c9fc8e54502033e5a05bfad717e84f26a259e431496c5bd48",
+      "size": 342707
+    },
+    {
+      "path": "02_sources/hercher_2023_no_mcycles_le91.pdf",
+      "sha256": "ca214153465c69d0927ee43fc62ad617da6345e68301026b6811f3f9d244d6a3",
+      "size": 250655
+    },
+    {
+      "path": "02_sources/lagarias_1990_rational_cycles.pdf",
+      "sha256": "7dc39db8d59c141b19eebfbd76e48c4e7d3906f97d0c7187739d2a7561399005",
+      "size": 2559375
+    },
+    {
+      "path": "02_sources/lagarias_2021_overview_arxiv2111.02635.pdf",
+      "sha256": "e8afbab2fe4e904391d189bbb112d904851b24ca7881e7341f3043fd82d4995b",
+      "size": 548762
+    },
+    {
+      "path": "02_sources/lagarias_bibliography_II_math0608208.pdf",
+      "sha256": "5bf53a2cb95d754053ef48e8a51f921571d8e438662abe9d2b1b7e4bd245fbc0",
+      "size": 375712
+    },
+    {
+      "path": "02_sources/lagarias_bibliography_I_math0309224.pdf",
+      "sha256": "99fd33f3fd78f24da07df625f32cdfb0edefd7c33b663fef20ff565cfd077c71",
+      "size": 590093
+    },
+    {
+      "path": "02_sources/simons_deweger_2005_mcycles.pdf",
+      "sha256": "7fadc2c49c14d63d0f9e945e92e6900168ca0d64c54b88812a8ee4b345e62194",
+      "size": 275795
+    },
+    {
+      "path": "02_sources/tao_2019_almost_bounded_arxiv1909.03562.pdf",
+      "sha256": "62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e",
+      "size": 1774306
+    },
+    {
+      "path": "02_sources/terras_1976_stopping_time.pdf",
+      "sha256": "2b9c296a05541c5b52f63482a09982519546eba36f581bddd853af6ca014bf89",
+      "size": 646395
+    },
+    {
+      "path": "02_sources/tuliomarchetto_0fbb610e524101d1ad9ab413b61b223e57636e5c_CITATION.cff",
+      "sha256": "f7ddf31a1ad2d1c05ea9d73a48637fbb13422d36c7756f45bc7fd8d21ad2034c",
+      "size": 1423
+    },
+    {
+      "path": "02_sources/tuliomarchetto_0fbb610e524101d1ad9ab413b61b223e57636e5c_LITERATURE_REVIEW.md",
+      "sha256": "8e65dfaa284463518c2368051ec4ca754127d75d6eadcde7226e7ca055f44714",
+      "size": 25279
+    },
+    {
+      "path": "02_sources/tuliomarchetto_0fbb610e524101d1ad9ab413b61b223e57636e5c_README.md",
+      "sha256": "4e7d17e036d9d80dd4f91831d669566131c9495d5ebc6881ea87808f8d90f493",
+      "size": 19638
+    },
+    {
+      "path": "02_sources/tuliomarchetto_0fbb610e524101d1ad9ab413b61b223e57636e5c_paper_main.tex",
+      "sha256": "97a73b0071e49437b9e3453c28ed417982ecf780c8731e59e7e7ffe4d6d3c02d",
+      "size": 139511
+    },
+    {
+      "path": "02_sources/tuliomarchetto_0fbb610e524101d1ad9ab413b61b223e57636e5c_paper_references.bib",
+      "sha256": "311ef72f77e2768acd005df06aa724ac6067e12852b46998342760f19199b26d",
+      "size": 8130
+    },
+    {
+      "path": "02_sources/tuliomarchetto_collatz_commits.json",
+      "sha256": "c1a55b2b182ebed395a83c78a53d09cce6f0e42143fd840a13ed0aede5bb784e",
+      "size": 221231
+    },
+    {
+      "path": "02_sources/tuliomarchetto_collatz_repo_metadata.json",
+      "sha256": "e7b2a089be13ca559533d608d3fbf3962538f83df2d5c06e5853e505d2f6b70e",
+      "size": 6210
+    },
+    {
+      "path": "02_sources/yolcu_2025_automated_approach.pdf",
+      "sha256": "2e68f51d88491fed6a1d748161256fb6764ebc75d0e8a9c67d24887004409e28",
+      "size": 874533
+    },
+    {
+      "path": "02_sources/yolcu_2025_download_response.html",
+      "sha256": "4e502230e04eed4a3a23bebf3c21e14b9da35addf46ce118e4bb16b5a58da88b",
+      "size": 7948
+    },
+    {
+      "path": "02_sources/zenodo_18685581_metadata.json",
+      "sha256": "61db1ce6ded69876b819982440b9aa390fd1d398a4c686b761c8fe6c1ba98a77",
+      "size": 6195
+    },
+    {
+      "path": "03_analysis/NOVELTY_CROSSWALK.md",
+      "sha256": "4017193e961af530d6a47b8c9fa9e937862d9390729784695d916ab877092bc7",
+      "size": 4795
+    },
+    {
+      "path": "03_analysis/QUERY_LOG.md",
+      "sha256": "fbfa6c68ef6693eb05200496a5218999d0c6792428d77fd74c0aae284b36e7ca",
+      "size": 3702
+    },
+    {
+      "path": "09_handoff/README.md",
+      "sha256": "bf858422556916f8c2ebd6afd2c0d9a6313f2b651c1c9a68f9c0e84651c8bb60",
+      "size": 395
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "manifest_self_exclusion": [
+    "08_manifest/SOURCE_MANIFEST.json",
+    "08_manifest/SOURCE_MANIFEST.sha256"
+  ],
+  "root_name": "20260821T164127Z__KB__literature-refresh__publication-novelty-audit__r01",
+  "schema": "collatz-literature-source-manifest/v1",
+  "total_bytes": 10214974
+}

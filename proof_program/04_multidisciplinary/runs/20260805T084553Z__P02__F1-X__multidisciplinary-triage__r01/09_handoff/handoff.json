@@ -1,0 +1,267 @@
+{
+  "P3_started": false,
+  "common_brief_sha256": "831bd9a2efe1d545376d46a598297f1b0bc8009ca7b69c5327f443c0bb648762",
+  "common_manifest_sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1",
+  "context_visibility": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/context_visibility_ledger.json",
+    "sha256": "21f16483c0eb9fa3269df0ad27be57b0635ee25eba3197af8d07227247cceb9c",
+    "size_bytes": 6031
+  },
+  "from_phase": "P2 Multidisciplinary",
+  "gate_limitations": [
+    "\u062a\u0639\u0647\u062f checkpoint \u062f\u0631 `S02` \u062f\u0642\u06cc\u0642 \u0648\u0644\u06cc totality \u0622\u0646 \u0628\u0627\u0632 \u0648 falsifier \u0627\u0631\u0627\u0626\u0647\u200c\u0634\u062f\u0647 \u0635\u0631\u0641\u0627\u064b \u0627\u0641\u0642\u200c\u062f\u0627\u0631 \u0627\u0633\u062a.",
+    "no-go \u06af\u0631\u0627\u0641\u06cc `S04` \u0628\u0627\u06cc\u062f \u0641\u0642\u0637 \u062a\u062d\u062a schema \u0635\u0631\u06cc\u062d\u0650 \u0631\u062a\u0628\u0647 \u0648 \u0637\u0648\u0644 \u06cc\u0627\u0644 \u0645\u0635\u0631\u0641 \u0634\u0648\u062f.",
+    "\u0639\u0628\u0627\u0631\u062a exceptional set \u062f\u0631 `S05` \u0628\u0627\u06cc\u062f \u0628\u0647\u200c\u0635\u0648\u0631\u062a \u062c\u062f\u0627\u06af\u0627\u0646\u0647 \u0628\u0631\u0627\u06cc \u0647\u0631 residue \u062a\u0641\u0633\u06cc\u0631 \u0634\u0648\u062f.",
+    "mutation `2N\u21922N+1` \u062f\u0631 `S06` \u0622\u0632\u0645\u0648\u0646 \u0647\u0648\u06cc\u062a\u06cc \u0627\u0633\u062a\u060c \u0646\u0647 falsifier \u0631\u06cc\u0627\u0636\u06cc.",
+    "\u0647\u0645\u200c\u0628\u0633\u062a\u06af\u06cc \u0645\u062f\u0644 \u0648 corpus \u0645\u0634\u062a\u0631\u06a9 \u0627\u0633\u062a\u0642\u0644\u0627\u0644 \u0634\u0634 scout \u0631\u0627 \u0645\u062d\u062f\u0648\u062f \u0645\u06cc\u200c\u06a9\u0646\u062f\u060c \u0647\u0631\u0686\u0646\u062f leakage \u062b\u0628\u062a\u200c\u0634\u062f\u0647 \u0635\u0641\u0631 \u0627\u0633\u062a."
+  ],
+  "gate_verdict": "P2_GATE_PASS_SEALED_AUDITED",
+  "handoff_status": "NO_P3_ADMISSION_P1_NO_SURVIVOR",
+  "independent_audit": {
+    "blocking_findings": [],
+    "corrected_scope_ledger": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/corrected_scope_ledger.md",
+      "sha256": "d539d6045e4837cfe61b664b99a8d63732271ff99033acf46bebefe2419d5c0e",
+      "size_bytes": 1306
+    },
+    "final_response": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/02_source/audit_response.json",
+      "sha256": "0f5372a8bfcdfd95ab3cdb38265103f237055684fdc6f04056578c3131ea106b",
+      "size_bytes": 17422
+    },
+    "gate_recommendation": "P2_GATE_PASS_SEALED_AUDITED",
+    "independent_verdict": "PASS_WITH_LIMITATIONS",
+    "nonblocking_findings": [
+      "\u062a\u0639\u0647\u062f checkpoint \u062f\u0631 `S02` \u062f\u0642\u06cc\u0642 \u0648\u0644\u06cc totality \u0622\u0646 \u0628\u0627\u0632 \u0648 falsifier \u0627\u0631\u0627\u0626\u0647\u200c\u0634\u062f\u0647 \u0635\u0631\u0641\u0627\u064b \u0627\u0641\u0642\u200c\u062f\u0627\u0631 \u0627\u0633\u062a.",
+      "no-go \u06af\u0631\u0627\u0641\u06cc `S04` \u0628\u0627\u06cc\u062f \u0641\u0642\u0637 \u062a\u062d\u062a schema \u0635\u0631\u06cc\u062d\u0650 \u0631\u062a\u0628\u0647 \u0648 \u0637\u0648\u0644 \u06cc\u0627\u0644 \u0645\u0635\u0631\u0641 \u0634\u0648\u062f.",
+      "\u0639\u0628\u0627\u0631\u062a exceptional set \u062f\u0631 `S05` \u0628\u0627\u06cc\u062f \u0628\u0647\u200c\u0635\u0648\u0631\u062a \u062c\u062f\u0627\u06af\u0627\u0646\u0647 \u0628\u0631\u0627\u06cc \u0647\u0631 residue \u062a\u0641\u0633\u06cc\u0631 \u0634\u0648\u062f.",
+      "mutation `2N\u21922N+1` \u062f\u0631 `S06` \u0622\u0632\u0645\u0648\u0646 \u0647\u0648\u06cc\u062a\u06cc \u0627\u0633\u062a\u060c \u0646\u0647 falsifier \u0631\u06cc\u0627\u0636\u06cc.",
+      "\u0647\u0645\u200c\u0628\u0633\u062a\u06af\u06cc \u0645\u062f\u0644 \u0648 corpus \u0645\u0634\u062a\u0631\u06a9 \u0627\u0633\u062a\u0642\u0644\u0627\u0644 \u0634\u0634 scout \u0631\u0627 \u0645\u062d\u062f\u0648\u062f \u0645\u06cc\u200c\u06a9\u0646\u062f\u060c \u0647\u0631\u0686\u0646\u062f leakage \u062b\u0628\u062a\u200c\u0634\u062f\u0647 \u0635\u0641\u0631 \u0627\u0633\u062a."
+    ],
+    "preserved_failed_attempt": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/02_source/audit_response_attempt01.json",
+      "sha256": "b63d15efa55968d971b08fb1e4b81cf1f8e5d48d35138fb0d204222efce74105",
+      "size_bytes": 18132
+    },
+    "report": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/independent_audit_report.md",
+      "sha256": "33daaf15ac051664f70389eb6e0673740bb76b2ac05983dde59cdb209e30cbd3",
+      "size_bytes": 2892
+    },
+    "seal": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/audit_seal.json",
+      "sha256": "ec2010ed83c6eecb0f9a7fc8d749e23c95bba063288cda1755915d30a4db26b1",
+      "size_bytes": 10208
+    }
+  },
+  "mathematical_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "closed_nodes": [],
+    "root_release_gate": "FAIL",
+    "root_theorem": "open"
+  },
+  "memo_seal": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memo_seals.json",
+    "sha256": "810de7bb8bf8c9a8d43eb515874c7034a7cfe24f707e224e5fdee4c81b79d8d4",
+    "size_bytes": 6855
+  },
+  "objective_id": "OBJ-001-F1X-MECHANISM-TRIAGE",
+  "open_obligations": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/open_obligations.md",
+    "sha256": "6011cfdf261152ecc745b35af925771eaea307d87781ac2172f158407531cbed",
+    "size_bytes": 1622
+  },
+  "p3_admissible": false,
+  "p3_input_proposal": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/p3_input_proposal.json",
+    "sha256": "7a418f4dfe0432c613433a042d01915f89a54ab494780952822aeee03e524752",
+    "size_bytes": 7984
+  },
+  "panel": [
+    {
+      "canonical_word_count": 811,
+      "card_sha256": "fb01d87b5702fda47737520e098eab09aadf88d4223695e4a34794c0abfbc4bd",
+      "lens_id": "number-theory-discrete-dynamics",
+      "lens_title": "Number theory and discrete dynamics",
+      "memo": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S01.md",
+        "sha256": "25bf9e90514955aa701005c75312724157f8c8449152f867256de94d60d10f92",
+        "size_bytes": 7405
+      },
+      "memo_id": "P2-S01-v1",
+      "process_packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S01.json",
+        "sha256": "60e0c1be8a50d9abfc2a9b70ef4be9838608af2af3fbdb0a576e84748070aad4",
+        "size_bytes": 24269
+      },
+      "scout_id": "S01",
+      "sealed_at_utc": "2026-08-05T09:31:13Z"
+    },
+    {
+      "canonical_word_count": 748,
+      "card_sha256": "f9be481495bb98b1e2be3c0618188ded5c17ed2598dda8427f9c01335aaa7893",
+      "lens_id": "dynamical-systems-lyapunov-termination",
+      "lens_title": "Dynamical systems, Lyapunov functions, and termination",
+      "memo": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S02.md",
+        "sha256": "78aea4e7436ef7a702cef5c1aa3b0755163056339fc5ef8381a821c0f3f28238",
+        "size_bytes": 7470
+      },
+      "memo_id": "P2-S02-v1",
+      "process_packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S02.json",
+        "sha256": "60cde90177b4954d540a13f774f8a234785275d7382f489803548bc9b6f4199a",
+        "size_bytes": 24445
+      },
+      "scout_id": "S02",
+      "sealed_at_utc": "2026-08-05T09:31:13Z"
+    },
+    {
+      "canonical_word_count": 900,
+      "card_sha256": "8fe6dba7e6baadb4931a077885dec132b20b7a2e20f7f16a10766c47fbbea4e2",
+      "lens_id": "two-adic-modular-analysis",
+      "lens_title": "2-adic and modular analysis",
+      "memo": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S03.md",
+        "sha256": "efcb2f3b975dca682b5769d95f6c1400821f4ba298aca29854c9e5cf0af06b28",
+        "size_bytes": 8592
+      },
+      "memo_id": "P2-S03-v1",
+      "process_packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S03.json",
+        "sha256": "2df6eea5fc376cf9c607f9410c4275aed843be25b2542e513c9c2b8c0da15afc",
+        "size_bytes": 24344
+      },
+      "scout_id": "S03",
+      "sealed_at_utc": "2026-08-05T09:31:13Z"
+    },
+    {
+      "canonical_word_count": 973,
+      "card_sha256": "da37497452e859d7751f1dac8fb2a12a0e61dff970d8febb22d01ca0566b3518",
+      "lens_id": "graph-theory-inverse-trees",
+      "lens_title": "Graph theory and inverse trees",
+      "memo": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S04.md",
+        "sha256": "a9d4a919294e253fc145420008206c1a1256e218e55d5f15193cdf899e5b1d1a",
+        "size_bytes": 9143
+      },
+      "memo_id": "P2-S04-v1",
+      "process_packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S04.json",
+        "sha256": "b4fed2d3a1994eeb945a31cb8cae30fd445768bd014c818511330ea560cc4b7e",
+        "size_bytes": 24471
+      },
+      "scout_id": "S04",
+      "sealed_at_utc": "2026-08-05T09:31:13Z"
+    },
+    {
+      "canonical_word_count": 877,
+      "card_sha256": "789d43390b4a058ac4ed44a13a724d9ebc32cddbf42ca600ba921173621454bd",
+      "lens_id": "probability-drift-large-deviations",
+      "lens_title": "Probability, drift, and large deviations",
+      "memo": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S05.md",
+        "sha256": "46e630f09d66cde78f0ad8cf70bfac167d9a2914b0e8168a28c42ecb15d413c8",
+        "size_bytes": 8465
+      },
+      "memo_id": "P2-S05-v1",
+      "process_packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S05.json",
+        "sha256": "18d7fcb7ea55ee7dd34a92a0c70321d7aae52e56f89e3d68b3ade5f784f8bc49",
+        "size_bytes": 25314
+      },
+      "scout_id": "S05",
+      "sealed_at_utc": "2026-08-05T09:31:13Z"
+    },
+    {
+      "canonical_word_count": 966,
+      "card_sha256": "b30ae2e58841b23d1e70e66ff14de8a69c585ddf041b72ebe3a1a309faa48c67",
+      "lens_id": "formal-methods-obligation-design",
+      "lens_title": "Formal methods and proof-obligation design",
+      "memo": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S06.md",
+        "sha256": "a78db828e65f3d0d83588b6dbe814023734f2583044d1c1a7d082de83f1d2336",
+        "size_bytes": 8861
+      },
+      "memo_id": "P2-S06-v1",
+      "process_packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S06.json",
+        "sha256": "f3097afdf57f1d723f66aecbdb1b2ab197237eb509acd3d4637fd37e9b033a60",
+        "size_bytes": 25144
+      },
+      "scout_id": "S06",
+      "sealed_at_utc": "2026-08-05T09:31:13Z"
+    }
+  ],
+  "parent_run_id": "20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+  "run_id": "20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01",
+  "schema_version": "collatz-p2-synthesis-audit-packet/v1",
+  "strongest_justified_result": "A sealed, non-integrative, independently audited multidisciplinary triage packet with mechanism-scoped obstructions and open candidate obligations; no proof implication.",
+  "synthesis": {
+    "blocked_rejected_ideas": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/blocked_rejected_ideas.md",
+      "sha256": "b99e1bfe1c5c23baf1d4a8f5c512f5efe2f20c6bee7f1070c2ff8bb66df14386",
+      "size_bytes": 813
+    },
+    "bridge_deficits": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/bridge_deficits.md",
+      "sha256": "444a3080dd6d843270f6e8e77f6c1f27b4f5a1b9b85939ae9befa9fe48a54244",
+      "size_bytes": 1268
+    },
+    "dissent_matrix": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/dissent_matrix.md",
+      "sha256": "ee491050cc108b93d7f8f3faa6b78f56854ce51b3667abe49aee1a594941a63e",
+      "size_bytes": 1700
+    },
+    "input_binding_successor": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis_successor/synthesis_packet_v2.json",
+      "sha256": "7b4951c6fd7b0703a354af40f4d5ff4f069831548d35782725915439edd38a09",
+      "size_bytes": 12602
+    },
+    "integration_possibility": "## \u0627\u0645\u06a9\u0627\u0646 integration \u0628\u0639\u062f\u06cc\n\n\u0645\u0645\u06a9\u0646 \u0627\u0633\u062a integration \u0648\u0627\u0642\u0639\u06cc \u0627\u0635\u0644\u0627\u064b \u0645\u0645\u06a9\u0646 \u0646\u0628\u0627\u0634\u062f: \u0686\u0647\u0627\u0631 \u0628\u0633\u062a\u0647 \u0639\u0645\u062f\u062a\u0627\u064b obstruction\u0647\u0627\u06cc \u0645\u0648\u0627\u0632\u06cc \u0628\u0631\u0627\u06cc \u0627\u0641\u0642 \u06a9\u0631\u0627\u0646\u062f\u0627\u0631 \u06cc\u0627 inference \u0636\u0639\u06cc\u0641\u200c\u0627\u0646\u062f\u060c `S01` \u06cc\u06a9 obstruction \u0628\u0627\u0631\u06cc\u06a9\u200c\u062a\u0631 \u0627\u0633\u062a \u0648 `S02` \u062a\u0646\u0647\u0627 \u0645\u06a9\u0627\u0646\u06cc\u0632\u0645 \u0645\u062b\u0628\u062a\u0650 \u0628\u0627\u0642\u06cc\u200c\u0645\u0627\u0646\u062f\u0647 \u0631\u0627 \u062c\u062f\u0627\u06af\u0627\u0646\u0647 \u0628\u06cc\u0627\u0646 \u0645\u06cc\u200c\u06a9\u0646\u062f. \u0647\u0646\u0648\u0632 \u0647\u06cc\u0686 \u062f\u0648 \u0631\u0634\u062a\u0647\u200c\u0627\u06cc \u06cc\u06a9 \u0634\u06cc\u0621 \u0645\u0634\u062a\u0631\u06a9 \u0631\u0627 \u0645\u062a\u0642\u0627\u0628\u0644\u0627\u064b \u062a\u063a\u06cc\u06cc\u0631 \u0646\u062f\u0627\u062f\u0647\u200c\u0627\u0646\u062f \u0648 \u062d\u0630\u0641 \u06cc\u06a9\u06cc \u0627\u0632 memo\u0647\u0627\u06cc bounded-horizon \u0646\u062a\u06cc\u062c\u0647\u0654 \u06a9\u0644\u06cc\u0650 \u0646\u0628\u0648\u062f \u0627\u0641\u0642 \u0645\u0634\u062a\u0631\u06a9 \u0631\u0627 \u0627\u0632 \u0628\u06cc\u0646 \u0646\u0645\u06cc\u200c\u0628\u0631\u062f\u060c \u0647\u0631\u0686\u0646\u062f \u062a\u0648\u0636\u06cc\u062d \u0644\u0646\u0632 \u0622\u0646 \u0631\u0627 \u0639\u0648\u0636 \u0645\u06cc\u200c\u06a9\u0646\u062f. \u0628\u0646\u0627\u0628\u0631\u0627\u06cc\u0646 deletion test \u0641\u0639\u0644\u0627\u064b \u062a\u0639\u0627\u0645\u0644 \u0636\u0631\u0648\u0631\u06cc \u0646\u0634\u0627\u0646 \u0646\u0645\u06cc\u200c\u062f\u0647\u062f. \u0627\u06cc\u0646 \u0641\u0642\u0637 \u062a\u0634\u062e\u06cc\u0635 \u0627\u0645\u06a9\u0627\u0646 \u0639\u062f\u0645\u200c\u0627\u062f\u063a\u0627\u0645 \u0627\u0633\u062a\u061b P3 \u0622\u063a\u0627\u0632 \u0646\u0634\u062f\u0647 \u0648 `no-genuine-integration-bypass` \u0646\u06cc\u0632 \u062f\u0631 \u0627\u06cc\u0646 \u0645\u0631\u062d\u0644\u0647 \u0635\u0627\u062f\u0631 \u0646\u0645\u06cc\u200c\u0634\u0648\u062f.",
+    "integration_started": false,
+    "negative_results": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/negative_results.md",
+      "sha256": "3b51751a893b4cca4974e309bc6c2321c5337d39f6bbe2fc3a1e07eea14f4a7b",
+      "size_bytes": 1476
+    },
+    "non_collapsing": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/non_collapsing_synthesis.md",
+      "sha256": "7c30483b696f5993596dd3b0653acc504dedeeeabe228db6be1fbcecfe9fe91d",
+      "size_bytes": 3433
+    },
+    "original_seal": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/synthesis_seal.json",
+      "sha256": "f1bbabc7d99cd34ad56d57ea71a3ee7742c99f16a7fe3e68a99b672b2f91c042",
+      "size_bytes": 5300
+    }
+  },
+  "validation": {
+    "audits": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/05_tests/audit_validation.json",
+      "sha256": "5090ebd1b87a10a7fcad49dbf17bc4c24e44e7e9652cd1dcf73431603ef65831",
+      "size_bytes": 1241
+    },
+    "falsifier_replay": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/05_tests/falsifier_replay_results.json",
+      "sha256": "3bdebd531583b1de02acc18ed29dbf068f3bf7fcbb995858ace4adf48eeeeb8b",
+      "size_bytes": 1064
+    },
+    "prompt_replay_final": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/05_tests/role_prompt_replay_attempt02.json",
+      "sha256": "9c93c2e66b29ee95e3a671061cf6f81c80b45361a05f044268047dec30584371",
+      "size_bytes": 2664
+    },
+    "scouts": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/05_tests/scout_validation.json",
+      "sha256": "8f8a4739b8c0a4efc99fd80adbc34baca094428d7d749d6abab149cd4cad2cd2",
+      "size_bytes": 3335
+    },
+    "synthesis": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/05_tests/synthesis_validation.json",
+      "sha256": "30cf187599505ba5a77b6ff6a46fcc2bd7643d6f3c0aa3283568055101e8fe9a",
+      "size_bytes": 313
+    }
+  }
+}

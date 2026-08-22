@@ -1,0 +1,12 @@
+{
+  "errors": [],
+  "gate_verdict": "P1_GATE_PASS_NO_SURVIVOR",
+  "p2_run_absent_at_validation": true,
+  "representation_count": 4,
+  "required_artifact_count": 18,
+  "root_release_gate": "FAIL",
+  "root_theorem": "open",
+  "schema_version": "collatz-p1-premanifest-validation/v1",
+  "status": "PASS",
+  "survivor_count": 0
+}

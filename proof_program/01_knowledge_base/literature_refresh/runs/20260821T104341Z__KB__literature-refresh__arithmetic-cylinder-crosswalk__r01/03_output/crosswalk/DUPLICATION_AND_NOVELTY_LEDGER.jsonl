@@ -1,0 +1,5 @@
+{"candidate_id":"POST-W1-AC-01","comparison":"current W1 generated report","overlap":"PARTIAL_TERMINOLOGY_ONLY","reason":"W1 arithmetic cylinders are symbolic/residue cylinders in Z_2; the locked S^1 x R construction is absent.","verdict":"INTERNALLY_NEW_POST_WORKSHOP_PROPOSAL"}
+{"candidate_id":"POST-W1-AC-01","comparison":"AC-S01 Asli 2026","overlap":"ANGULAR_COORDINATE_EXACT","reason":"Same shifted base-6 fractional logarithm and Collatz-as-perturbed-circle-rotation mechanism; no explicit logarithmic-height cylinder in the inspected preprint.","verdict":"DIRECT_PRECURSOR"}
+{"candidate_id":"POST-W1-AC-01","comparison":"AC-S02 Swygert 2026","overlap":"EXACT_CONSTRUCTION","reason":"Explicit S^1 x R cylindrical phase space, same angular coordinate, logarithmic vertical coordinate, and Collatz trajectories interpreted as cylinder paths.","verdict":"EXACT_EXTERNAL_PRIOR_ART_FOUND"}
+{"candidate_id":"POST-W1-AC-01","comparison":"AC-S03 PracticallyZen 2026","overlap":"ADJACENT_GEOMETRIC_FAMILY","reason":"Uses torus and torus-times-height Collatz visualizations, but not the same one-circle shifted-log cylinder.","verdict":"ADJACENT_UNVALIDATED_WEB_PRIOR_ART"}
+

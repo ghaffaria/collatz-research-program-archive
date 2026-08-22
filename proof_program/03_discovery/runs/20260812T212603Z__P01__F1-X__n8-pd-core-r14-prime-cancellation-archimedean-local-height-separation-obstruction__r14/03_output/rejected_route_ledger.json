@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "id": "AHL-R14-A-LOCAL-CANCELLATION-RATIO-HEIGHT",
+      "reason": "No source-derived upper bound conflicts with the height-sized exact lower bound; tag and target structure are nonessential.",
+      "witness": "The exact identity |1-alpha|=ell^kappa|w|/|V| is satisfiable and the 16k+11/47 traces vary without uniform proximity."
+    },
+    {
+      "id": "AHL-R14-B-CYCLIC-ARCHIMEDEAN-MULTIPLIER-IDENTITY",
+      "reason": "Exact lower and upper bounds yield only a compatible bound on m, while cancellation-prime data delete cleanly.",
+      "witness": "2^{-A}<=L<=p/(3m) implies m<=p2^A/3, not lower>upper."
+    },
+    {
+      "id": "AHL-R14-C-DENOMINATOR-NUMERATOR-PROJECTIVE-HEIGHT-BALANCE",
+      "reason": "Product formula/projective height balance is tautological after normalization and scale-dependent before it.",
+      "witness": "[B_r:dm]=[x_r:m] survives clearing d and carries no strict incompatible margin."
+    },
+    {
+      "id": "AHL-R14-D-CROSS-POSITION-MULTIPLICATIVE-DETERMINANT-GAP",
+      "reason": "Source data force neither nonzero/multiplicative independence nor upper proximity, and no target decoder exists.",
+      "witness": "D=q_s c_r-q_r c_s may be zero or arbitrary; nonzero gives only denominator-sized exact separation."
+    },
+    {
+      "id": "ALIAS-R14-HEIGHT-S-UNIT-RECIPROCITY",
+      "reason": "Dropped by anti-alias test: prime-support characters or S-unit equations in logarithmic notation reproduce r12/r13.",
+      "witness": "Removing height words leaves the same support/character predicate."
+    },
+    {
+      "id": "ALIAS-R14-HEIGHT-CHARGE-CAPACITY-RANK",
+      "reason": "Dropped because summed local heights, cut deficits, determinant valuations, or flow imbalance reproduce prior charge/capacity/rank mechanisms.",
+      "witness": "Deleting Archimedean lower-bound syntax leaves the prior combinatorial scalar."
+    },
+    {
+      "id": "ALIAS-R14-POSTHOC-DESIRED-SIGN-NORMALIZATION",
+      "reason": "Dropped because selecting sign, scale, place set, or algebraic number after the return/desired gap is an oracle.",
+      "witness": "Allowed rescaling changes the unnormalized gap until primitive normalization removes it."
+    },
+    {
+      "id": "ALIAS-R14-NAMED-BAKER-THEOREM-WITHOUT-CONTRACT",
+      "reason": "Dropped because a theorem name, asymptotic, ineffective threshold, or decimal log comparison is not an exact applicable lower bound.",
+      "witness": "No constants, hypotheses, exception map, provenance, or certified strict margin were supplied."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

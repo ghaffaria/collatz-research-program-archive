@@ -1,0 +1,70 @@
+{
+  "declared_content_file_count": 9,
+  "declared_final_regular_file_count": 12,
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "e0133fcba06276f1fbf3dbc973567d4bc84af71280f2520f93a59514c1762ffc",
+      "size_bytes": 28154
+    },
+    {
+      "path": "01_contract/audit_contract.md",
+      "sha256": "b0129810f17fdb6aec122c1f2a690e0541ad7853722fdcffa40ea6765425a0cc",
+      "size_bytes": 2382
+    },
+    {
+      "path": "03_output/audit_report.md",
+      "sha256": "d81bd40b0dadaf63c18bbba9434085fbebc144058ed57d856b93c610a4c75e44",
+      "size_bytes": 11541
+    },
+    {
+      "path": "03_output/claim_ledger.json",
+      "sha256": "1a6723d4d662b78e8f58024e5e0791d96a84027f9930497aed9353bcd77e63fd",
+      "size_bytes": 12393
+    },
+    {
+      "path": "03_output/findings.json",
+      "sha256": "f449020931b95f0263fdd9976703dbc42d946c5dea337e49bfd9cd9f7408090b",
+      "size_bytes": 2800
+    },
+    {
+      "path": "05_tests/validation.json",
+      "sha256": "39315b1c6138e4756b6824adbdc8619d3ddfb187a3ba8e0a9cd4d53162ffe299",
+      "size_bytes": 6485
+    },
+    {
+      "path": "06_logs/commands.md",
+      "sha256": "2ae1b89c745069fa436af287c8d9aa907fe38d5da8b53cac877e2fe9a4b8354b",
+      "size_bytes": 1777
+    },
+    {
+      "path": "07_environment/environment.json",
+      "sha256": "2504895b94af3d5de32bd9ed0a1b1d4a91fcae7e15072d24498d8e599c39c7ee",
+      "size_bytes": 940
+    },
+    {
+      "path": "09_handoff/handoff.json",
+      "sha256": "c031e5c1a05e0607804f9cc5faefb6af793a8c2218931081d7e0adbf926c2c93",
+      "size_bytes": 2469
+    }
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest and is excluded from the manifest ledger"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "created after content freeze from fresh reads; binds manifest, sidecar, exact set, modes, and identities"
+    }
+  ],
+  "fixture_id": "20260807T031557Z__P07__F1-X__n8-pd-core-r01-envelope-symbolic-claim-audit__r01",
+  "mathematical_nonclaim": "Manifest completeness and hash agreement are package identity only; they do not prove C1-C3, uniform rejection, canonical-core emptiness, N8, or any Collatz theorem.",
+  "maximum_package_bytes": 67108864,
+  "package_outcome": "AUDIT_PASS_NARROW_PD_CORE_R01_ENVELOPE_LEMMAS",
+  "schema_version": "collatz-p7-pd-core-r01-envelope-audit-manifest/v1"
+}

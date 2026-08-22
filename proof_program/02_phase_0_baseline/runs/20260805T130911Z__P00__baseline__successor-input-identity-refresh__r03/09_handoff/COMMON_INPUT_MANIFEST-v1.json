@@ -1,0 +1,293 @@
+{
+  "acceptance_policy": "P0_REFRESH_PASS means only successor_input_ready=true after detached validation; it does not launch P1 or change mathematical status",
+  "common_brief": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/COMMON_BRIEF-v1.md",
+    "scope": "controller routing brief consumed at the P1 phase boundary; forbidden to the mathematical worker",
+    "sha256": "e8da6423bdf7fbc34eeb624dc31f48f7bbc1d2abfe9b68f51b8cf853f47b2eec",
+    "size_bytes": 3109
+  },
+  "leakage_policy": "the future P1 execution controller consumes and hash-checks the exact common-manifest bytes; the mathematical worker is a fresh zero-read context injected only with the sanitized target card and receives no common brief, manifest bytes, raw memo, synthesis, audit, predecessor output, P3 proposal, desired verdict, live state, or controller report",
+  "run_id": "20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03",
+  "schema_version": "collatz-common-input/v1",
+  "shared_inputs": [
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/01_contract/handoff_schemas.md",
+      "artifact_id": "AUTH-HANDOFF-SCHEMA",
+      "scope": "replay-critical controller authority; forbidden to P1 worker",
+      "sha256": "5f23541b5c751807000a43a81ccda0f54ca923c632efc919a1e851bf34bcb99c",
+      "size_bytes": 4068
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/01_contract/claim_and_status_policy.md",
+      "artifact_id": "ACTIVE-CLAIM-POLICY",
+      "scope": "replay-critical controller authority; forbidden to P1 worker",
+      "sha256": "121d5aa01d72c29f022421e7684ba6eaaef7951c23edb82891999e9df8788ed6",
+      "size_bytes": 4412
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/predecessor_replay_classification.json",
+      "artifact_id": "PREDECESSOR-REPLAY-CLASSIFICATION",
+      "scope": "replay-critical classification; historical ledger is referenced but not imported as a dependency",
+      "sha256": "3e572ed1fb5087713b4c56f202706dd644ce47ec83de91ab9ab58ccd0621aa64",
+      "size_bytes": 39471
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/upstream_identity_replay.json",
+      "artifact_id": "UPSTREAM-IDENTITY-REPLAY",
+      "scope": "replay-critical P0/P1/P2 package and sidecar classification; controller-only",
+      "sha256": "febcaf260567e39d9b78e8f5afca2a3bb8df9b0551dcab36f3f266e83ad8cf0f",
+      "size_bytes": 28334
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/the_mind_tree_identity.json",
+      "artifact_id": "THE-MIND-TREE-IDENTITY",
+      "scope": "replay-critical tree ledger; controller replays live trees before P1 launch",
+      "sha256": "94892fb8dcc5b9710432ec5e289d431aae9c4fb9984d8e85b0a45194f69609f6",
+      "size_bytes": 5652
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/snapshot_attempt_ledger.json",
+      "artifact_id": "SNAPSHOT-ATTEMPT-LEDGER",
+      "scope": "replay-critical coherent snapshot evidence; controller-only",
+      "sha256": "0659a78ef6512e28c3c1b2e913a2855794a2fe7d8e835090b2d1fa53a8d40148",
+      "size_bytes": 8975
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/immutable_snapshot_inventory.json",
+      "artifact_id": "IMMUTABLE-SNAPSHOT-INVENTORY",
+      "scope": "replay-critical immutable state inventory; controller-only",
+      "sha256": "8f16b3b273d6f65317b6d75ed8d17a344342dc8ea50b424490786e2afe31db22",
+      "size_bytes": 3490
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.json",
+      "artifact_id": "P0-MANIFEST",
+      "scope": "replay-critical predecessor manifest; recursively replay full frozen P0 package",
+      "sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f",
+      "size_bytes": 7579
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.sha256",
+      "artifact_id": "P0-MANIFEST-SIDECAR",
+      "scope": "replay-critical predecessor manifest binding",
+      "sha256": "d3a9ff71ce07a5bbbfea69ee17da1d53870d2fde711c8019b49f816786abec74",
+      "size_bytes": 80
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.json",
+      "artifact_id": "P0-GATE",
+      "scope": "replay-critical predecessor detached gate identity; historical GO does not launch successor",
+      "sha256": "fb161fe3252e38d68e84143a813d7a02222ceb4332537173af741c225eb9705d",
+      "size_bytes": 21356
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.sha256",
+      "artifact_id": "P0-GATE-SIDECAR",
+      "scope": "replay-critical predecessor gate binding",
+      "sha256": "1b86ca40961cf32c19ddf917b6fafc11ab076341819cc2e5a821448ec22ecaff",
+      "size_bytes": 144
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/COMMON_BRIEF-v1.md",
+      "artifact_id": "P0-COMMON-BRIEF",
+      "scope": "replay-critical predecessor lineage; forbidden to P1 worker",
+      "sha256": "831bd9a2efe1d545376d46a598297f1b0bc8009ca7b69c5327f443c0bb648762",
+      "size_bytes": 8235
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+      "artifact_id": "P0-COMMON-INPUT",
+      "scope": "replay-critical predecessor common envelope; recursively replay 29 records; forbidden to P1 worker",
+      "sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1",
+      "size_bytes": 14286
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/08_manifest/manifest.json",
+      "artifact_id": "P1-MANIFEST",
+      "scope": "replay-critical predecessor P1 package; recursively replay full frozen package",
+      "sha256": "806533bff06b3db95048870d0c6f06da44f394cd1020b3f0e77bc1349f7607ae",
+      "size_bytes": 14781
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/08_manifest/manifest.sha256",
+      "artifact_id": "P1-MANIFEST-SIDECAR",
+      "scope": "replay-critical predecessor P1 manifest binding",
+      "sha256": "3bd537ec1039555f17549cf45fb0794420b0f137a8161994ee6bf1ef0737fa63",
+      "size_bytes": 80
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/09_handoff/handoff.json",
+      "artifact_id": "P1-HANDOFF",
+      "scope": "replay-critical predecessor P1 no-survivor handoff; forbidden to P1 worker",
+      "sha256": "85ae073caf52666da1fa30db0de97daa469e50594a6feb207bd9ab34eb14660f",
+      "size_bytes": 11797
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/08_manifest/manifest.json",
+      "artifact_id": "P2-MANIFEST",
+      "scope": "replay-critical predecessor P2 package; recursively replay full frozen package",
+      "sha256": "2cecbf38e00ee5ade17085fce2bcbf38199afe92d24ecc3829f2a7cfc2ff3623",
+      "size_bytes": 39257
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/08_manifest/manifest.sha256",
+      "artifact_id": "P2-MANIFEST-SIDECAR",
+      "scope": "replay-critical predecessor P2 manifest binding",
+      "sha256": "ef972c72128f395ed7e1226225260f761a70519976f62b4aab51444bc323cfe2",
+      "size_bytes": 80
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/handoff.json",
+      "artifact_id": "P2-HANDOFF",
+      "scope": "replay-critical predecessor P2 audited handoff; forbidden to P1 worker",
+      "sha256": "c5a39c7a4279c20cae06b76b3ee6e1d00bb32373a458957faf54d7bfa8d4485b",
+      "size_bytes": 21634
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memo_hashes.sha256",
+      "artifact_id": "P2-MEMO-HASHES",
+      "scope": "replay-critical memo sidecar ledger; controller-only",
+      "sha256": "a50c55e7fb57db33c871bd0c4f0a053c0adae07044085163bbf7c7fad3838f60",
+      "size_bytes": 534
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memo_seals.json",
+      "artifact_id": "P2-MEMO-SEALS",
+      "scope": "replay-critical memo seal; controller-only",
+      "sha256": "810de7bb8bf8c9a8d43eb515874c7034a7cfe24f707e224e5fdee4c81b79d8d4",
+      "size_bytes": 6855
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis/synthesis_seal.json",
+      "artifact_id": "P2-SYNTHESIS-SEAL",
+      "scope": "replay-critical synthesis seal; forbidden to P1 worker",
+      "sha256": "f1bbabc7d99cd34ad56d57ea71a3ee7742c99f16a7fe3e68a99b672b2f91c042",
+      "size_bytes": 5300
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis_successor/synthesis_packet_v2.json",
+      "artifact_id": "P2-SYNTHESIS-SUCCESSOR",
+      "scope": "replay-critical audited synthesis binding; forbidden to P1 worker",
+      "sha256": "7b4951c6fd7b0703a354af40f4d5ff4f069831548d35782725915439edd38a09",
+      "size_bytes": 12602
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis_successor/synthesis_packet_v2.sha256",
+      "artifact_id": "P2-SYNTHESIS-SIDECAR",
+      "scope": "replay-critical synthesis binding sidecar",
+      "sha256": "021ee143c7fd6a08d49727017eef8688aeba07bac0ed7ebc413ee7678cb0d03b",
+      "size_bytes": 91
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/audit_seal.json",
+      "artifact_id": "P2-AUDIT-SEAL",
+      "scope": "replay-critical audit seal; forbidden to P1 worker",
+      "sha256": "ec2010ed83c6eecb0f9a7fc8d749e23c95bba063288cda1755915d30a4db26b1",
+      "size_bytes": 10208
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/audit_seal.sha256",
+      "artifact_id": "P2-AUDIT-SIDECAR",
+      "scope": "replay-critical audit seal sidecar",
+      "sha256": "ec773571e37b3061e72a923099f938a35c21f1d96ef7638aef0f2eb72c7fb8a5",
+      "size_bytes": 82
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memos/S02.md",
+      "artifact_id": "CONTROLLER-P2-S02",
+      "scope": "replay-critical controller-only target provenance; explicitly forbidden to P1 worker",
+      "sha256": "78aea4e7436ef7a702cef5c1aa3b0755163056339fc5ef8381a821c0f3f28238",
+      "size_bytes": 7470
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/open_obligations.md",
+      "artifact_id": "CONTROLLER-P2-OPEN-OBLIGATIONS",
+      "scope": "replay-critical controller-only obligation provenance; forbidden to P1 worker",
+      "sha256": "6011cfdf261152ecc745b35af925771eaea307d87781ac2172f158407531cbed",
+      "size_bytes": 1622
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/09_handoff/p3_input_proposal.json",
+      "artifact_id": "CONTROLLER-P2-P3-PROPOSAL",
+      "scope": "replay-critical controller-only P3 state provenance; forbidden to P1 worker",
+      "sha256": "7a418f4dfe0432c613433a042d01915f89a54ab494780952822aeee03e524752",
+      "size_bytes": 7984
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+      "artifact_id": "TARGET-CARD",
+      "scope": "replay-critical and P1-visible sanitized target card",
+      "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+      "size_bytes": 3294
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/target_card_provenance_ledger.json",
+      "artifact_id": "TARGET-PROVENANCE",
+      "scope": "replay-critical controller-only provenance; forbidden to P1 worker",
+      "sha256": "aa1ba4676be1d7da0bde3a900644be4bc503c7e5eee08915442b9e73c755d466",
+      "size_bytes": 2547
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/transition_authorization_assessment.md",
+      "artifact_id": "TRANSITION-ASSESSMENT",
+      "scope": "replay-critical controller-only transition classification; does not launch P1",
+      "sha256": "dc76e4ff58928a2d2ed5f6a394c772f1ee252e48ac3cec36e36fdf988d4c171a",
+      "size_bytes": 2468
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/replay_scope_application_note.md",
+      "artifact_id": "REPLAY-SCOPE-NOTE",
+      "scope": "replay-critical application of existing policy; no new policy",
+      "sha256": "e4e33a15b8c796dcdc7f754061b8ab186a57f61a3a443b9d126a0ff6887fa6ca",
+      "size_bytes": 1307
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/07_environment/environment_isolation_capability_probe.json",
+      "artifact_id": "DETACHED-CAPABILITY",
+      "scope": "replay-critical detached read-only capability evidence; controller-only",
+      "sha256": "efa114c4c9d0758d32910478fd42574491d09097eb498b29295873d03c9f16d1",
+      "size_bytes": 1933
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/state_snapshot/attempt-01/program_state.json",
+      "artifact_id": "STATE-SNAPSHOT-program_state.json",
+      "scope": "replay-critical immutable state snapshot; replaces live mutable path",
+      "sha256": "970c6ae71f68a45f3681f51788fa651dc3b80b7777a4777ec8103c1ef59b319b",
+      "size_bytes": 1981
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/state_snapshot/attempt-01/CURRENT_STATE.md",
+      "artifact_id": "STATE-SNAPSHOT-CURRENT_STATE.md",
+      "scope": "replay-critical immutable state snapshot; replaces live mutable path",
+      "sha256": "626de7d2610bb137e6799647c4e88d7f34f9ff631e6cb71eb232b21daa354208",
+      "size_bytes": 2295
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/state_snapshot/attempt-01/phase_registry.jsonl",
+      "artifact_id": "STATE-SNAPSHOT-phase_registry.jsonl",
+      "scope": "replay-critical immutable state snapshot; replaces live mutable path",
+      "sha256": "0dc333aaeae4af62c5567b09cfed606da9beb3b54b90fe45390b67e6959f9a0d",
+      "size_bytes": 11537
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/state_snapshot/attempt-01/branch_registry.jsonl",
+      "artifact_id": "STATE-SNAPSHOT-branch_registry.jsonl",
+      "scope": "replay-critical immutable state snapshot; replaces live mutable path",
+      "sha256": "d5493e9943f9b4f928cba92abda14fc9e930286100643c2c9830b04472b1f74a",
+      "size_bytes": 9172
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/successor_replay_critical_inputs.json",
+      "artifact_id": "SUCCESSOR-REPLAY-CRITICAL-LEDGER",
+      "scope": "replay-critical controller envelope and recursive input contract; forbidden to P1 worker",
+      "sha256": "b20bc1ea2e7dc29581288c74e51119f558ef7aced6e8e12e7805f0e5f6972506",
+      "size_bytes": 20788
+    }
+  ],
+  "source_cutoff": "mathematical source content through frozen P2 on 2026-08-05; local byte identities refreshed in this run",
+  "visibility_policy": {
+    "controller": "future P1 execution controller consumes the exact full common-manifest bytes, records their SHA-256, replays controller-only dependencies, and injects only the target card",
+    "forbidden": "raw memo, synthesis, audit, predecessor outputs, P3 proposal, desired verdict, controller provenance ledgers, and live mutable governance state",
+    "future_p1_worker": "only P1_SUCCESSOR_TARGET_CARD-v1.md bytes; zero filesystem read; no common brief or common-manifest bytes"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "collatz-obstruction-pointer/v1",
+  "pointer_id": "OBS-P7-E3P-ADAPTIVE-SHALLOW-FACTORWISE-NOGO-V3",
+  "status": "active-audited-local-method-class-obstruction",
+  "scope": "For every qualifying pair (p,L) with 2^(L+1) <= ln(p+1)/(4 ln 2), the explicit odd witness m=2^(L+1)-1 passes the displayed Route-D envelope and every independently sorted actual-integer survival-product test at each depth in any nonempty finite D subset of {0,...,L} containing L. This refutes only that shallow factorwise necessary-condition method class; it does not refute cycles, exact joint closure/divisibility/order/reconstruction constraints, synchronized depth L=p, or unbounded-depth state.",
+  "canonical_bytes": {
+    "path": "11_iteration_cycles/runs/20260821T144815Z__P09__E3P__adaptive-shallow-factorwise-kill-subclass__r01/03_output/OBSTRUCTION_DOSSIER.md",
+    "size_bytes": 750,
+    "sha256": "9f5fbaa1808efbecbbaa526acd77408b76ec3a2bba5bd13867fdf1d1152dabf8"
+  },
+  "audit_report": {
+    "path": "09_audits/runs/20260821T143302Z__P07__E3P__adaptive-shallow-factorwise-nogo-v3__r01/03_output/AUDIT_REPORT.md",
+    "size_bytes": 16771,
+    "sha256": "f0358759c64b7d48a433e07515b1ce4eb1fc480d51614393d6e7441b5e4c8de5"
+  },
+  "manifest": {
+    "path": "11_iteration_cycles/runs/20260821T144815Z__P09__E3P__adaptive-shallow-factorwise-kill-subclass__r01/08_manifest/manifest.json",
+    "sha256": "3daf4d23dd75edb740754d8a343d4041d50a7d3ba82a56da6d6b64b8df4032b4"
+  },
+  "theorem_id": "LEM-C-ADAPTIVE-SHALLOW-FACTORWISE-NOGO-v3",
+  "decisive_open_cut": "OBL-E3P-JOINT-CYCLE-PREDICATE-COVERAGE-v1",
+  "root_state": {
+    "E3P-ALL-UNBOUNDED-PERIODS-v1": "open",
+    "E3A": "open",
+    "R": "open"
+  },
+  "recorded_at_utc": "2026-08-21T14:53:38Z"
+}

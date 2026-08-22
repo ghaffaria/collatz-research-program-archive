@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "id": "GPI-R07-A-LOSSLESS-TRIPARTITE-INCIDENCE-HYPERGRAPH",
+      "reason": "Correct and total only when lossless data restore the source; static support has no conservation, and tag_0 is decorative.",
+      "witness": "47 prefix prime creation/destruction; odd global content one; lossless-or-advantage dilemma."
+    },
+    {
+      "id": "GPI-R07-B-PRIME-BY-PRIME-CANCELLATION-DEFECT-FLOW",
+      "reason": "Local cancellation defects prevent prime flow conservation; summation telescopes or retains all local residues.",
+      "witness": "Exact valuation formula and created/destroyed odd primes in the 47 prefix."
+    },
+    {
+      "id": "GPI-R07-C-TAGGED-HALL-Q-TO-C-PRIME-COVER",
+      "reason": "No Hall cover follows from local equations, tag does not change neighbour sets, and a matching has no target lift.",
+      "witness": "m=11 has q_2=2 with no odd Q-incidence; power-of-two gaps in the 47 prefix."
+    },
+    {
+      "id": "GPI-R07-D-DISTINGUISHED-PREFIX-VALUATION-CUT",
+      "reason": "The prefix imbalance is endpoint telescoping, works after rational denominator clearing, and does not use tag_0 essentially.",
+      "witness": "I_ell(k)=v_ell(q_(k+1))-v_ell(q_1) wherever typed."
+    },
+    {
+      "id": "GPI-R07-E-GLOBAL-ODD-CONTENT-QUOTIENT-DESCENT",
+      "reason": "Odd content is not forced and conditional quotienting fails Collatz transition soundness.",
+      "witness": "m=16k+11 and 47 have odd content one; quotient affine constant is generally not one."
+    },
+    {
+      "id": "ALIAS-R07-PRODUCT-OF-LOCAL-VALUATION-LAWS",
+      "reason": "Dropped by duplicate-family test: multiplication/summation of local equations is GPI-B/D with no new cut.",
+      "witness": "Product includes zero boundary or reduces to local cancellation valuations."
+    },
+    {
+      "id": "ALIAS-R07-PRIME-SUPPORT-COMPLEX",
+      "reason": "Dropped by duplicate-family test: same vertices, incidence, decoder, loss, and falsifier as GPI-A.",
+      "witness": "Deleting simplicial terminology changes no formula or obligation."
+    },
+    {
+      "id": "ALIAS-R07-GLOBAL-GCD-GAP-DESCENT",
+      "reason": "Dropped by duplicate-family test: odd content quotient is GPI-E and also repeats the r04/r06 nonsimulation failure.",
+      "witness": "No valid target state follows from dividing gaps while retaining x_0."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

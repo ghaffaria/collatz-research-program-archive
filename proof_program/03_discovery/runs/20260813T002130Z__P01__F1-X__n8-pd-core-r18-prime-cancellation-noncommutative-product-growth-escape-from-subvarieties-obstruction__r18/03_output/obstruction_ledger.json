@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "detail": "Exact recurrence matrices can be noncommuting yet all lie in the upper-triangular Borel, so simple-group generation/Zariski-density hypotheses fail.",
+      "id": "OBSX-R18-AFFINE-IMAGE-SOLVABLE-BOREL",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "M(1)M(2) differs from M(2)M(1), but this weak noncommutativity coexists with solvability and supplies no uniform product-growth contradiction.",
+      "id": "OBSX-R18-NONCOMMUTATIVITY-WITHOUT-GROWTH",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The defined all-prime SL2 compiler needs one varying finite-field factor per actual prime; bounded factor selection loses source identities.",
+      "id": "OBSX-R18-ACTUAL-PRIME-RETENTION-VERSUS-UNBOUNDED-FACTORS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Exact local units and cancellation depths do not force SL2 generation; cyclic, unipotent, Borel, reducible and proper-subgroup images remain possible.",
+      "id": "OBSX-R18-SEMISIMPLE-GENERATION-UNFORCED",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No verbatim product-growth, escape, expansion, strong-approximation, approximate-subgroup or subgroup-classification theorem and complete hypothesis map is imported.",
+      "id": "OBSX-R18-EXTERNAL-THEOREM-PROVENANCE-ABSENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Residue characteristic, support, field product and generators vary with the source; no uniform constants or excluded-prime policy is supplied.",
+      "id": "OBSX-R18-VARYING-FIELD-GENERATOR-CONSTANTS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Source closure places one selected word in a stabilizer; product-set escape permits exceptional returned words and is not contradictory.",
+      "id": "OBSX-R18-SINGLE-WORD-RETURN-VERSUS-PRODUCT-SET-ESCAPE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The incidence of a transformation with one of its fixed points is proper but nearly tautological and does not confine the full source-generated product set.",
+      "id": "OBSX-R18-FIXED-POINT-INCIDENCE-TOO-WEAK",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Injective source-labelled free words preserve syntax, but projective cycle return does not imply free reduction to identity or another small-set relation.",
+      "id": "OBSX-R18-FREE-WORD-NO-SOURCE-RELATION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Cyclic rerooting conjugates endpoint products and transports fixed points; conjugacy alone does not identify the original minimum root.",
+      "id": "OBSX-R18-ROTATION-CONJUGACY-LOSES-MINIMUM-TAG",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Residue-word generation or escape does not reconstruct integral valuations, normalized units, positivity, closure or the minimum tag.",
+      "id": "OBSX-R18-FINITE-QUOTIENT-NO-INTEGRAL-LIFT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 2^N-1 and 16k+11 stresses prevent fixed word length, field, support, generator set and finite exception regimes.",
+      "id": "OBSX-R18-UNBOUNDED-WORD-FIELD-SUPPORT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Terminal, proper-power, zero, C2, commuting, triangular, solvable, reducible, nongenerating, small-field and excluded-prime branches are not uniformly covered.",
+      "id": "OBSX-R18-EXCEPTION-BRANCHES-OPEN",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Removing noncommutative vocabulary leaves A as the prior affine/determinant normal form and B as source-dependent finite quotients without lift.",
+      "id": "OBSX-R18-AFFINE-AND-FINITE-QUOTIENT-ALIASES",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No all-source contradiction and no strictly smaller valid target under a standard well-founded measure is decoded.",
+      "id": "OBSX-R18-NO-TARGET-BRIDGE",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

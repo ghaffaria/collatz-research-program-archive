@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "id": "CDF-R09-A-CHRONOLOGICAL-PRIME-TOKEN-LINEAGE-DAG",
+      "reason": "Acyclic only after an imposed time cut; two nonlocal edges are unforced/deletable; no target lift.",
+      "witness": "Tag rerooting and short/sparse branches; restored wrap dependencies are compatible with return."
+    },
+    {
+      "id": "CDF-R09-B-REPEATED-PRIME-PROVENANCE-ARBORESCENCE",
+      "reason": "Repeated-prime parents, two chains, and a bottleneck are not forced for an unbounded prime alphabet.",
+      "witness": "Many distinct fresh cancellation primes in the bounded 47 prefix; 16k+11 sparse odd support."
+    },
+    {
+      "id": "CDF-R09-C-SIGNED-UNIT-RESIDUE-COMPATIBILITY-HYPERFOREST",
+      "reason": "Compatibility restates local residues; spanning-forest choice and named cross-edges are decorative; integer deletion survives.",
+      "witness": "Denominator-cleared rational (1,2,2); DELETE-I1/I2 changes no local equation."
+    },
+    {
+      "id": "CDF-R09-D-TAGGED-MINIMUM-GAP-PRIORITY-FOREST",
+      "reason": "Finite priority makes acyclicity tautological; parent existence, cancellation essentiality, and target-rank typing fail.",
+      "witness": "Boundary-sink totalization; unrooted rotations; |q| survives cancellation deletion."
+    },
+    {
+      "id": "CDF-R09-E-LOSSLESS-EVENT-DAG-PRUNED-TARGET-EXTRACTOR",
+      "reason": "Lossless relabeling has no strict advantage; pointer deletion is harmless; pruning is not transition-sound.",
+      "witness": "Pruned intervals fail closure and affine constant-one recurrence unless a target oracle repairs them."
+    },
+    {
+      "id": "ALIAS-R09-PRIME-CANCELLATION-SPANNING-TREE",
+      "reason": "Dropped by duplicate-family test: same event relation and arbitrary forest selection as CDF-C.",
+      "witness": "Deleting tree terminology changes no observable, bridge, or falsifier."
+    },
+    {
+      "id": "ALIAS-R09-EVENT-LIST-WITH-ROOT-POINTERS",
+      "reason": "Dropped by duplicate-family test: lossless local ledger with chosen pointers is CDF-A/E.",
+      "witness": "Pointers reconstruct from source data and individually delete without affecting decoder."
+    },
+    {
+      "id": "ALIAS-R09-MINIMUM-ROOTED-DEPENDENCY-ORDER",
+      "reason": "Dropped by duplicate-family test: same finite lexicographic event order as CDF-D.",
+      "witness": "A renaming supplies no target-card well-founded measure."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

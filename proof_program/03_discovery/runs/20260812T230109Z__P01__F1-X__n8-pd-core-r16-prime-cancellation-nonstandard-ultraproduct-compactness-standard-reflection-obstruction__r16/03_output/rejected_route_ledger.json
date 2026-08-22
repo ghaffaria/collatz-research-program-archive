@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "id": "NS-R16-A-FIXED-RELATIONAL-SOURCE-ULTRAPRODUCT",
+      "reason": "Transfers a well-typed internal source model but supplies neither a source-derived obstruction nor standard target reflection.",
+      "witness": "Nonstandard period and A_i={i,...,2i} internal-minimum countermodel."
+    },
+    {
+      "id": "NS-R16-B-COMPACTNESS-OF-LONG-PREFIX-DIAGRAMS",
+      "reason": "Finite satisfiability holds only after dropping closure/target semantics; with them it assumes the exact unbounded cycle family and gains no obstruction.",
+      "witness": "2^N-1 prefixes and the 47 trace ending at 23."
+    },
+    {
+      "id": "NS-R16-C-EXPANDED-ARITHMETIC-PRIME-AWARE-ULTRAPRODUCT",
+      "reason": "Full arithmetic destroys factor finiteness; finite truncation destroys exact arithmetic; neither gives standard reflection.",
+      "witness": "Unbounded internal integer/prime sequences and finite-code overflow/junk."
+    },
+    {
+      "id": "NS-R16-D-SATURATION-OVERSPILL-UNDERSPILL-TYPE-CONSTRUCTION",
+      "reason": "Overspill has the wrong direction and no underspill/elementarity theorem returns a standard valid smaller target.",
+      "witness": "Type P>n and internal least [i] with no standard representative."
+    },
+    {
+      "id": "ALIAS-R16-COMPACTNESS-WQO-NOETHERIAN",
+      "reason": "Dropped because compactness was used only to repackage a minimal-bad-sequence/Noetherian route.",
+      "witness": "Removing model-theory vocabulary leaves the r15 profile order and reduction obligation unchanged."
+    },
+    {
+      "id": "ALIAS-R16-COMPACTNESS-HEIGHT-SUPPORT-RECIPROCITY",
+      "reason": "Dropped because the decisive contradiction remained an r12-r14 height/support/reciprocity predicate.",
+      "witness": "No independent nonstandard obstruction or reflection theorem remained after deleting prior invariant."
+    },
+    {
+      "id": "ALIAS-R16-FINITE-STATE-PROFINITE-TARGET-LANGUAGE",
+      "reason": "Dropped because fixed codes/moduli/formula depth supplied only a bounded quotient or proof notation.",
+      "witness": "2^N-1 and 16k+11 force unbounded resources and future event data."
+    },
+    {
+      "id": "ALIAS-R16-DESIRED-STANDARDNESS-ORACLE",
+      "reason": "Dropped as circular because standard part, smaller standard target, or decreasing measure was installed as an axiom/decoder.",
+      "witness": "Deleting the desired reflection clause leaves only an internal nonstandard model."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

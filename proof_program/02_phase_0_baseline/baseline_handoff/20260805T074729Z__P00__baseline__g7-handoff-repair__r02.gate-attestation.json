@@ -1,0 +1,239 @@
+{
+  "schema_version": "collatz-phase0-detached-gate-attestation/v1",
+  "attestation_id": "20260805T080407Z__detached-phase0-gate__g7-handoff-repair__r02",
+  "run_id": "20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+  "validator": {
+    "identity": "fresh-detached-phase0-attestor/g7-schema-audit/v1",
+    "task_context": "/root/g7_schema_audit/detached_phase0_attestor",
+    "role": "independent read-only Phase-0 package-gate attestor",
+    "freshness": "A newly assigned detached subagent performed this validation after the run was frozen.",
+    "authority": {
+      "package_gate_authority": true,
+      "mathematical_authority": false,
+      "proof_audit_authority": false,
+      "readiness_authority": false
+    },
+    "context_policy": {
+      "decision_evidence_scope": [
+        "01_contract/phase_0_contract.md",
+        "01_contract/handoff_schemas.md",
+        "09_handoff/GATE_CANDIDATE.md",
+        "08_manifest/manifest.json",
+        "08_manifest/manifest.sha256",
+        "05_tests/phase0_gate_validator.py",
+        "raw output emitted by the manifest-bound checker"
+      ],
+      "non_evidentiary_process_guidance": "Generic agent and audit-process instructions were used only to preserve read-only scope and calibrated claims; they were not used as evidence for any gate.",
+      "prior_run_authorship": false,
+      "prior_gate_participation": false,
+      "desired_verdict_supplied": false,
+      "desired_verdict_confirmation": "The validator received no requested, expected, preferred, or hinted gate outcome. GATE_CANDIDATE.md states author recommendation to validator: none.",
+      "decision_rule_locked_before_execution": "GO_DISCOVERY if and only if independent G1 through G10 all PASS; otherwise NO_GO."
+    }
+  },
+  "inputs": {
+    "run": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+      "mode_before_execution": "0555",
+      "mode_symbolic_before_execution": "dr-xr-xr-x",
+      "manifest_covered_files": 22,
+      "actual_regular_files_reported_by_checker": 24,
+      "explicitly_excluded_identity_files": 2
+    },
+    "phase_0_contract": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/01_contract/phase_0_contract.md",
+      "size_bytes": 4642,
+      "sha256": "f33314db005f16fa8192919e1cff7b73bae56735896c98505bc59a387a8fc69c",
+      "mode_before_execution": "0444"
+    },
+    "handoff_schemas": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/01_contract/handoff_schemas.md",
+      "size_bytes": 1123,
+      "sha256": "120515a94542c3b8fadafa15b25ee1ffab17ef13dabba01c6f46eb79d010fa13",
+      "mode_before_execution": "0444"
+    },
+    "gate_candidate": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/09_handoff/GATE_CANDIDATE.md",
+      "size_bytes": 3536,
+      "sha256": "69d6bf9d5f04b2647e51fe120ff2a342244f074a73ec1b91f2a269d1ecfbd224",
+      "mode_before_execution": "0444",
+      "candidate_status": "PENDING_FINAL_IDENTITY"
+    },
+    "manifest": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.json",
+      "size_bytes": 7579,
+      "sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f",
+      "mode_before_execution": "0444"
+    },
+    "manifest_sidecar": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.sha256",
+      "size_bytes": 80,
+      "sha256": "d3a9ff71ce07a5bbbfea69ee17da1d53870d2fde711c8019b49f816786abec74",
+      "content": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f  manifest.json\n",
+      "mode_before_execution": "0444"
+    }
+  },
+  "checker_execution": {
+    "checker": {
+      "identity": "phase0-g7-repair-readonly-checker/v1",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/05_tests/phase0_gate_validator.py",
+      "size_bytes": 28967,
+      "sha256": "6f6265ab2625b6ea9967629be1b38245f5fef7047a2a33e9a11dff5437981811",
+      "manifest_bound": true,
+      "mode_before_execution": "0444"
+    },
+    "literal_command_executed": "PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 [LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/05_tests/phase0_gate_validator.py [LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+    "checker_reported_command": "PYTHONDONTWRITEBYTECODE=1 /Library/Developer/CommandLineTools/usr/bin/python3 [LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/05_tests/phase0_gate_validator.py [LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+    "working_directory": "[LOCAL_PROJECT_ROOT]",
+    "environment": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "runtime": {
+      "literal_launcher": "/usr/bin/python3",
+      "literal_launcher_sha256": "179301dcb41ea78accc3fa0048a7e6f6710d891945a751a34addd622020c1818",
+      "sys_executable": "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "implementation": "CPython",
+      "version": "3.9.6",
+      "version_full": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+      "host": "Darwin Khaos-M3.local 25.5.0 arm64"
+    },
+    "process_exit_code": 0,
+    "timing": {
+      "checker_started_at_utc": "2026-08-05T08:04:07.538477Z",
+      "checker_ended_at_utc": "2026-08-05T08:04:07.638845Z",
+      "checker_duration_ms": 99.679,
+      "orchestration_observed_wall_time_seconds": 8.866021292,
+      "attestation_composition_timestamp_utc": "2026-08-05T08:05:01.939513000Z"
+    },
+    "raw_checker_result": {
+      "schema_version": "collatz-phase0-detached-checker-result/v1",
+      "checker": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/05_tests/phase0_gate_validator.py",
+        "identity": "phase0-g7-repair-readonly-checker/v1",
+        "sha256": "6f6265ab2625b6ea9967629be1b38245f5fef7047a2a33e9a11dff5437981811",
+        "size_bytes": 28967
+      },
+      "checks": [
+        {"errors": [], "evidence": {"files": 4}, "name": "core_json_parsing", "status": "PASS"},
+        {"errors": [], "evidence": {"entries": 22, "total_size_bytes": 165969}, "name": "manifest_json", "status": "PASS"},
+        {"errors": [], "evidence": {"manifest_sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f", "sidecar_sha256": "d3a9ff71ce07a5bbbfea69ee17da1d53870d2fde711c8019b49f816786abec74"}, "name": "manifest_sidecar", "status": "PASS"},
+        {"errors": [], "evidence": {"actual": 24, "covered": 22, "excluded": 2}, "name": "exact_manifest_file_set", "status": "PASS"},
+        {"errors": [], "evidence": {"validated": 22}, "name": "manifest_entries", "status": "PASS"},
+        {"errors": [], "evidence": {"banned_paths": [], "binary_files": [], "symlinks": [], "write_bits": []}, "name": "package_hygiene_and_freeze", "status": "PASS"},
+        {"errors": [], "evidence": {"required": 23}, "name": "required_files", "status": "PASS"},
+        {"errors": [], "evidence": {"csv_rows": 0, "json_files": 6, "jsonl_records": 95}, "name": "structured_parsing", "status": "PASS"},
+        {"errors": [], "evidence": {"lines": 46}, "name": "inherited_hash_lines", "status": "PASS"},
+        {"errors": [], "evidence": {"records": 60}, "name": "input_inventory_references", "status": "PASS"},
+        {"errors": [], "evidence": {"observed_fields": ["acceptance_policy", "common_brief", "leakage_policy", "run_id", "schema_version", "shared_inputs", "source_cutoff", "visibility_policy"], "required_fields": ["acceptance_policy", "common_brief", "leakage_policy", "run_id", "schema_version", "shared_inputs", "source_cutoff", "visibility_policy"]}, "name": "common_manifest_schema", "status": "PASS"},
+        {"errors": [], "evidence": {"common_manifest_sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1", "shared_inputs": 28}, "name": "common_manifest_references", "status": "PASS"},
+        {"errors": [], "evidence": {"skills": 7, "trees": 14}, "name": "skill_tree_replay", "status": "PASS"},
+        {"errors": [], "evidence": {"primary_refs": 14}, "name": "handoff_references", "status": "PASS"}
+      ],
+      "command": "PYTHONDONTWRITEBYTECODE=1 /Library/Developer/CommandLineTools/usr/bin/python3 [LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/05_tests/phase0_gate_validator.py [LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+      "failed_checks": [],
+      "failed_gates": [],
+      "gates": [
+        {"errors": [], "evidence": "Replayed target/map files lock positive integers, raw C, iteration, terminal hitting, R, and exact negation.", "id": "G1", "status": "PASS"},
+        {"errors": [], "evidence": "Replayed parent DAG/node ledger preserve all open nodes, D no-candidate, and L13/16 local-only.", "id": "G2", "status": "PASS"},
+        {"errors": [], "evidence": "Replayed route archive and adversarial suite preserve scoped obstructions and mandatory falsifiers.", "id": "G3", "status": "PASS"},
+        {"errors": [], "evidence": "Claim vocabulary and Discovery/Integration/Builder/Verifier/Auditor/Readiness authorities remain separated.", "id": "G4", "status": "PASS"},
+        {"errors": [], "evidence": "Current targeted capability identities and explicit missing tools/non-actions are recorded; full parent probe replays.", "id": "G5", "status": "PASS"},
+        {"errors": [], "evidence": "The bounded objective and all alternatives are byte-identical parent evidence.", "id": "G6", "status": "PASS"},
+        {"errors": [], "evidence": "Fresh common envelope has exactly all eight authoritative top-level fields; run_id/shared_inputs, brief, policies, skill identities, handoff hash rule, and no-execution state replay.", "id": "G7", "status": "PASS"},
+        {"errors": [], "evidence": "Fresh manifest/sidecar cover every substantive repair-run file except their two explicit exclusions.", "id": "G8", "status": "PASS"},
+        {"errors": [], "evidence": "Run is read-only, hygienic, final-identity bound, and replayed by the manifest-bound checker in a separate role.", "id": "G9", "status": "PASS"},
+        {"errors": [], "evidence": "All disclosed non-G7 gaps are scoped; independent checks detect no unresolved target/map/DAG/role-authority mismatch when this gate passes.", "id": "G10", "status": "PASS"}
+      ],
+      "inputs": {
+        "manifest_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.json",
+        "manifest_sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f",
+        "run_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+        "sidecar_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.sha256",
+        "sidecar_sha256": "d3a9ff71ce07a5bbbfea69ee17da1d53870d2fde711c8019b49f816786abec74"
+      },
+      "result": "PASS",
+      "runtime": {
+        "executable": "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "implementation": "CPython",
+        "pythondontwritebytecode": "1",
+        "version": "3.9.6",
+        "version_full": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]"
+      },
+      "timing": {
+        "duration_ms": 99.679,
+        "ended_at_utc": "2026-08-05T08:04:07.638845Z",
+        "started_at_utc": "2026-08-05T08:04:07.538477Z"
+      }
+    }
+  },
+  "independent_mechanical_review": [
+    {"check": "core_json_parsing", "status": "PASS", "evidence": "All four core JSON inputs parsed; raw errors array empty."},
+    {"check": "manifest_json", "status": "PASS", "evidence": "Schema/run/path/count/size/exclusions/common/gate identities satisfied; 22 entries and 165969 bytes."},
+    {"check": "manifest_sidecar", "status": "PASS", "evidence": "Sidecar bytes bind manifest SHA-256 e4fcfd4e...86b81f exactly."},
+    {"check": "exact_manifest_file_set", "status": "PASS", "evidence": "24 regular files equal 22 covered files plus the two explicit manifest identity exclusions."},
+    {"check": "manifest_entries", "status": "PASS", "evidence": "All 22 safe relative entries replayed by exact size and SHA-256; raw errors array empty."},
+    {"check": "package_hygiene_and_freeze", "status": "PASS", "evidence": "No symlinks, write bits, banned paths, or detected binary files."},
+    {"check": "required_files", "status": "PASS", "evidence": "All 23 checker-required files present."},
+    {"check": "structured_parsing", "status": "PASS", "evidence": "Six JSON files and 95 JSONL records parsed; no structured parse errors."},
+    {"check": "inherited_hash_lines", "status": "PASS", "evidence": "All 46 inherited absolute-path hash lines replayed with valid syntax, uniqueness, regular-file status, and SHA-256."},
+    {"check": "input_inventory_references", "status": "PASS", "evidence": "All 60 inventory records had unique IDs and all file references replayed by path, size, and SHA-256."},
+    {"check": "common_manifest_schema", "status": "PASS", "evidence": "Observed top-level field set exactly equals the eight-field authoritative required set, including run_id and shared_inputs."},
+    {"check": "common_manifest_references", "status": "PASS", "evidence": "Fresh common brief and 28 unique shared-input references replayed; common manifest SHA-256 is 87c0354d...1247aec1."},
+    {"check": "skill_tree_replay", "status": "PASS", "evidence": "Seven skills and fourteen source/installed trees replayed under the declared canonical tree algorithm with byte-identical pairs."},
+    {"check": "handoff_references", "status": "PASS", "evidence": "Fourteen primary references, parent identities, fresh common-hash consumption rule, and P1/P2 false execution states replayed."}
+  ],
+  "independent_gate_review": [
+    {"id": "G1", "status": "PASS", "evidence": "The inspected checker requires and found the locked positive-integer target, raw map/iteration/terminal markers, theorem R, and exact negation; raw G1 errors are empty."},
+    {"id": "G2", "status": "PASS", "evidence": "The checker replays the node ledger and DAG and requires R, F1, F1-X, E1, E2, D no-candidate, and L13/16 local-only; raw G2 errors are empty."},
+    {"id": "G3", "status": "PASS", "evidence": "The checker requires scoped minimum-CRT and 2^N-1 obstruction markers plus finite-to-infinite, terminal, malformed-data, and universal-scope adversarial markers; raw G3 errors are empty."},
+    {"id": "G4", "status": "PASS", "evidence": "The checker requires separated generator/Verifier/Auditor/Readiness language, Mind ownership, P2 separation, detached validation, and not-launched state; raw G4 errors are empty."},
+    {"id": "G5", "status": "PASS", "evidence": "The checker enforces false installation/solver/Lean actions, replays the parent probe, and requires the full targeted current spot-check key set; raw G5 errors are empty."},
+    {"id": "G6", "status": "PASS", "evidence": "The checker requires the unchanged bounded objective OBJ-001-F1X-MECHANISM-TRIAGE and alternatives ALT-E, ALT-P6, and ALT-D; raw G6 errors are empty."},
+    {"id": "G7", "status": "PASS", "evidence": "Schema, fresh brief, 28 shared references, seven paired skill trees, fresh common-hash handoff binding, sealed prompts/policies, and P1/P2 unexecuted state all passed; raw G7 errors are empty."},
+    {"id": "G8", "status": "PASS", "evidence": "Manifest schema, sidecar bytes, exact file set, all 22 entry identities, and required files passed with only the two declared manifest identity exclusions; raw G8 errors are empty."},
+    {"id": "G9", "status": "PASS", "evidence": "The run has no write bits, symlinks, banned paths, or detected binaries; checker bytes match the manifest; execution occurred in this separately identified detached role with bytecode writes disabled; raw G9 errors are empty."},
+    {"id": "G10", "status": "PASS", "evidence": "The discrepancy markers scope provenance drift as having no mathematical/DAG effect, and independent G1-G7 review found no target/map/DAG/role/common-envelope mismatch; raw G10 errors are empty."}
+  ],
+  "mismatches": [],
+  "non_mismatch_observations": [
+    {
+      "id": "O1-command-runtime-path",
+      "observation": "The literal shell command used /usr/bin/python3; CPython reported sys.executable as /Library/Developer/CommandLineTools/usr/bin/python3. Both spellings are recorded. This is runtime launcher resolution, not a checker or input identity mismatch."
+    },
+    {
+      "id": "O2-timing-layers",
+      "observation": "The checker measured 99.679 ms internally while orchestration observed 8.866021292 seconds wall time, which includes process/tool transport overhead. Both measurements are recorded with their scopes."
+    }
+  ],
+  "limitations": [
+    "This attestation has read-only package-gate authority only and makes no mathematical, proof, certificate, formalization, or readiness claim.",
+    "The decision is restricted to the frozen r02 Phase-0 repair package and the manifest-bound identities it replays.",
+    "Marker, schema, reference, hash, hygiene, and no-execution checks establish the contracted baseline/handoff condition; they do not establish the truth of Collatz or close any proof-obligation node.",
+    "The checker read manifest-bound external shared inputs to replay exact identities and contracted markers. This attestor did not broaden the task into a mathematical re-audit of those artifacts.",
+    "Runtime and external filesystem state can drift after this dated attestation; the recorded hashes identify the bytes actually validated.",
+    "No P1, P2, proof ideation, solver, Lean, generator, certificate, or mathematical workflow was run."
+  ],
+  "decision": {
+    "all_gates_pass": true,
+    "failed_gates": [],
+    "gate_critical_mismatch_present": false,
+    "value": "GO_DISCOVERY",
+    "rule_application": "G1 through G10 independently PASS and no gate-critical discrepancy was found; therefore and only therefore the locked decision rule yields GO_DISCOVERY.",
+    "scope": "Permission only for discovery to start later on explicit instruction. This attestation does not itself start discovery and has no mathematical implication."
+  },
+  "post_composition_run_replay": {
+    "status": "PASS",
+    "replayed_at_utc": "2026-08-05T08:06:54.823747000Z",
+    "run_mode": "0555",
+    "run_mtime_epoch": 1785916062,
+    "authorized_file_modes": "0444",
+    "phase_0_contract_sha256": "f33314db005f16fa8192919e1cff7b73bae56735896c98505bc59a387a8fc69c",
+    "handoff_schemas_sha256": "120515a94542c3b8fadafa15b25ee1ffab17ef13dabba01c6f46eb79d010fa13",
+    "gate_candidate_sha256": "69d6bf9d5f04b2647e51fe120ff2a342244f074a73ec1b91f2a269d1ecfbd224",
+    "manifest_sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f",
+    "manifest_sidecar_sha256": "d3a9ff71ce07a5bbbfea69ee17da1d53870d2fde711c8019b49f816786abec74",
+    "checker_sha256": "6f6265ab2625b6ea9967629be1b38245f5fef7047a2a33e9a11dff5437981811",
+    "unchanged_from_pre_execution_snapshot": true,
+    "note": "The final attestation JSON and its SHA-256 sidecar are identity-replayed after both canonical files are written; that necessarily external final replay is reported in the detached validator handoff."
+  }
+}

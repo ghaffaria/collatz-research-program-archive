@@ -1,0 +1,34 @@
+{
+  "schema_version": "collatz-rejected-route-pointer/v1",
+  "pointer_id": "REJECT-P1-F1X-N8-PD-CORE-R01",
+  "status": "rejected-mechanism-set",
+  "scope": "The listed canonical-core r01 mechanisms are rejected as arbitrary-period universal emptiness routes. The per-period envelope representation is not rejected, but its envelope-only universal sieve is rejected and its three lemmas remain unaudited candidate material. No route here closes the uniform-family obligation, core emptiness, either N8 branch, N8, or any target theorem.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260807T023055Z__P01__F1-X__n8-pd-r01-canonical-core-empty-triage__r01/03_output/rejected_route_ledger.json",
+    "size_bytes": 2408,
+    "sha256": "da2c7d58a6ef15b16d4427f168a4a4ff794e2a1be231a8ca3940d4640dfd6c16"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260807T023055Z__P01__F1-X__n8-pd-r01-canonical-core-empty-triage__r01/08_manifest/manifest.json",
+    "sha256": "6de400902d533b42885fec3d6183d41555957f34fc87121cf9026f1a4bf4dcea"
+  },
+  "entry_ids": [
+    "RR-PD-CORE-R01-MINIMUM-EXCURSION-RESTATEMENT",
+    "RR-PD-CORE-R01-PREFIX-RECORD-RESTATEMENT",
+    "RR-PD-CORE-R01-VARIABLE-MODULUS-ZERO-SUM",
+    "RR-PD-CORE-R01-RUN-DROP-STANDALONE",
+    "RR-PD-CORE-R01-ENVELOPE-AS-UNIVERSAL-SIEVE",
+    "RR-PD-CORE-R01-BOUNDED-SCANS-AS-EMPTINESS",
+    "RR-PD-CORE-R01-INHERITED-KILLED-ROUTES"
+  ],
+  "prohibited_revival_without_new_hypothesis": [
+    "The h_j recurrence is invertible and no-positive-excursion is exactly the source core after a coordinate change.",
+    "For positive q_j the record condition is just the existing strict prefix inequality divided by positive quantities; for q_j<=0 it is automatic.",
+    "The zero-sum walk exactly recognizes divisibility but loses d sign, B>d, Archimedean order, and minimum semantics; the modulus is unbounded and word-dependent.",
+    "Run/drop compression supplies no well-founded reduction or globally bounded memory, and identical initial run length does not determine the next valley.",
+    "The exact envelope gives a finite start set for each fixed p but cannot exclude all periods by its maximum test.",
+    "Neither the p<=14 word scan nor p<=200 start scan has a finite-to-infinite theorem or period cap.",
+    "No new exact hypothesis defeats the fixed witnesses against bare divisibility, fixed modulus, unnamed linear forms, unbridged primitive/rotation reductions, bounded finite-state correction, probability, or agent agreement."
+  ],
+  "recorded_at_utc": "2026-08-07T02:57:31Z"
+}

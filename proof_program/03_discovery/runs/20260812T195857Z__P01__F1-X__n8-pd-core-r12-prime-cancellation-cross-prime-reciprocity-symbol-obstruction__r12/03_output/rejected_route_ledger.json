@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {
+      "id": "CRS-R12-A-NEXT-DISTINCT-PRIME-LEGENDRE-TRANSPORT",
+      "reason": "Foreign-prime unit/incidence totality fails; exact reciprocity is only an identical-product rewrite and no source class or target lift is forced.",
+      "witness": "47 U-transport has 8 zero factors among 41 incidences; sparse cards have no distinct-prime edge."
+    },
+    {
+      "id": "CRS-R12-B-RECIPROCAL-PRIME-LABEL-CYCLE",
+      "reason": "Signed normalized-unit carriers, cancellation depth, and tag orientation are absent; the QR sign is prime-congruence bookkeeping.",
+      "witness": "47 gives -1 while deleting U,V,kappa leaves the product unchanged."
+    },
+    {
+      "id": "CRS-R12-C-FOREIGN-PRIME-COMPLEMENT-RATIO-HOLONOMY",
+      "reason": "Own-prime complementarity does not control a foreign conductor, and nonunit denominators/numerators make the monoid product zero.",
+      "witness": "47 ratio holonomy has 9 zeros; rational/sparse cards supply no source law."
+    },
+    {
+      "id": "CRS-R12-D-TWO-FAMILY-U-V-RECIPROCITY-HOLONOMY",
+      "reason": "Two named incidence families are explicit but neither is independently essential or exact-return-forced; the transform remains equal to the source product.",
+      "witness": "Deleting either family leaves another unforced factor product, not a destroyed contradiction."
+    },
+    {
+      "id": "CRS-R12-E-QUARTIC-ACTUAL-PRIME-CHARACTER-SUBSYSTEM",
+      "reason": "Eligible-conductor restriction lacks arbitrary-source coverage and complete higher-reciprocity correction typing.",
+      "witness": "The 47 source support has 11 primes congruent 3 mod 4 and 9 congruent 1 mod 4; sparse cards can have no eligible conductor."
+    },
+    {
+      "id": "ALIAS-R12-RECIPROCAL-EDGE-PARITY",
+      "reason": "Dropped by anti-alias test: encoding Legendre signs as bits and counting negative reciprocal edges is r11 pair parity.",
+      "witness": "Removing character terminology leaves a mod-2 edge count with fixed QR correction."
+    },
+    {
+      "id": "ALIAS-R12-LOG-CHARACTER-CHARGE",
+      "reason": "Dropped because taking exponents/logarithms of {+1,-1} products recovers the killed additive scalar-charge route.",
+      "witness": "Product mismatch becomes a sum mod 2 with no new source law."
+    },
+    {
+      "id": "ALIAS-R12-CHARACTER-MATRIX-DETERMINANT",
+      "reason": "Dropped because determinant/rank leverage is forbidden r04 machinery and no semantic target bridge is added.",
+      "witness": "Character entries alone do not force nonzero determinant or decode a target."
+    },
+    {
+      "id": "ALIAS-R12-CHARACTER-WEIGHTED-MATCHING",
+      "reason": "Dropped because the decisive object is a matching/unmatched-set or capacity deficit under multiplicative labels.",
+      "witness": "Deleting symbol values leaves the same incidence feasibility predicate."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

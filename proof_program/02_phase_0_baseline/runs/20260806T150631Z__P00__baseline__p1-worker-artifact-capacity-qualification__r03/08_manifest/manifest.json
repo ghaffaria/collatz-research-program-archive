@@ -1,0 +1,1080 @@
+{
+  "created_at_utc": "2026-08-06T15:18:22.752868Z",
+  "entries": [
+    {
+      "mode_octal": "0444",
+      "path": "00_input/governance_identity_replay.json",
+      "sha256": "c56863ac61e81d45af68ece6081d24796493bb771665e58b1f029c306d60eb41",
+      "size_bytes": 2357
+    },
+    {
+      "mode_octal": "0444",
+      "path": "00_input/isolation_identity_replay.json",
+      "sha256": "d5b06a66701840d86f3d804a11df771da754b78c526874c225416bed40bd24f3",
+      "size_bytes": 991
+    },
+    {
+      "mode_octal": "0444",
+      "path": "00_input/p0_successor_identity_replay.json",
+      "sha256": "82150eed56789524d42baa78abb3a7865d8fd3ddb5d5e8ea45e0931949ccffdf",
+      "size_bytes": 1168
+    },
+    {
+      "mode_octal": "0444",
+      "path": "00_input/predecessor_import_replay.json",
+      "sha256": "1ac1ee487c3fad0376a45f4dcebf1c8501dea0b74f6fa9d88d0f9d1afa29a2c1",
+      "size_bytes": 1236
+    },
+    {
+      "mode_octal": "0444",
+      "path": "00_input/pretask_run_inventory.json",
+      "sha256": "c3f0540661567a98e320cfd3f0decca8a35ab10017c945d213a51dabbfcb2d3a",
+      "size_bytes": 678
+    },
+    {
+      "mode_octal": "0444",
+      "path": "01_contract/artifact_bounded_execution_contract.md",
+      "sha256": "ebc32bad52faec87b965139e355df133705ae956c7db96ce6face543185f0c28",
+      "size_bytes": 2736
+    },
+    {
+      "mode_octal": "0444",
+      "path": "01_contract/artifact_budget.json",
+      "sha256": "7c9d1c3687b6783e9ef91762f276341d00124ead8e70e8db395b646a397c35e5",
+      "size_bytes": 963
+    },
+    {
+      "mode_octal": "0444",
+      "path": "01_contract/checkpoint_schema.json",
+      "sha256": "bdb5e5837fadbb54bd0f50f61b30b3635e9b47df9b04f8041bafa63e4ad0c691",
+      "size_bytes": 1365
+    },
+    {
+      "mode_octal": "0444",
+      "path": "01_contract/limitations_and_nonclaims.md",
+      "sha256": "7c797cf68c5ffca5df4754289bd4cad8d1f802325484196d6df366706c11c75e",
+      "size_bytes": 982
+    },
+    {
+      "mode_octal": "0444",
+      "path": "01_contract/mandatory_file_contract.json",
+      "sha256": "21de5ae69fb182f3d38c0021712707c2f1b780026d921307f6ad71561f366c47",
+      "size_bytes": 1303
+    },
+    {
+      "mode_octal": "0444",
+      "path": "01_contract/p1_product_schema.json",
+      "sha256": "2bd8f59ef788e484fe7e14f06d5b086028ace27876e182ccf448a92d64d10bc5",
+      "size_bytes": 2723
+    },
+    {
+      "mode_octal": "0444",
+      "path": "01_contract/postfreeze_replay_contract.json",
+      "sha256": "64bed97603105d8681f2ca53317f3e3911aeca1ddc0cdab7a0a3e6831762b738",
+      "size_bytes": 755
+    },
+    {
+      "mode_octal": "0444",
+      "path": "02_source/build_neutral_fixtures.py",
+      "sha256": "95cd5b79888003889ecb446680ee3254fc036773ef114070f63b0231f03f9723",
+      "size_bytes": 12698
+    },
+    {
+      "mode_octal": "0444",
+      "path": "02_source/validate_p1_artifact_package.py",
+      "sha256": "744de3631667de69ba004f3fed3bc327e510837318ae4e827cf48b0fddf9d357",
+      "size_bytes": 15301
+    },
+    {
+      "mode_octal": "0444",
+      "path": "02_source/validate_r03_qualification.py",
+      "sha256": "0fd73aaa8a0c5b277482d90d86c515973d59fa35bf9b84b4ae6ee09847ce75c9",
+      "size_bytes": 28912
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/expected_outcomes.json",
+      "sha256": "ff8f0c390ef72071f8e3b0206cb447cdca1b1f12e6e8e1f5ed3eb9073e0ccd17",
+      "size_bytes": 1585
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/03_output/research_product.json",
+      "sha256": "53a6dadba43dafc1f7d4903e897063f42a85d55078b300482ab7e42e53246439",
+      "size_bytes": 2438
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/03_output/research_product.md",
+      "sha256": "2b26050319fe4ff2424bd17f747dea8d6aff91b7cd016704bff79ed01036cadf",
+      "size_bytes": 430
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/08_manifest/manifest.json",
+      "sha256": "a79ee2a84cd49811842c869a33e45cd7b227f63ca0931175073e24542c65683e",
+      "size_bytes": 1990
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/08_manifest/manifest.sha256",
+      "sha256": "1f2965e78caaa6feab09a12a2658761a85a5aa3b7c5cfa1e3f6c4fb9603c80be",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_empty_required_section/09_handoff/postfreeze_replay.json",
+      "sha256": "e1f5632247f00fc811fb1aa92edd5e366f643c94df11654544dd1aa914a0ed36",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/03_output/obstruction_ledger.json",
+      "sha256": "65bfa431aa06846a47bfde0ce1955e40c40c6e6b6b3cdbb0bbb2024a16a2d351",
+      "size_bytes": 183
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/03_output/research_product.json",
+      "sha256": "53a6dadba43dafc1f7d4903e897063f42a85d55078b300482ab7e42e53246439",
+      "size_bytes": 2438
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/08_manifest/manifest.json",
+      "sha256": "400b6f8e72afde7b5bc4e710d3648efd29a5f605375d621397279c1b05cd0927",
+      "size_bytes": 1976
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/08_manifest/manifest.sha256",
+      "sha256": "b9747873e5b89bf8d673e3c7a46290312e92fb646cb734698f2bc10ed0089f38",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_manifest_identity_mismatch/09_handoff/postfreeze_replay.json",
+      "sha256": "3fc99bfe89ad624eacb666fdeff61977b9517d0f32a50d6a1d09f218b2f04dd1",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/03_output/research_product.json",
+      "sha256": "53a6dadba43dafc1f7d4903e897063f42a85d55078b300482ab7e42e53246439",
+      "size_bytes": 2438
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/08_manifest/manifest.json",
+      "sha256": "400b6f8e72afde7b5bc4e710d3648efd29a5f605375d621397279c1b05cd0927",
+      "size_bytes": 1976
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/08_manifest/manifest.sha256",
+      "sha256": "b9747873e5b89bf8d673e3c7a46290312e92fb646cb734698f2bc10ed0089f38",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_missing_mandatory_file/09_handoff/postfreeze_replay.json",
+      "sha256": "3fc99bfe89ad624eacb666fdeff61977b9517d0f32a50d6a1d09f218b2f04dd1",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/03_output/research_product.json",
+      "sha256": "53a6dadba43dafc1f7d4903e897063f42a85d55078b300482ab7e42e53246439",
+      "size_bytes": 2438
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/03_output/research_product.md",
+      "sha256": "45b791c377da92435742788233a924f78f023722089900ac44c738828bf0a31b",
+      "size_bytes": 8388609
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/08_manifest/manifest.json",
+      "sha256": "a731345b5fb3d112182f126bd2c4b247b75879ff11d8a3927bf2fa70ad6fd0c5",
+      "size_bytes": 1985
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/08_manifest/manifest.sha256",
+      "sha256": "c263d20e00a39862990014de58c48b96689d1bfec9879b6e12e3259d1ba44a86",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_oversize_file/09_handoff/postfreeze_replay.json",
+      "sha256": "c7301508ccb6cca815f9c0574e7975b053787bb02323c7af185d13da5cfd59e0",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/03_output/research_product.json",
+      "sha256": "53a6dadba43dafc1f7d4903e897063f42a85d55078b300482ab7e42e53246439",
+      "size_bytes": 2438
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/08_manifest/manifest.json",
+      "sha256": "400b6f8e72afde7b5bc4e710d3648efd29a5f605375d621397279c1b05cd0927",
+      "size_bytes": 1976
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/08_manifest/manifest.sha256",
+      "sha256": "b9747873e5b89bf8d673e3c7a46290312e92fb646cb734698f2bc10ed0089f38",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_postfreeze_replay_mismatch/09_handoff/postfreeze_replay.json",
+      "sha256": "48ba3addc28ed0f920f9d2753598182f174607a5b96be9002bf3aeeb9dda3400",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/03_output/research_product.json",
+      "sha256": "9aa7bd1dae03beac9527acdb3ae740cf334b067a0d9cf5736230c17a75dab994",
+      "size_bytes": 2930
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/08_manifest/manifest.json",
+      "sha256": "ef2e6b41be751a55fbc6c9030deeac9d78dbb1faee6ea8b5ea809c2bc34fa5c9",
+      "size_bytes": 1992
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/08_manifest/manifest.sha256",
+      "sha256": "fb218edeb5fd39368c28d84b77f9143103e850e4dbe931696e6a03a035ade209",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_above_max/09_handoff/postfreeze_replay.json",
+      "sha256": "d2edb8161617708be5f6c05df432fdbef2fbc0a30760782c3f577171094a12c4",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/03_output/research_product.json",
+      "sha256": "03a94f55c335150d85b0b43863e84dbb2e21375c8f8935e1a5abe8553f6273b4",
+      "size_bytes": 2309
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/08_manifest/manifest.json",
+      "sha256": "f5a7043cf415bb768eb3d568b87c184d0e9089bc1e687d8b161c56af27a3d2a9",
+      "size_bytes": 1992
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/08_manifest/manifest.sha256",
+      "sha256": "fa238605bd4cb7fe24fec648e451eb3e595fb8f7798569881c25e62a3d78125c",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_representation_below_min/09_handoff/postfreeze_replay.json",
+      "sha256": "874213c51420e9825d77423d65299f48bdac67214f94d241d86c40db527b4a34",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/03_output/research_product.json",
+      "sha256": "b1749a2f831110559318ff26bacec528334451cba95058217e834a51868ee0a6",
+      "size_bytes": 2470
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/08_manifest/manifest.json",
+      "sha256": "556eddb4f793690521c5d566c3c5be297d6e74b68161265f75b053702166b21f",
+      "size_bytes": 1986
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/08_manifest/manifest.sha256",
+      "sha256": "4b5044975d786eb94e81c7df409ac7cbf81837ace779a337035617cb5a6b109c",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_survivor_above_max/09_handoff/postfreeze_replay.json",
+      "sha256": "3f0394d05a2aea33b318781bea100ee85b1fda56fc56acb06247123475935b33",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/03_output/research_product.json",
+      "sha256": "53a6dadba43dafc1f7d4903e897063f42a85d55078b300482ab7e42e53246439",
+      "size_bytes": 2438
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/08_manifest/manifest.json",
+      "sha256": "400b6f8e72afde7b5bc4e710d3648efd29a5f605375d621397279c1b05cd0927",
+      "size_bytes": 1976
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/08_manifest/manifest.sha256",
+      "sha256": "b9747873e5b89bf8d673e3c7a46290312e92fb646cb734698f2bc10ed0089f38",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/09_handoff/postfreeze_replay.json",
+      "sha256": "3fc99bfe89ad624eacb666fdeff61977b9517d0f32a50d6a1d09f218b2f04dd1",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_symlink_or_nonregular/mutation_recipe.json",
+      "sha256": "eb69c5b7b0da8997559fa3470db4ba54b04190cee9caf4dcedd87a87c10d1de5",
+      "size_bytes": 255
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/03_output/research_product.json",
+      "sha256": "53a6dadba43dafc1f7d4903e897063f42a85d55078b300482ab7e42e53246439",
+      "size_bytes": 2438
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/08_manifest/manifest.json",
+      "sha256": "2c45896014ab7488b09240b5b066590672668ab6ab7b12d7ca6128290b7ebc85",
+      "size_bytes": 1989
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/08_manifest/manifest.sha256",
+      "sha256": "f6ccb33b059dc6271a12e730674d6cdc5f82cb20bdc6f120c2dd129232bfce43",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/09_handoff/checkpoint_ledger.json",
+      "sha256": "d11653ddb4aeddd07a487e60035323898a879c3176c0b4f59b8d5d4963c8028c",
+      "size_bytes": 1055
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_unfinished_checkpoint/09_handoff/postfreeze_replay.json",
+      "sha256": "b80c64cbdcaaffa2c8f244c93ea961b83ab227e0378e80e0c43d2faa51687514",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/03_output/research_product.json",
+      "sha256": "bff48917b25b9b0324164b3e6566fbe663592c0eccbb1f86a0d4dfa340b841ef",
+      "size_bytes": 2322
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/08_manifest/manifest.json",
+      "sha256": "2c8b40f08e4f61bd7d4de85196b283592b6b95395bdda610d991b42dc9ed7085",
+      "size_bytes": 1995
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/08_manifest/manifest.sha256",
+      "sha256": "023015a8bddc8a0260474a34e7cb52ae81338798fc199844747411e7c476421c",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/negative_wrong_falsifier_cardinality/09_handoff/postfreeze_replay.json",
+      "sha256": "7c262eb13c750b46561cf557d0bb1873eace28e417c1d0f2209ed7c51f3099db",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/00_input/input_identity_replay.json",
+      "sha256": "5def219018568d44478483b29462c15233259225bd45897ecdeb4e65d8bc449e",
+      "size_bytes": 195
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/00_input/visibility_ledger.json",
+      "sha256": "d6d1e72292b8cb57b28108a203821fae0749a1e1f8d128ce87c32aa70be074c1",
+      "size_bytes": 203
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/01_contract/role_control.md",
+      "sha256": "82b281882361d3729e1bd7377980e9ac10174ce469facc71357c89c4b42b85bf",
+      "size_bytes": 63
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/01_contract/target_card_identity.json",
+      "sha256": "cc85a401b6f67a0f2f66162db991301222eb37d6bc5fe4a74e1ab6ce771aaf37",
+      "size_bytes": 193
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/03_output/obstruction_ledger.json",
+      "sha256": "b696da93265f2e5c50a31a750cc58cc98db4358650fd7f21feaecc6204b586a7",
+      "size_bytes": 191
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/03_output/rejected_route_ledger.json",
+      "sha256": "e1ae7095b391fb53660809619432213d0d138c7c1c28aca018b9a2aff14c4a54",
+      "size_bytes": 200
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/03_output/research_product.json",
+      "sha256": "53a6dadba43dafc1f7d4903e897063f42a85d55078b300482ab7e42e53246439",
+      "size_bytes": 2438
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/03_output/research_product.md",
+      "sha256": "3404f3cd8caca1a32897dfa66a0dfa8d433c34e2f34cb4fe972f3626cc6300d6",
+      "size_bytes": 479
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/08_manifest/manifest.json",
+      "sha256": "400b6f8e72afde7b5bc4e710d3648efd29a5f605375d621397279c1b05cd0927",
+      "size_bytes": 1976
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/08_manifest/manifest.sha256",
+      "sha256": "b9747873e5b89bf8d673e3c7a46290312e92fb646cb734698f2bc10ed0089f38",
+      "size_bytes": 80
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    },
+    {
+      "mode_octal": "0444",
+      "path": "03_fixtures/positive_complete/09_handoff/postfreeze_replay.json",
+      "sha256": "3fc99bfe89ad624eacb666fdeff61977b9517d0f32a50d6a1d09f218b2f04dd1",
+      "size_bytes": 432
+    },
+    {
+      "mode_octal": "0644",
+      "path": "04_output/artifact_budget_evaluation.json",
+      "sha256": "204a9e95e755379c257260e95c51f33013499e3f960775e7f892308966e68e0f",
+      "size_bytes": 390
+    },
+    {
+      "mode_octal": "0644",
+      "path": "04_output/fixture_test_matrix.json",
+      "sha256": "d669ec0b713d64d5252afd74ba410d89354601a7ee50652117217f4c16b46bff",
+      "size_bytes": 5454
+    },
+    {
+      "mode_octal": "0644",
+      "path": "04_output/qualification_result.json",
+      "sha256": "2a4ca0d7608584d86f4babbad691f2b317fb095e775a1576f9b7714dc146e2d0",
+      "size_bytes": 699
+    },
+    {
+      "mode_octal": "0644",
+      "path": "04_output/ready_v4_publication_inputs.json",
+      "sha256": "5c1ecbc42b99ce03160c294a62107c957b16b02ee66f828f3918a075c51853cf",
+      "size_bytes": 1000
+    },
+    {
+      "mode_octal": "0644",
+      "path": "04_output/validator_identity.json",
+      "sha256": "814f9c08d3f0b030c2367d1b81f973d0a18160d61043bd4e30f65b588c009485",
+      "size_bytes": 38617
+    },
+    {
+      "mode_octal": "0644",
+      "path": "05_tests/commands.jsonl",
+      "sha256": "bbe193eebd13501dcca2e682fe1435c86d7a55bea685e38b97ee21c732db64b0",
+      "size_bytes": 10472
+    },
+    {
+      "mode_octal": "0644",
+      "path": "05_tests/premanifest_validation.json",
+      "sha256": "4c6bfd71d24bae05074bf69b16f42f68678bbdc4508eb57a2576673ca0e79209",
+      "size_bytes": 2701
+    },
+    {
+      "mode_octal": "0644",
+      "path": "05_tests/test_execution_identity.json",
+      "sha256": "a41d244057fcbfb1a47de0f270c5e51a0dabb4c231efe960a51fa09e16094073",
+      "size_bytes": 405
+    },
+    {
+      "mode_octal": "0644",
+      "path": "05_tests/test_stderr.txt",
+      "sha256": "9589b5372453805669b365784508a203dd9b63880d2d3ad1cc39ff255cb82c81",
+      "size_bytes": 603
+    },
+    {
+      "mode_octal": "0644",
+      "path": "05_tests/test_stdout.txt",
+      "sha256": "a88784d6a2a64417fcddf152d7b9f0ade6fd206fef83764605fa576e5007a986",
+      "size_bytes": 3385
+    },
+    {
+      "mode_octal": "0644",
+      "path": "06_environment/containment_replay.json",
+      "sha256": "90794997a777dcb793ed6b339f1098083cf96c40d74acdd4e02c003483a9852f",
+      "size_bytes": 509
+    },
+    {
+      "mode_octal": "0644",
+      "path": "06_environment/filesystem_capability.json",
+      "sha256": "837bb3511414eb27c3736025e19f38b3f7469b0a9b104c1c2442f492d1e25640",
+      "size_bytes": 298
+    },
+    {
+      "mode_octal": "0644",
+      "path": "06_environment/runtime_identity.json",
+      "sha256": "8c367d0ba8cee1d07411df28ba8a3f305db28c344cdbbd202d7e12c3f810dac7",
+      "size_bytes": 345
+    },
+    {
+      "mode_octal": "0644",
+      "path": "06_environment/secret_scan_report.json",
+      "sha256": "41076c239935888712796c73d7c9d32fa6d720604ab2265a8ba1aff9c1707e93",
+      "size_bytes": 119
+    },
+    {
+      "mode_octal": "0644",
+      "path": "09_handoff/artifact_capacity_qualification_handoff.json",
+      "sha256": "9e77eb5acc7f37af7d0b401e77d9a267d01d912bebcbe46a7bbfea7d32ea6f2e",
+      "size_bytes": 1238
+    },
+    {
+      "mode_octal": "0644",
+      "path": "09_handoff/open_limitations.md",
+      "sha256": "12a68274ecfd7878b81c1cee0d77dcd1ff4b30b28e2b0a36a612cf90560a5e3c",
+      "size_bytes": 250
+    }
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "sidecar binds manifest"
+    }
+  ],
+  "file_count": 176,
+  "mathematical_claim": "none; F1-X, F1 and R remain open",
+  "path_basis": "relative to canonical run",
+  "provider_token_capacity_measured": false,
+  "run_id": "20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03",
+  "schema_version": "collatz-p0-artifact-capacity-run-manifest/v1",
+  "task_id": "t_dda60f41",
+  "total_entry_bytes": 8620778,
+  "verdict_marker": "P0_P1_WORKER_ARTIFACT_CAPACITY_NO_GO"
+}

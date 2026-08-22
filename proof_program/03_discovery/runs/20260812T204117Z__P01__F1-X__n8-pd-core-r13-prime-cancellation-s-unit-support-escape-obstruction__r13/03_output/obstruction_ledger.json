@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "detail": "Pre-output support permits genuine new output primes; post-output support captures them and makes outside-support escape impossible by definition.",
+      "id": "OBSX-R13-SUPPORT-CAPTURE-ESCAPE-DICHOTOMY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "In the 16k+11 prefix, k=ell-1 yields arbitrary odd ell in q_2 outside support of 6q_1c_1, so local affine data do not imply causal support closure.",
+      "id": "OBSX-R13-SYMBOLIC-UNBOUNDED-NEW-PRIME",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The exact cyclic weighted c identity is an S_C-unit relation only because S_C contains every prime of every retained c-term.",
+      "id": "OBSX-R13-GLOBAL-C-IDENTITY-SUPPORT-CAPTIVE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "A primitive divisor is outside earlier sequence support but inside the current term; this does not contradict support that includes the current source term.",
+      "id": "OBSX-R13-PRIMITIVE-DIRECTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For d=2^A-3^p with gcd(A,p)=1, no common exponent n>1 is available for the proposed primitive-divisor sequence application.",
+      "id": "OBSX-R13-GCD-ONE-NO-ZSIGMONDY-INDEX",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 2^N-1 family shows unbounded genuine support growth is compatible with valid long prefixes, so escape alone is not an obstruction.",
+      "id": "OBSX-R13-ALL-ONES-GROWTH-NOT-CLOSURE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Fixed-S nondegenerate S-unit finiteness neither forces an outside prime nor contradicts one solution; source-dependent S and coefficients destroy uniform leverage.",
+      "id": "OBSX-R13-S-UNIT-FINITENESS-NOT-ESCAPE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rational (1,2,2) and (1,1,3) rotations preserve vanishing equations while support/orientation changes, defeating automatic integer and tag essentiality.",
+      "id": "OBSX-R13-RATIONAL-REROOT-SUPPORT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 47 prefix has nineteen pre-output-new-prime steps, while its complete union support captures all factors; the trace is a non-return diagnostic.",
+      "id": "OBSX-R13-47-CAUSAL-ESCAPES",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Starts 7 and 23 collide under their common short support data but diverge later; full source retention repairs decoding without an escape theorem.",
+      "id": "OBSX-R13-LOSSLESS-OR-COLLISION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Terminal/proper-power/zero and degenerate-subsums are outside ordinary S-unit theorem hypotheses and cannot be repaired by convention.",
+      "id": "OBSX-R13-ZERO-DEGENERATE-EXCEPTIONS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No support object replays all affine transitions, integrality, positivity, original minimum, target types, and a well-founded smaller-target decoder.",
+      "id": "OBSX-R13-NO-TARGET-SIMULATION",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

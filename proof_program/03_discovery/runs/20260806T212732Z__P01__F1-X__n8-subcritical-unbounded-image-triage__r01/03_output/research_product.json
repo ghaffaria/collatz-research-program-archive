@@ -1,0 +1,285 @@
+{
+  "assumptions": [
+    "Raw C and terminalized odd-only conventions are exactly those in the launch prompt.",
+    "The six fixed P7 AUDIT_PASS statuses are imported only at their exact local scopes and hashes.",
+    "All valuations a_j are positive integers before terminality; all-stage nonterminality is an independent predicate.",
+    "Classical exhaustive dichotomy: an infinite valuation word is eventually periodic or is not eventually periodic.",
+    "Exact integer and rational arithmetic is used in displayed identities; finite computations are falsification only."
+  ],
+  "bridge_deficits": [
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY: exclude every positive word w with p>=1, block data A,B, 2^A>3^p, 3^p*2^A<=10^p, and x=B/(2^A-3^p) an odd integer >1 that realizes w exactly and stays nonterminal through the block.",
+    "OBL-N8-R01-APERIODIC-IMAGE: exclude one fixed scoped positive odd start with an infinite nonterminal exact non-eventually-periodic valuation word, unbounded E, and the exact inequality at every j.",
+    "No finite bound on p, finite-state reduction, periodicity theorem, or certificate-producing finite reduction is available; bounded enumeration cannot close either obligation."
+  ],
+  "bridge_lemmas": [
+    "BL-N8-R01-01 (LEM-C, author-side candidate-complete): for U_j=max{e>=0:3^j*2^(j+e)<=10^j}, the exact all-j inequality is equivalent to E_j<=U_j for every j; U_(j+1)-U_j is 0 or 1.",
+    "BL-N8-R01-02 (LEM-C, author-side candidate-complete): an eventually periodic exact valuation tail of any fixed positive N8 witness yields a period word of length p with block data A,B, a positive odd nonterminal integer tail state x=B/(2^A-3^p)>1, exact period valuations, and 3^p*2^A<=10^p.",
+    "BL-N8-R01-03 (LEM-C, author-side candidate-complete connection): BL-N8-R01-02 together with OBL-N8-R01-PERIODIC-DIVISIBILITY and OBL-N8-R01-APERIODIC-IMAGE implies N8 by the exhaustive eventual-periodic/non-eventually-periodic dichotomy; restriction to every scoped 16q+r lift is explicit."
+  ],
+  "claim_statuses": {
+    "BL-N8-R01-01": "LEM-C candidate-complete author-side",
+    "BL-N8-R01-02": "LEM-C candidate-complete author-side; symbolic survivor bridge",
+    "BL-N8-R01-03": "LEM-C candidate-complete author-side connection",
+    "F1": "open",
+    "F1-X": "open",
+    "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION": "imported externally-audited AUDIT_PASS; not a dependency of the survivor reduction",
+    "N6_TO_N7_MINIMAL_FIXED_START_EDGE": "imported externally-audited AUDIT_PASS",
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "OBL open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "OBL open",
+    "R": "open",
+    "R01-PERIODIC-APERIODIC-TAIL-SPLIT": "HYP/LEM-C survivor at discovery-only status",
+    "R02-C1-through-R02-C4": "imported externally-audited AUDIT_PASS at frozen scopes"
+  },
+  "excluded_scope": [
+    "N4 all-lifts domain coverage as a downstream checkpoint bridge, N2, N3, F1-X-to-F1 coverage, and F0.",
+    "P2, P3, compilation, solver or Lean pipelines, certificate verification, independent audit execution, readiness, integration, external review, and release.",
+    "Average, density, probability, genericity, bounded computation, uniform checkpoint index, globally bounded renewal blocks, and minimum-representative reasoning."
+  ],
+  "falsifiers": [
+    {
+      "id": "FIXED-VS-VARYING",
+      "predicate": "Reject any inference from the compatible prefixes of starts 2^N-1, with N varying, to one fixed infinite positive trajectory.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "POSITIVE-IMAGE",
+      "predicate": "Reject ambient compatible-word or inverse-limit arguments that do not exclude the all-ones point -1 in Z_2 and do not give a non-circular fixed-positive image theorem.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-SCOPE",
+      "predicate": "Reject pure congruence for (4,2) and stabilization for (4,2,2,...) unless all-stage nonterminality is separately preserved and endpoint m_j=1 remains allowed.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-NOT-RATE",
+      "predicate": "Reject any implication from unbounded E alone to checkpoint activation using the periodic abstract word (1,1,3)^infinity, whose block ratio is 108/125 and 2-adic value is 19/5.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ALL-J-INEQUALITY",
+      "predicate": "Reject block-average, limsup, density, or subsequence replacements for the inequality at every j; the rotation (3,1,1)^infinity has block ratio 108/125 but violates the j=1 and j=2 prefix inequalities.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "LIFT-COMPLETENESS",
+      "predicate": "Reject minimum representatives and one-successor residue quotients; starts 7 and 23 share 7 modulo 16 but have valuation prefixes (1,1,2,3) and (1,1,5).",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "NON-CIRCULARITY-AND-ROUNDTRIP",
+      "predicate": "Reject the carry-nonquiescence conclusion when it is only N8 rewritten through eventual cylinder-carry zero, and reject any loss of start, valuation timing, affine offset, terminal mask, excess, or exact inequality.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TARGET-BOUNDARY",
+      "predicate": "Reject any route that absorbs candidate correctness, positive image, N8 implication, N4, N2, N3, F1-X-to-F1 coverage, F0, F1, or R into one hidden edge.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "The survivor is an exact candidate reduction, not an exclusion of either branch.",
+    "The periodic branch has unbounded period p and no finite reduction or replayable certificate theorem.",
+    "The aperiodic branch remains a substantial fixed-positive image obligation and may contain the full nonperiodic difficulty.",
+    "The bounded searches over starts and periods are not universal evidence and are not included as a certificate artifact."
+  ],
+  "nonclaims": [
+    "No claim that N8, checkpoint totality, F1-X, F1, R, or the Collatz conjecture is established.",
+    "No claim that a positive nonterminal periodic tail is impossible beyond the stated open obligation.",
+    "No claim that eventual periodicity covers all exact valuation words.",
+    "No claim that validator acceptance, hash agreement, finite enumeration, or agent judgment is mathematical correctness evidence."
+  ],
+  "open_obligations": [
+    "Independent symbolic audit of BL-N8-R01-02 and BL-N8-R01-03 at exact domains, including the 2-adic periodic-tail identity and the block-average consequence of the all-j inequality.",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY.",
+    "OBL-N8-R01-APERIODIC-IMAGE.",
+    "N8, N4, N1, N2, N3, F1-X, F1, F0, R, and root release remain open."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "N6-NEW-UNBOUNDED-STATE-INVARIANT"
+        ],
+        "semantics": "implication; imported fixed positive odd local edge only",
+        "to": "N7-BOUNDED-EXCESS-EXCLUSION"
+      },
+      {
+        "from": [
+          "hypothetical N8 counterexample",
+          "BL-N8-R01-02"
+        ],
+        "semantics": "OR case split by eventual periodicity; original fixed start and terminal mask retained",
+        "to": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY branch",
+          "OBL-N8-R01-APERIODIC-IMAGE branch"
+        ]
+      },
+      {
+        "from": [
+          "BL-N8-R01-02",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "semantics": "AND implication by contradiction; candidate connection only",
+        "to": "N8-SUBCRITICAL-UNBOUNDED-IMAGE"
+      },
+      {
+        "from": [
+          "N7-BOUNDED-EXCESS-EXCLUSION",
+          "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "semantics": "AND implication; conditional edge only",
+        "to": "N1-CHECKPOINT-TOTALITY"
+      },
+      {
+        "from": [
+          "N1-CHECKPOINT-TOTALITY",
+          "N2-CHECKPOINT-TO-ODD-DESCENT",
+          "N3-ODD-TO-RAW-SIMULATION",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "semantics": "AND implication; open/unaudited dependencies remain",
+        "to": "F1-X"
+      },
+      {
+        "from": [
+          "F1-X",
+          "F1-X-to-F1 coverage"
+        ],
+        "semantics": "AND implication; coverage open",
+        "to": "F1"
+      },
+      {
+        "from": [
+          "F0",
+          "F1",
+          "strong-induction termination bridge"
+        ],
+        "semantics": "AND implication on route F; downstream edges open",
+        "to": "R"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "P7-R02-C1-C4",
+        "statement": "Four frozen local exact-cylinder, terminal-mask, diagonal-stabilization, and infinite-terminalized-image predicates.",
+        "status": "externally-audited AUDIT_PASS at exact local scopes only"
+      },
+      {
+        "id": "N6-NEW-UNBOUNDED-STATE-INVARIANT",
+        "statement": "Every fixed positive odd start either reaches terminal state 1 or has unbounded E.",
+        "status": "externally-audited AUDIT_PASS at fixed-positive-odd scope"
+      },
+      {
+        "id": "N7-BOUNDED-EXCESS-EXCLUSION",
+        "statement": "No fixed positive odd infinite nonterminal exact itinerary has bounded E.",
+        "status": "valid local result imported from minimal N6=>N7 audit edge"
+      },
+      {
+        "id": "BL-N8-R01-01",
+        "statement": "Exact integer prefix-budget equivalence for every j.",
+        "status": "candidate-complete author-side; not independently audited"
+      },
+      {
+        "id": "BL-N8-R01-02",
+        "statement": "Eventually periodic N8 witness compiles to the finite Diophantine periodic-tail tuple.",
+        "status": "candidate-complete author-side; survivor bridge; not independently audited"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "statement": "No nonterminal positive odd integer periodic tail satisfies the exact word and block-subcritical tuple.",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "statement": "No fixed scoped positive odd aperiodic N8 witness exists.",
+        "status": "open"
+      },
+      {
+        "id": "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+        "statement": "No scoped fixed positive odd integer has an infinite nonterminal exact itinerary with unbounded E and 3^j*2^(j+E_j)<=10^j for every j>=1.",
+        "status": "open decisive cut"
+      },
+      {
+        "id": "N4-SCOPED-DOMAIN-COVERAGE",
+        "statement": "All required 16q+r lifts are covered by the checkpoint route.",
+        "status": "open and separate"
+      },
+      {
+        "id": "N1-CHECKPOINT-TOTALITY",
+        "statement": "Every scoped start reaches terminal 1 or activates the strict checkpoint.",
+        "status": "open"
+      },
+      {
+        "id": "N2-CHECKPOINT-TO-ODD-DESCENT",
+        "statement": "Checkpoint activation implies odd-only descent.",
+        "status": "open/unaudited dependency"
+      },
+      {
+        "id": "N3-ODD-TO-RAW-SIMULATION",
+        "statement": "Odd-only steps simulate exact raw-map indices.",
+        "status": "open/unaudited dependency"
+      },
+      {
+        "id": "F1-X",
+        "statement": "Every n>1 in residues 7,11,15 modulo 16 has raw first descent.",
+        "status": "open"
+      },
+      {
+        "id": "F1",
+        "statement": "Universal first descent reduction beyond F1-X.",
+        "status": "open"
+      },
+      {
+        "id": "F0",
+        "statement": "Exact terminalized odd-only/raw map equivalence.",
+        "status": "open"
+      },
+      {
+        "id": "R",
+        "statement": "Every positive integer reaches 1 under raw C.",
+        "status": "open"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "Exact prefix budget U_j=max{e>=0:3^j*2^(j+e)<=10^j}; all-j subcriticality becomes E_j<=U_j at every j. Exact but image-blind; the only target connection found is N8 restated on budget words.",
+      "id": "R01-BEATTY-BUDGET-WORD",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Compatible exact-cylinder residues r_(j+1)=r_j+c_j*2^(A_j+1), with an exact unique extension-digit valuation recurrence. It computes carries exactly, but fixed-positive image is eventual carry zero and the required nonquiescence theorem is equivalent to the unresolved N8 image exclusion.",
+      "id": "R01-CYLINDER-EXTENSION-CARRY",
+      "status": "REJECTED"
+    },
+    {
+      "description": "The exact affine/real cocycle q_j=2^A_j*m_j/3^j and the checkpoint budget. It supplies identities but no pointwise well-founded order; (1,1,3)^infinity has unbounded E while remaining block-subcritical.",
+      "id": "R01-REAL-HEIGHT-RATE-COCYCLE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Compile a hypothetical fixed-start N8 witness by whether its exact valuation word is eventually periodic. The periodic branch becomes a finite Diophantine tail tuple x=B/(2^A-3^p), with 3^p*2^A<=10^p and exact nonterminal valuations; the complementary branch retains a strictly narrower non-eventually-periodic image obligation.",
+      "id": "R01-PERIODIC-APERIODIC-TAIL-SPLIT",
+      "status": "SURVIVOR"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [
+    "R01-PERIODIC-APERIODIC-TAIL-SPLIT"
+  ],
+  "zero_survivor_branch": {
+    "next_action": "If independent review rejects BL-N8-R01-02 or finds that the split buys no strict advantage, preserve all four routes and return the unchanged exact N8 cut to a sibling obstruction-first discovery lineage.",
+    "valid": true
+  }
+}

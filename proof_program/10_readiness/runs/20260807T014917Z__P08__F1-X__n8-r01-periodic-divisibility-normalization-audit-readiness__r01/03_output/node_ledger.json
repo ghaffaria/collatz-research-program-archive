@@ -1,0 +1,2111 @@
+{
+  "added_node_ids": [
+    "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+    "BL-PD-R01-02-BUDGET-REDUNDANCY",
+    "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+    "BL-PD-R01-04-CANONICAL-EQUIVALENCE",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+  ],
+  "edge_is_separate_not_node": true,
+  "fixed_new_audit_statuses": {
+    "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP": "AUDIT_PASS",
+    "BL-PD-R01-02-BUDGET-REDUNDANCY": "AUDIT_PASS",
+    "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION": "AUDIT_PASS",
+    "BL-PD-R01-04-CANONICAL-EQUIVALENCE": "AUDIT_PASS"
+  },
+  "fixed_new_open_statuses": {
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY": "open"
+  },
+  "node_count": 50,
+  "nodes": [
+    {
+      "auditor_or_verifier_verdict": "No fixed report establishes R",
+      "blocker": "Every complete root route is open or has no candidate",
+      "dependencies": [
+        "ROUTE-F",
+        "ROUTE-E",
+        "ROUTE-D"
+      ],
+      "domain_and_quantifiers": "forall n in Z_{>0}; exists k>=0; raw map C",
+      "edge": "OR: any complete route may establish R",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        }
+      ],
+      "excluded_scope": [
+        "finite, density, average, local, or symbolic-only substitution"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "R-RAW-COLLATZ",
+      "open_predicates": [
+        "complete universal implication"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [],
+      "satisfied_predicates": [
+        "root statement and raw-map convention frozen"
+      ],
+      "scope": "forall n in Z_{>0}; exists k>=0; raw map C",
+      "state": "open",
+      "statement": "For every positive integer n there exists k>=0 such that C^k(n)=1, where C(n)=n/2 for even n and C(n)=3n+1 for odd n.",
+      "strongest_implication": "Exact root statement only",
+      "target_path_status": "ROOT OPEN"
+    },
+    {
+      "auditor_or_verifier_verdict": "Route architecture frozen; conjunction not closed",
+      "blocker": "F1 and bridge audits remain open",
+      "dependencies": [
+        "F0-MAP-EQUIVALENCE",
+        "F1-FIRST-DESCENT",
+        "F2-STRONG-INDUCTION"
+      ],
+      "domain_and_quantifiers": "all positive integers; route-level conjunction",
+      "edge": "AND implication to R",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        }
+      ],
+      "excluded_scope": [
+        "local descent only"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "conditional-theorem",
+      "node_id": "ROUTE-F",
+      "open_predicates": [
+        "F0",
+        "F1",
+        "F2"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "R-RAW-COLLATZ"
+      ],
+      "satisfied_predicates": [
+        "route semantics explicit"
+      ],
+      "scope": "all positive integers; route-level conjunction",
+      "state": "conditional",
+      "statement": "The first-descent route closes R when map equivalence, universal first descent, and strong induction all hold.",
+      "strongest_implication": "Conditional route to R",
+      "target_path_status": "LIVE OPEN ROUTE"
+    },
+    {
+      "auditor_or_verifier_verdict": "Required raw-map bridge named; no current independent audit imported",
+      "blocker": "Missing fixed implication/equivalence audit",
+      "dependencies": [],
+      "domain_and_quantifiers": "every positive start; terminalized odd-only map stopped at 1",
+      "edge": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        }
+      ],
+      "excluded_scope": [
+        "informal odd-only identification"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "F0-MAP-EQUIVALENCE",
+      "open_predicates": [
+        "exact step simulation and terminal equivalence"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROUTE-F"
+      ],
+      "satisfied_predicates": [],
+      "scope": "every positive start; terminalized odd-only map stopped at 1",
+      "state": "open",
+      "statement": "Reaching 1 under the terminalized odd-only map is equivalent to reaching 1 under raw C, with exact step simulation.",
+      "strongest_implication": "No established implication in this snapshot",
+      "target_path_status": "BOTTLENECK FRONTIER"
+    },
+    {
+      "auditor_or_verifier_verdict": "Universal first descent not established",
+      "blocker": "Scoped route and reduction are open",
+      "dependencies": [
+        "F1X-SCOPED-DESCENT",
+        "F1X-TO-F1-COVERAGE"
+      ],
+      "domain_and_quantifiers": "forall n>1; exists j>=1",
+      "edge": "AND reduction/coverage",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        }
+      ],
+      "excluded_scope": [
+        "three residue classes alone"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "F1-FIRST-DESCENT",
+      "open_predicates": [
+        "all-start descent"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROUTE-F"
+      ],
+      "satisfied_predicates": [],
+      "scope": "forall n>1; exists j>=1",
+      "state": "open",
+      "statement": "For every integer n>1 there exists j>=1 with the selected equivalent-map iterate below n.",
+      "strongest_implication": "No universal first descent",
+      "target_path_status": "BOTTLENECK FRONTIER"
+    },
+    {
+      "auditor_or_verifier_verdict": "Canonical bridge identified; no fixed independent audit imported",
+      "blocker": "Depends on open F1 and F0",
+      "dependencies": [
+        "F1-FIRST-DESCENT",
+        "F0-MAP-EQUIVALENCE"
+      ],
+      "domain_and_quantifiers": "all positive integers, assuming F1 and F0",
+      "edge": "AND implication",
+      "evidence": [],
+      "excluded_scope": [
+        "using descent without well-founded induction"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "conditional-theorem",
+      "node_id": "F2-STRONG-INDUCTION",
+      "open_predicates": [
+        "fixed audited proof of bridge"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROUTE-F"
+      ],
+      "satisfied_predicates": [
+        "well-founded induction architecture explicit"
+      ],
+      "scope": "all positive integers, assuming F1 and F0",
+      "state": "conditional",
+      "statement": "Universal first descent implies termination by strong induction, and F0 then gives R.",
+      "strongest_implication": "Conditional implication only",
+      "target_path_status": "DOWNSTREAM OPEN"
+    },
+    {
+      "auditor_or_verifier_verdict": "P7 explicitly leaves F1-X open",
+      "blocker": "N8 is earliest selected cut on active PIIS subroute; N4/N2/N3 remain later/open",
+      "dependencies": [
+        "N1-CHECKPOINT-TOTALITY",
+        "N2-CHECKPOINT-TO-ODD-DESCENT",
+        "N3-ODD-TO-RAW-SIMULATION",
+        "N4-SCOPED-DOMAIN-COVERAGE"
+      ],
+      "domain_and_quantifiers": "all lifts n=16q+r, q>=0, r in {7,11,15}",
+      "edge": "AND implication from N1,N2,N3,N4",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        },
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        }
+      ],
+      "excluded_scope": [
+        "minimum representatives",
+        "bounded horizons",
+        "collapsing lifts"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "F1X-SCOPED-DESCENT",
+      "open_predicates": [
+        "N1",
+        "N2 audit",
+        "N3 audit",
+        "N4"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "F1-FIRST-DESCENT"
+      ],
+      "satisfied_predicates": [
+        "exact scoped target and all lifts frozen"
+      ],
+      "scope": "all lifts n=16q+r, q>=0, r in {7,11,15}",
+      "state": "open",
+      "statement": "For every n>1 with n mod 16 in {7,11,15}, some raw iterate C^k(n) is below n.",
+      "strongest_implication": "Exact scoped target only",
+      "target_path_status": "LIVE OPEN ACTIVE ROUTE"
+    },
+    {
+      "auditor_or_verifier_verdict": "P7 leaves checkpoint totality open",
+      "blocker": "N8 leaves the unbounded-but-subcritical bad-image branch alive",
+      "dependencies": [
+        "N7-BOUNDED-EXCESS-EXCLUSION",
+        "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+        "N4-SCOPED-DOMAIN-COVERAGE"
+      ],
+      "domain_and_quantifiers": "all fixed n=16q+r>1, r in {7,11,15}; terminalized odd-only itinerary",
+      "edge": "AND implication",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        },
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        }
+      ],
+      "excluded_scope": [
+        "finite checks",
+        "unbounded E alone"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "N1-CHECKPOINT-TOTALITY",
+      "open_predicates": [
+        "N8",
+        "N4 scoped lift"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "F1X-SCOPED-DESCENT"
+      ],
+      "satisfied_predicates": [
+        "bounded-excess branch excluded by N7"
+      ],
+      "scope": "all fixed n=16q+r>1, r in {7,11,15}; terminalized odd-only itinerary",
+      "state": "open",
+      "statement": "For every scoped fixed positive odd n, some j>=1 has m_j=1 or 3^j*2^{A_j}>10^j.",
+      "strongest_implication": "N7 only; no checkpoint totality",
+      "target_path_status": "ACTIVE BOTTLENECK"
+    },
+    {
+      "auditor_or_verifier_verdict": "Inherited candidate only; not audited by fixed P7 r02 report",
+      "blocker": "Missing independent implication and inequality audit",
+      "dependencies": [],
+      "domain_and_quantifiers": "every scoped fixed positive odd n and qualifying checkpoint j",
+      "edge": "implication",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        },
+        {
+          "evidence_type": "author architecture, consumed only through P7 scope controls",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92",
+          "size_bytes": 21491,
+          "verdict": "not self-auditing"
+        }
+      ],
+      "excluded_scope": [
+        "treating checkpoint as equivalent to F1-X"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "proof-candidate-open-obligations",
+      "node_id": "N2-CHECKPOINT-TO-ODD-DESCENT",
+      "open_predicates": [
+        "exact proof and audit"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "F1X-SCOPED-DESCENT"
+      ],
+      "satisfied_predicates": [
+        "candidate inequality named"
+      ],
+      "scope": "every scoped fixed positive odd n and qualifying checkpoint j",
+      "state": "claimed",
+      "statement": "The checkpoint inequality or terminal event implies odd-only descent below the original scoped start.",
+      "strongest_implication": "Unaudited candidate implication",
+      "target_path_status": "BOTTLENECK FRONTIER"
+    },
+    {
+      "auditor_or_verifier_verdict": "Inherited candidate only; not audited by fixed P7 r02 report",
+      "blocker": "Missing fixed exact-index and terminal simulation audit",
+      "dependencies": [],
+      "domain_and_quantifiers": "every finite terminalized odd-only prefix before state 1",
+      "edge": "equivalence/simulation",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        },
+        {
+          "evidence_type": "author architecture, consumed only through P7 scope controls",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92",
+          "size_bytes": 21491,
+          "verdict": "not self-auditing"
+        }
+      ],
+      "excluded_scope": [
+        "off-by-one or post-terminal steps"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "proof-candidate-open-obligations",
+      "node_id": "N3-ODD-TO-RAW-SIMULATION",
+      "open_predicates": [
+        "independent simulation audit"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "F1X-SCOPED-DESCENT"
+      ],
+      "satisfied_predicates": [
+        "formula and target bridge frozen"
+      ],
+      "scope": "every finite terminalized odd-only prefix before state 1",
+      "state": "claimed",
+      "statement": "K_j=sum_{i<j}(1+a_i) gives C^{K_j}(n)=m_j and transfers odd-only descent to raw C.",
+      "strongest_implication": "Unaudited candidate simulation",
+      "target_path_status": "BOTTLENECK FRONTIER"
+    },
+    {
+      "auditor_or_verifier_verdict": "P7 tests scope preservation but does not establish downstream coverage theorem",
+      "blocker": "No audited universal model-to-all-lifts theorem",
+      "dependencies": [],
+      "domain_and_quantifiers": "all scoped residue lifts, no representative collapse",
+      "edge": "AND coverage/lifting obligation",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        }
+      ],
+      "excluded_scope": [
+        "checking only 7,11,15 representatives"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "N4-SCOPED-DOMAIN-COVERAGE",
+      "open_predicates": [
+        "target-path coverage/lifting"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "N1-CHECKPOINT-TOTALITY",
+        "F1X-SCOPED-DESCENT"
+      ],
+      "satisfied_predicates": [
+        "local C1-C4 quantify without collapsing fixed n"
+      ],
+      "scope": "all scoped residue lifts, no representative collapse",
+      "state": "open",
+      "statement": "The PIIS/checkpoint construction covers every lift 16q+r for q>=0 and r in {7,11,15}, preserving each fixed start.",
+      "strongest_implication": "Local scope discipline only",
+      "target_path_status": "BOTTLENECK FRONTIER AFTER N8"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "dependencies": [],
+      "domain_and_quantifiers": "forall finite positive words j>=1; forall positive integers n; totalized algebra",
+      "edge": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "terminalized meaning without mask",
+        "target descent"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "R02-C1-TOTALIZED-EXACT-CYLINDER",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "R02-C2-TERMINAL-FINITE-CYLINDER",
+        "N5A-N5B-TRANSLATION"
+      ],
+      "satisfied_predicates": [
+        "both directions",
+        "all intermediate valuations",
+        "exact finite-word algebra"
+      ],
+      "scope": "forall finite positive words j>=1; forall positive integers n; totalized algebra",
+      "state": "proved",
+      "statement": "For every positive finite word and positive n, n congruent to r_j mod M_j iff the totalized recurrence realizes all prescribed exact valuations with positive odd states.",
+      "strongest_implication": "Exact totalized finite-cylinder equivalence",
+      "target_path_status": "LOCAL SUPPORT ONLY"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "dependencies": [
+        "R02-C1-TOTALIZED-EXACT-CYLINDER"
+      ],
+      "domain_and_quantifiers": "forall finite positive words; positive odd starts; stop at first 1",
+      "edge": "AND/equivalence with explicit finite mask",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "valuation after endpoint",
+        "pure congruence as terminal semantics"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "R02-C2-TERMINAL-FINITE-CYLINDER",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "N5B-INFINITE-TERMINALIZED-IMAGE"
+      ],
+      "satisfied_predicates": [
+        "mask exactly k<j",
+        "endpoint 1 allowed"
+      ],
+      "scope": "forall finite positive words; positive odd starts; stop at first 1",
+      "state": "proved",
+      "statement": "Genuine terminalized length-j prefixes are exactly the C1 congruence class with tilde m_k!=1 for 0<=k<j; endpoint j may be 1.",
+      "strongest_implication": "Exact local terminalized finite-prefix set",
+      "target_path_status": "LOCAL SUPPORT ONLY"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "dependencies": [
+        "R02-C1-TOTALIZED-EXACT-CYLINDER"
+      ],
+      "domain_and_quantifiers": "every compatible cofinal infinite chain; every fixed positive integer n",
+      "edge": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "terminal conclusion",
+        "positive realizability without stabilization"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "R02-C3-DIAGONAL-STABILIZATION",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "N5A-Z2-DIAGONAL-MEMBERSHIP",
+        "N5A-N5B-TRANSLATION"
+      ],
+      "satisfied_predicates": [
+        "nesting",
+        "cofinality",
+        "oddness",
+        "both stabilization directions"
+      ],
+      "scope": "every compatible cofinal infinite chain; every fixed positive integer n",
+      "state": "proved",
+      "statement": "A compatible cofinal cylinder chain defines x in Z_2, and x is fixed positive n iff least residues eventually equal n.",
+      "strongest_implication": "Pure Z_2 diagonal-membership criterion",
+      "target_path_status": "LOCAL SUPPORT ONLY"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "dependencies": [
+        "R02-C1-TOTALIZED-EXACT-CYLINDER",
+        "R02-C3-DIAGONAL-STABILIZATION",
+        "ALL-STAGE-NONTERMINAL-MASK"
+      ],
+      "domain_and_quantifiers": "every compatible chain and fixed positive odd n",
+      "edge": "AND/equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "stabilization alone",
+        "checkpoint rate"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "R02-C4-INFINITE-TERMINALIZED-IMAGE",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "N5B-INFINITE-TERMINALIZED-IMAGE",
+        "N5A-N5B-TRANSLATION"
+      ],
+      "satisfied_predicates": [
+        "both directions",
+        "independent all-stage mask"
+      ],
+      "scope": "every compatible chain and fixed positive odd n",
+      "state": "proved",
+      "statement": "Eventual stabilization at fixed positive odd n together with all-stage nonterminality iff n generates the infinite terminalized exact word.",
+      "strongest_implication": "Exact local infinite terminalized-image criterion",
+      "target_path_status": "LOCAL SUPPORT ONLY"
+    },
+    {
+      "auditor_or_verifier_verdict": "Required and scope-audited as an explicit conjunct",
+      "blocker": null,
+      "dependencies": [],
+      "domain_and_quantifiers": "one fixed positive odd n and an infinite totalized chain",
+      "edge": "AND predicate",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "chain (4,2,2,...) at n=5"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "ALL-STAGE-NONTERMINAL-MASK",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "R02-C4-INFINITE-TERMINALIZED-IMAGE",
+        "N5A-N5B-TRANSLATION"
+      ],
+      "satisfied_predicates": [
+        "not inferred from stabilization"
+      ],
+      "scope": "one fixed positive odd n and an infinite totalized chain",
+      "state": "proved",
+      "statement": "tilde m_k(n)!=1 for every k>=0 is an explicit independent condition when infinite terminalized semantics are asserted.",
+      "strongest_implication": "Semantic guard only",
+      "target_path_status": "LOCAL SUPPORT ONLY"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS through R02-C3 at exact scope",
+      "blocker": null,
+      "dependencies": [
+        "R02-C3-DIAGONAL-STABILIZATION"
+      ],
+      "domain_and_quantifiers": "compatible cofinal chain; one fixed positive odd n",
+      "edge": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "all-stage nonterminality"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "N5A-Z2-DIAGONAL-MEMBERSHIP",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "N5A-N5B-TRANSLATION"
+      ],
+      "satisfied_predicates": [
+        "pure membership criterion"
+      ],
+      "scope": "compatible cofinal chain; one fixed positive odd n",
+      "state": "proved",
+      "statement": "The compatible cofinal chain's inverse-limit point is the diagonal image of one fixed positive odd n, witnessed by eventual residue stabilization.",
+      "strongest_implication": "Fixed-positive diagonal membership only",
+      "target_path_status": "INDEPENDENT LOCAL TRANSLATION BRANCH"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS through R02-C4 at exact scope",
+      "blocker": null,
+      "dependencies": [
+        "R02-C4-INFINITE-TERMINALIZED-IMAGE"
+      ],
+      "domain_and_quantifiers": "compatible cofinal chain; one fixed positive odd n; all-stage mask",
+      "edge": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "N8 rate conclusion"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "N5B-INFINITE-TERMINALIZED-IMAGE",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "N5A-N5B-TRANSLATION"
+      ],
+      "satisfied_predicates": [
+        "exact terminalized membership criterion"
+      ],
+      "scope": "compatible cofinal chain; one fixed positive odd n; all-stage mask",
+      "state": "proved",
+      "statement": "One fixed positive odd n generates the infinite terminalized exact word.",
+      "strongest_implication": "Infinite terminalized-word membership criterion only",
+      "target_path_status": "INDEPENDENT LOCAL TRANSLATION BRANCH"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "dependencies": [
+        "N5A-Z2-DIAGONAL-MEMBERSHIP",
+        "ALL-STAGE-NONTERMINAL-MASK",
+        "R02-C1-TOTALIZED-EXACT-CYLINDER",
+        "N5B-INFINITE-TERMINALIZED-IMAGE"
+      ],
+      "domain_and_quantifiers": "every compatible cofinal chain and one fixed positive odd n",
+      "edge": "equivalence; separate from N6=>N7",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "dependency on N6",
+        "target lift"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "N5A-N5B-TRANSLATION",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [],
+      "satisfied_predicates": [
+        "dependency typing",
+        "fixed-n translation"
+      ],
+      "scope": "every compatible cofinal chain and one fixed positive odd n",
+      "state": "proved",
+      "statement": "N5A plus all-stage nonterminality plus C1 is equivalent to N5B, under compatibility, cofinality, and fixed positive odd n.",
+      "strongest_implication": "Exact abstract-chain translation; deletion leaves N6=>N7 unchanged",
+      "target_path_status": "NOT ON MINIMAL N6=>N7 EDGE"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS imported and preserved by P7 r02",
+      "blocker": null,
+      "dependencies": [],
+      "domain_and_quantifiers": "forall fixed positive odd n; terminalized odd-only itinerary",
+      "edge": "implication",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "checkpoint rate",
+        "even starts"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "N6-UNBOUNDED-STATE-INVARIANT",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "N7-BOUNDED-EXCESS-EXCLUSION"
+      ],
+      "satisfied_predicates": [
+        "fixed-start terminal-or-unbounded-E dichotomy"
+      ],
+      "scope": "forall fixed positive odd n; terminalized odd-only itinerary",
+      "state": "proved",
+      "statement": "Every fixed positive odd start either reaches terminal state 1 or has E_j=A_j-j unbounded.",
+      "strongest_implication": "Excludes bounded-E infinite nonterminal itineraries",
+      "target_path_status": "LIVE LOCAL PREDECESSOR"
+    },
+    {
+      "auditor_or_verifier_verdict": "N6_TO_N7_MINIMAL_FIXED_START_EDGE = AUDIT_PASS",
+      "blocker": null,
+      "dependencies": [
+        "N6-UNBOUNDED-STATE-INVARIANT"
+      ],
+      "domain_and_quantifiers": "forall fixed positive odd n",
+      "edge": "direct implication; minimal dependency",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "unbounded-but-subcritical branch",
+        "even starts"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "N7-BOUNDED-EXCESS-EXCLUSION",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "N1-CHECKPOINT-TOTALITY"
+      ],
+      "satisfied_predicates": [
+        "bounded-excess bad-image branch excluded",
+        "dependency deletion of N5"
+      ],
+      "scope": "forall fixed positive odd n",
+      "state": "proved",
+      "statement": "No fixed positive odd start has an infinite nonterminal exact itinerary with bounded E_j.",
+      "strongest_implication": "Strongest target-adjacent surviving local result",
+      "target_path_status": "CLOSED LOCAL NODE; TARGET PATH STILL OPEN"
+    },
+    {
+      "auditor_or_verifier_verdict": "Explicitly unaudited and open in fixed P7 report",
+      "blocker": "No rate/separator mechanism; periodic (1,1,3)^infinity blocks abstract unbounded-E promotion",
+      "dependencies": [],
+      "domain_and_quantifiers": "all scoped fixed positive odd n, including every 16q+r lift for r in {7,11,15}",
+      "edge": "required AND conjunct with N7 and N4",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit findings",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/findings.json",
+          "sha256": "3a12a9700afd5b83d26ee32b70b968c8f028a637f1bdd8ecbe2f941d4e2a587e",
+          "size_bytes": 2740,
+          "verdict": "no P0-P3 defect in six local predicates"
+        }
+      ],
+      "excluded_scope": [
+        "finite horizons",
+        "abstract chain without fixed-positive realizability",
+        "assuming unbounded E implies rate"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+      "open_predicates": [
+        "universal exclusion at fixed-positive realizability and all scoped lifts"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "N1-CHECKPOINT-TOTALITY"
+      ],
+      "satisfied_predicates": [],
+      "scope": "all scoped fixed positive odd n, including every 16q+r lift for r in {7,11,15}",
+      "state": "open",
+      "statement": "No scoped fixed positive odd integer has an infinite nonterminal exact itinerary with E_j unbounded and 3^j*2^(j+E_j)<=10^j for every j.",
+      "strongest_implication": "No N8 implication; N7 remains strongest survivor",
+      "target_path_status": "DECISIVE OPEN CUT"
+    },
+    {
+      "auditor_or_verifier_verdict": "No fixed coverage theorem imported",
+      "blocker": "Complementary classes and reduction not fixed/audited here",
+      "dependencies": [
+        "F1X-SCOPED-DESCENT"
+      ],
+      "domain_and_quantifiers": "all positive integers outside and inside residues {7,11,15} mod 16",
+      "edge": "coverage/reduction implication",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        }
+      ],
+      "excluded_scope": [
+        "assuming three residues exhaust all starts"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "F1X-TO-F1-COVERAGE",
+      "open_predicates": [
+        "universal reduction"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "F1-FIRST-DESCENT"
+      ],
+      "satisfied_predicates": [
+        "scoped branch explicit"
+      ],
+      "scope": "all positive integers outside and inside residues {7,11,15} mod 16",
+      "state": "open",
+      "statement": "Combine F1-X with exact treatment of all remaining positive starts to obtain universal F1.",
+      "strongest_implication": "No universal F1",
+      "target_path_status": "DOWNSTREAM BOTTLENECK"
+    },
+    {
+      "auditor_or_verifier_verdict": "Canonical complete route; portfolio supplies no closing evidence",
+      "blocker": "E1 and E2 open",
+      "dependencies": [
+        "E0-FAILURE-MODE-EXHAUSTION",
+        "E1-NO-NONTRIVIAL-CYCLE",
+        "E2-NO-UNBOUNDED-NONPERIODIC"
+      ],
+      "domain_and_quantifiers": "all positive raw-C orbits",
+      "edge": "AND route",
+      "evidence": [],
+      "excluded_scope": [
+        "cycle exclusion alone"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "ROUTE-E",
+      "open_predicates": [
+        "cycle exclusion",
+        "unbounded-orbit exclusion"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "R-RAW-COLLATZ"
+      ],
+      "satisfied_predicates": [
+        "route semantics explicit"
+      ],
+      "scope": "all positive raw-C orbits",
+      "state": "open",
+      "statement": "Every putative counterexample is eventually a nontrivial cycle or has an unbounded nonperiodic orbit; excluding both closes R.",
+      "strongest_implication": "No theorem beyond route decomposition",
+      "target_path_status": "LIVE OPEN SIBLING ROUTE"
+    },
+    {
+      "auditor_or_verifier_verdict": "No fixed independent audit imported in this snapshot",
+      "blocker": "Evidence obligation remains",
+      "dependencies": [],
+      "domain_and_quantifiers": "all positive raw-C orbits",
+      "edge": "implication/decomposition",
+      "evidence": [],
+      "excluded_scope": [],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "proof-candidate-open-obligations",
+      "node_id": "E0-FAILURE-MODE-EXHAUSTION",
+      "open_predicates": [
+        "fixed audit"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROUTE-E"
+      ],
+      "satisfied_predicates": [
+        "standard route statement recorded"
+      ],
+      "scope": "all positive raw-C orbits",
+      "state": "claimed",
+      "statement": "A nonterminating positive orbit is eventually periodic if bounded, otherwise unbounded and nonperiodic.",
+      "strongest_implication": "Claimed decomposition only",
+      "target_path_status": "SIBLING ROUTE EVIDENCE GAP"
+    },
+    {
+      "auditor_or_verifier_verdict": "No fixed evidence imported",
+      "blocker": "Universal cycle exclusion absent",
+      "dependencies": [],
+      "domain_and_quantifiers": "all positive raw-C cycles except terminal cycle",
+      "edge": "AND conjunct",
+      "evidence": [],
+      "excluded_scope": [
+        "finite cycle bounds"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "E1-NO-NONTRIVIAL-CYCLE",
+      "open_predicates": [
+        "E1"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROUTE-E"
+      ],
+      "satisfied_predicates": [],
+      "scope": "all positive raw-C cycles except terminal cycle",
+      "state": "open",
+      "statement": "No nontrivial positive Collatz cycle exists.",
+      "strongest_implication": "No cycle-exclusion theorem in snapshot",
+      "target_path_status": "SIBLING DECISIVE CUT"
+    },
+    {
+      "auditor_or_verifier_verdict": "No fixed evidence imported",
+      "blocker": "Universal unbounded-orbit exclusion absent",
+      "dependencies": [],
+      "domain_and_quantifiers": "all positive raw-C starts",
+      "edge": "AND conjunct",
+      "evidence": [],
+      "excluded_scope": [
+        "cycle exclusion"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "E2-NO-UNBOUNDED-NONPERIODIC",
+      "open_predicates": [
+        "E2"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROUTE-E"
+      ],
+      "satisfied_predicates": [],
+      "scope": "all positive raw-C starts",
+      "state": "open",
+      "statement": "No positive Collatz orbit is unbounded and nonperiodic.",
+      "strongest_implication": "No unbounded-orbit theorem in snapshot",
+      "target_path_status": "SIBLING DECISIVE CUT"
+    },
+    {
+      "auditor_or_verifier_verdict": "No direct candidate in fixed portfolio",
+      "blocker": "No candidate exists",
+      "dependencies": [],
+      "domain_and_quantifiers": "all positive integers",
+      "edge": "OR route",
+      "evidence": [],
+      "excluded_scope": [
+        "analogy or experiment"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "ROUTE-D",
+      "open_predicates": [
+        "direct proof candidate"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "R-RAW-COLLATZ"
+      ],
+      "satisfied_predicates": [],
+      "scope": "all positive integers",
+      "state": "not-applicable",
+      "statement": "A candidate-specific direct proof establishes R with all dependencies exposed.",
+      "strongest_implication": "No result",
+      "target_path_status": "NO CANDIDATE"
+    },
+    {
+      "auditor_or_verifier_verdict": "P7 finite replay/falsification PASS",
+      "blocker": null,
+      "dependencies": [],
+      "domain_and_quantifiers": "recorded finite words, lifts, compatibility and terminal checks only",
+      "edge": "evidence node; no theorem edge",
+      "evidence": [
+        {
+          "evidence_type": "identity and finite-regression validation",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/05_tests/validation.json",
+          "sha256": "36f5011227a6f896723a9225437e9435289d0300c6fafafe1d97c7b89e9b8aeb",
+          "size_bytes": 2678,
+          "verdict": "PASS at identity/falsification scope only"
+        },
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        }
+      ],
+      "excluded_scope": [
+        "universal proof",
+        "N8",
+        "F1-X"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "reproducible-finite-computation",
+      "node_id": "FINITE-REGRESSION-EVIDENCE",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [],
+      "satisfied_predicates": [
+        "exact finite arithmetic replay"
+      ],
+      "scope": "recorded finite words, lifts, compatibility and terminal checks only",
+      "state": "independently-reproduced",
+      "statement": "The fixed author regression was byte-reproduced and independent bounded falsification cases passed at their recorded finite scopes.",
+      "strongest_implication": "Falsification support for local semantics only",
+      "target_path_status": "NON-TARGET EVIDENCE"
+    },
+    {
+      "auditor_or_verifier_verdict": "not_applicable_symbolic_packet_no_certificate",
+      "blocker": null,
+      "dependencies": [],
+      "domain_and_quantifiers": "machine artifacts material to root route",
+      "edge": "AND release evidence",
+      "evidence": [
+        {
+          "evidence_type": "identity and finite-regression validation",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/05_tests/validation.json",
+          "sha256": "36f5011227a6f896723a9225437e9435289d0300c6fafafe1d97c7b89e9b8aeb",
+          "size_bytes": 2678,
+          "verdict": "PASS at identity/falsification scope only"
+        }
+      ],
+      "excluded_scope": [
+        "fabricated verifier pass"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "reproducible-finite-computation",
+      "node_id": "CERTIFICATE-REPLAY",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROOT-RELEASE-GATE"
+      ],
+      "satisfied_predicates": [
+        "certificate_present=false",
+        "certificate_verifier_required=false"
+      ],
+      "scope": "machine artifacts material to root route",
+      "state": "not-applicable",
+      "statement": "Every material machine certificate has an independent exact replay theorem.",
+      "strongest_implication": "No machine-certificate assurance is claimed or needed for six symbolic local lemmas",
+      "target_path_status": "N/A FOR CURRENT SYMBOLIC PACKET; REQUIRED IF FUTURE MACHINE CORE"
+    },
+    {
+      "auditor_or_verifier_verdict": "No formalization present",
+      "blocker": "No Lean/proof-assistant artifact or TCB audit",
+      "dependencies": [],
+      "domain_and_quantifiers": "root candidate and every material formal bridge",
+      "edge": "AND release evidence",
+      "evidence": [
+        {
+          "evidence_type": "independent audit findings",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/findings.json",
+          "sha256": "3a12a9700afd5b83d26ee32b70b968c8f028a637f1bdd8ecbe2f941d4e2a587e",
+          "size_bytes": 2740,
+          "verdict": "no P0-P3 defect in six local predicates"
+        }
+      ],
+      "excluded_scope": [
+        "finite regression"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "machine-checked-statement-and-tcb-audited",
+      "node_id": "FORMALIZATION-AND-TCB-AUDIT",
+      "open_predicates": [
+        "formal statement alignment",
+        "kernel check",
+        "TCB audit"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROOT-RELEASE-GATE"
+      ],
+      "satisfied_predicates": [],
+      "scope": "root candidate and every material formal bridge",
+      "state": "open",
+      "statement": "The same target-reaching claim is machine-checked with definitions, axioms, imports, and TCB audited.",
+      "strongest_implication": "No formal assurance",
+      "target_path_status": "RELEASE GATE FAIL"
+    },
+    {
+      "auditor_or_verifier_verdict": "Only six narrow local predicates have one independent audit",
+      "blocker": "No root-chain audit; N8 and target bridges unassessed",
+      "dependencies": [],
+      "domain_and_quantifiers": "entire route from fixed statements to R",
+      "edge": "AND release evidence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        }
+      ],
+      "excluded_scope": [
+        "upgrading local no-gap finding"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "proof-candidate-open-obligations",
+      "node_id": "INDEPENDENT-ROOT-AUDIT",
+      "open_predicates": [
+        "complete root audit"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROOT-RELEASE-GATE"
+      ],
+      "satisfied_predicates": [
+        "one narrow local independent audit"
+      ],
+      "scope": "entire route from fixed statements to R",
+      "state": "open",
+      "statement": "At least one mathematically independent audit finds no unresolved fatal or major issue on the complete root implication chain.",
+      "strongest_implication": "Independent local audit only",
+      "target_path_status": "RELEASE GATE FAIL"
+    },
+    {
+      "auditor_or_verifier_verdict": "P7 package replay exists; no complete proof package exists",
+      "blocker": "No target-reaching package to replay",
+      "dependencies": [],
+      "domain_and_quantifiers": "complete candidate package",
+      "edge": "AND release evidence",
+      "evidence": [
+        {
+          "evidence_type": "identity and finite-regression validation",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/05_tests/validation.json",
+          "sha256": "36f5011227a6f896723a9225437e9435289d0300c6fafafe1d97c7b89e9b8aeb",
+          "size_bytes": 2678,
+          "verdict": "PASS at identity/falsification scope only"
+        }
+      ],
+      "excluded_scope": [
+        "self replay as external reproduction"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "independently-reproduced-review-ready",
+      "node_id": "INDEPENDENT-CLEAN-REPLAY",
+      "open_predicates": [
+        "independent complete-candidate replay"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROOT-RELEASE-GATE"
+      ],
+      "satisfied_predicates": [
+        "local package identity replay"
+      ],
+      "scope": "complete candidate package",
+      "state": "open",
+      "statement": "An independent party and environment replay all material proof artifacts and checks for the complete candidate.",
+      "strongest_implication": "Local replay only",
+      "target_path_status": "RELEASE GATE FAIL"
+    },
+    {
+      "auditor_or_verifier_verdict": "No root manuscript or proof-candidate package",
+      "blocker": "No complete route or manuscript",
+      "dependencies": [],
+      "domain_and_quantifiers": "complete proof-candidate release package",
+      "edge": "AND release evidence",
+      "evidence": [
+        {
+          "evidence_type": "independent audit findings",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/findings.json",
+          "sha256": "3a12a9700afd5b83d26ee32b70b968c8f028a637f1bdd8ecbe2f941d4e2a587e",
+          "size_bytes": 2740,
+          "verdict": "no P0-P3 defect in six local predicates"
+        }
+      ],
+      "excluded_scope": [
+        "readiness report as proof manuscript"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "proof-candidate-open-obligations",
+      "node_id": "MANUSCRIPT-RELEASE-PACKAGE",
+      "open_predicates": [
+        "complete frozen manuscript and artifacts"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROOT-RELEASE-GATE"
+      ],
+      "satisfied_predicates": [
+        "current limitations disclosed"
+      ],
+      "scope": "complete proof-candidate release package",
+      "state": "open",
+      "statement": "A frozen manuscript, source, assumptions, hashes, replay commands, limitations, and AI-assistance disclosure explain a complete route to R.",
+      "strongest_implication": "Readiness package only",
+      "target_path_status": "RELEASE GATE FAIL"
+    },
+    {
+      "auditor_or_verifier_verdict": "No external review evidence",
+      "blocker": "No candidate submitted for review",
+      "dependencies": [],
+      "domain_and_quantifiers": "external review of complete candidate",
+      "edge": "AND external evidence",
+      "evidence": [],
+      "excluded_scope": [
+        "AI agreement"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "peer-reviewed-and-community-accepted",
+      "node_id": "PEER-REVIEW",
+      "open_predicates": [
+        "external specialist review"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROOT-RELEASE-GATE"
+      ],
+      "satisfied_predicates": [],
+      "scope": "external review of complete candidate",
+      "state": "open",
+      "statement": "A complete candidate has external specialist peer review with serious objections resolved.",
+      "strongest_implication": "Unassessed",
+      "target_path_status": "EXTERNAL GATE UNKNOWN/FAIL"
+    },
+    {
+      "auditor_or_verifier_verdict": "No community-acceptance evidence",
+      "blocker": "No external candidate or sustained specialist evidence",
+      "dependencies": [],
+      "domain_and_quantifiers": "specialist community over time",
+      "edge": "AND external social evidence",
+      "evidence": [],
+      "excluded_scope": [
+        "self-certification"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "peer-reviewed-and-community-accepted",
+      "node_id": "COMMUNITY-ACCEPTANCE",
+      "open_predicates": [
+        "external acceptance evidence"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [
+        "ROOT-RELEASE-GATE"
+      ],
+      "satisfied_predicates": [],
+      "scope": "specialist community over time",
+      "state": "open",
+      "statement": "Substantial specialist scrutiny, reproduction, uptake, and consensus support acceptance of the complete result.",
+      "strongest_implication": "Unassessed",
+      "target_path_status": "EXTERNAL GATE UNKNOWN"
+    },
+    {
+      "auditor_or_verifier_verdict": "FAIL",
+      "blocker": "R and multiple release predicates are open",
+      "dependencies": [
+        "R-RAW-COLLATZ",
+        "INDEPENDENT-ROOT-AUDIT",
+        "INDEPENDENT-CLEAN-REPLAY",
+        "MANUSCRIPT-RELEASE-PACKAGE",
+        "PEER-REVIEW"
+      ],
+      "domain_and_quantifiers": "root theorem candidate",
+      "edge": "AND release gate",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit findings",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/findings.json",
+          "sha256": "3a12a9700afd5b83d26ee32b70b968c8f028a637f1bdd8ecbe2f941d4e2a587e",
+          "size_bytes": 2740,
+          "verdict": "no P0-P3 defect in six local predicates"
+        }
+      ],
+      "excluded_scope": [
+        "self-declaration"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "proof-candidate-open-obligations",
+      "node_id": "ROOT-RELEASE-GATE",
+      "open_predicates": [
+        "logical closure",
+        "root audit",
+        "replay",
+        "release package",
+        "external review"
+      ],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [],
+      "satisfied_predicates": [
+        "exact target and limitations frozen"
+      ],
+      "scope": "root theorem candidate",
+      "state": "open",
+      "statement": "A complete logically closed, replayed, audited, packaged, externally reviewed root candidate is eligible for external release decision.",
+      "strongest_implication": "No root proof candidate; external root-release gate not reached",
+      "target_path_status": "FAIL"
+    },
+    {
+      "auditor_or_verifier_verdict": "Refuted by word (4,2): starts 5 and 133",
+      "blocker": "Counterexample terminal shadow",
+      "dependencies": [],
+      "domain_and_quantifiers": "finite words and positive odd starts",
+      "edge": "rejected architecture",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "revival without k<j mask"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "REFUTED-PURE-CONGRUENCE-TERMINAL-PREFIX",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [],
+      "satisfied_predicates": [],
+      "scope": "finite words and positive odd starts",
+      "state": "refuted",
+      "statement": "A pure exact-cylinder congruence class equals the terminalized finite-prefix set without an earlier-terminal mask.",
+      "strongest_implication": "Route retired; repaired C2 survives",
+      "target_path_status": "INVALIDATED ROUTE"
+    },
+    {
+      "auditor_or_verifier_verdict": "Refuted by (4,2,2,...) stabilized at n=5 which terminates",
+      "blocker": "Counterexample terminal shadow",
+      "dependencies": [],
+      "domain_and_quantifiers": "compatible chains and fixed positive odd n",
+      "edge": "rejected architecture",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701,
+          "verdict": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE at six local scopes"
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133,
+          "verdict": "six exact AUDIT_PASS statuses"
+        }
+      ],
+      "excluded_scope": [
+        "deleting all-stage mask"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "precise-conjecture",
+      "node_id": "REFUTED-STABILIZATION-ALONE",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [],
+      "satisfied_predicates": [],
+      "scope": "compatible chains and fixed positive odd n",
+      "state": "refuted",
+      "statement": "Eventual residue stabilization at positive n alone implies an infinite terminalized itinerary.",
+      "strongest_implication": "Route retired; repaired C4 survives",
+      "target_path_status": "INVALIDATED ROUTE"
+    },
+    {
+      "auditor_or_verifier_verdict": "Frozen portfolio prohibits revival; no surviving candidate in class",
+      "blocker": "Class cannot meet the unbounded universal obligation under recorded architecture limits",
+      "dependencies": [],
+      "domain_and_quantifiers": "the prohibited bounded architecture class in frozen target card",
+      "edge": "rejected strategy class",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294,
+          "verdict": "target definition only; obligation open"
+        },
+        {
+          "evidence_type": "author architecture, consumed only through P7 scope controls",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92",
+          "size_bytes": 21491,
+          "verdict": "not self-auditing"
+        }
+      ],
+      "excluded_scope": [
+        "ordinary backlog treatment"
+      ],
+      "last_checked_date": "2026-08-06T20:57:24Z",
+      "maturity": "proof-candidate-open-obligations",
+      "node_id": "STRATEGY-BLOCKED-BOUNDED-FINITE-STATE",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 audit / P0 target / frozen portfolio",
+      "parents": [],
+      "satisfied_predicates": [],
+      "scope": "the prohibited bounded architecture class in frozen target card",
+      "state": "strategy-blocked",
+      "statement": "A finite-state plus bounded-correction plus globally bounded-block architecture supplies the required universal F1-X route.",
+      "strongest_implication": "Retired from live route",
+      "target_path_status": "STRATEGY-BLOCKED ROUTE"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS; calibrated phrase proof-candidate-no-gap-found-in-this-audit restricted to this exact predicate",
+      "blocker": null,
+      "dependencies": [],
+      "domain_and_quantifiers": "forall j>=1 and every exact source positive-valuation prefix at j; integer budget recoding only",
+      "edge": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "4ead2872d4abde45220ff9d7c874b658b8772586d59bc16f75237bb11f0c9545",
+          "size_bytes": 10533,
+          "verdict": "AUDIT_PASS_NARROW_N8_R01_SPLIT at exactly four narrow predicates"
+        },
+        {
+          "evidence_type": "independent symbolic audit claim ledger",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "a673a04f0d34f7d9a5946d4ee7c81f21e00a11788abfadbfb18212794b3033b7",
+          "size_bytes": 11231,
+          "verdict": "A1, forward A2, typed A3, and conditional edge AUDIT_PASS"
+        }
+      ],
+      "excluded_scope": [
+        "positive-image theorem",
+        "N8 implication",
+        "target-reaching implication"
+      ],
+      "last_checked_date": "2026-08-06T23:41:59Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "A1/BL-N8-R01-01",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 N8 r01 independent symbolic audit / prior fixed P8 portfolio baseline",
+      "parents": [],
+      "satisfied_predicates": [
+        "exact integer budget recoding in both directions"
+      ],
+      "scope": "forall j>=1 and every exact source positive-valuation prefix at j; integer budget recoding only",
+      "state": "proved",
+      "statement": "For every j>=1 and every exact positive-valuation source prefix, the source inequality 3^j*2^(j+E_j)<=10^j is equivalent to E_j<=U_j, with U_j=floor(j log_2(5/3)) and increments in {0,1}.",
+      "strongest_implication": "Exact local recoding only; no N8 implication",
+      "target_path_status": "LOCAL SUPPORT ONLY"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS; forward necessary compiler only",
+      "blocker": null,
+      "dependencies": [],
+      "domain_and_quantifiers": "every hypothetical fixed positive odd N8 witness and every supplied eventual-period witness (J,p), p>=1",
+      "edge": "forward implication/compiler only",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "4ead2872d4abde45220ff9d7c874b658b8772586d59bc16f75237bb11f0c9545",
+          "size_bytes": 10533,
+          "verdict": "AUDIT_PASS_NARROW_N8_R01_SPLIT at exactly four narrow predicates"
+        },
+        {
+          "evidence_type": "independent symbolic audit claim ledger",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "a673a04f0d34f7d9a5946d4ee7c81f21e00a11788abfadbfb18212794b3033b7",
+          "size_bytes": 11231,
+          "verdict": "A1, forward A2, typed A3, and conditional edge AUDIT_PASS"
+        }
+      ],
+      "excluded_scope": [
+        "reverse decoder",
+        "period bound",
+        "finite reduction",
+        "preperiod recovery",
+        "rotated-prefix strengthening",
+        "N8 closure"
+      ],
+      "last_checked_date": "2026-08-06T23:41:59Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "A2/BL-N8-R01-02",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 N8 r01 independent symbolic audit / prior fixed P8 portfolio baseline",
+      "parents": [
+        "EDGE/BL-N8-R01-03-AND-TO-N8"
+      ],
+      "satisfied_predicates": [
+        "positive denominator",
+        "odd integer x>1",
+        "exact return",
+        "copied valuations/nonterminality",
+        "necessary complete-block inequality"
+      ],
+      "scope": "every hypothetical fixed positive odd N8 witness and every supplied eventual-period witness (J,p), p>=1",
+      "state": "proved",
+      "statement": "Every supplied eventually-periodic tail of one hypothetical fixed positive odd N8 witness compiles forward to the exact returning tuple with d=2^A-3^p>0, odd integer x>1, copied exact valuations and nonterminality, and necessary block inequality 3^p*2^A<=10^p.",
+      "strongest_implication": "Unbounded finite Diophantine witness schema for the periodic branch only",
+      "target_path_status": "LOCAL SUPPORT ON ACTIVE N8 ROUTE"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS; typed split only",
+      "blocker": null,
+      "dependencies": [],
+      "domain_and_quantifiers": "every one fixed scoped N8 witness, preserving all original predicates and all lifts 16q+r",
+      "edge": "exhaustive disjoint OR split",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "4ead2872d4abde45220ff9d7c874b658b8772586d59bc16f75237bb11f0c9545",
+          "size_bytes": 10533,
+          "verdict": "AUDIT_PASS_NARROW_N8_R01_SPLIT at exactly four narrow predicates"
+        },
+        {
+          "evidence_type": "independent symbolic audit claim ledger",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "a673a04f0d34f7d9a5946d4ee7c81f21e00a11788abfadbfb18212794b3033b7",
+          "size_bytes": 11231,
+          "verdict": "A1, forward A2, typed A3, and conditional edge AUDIT_PASS"
+        }
+      ],
+      "excluded_scope": [
+        "periodic tuple projection loses preperiod",
+        "aperiodic branch remains an infinite witness schema",
+        "no branch exclusion"
+      ],
+      "last_checked_date": "2026-08-06T23:41:59Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "A3/BL-N8-R01-03-SPLIT",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 N8 r01 independent symbolic audit / prior fixed P8 portfolio baseline",
+      "parents": [
+        "EDGE/BL-N8-R01-03-AND-TO-N8"
+      ],
+      "satisfied_predicates": [
+        "exhaustive and disjoint branch tagging",
+        "source predicates retained"
+      ],
+      "scope": "every one fixed scoped N8 witness, preserving all original predicates and all lifts 16q+r",
+      "state": "proved",
+      "statement": "Every one fixed scoped N8 witness lies in exactly one eventually-periodic or non-eventually-periodic branch while retaining the original fixed start, all-stage nonterminality, every-j inequality, unbounded excess, and every lift.",
+      "strongest_implication": "Valid local typed case split only",
+      "target_path_status": "LOCAL SUPPORT ON ACTIVE N8 ROUTE"
+    },
+    {
+      "auditor_or_verifier_verdict": "No fixed report establishes this obligation; bounded scan through p<=12 has no universal force",
+      "blocker": "No universal divisibility/return exclusion over unbounded p",
+      "dependencies": [
+        "A2/BL-N8-R01-02"
+      ],
+      "domain_and_quantifiers": "all A2-emitted tuples over arbitrary p>=1; no finite period bound",
+      "edge": "required AND branch exclusion",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "4ead2872d4abde45220ff9d7c874b658b8772586d59bc16f75237bb11f0c9545",
+          "size_bytes": 10533,
+          "verdict": "AUDIT_PASS_NARROW_N8_R01_SPLIT at exactly four narrow predicates"
+        },
+        {
+          "evidence_type": "independent symbolic audit claim ledger",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "a673a04f0d34f7d9a5946d4ee7c81f21e00a11788abfadbfb18212794b3033b7",
+          "size_bytes": 11231,
+          "verdict": "A1, forward A2, typed A3, and conditional edge AUDIT_PASS"
+        }
+      ],
+      "excluded_scope": [
+        "bounded p<=12 scan",
+        "divisibility without positivity/integrality/terminal predicates",
+        "finite reduction without a period bound"
+      ],
+      "last_checked_date": "2026-08-06T23:41:59Z",
+      "maturity": "precise-conjecture",
+      "node_id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+      "open_predicates": [
+        "universal exclusion for arbitrary p"
+      ],
+      "owner_or_source": "fixed P7 N8 r01 independent symbolic audit / prior fixed P8 portfolio baseline",
+      "parents": [
+        "EDGE/BL-N8-R01-03-AND-TO-N8"
+      ],
+      "satisfied_predicates": [
+        "A2 precisely types the emitted tuple family"
+      ],
+      "scope": "all A2-emitted tuples over arbitrary p>=1; no finite period bound",
+      "state": "open",
+      "statement": "Exclude every exact positive returning tuple emitted by A2 over every unbounded period p, with all copied source predicates and the necessary complete-block inequality.",
+      "strongest_implication": "No periodic-branch exclusion",
+      "target_path_status": "DECISIVE OPEN CUT CONJUNCT"
+    },
+    {
+      "auditor_or_verifier_verdict": "No fixed report establishes an image-exclusion argument for the aperiodic branch",
+      "blocker": "No universal positive-image exclusion for the non-eventually-periodic infinite witness schema",
+      "dependencies": [
+        "A3/BL-N8-R01-03-SPLIT"
+      ],
+      "domain_and_quantifiers": "every fixed n=16q+r>1, r in {7,11,15}, with all-stage nonterminality, unbounded E, every-j subcritical inequality, and non-eventual-periodicity",
+      "edge": "required AND branch exclusion",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "4ead2872d4abde45220ff9d7c874b658b8772586d59bc16f75237bb11f0c9545",
+          "size_bytes": 10533,
+          "verdict": "AUDIT_PASS_NARROW_N8_R01_SPLIT at exactly four narrow predicates"
+        },
+        {
+          "evidence_type": "independent symbolic audit claim ledger",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "a673a04f0d34f7d9a5946d4ee7c81f21e00a11788abfadbfb18212794b3033b7",
+          "size_bytes": 11231,
+          "verdict": "A1, forward A2, typed A3, and conditional edge AUDIT_PASS"
+        }
+      ],
+      "excluded_scope": [
+        "mere non-eventual-periodicity tag",
+        "abstract 2-adic word without one positive start",
+        "varying-start finite prefixes"
+      ],
+      "last_checked_date": "2026-08-06T23:41:59Z",
+      "maturity": "precise-conjecture",
+      "node_id": "OBL-N8-R01-APERIODIC-IMAGE",
+      "open_predicates": [
+        "universal aperiodic image exclusion"
+      ],
+      "owner_or_source": "fixed P7 N8 r01 independent symbolic audit / prior fixed P8 portfolio baseline",
+      "parents": [
+        "EDGE/BL-N8-R01-03-AND-TO-N8"
+      ],
+      "satisfied_predicates": [
+        "A3 retains the original witness and adds the aperiodic tag"
+      ],
+      "scope": "every fixed n=16q+r>1, r in {7,11,15}, with all-stage nonterminality, unbounded E, every-j subcritical inequality, and non-eventual-periodicity",
+      "state": "open",
+      "statement": "Exclude every original fixed scoped positive odd infinite nonterminal N8 witness whose exact valuation word is not eventually periodic.",
+      "strongest_implication": "No aperiodic-branch exclusion",
+      "target_path_status": "DECISIVE OPEN CUT CONJUNCT"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS for implication direction only; both branch-exclusion assumptions remain open",
+      "blocker": "Both branch-exclusion dependencies are open",
+      "dependencies": [
+        "A2/BL-N8-R01-02",
+        "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "OBL-N8-R01-APERIODIC-IMAGE"
+      ],
+      "domain_and_quantifiers": "exact fixed N8 scope; both exclusions universal; one hypothetical source witness",
+      "edge": "AND conditional implication",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "4ead2872d4abde45220ff9d7c874b658b8772586d59bc16f75237bb11f0c9545",
+          "size_bytes": 10533,
+          "verdict": "AUDIT_PASS_NARROW_N8_R01_SPLIT at exactly four narrow predicates"
+        },
+        {
+          "evidence_type": "independent symbolic audit claim ledger",
+          "path": "09_audits/runs/20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "a673a04f0d34f7d9a5946d4ee7c81f21e00a11788abfadbfb18212794b3033b7",
+          "size_bytes": 11231,
+          "verdict": "A1, forward A2, typed A3, and conditional edge AUDIT_PASS"
+        }
+      ],
+      "excluded_scope": [
+        "proving either assumption",
+        "N8 closure",
+        "N4/N1/F1-X/F1/F0/R implication"
+      ],
+      "last_checked_date": "2026-08-06T23:41:59Z",
+      "maturity": "conditional-theorem",
+      "node_id": "EDGE/BL-N8-R01-03-AND-TO-N8",
+      "open_predicates": [
+        "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "OBL-N8-R01-APERIODIC-IMAGE"
+      ],
+      "owner_or_source": "fixed P7 N8 r01 independent symbolic audit / prior fixed P8 portfolio baseline",
+      "parents": [
+        "N8-SUBCRITICAL-UNBOUNDED-IMAGE"
+      ],
+      "satisfied_predicates": [
+        "A2 forward compiler",
+        "A3 exhaustive typed split",
+        "conditional contradiction direction"
+      ],
+      "scope": "exact fixed N8 scope; both exclusions universal; one hypothetical source witness",
+      "state": "conditional",
+      "statement": "A2/BL-N8-R01-02 AND OBL-N8-R01-PERIODIC-DIVISIBILITY AND OBL-N8-R01-APERIODIC-IMAGE imply N8-SUBCRITICAL-UNBOUNDED-IMAGE by contradiction under the audited exhaustive split.",
+      "strongest_implication": "Valid conditional implication only; no N8 closure",
+      "target_path_status": "CONDITIONAL EDGE TO ACTIVE OPEN NODE"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "dependencies": [],
+      "domain_and_quantifiers": "every p>=1 and every positive ordered valuation word satisfying d=2^A-3^p>0, d|B, B>d; all 0<=i<=p",
+      "edge": "local arithmetic implication/equivalence",
+      "evidence": [
+        {
+          "evidence_type": "fixed independent symbolic audit report",
+          "path": "09_audits/runs/20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "ab6d21c2952c2bf173f83040d8ed890f2673ec83677fe99a10c6b29c31dcacab",
+          "size_bytes": 13390,
+          "verdict": "AUDIT_PASS_NARROW_PD_R01_NORMALIZATION at exactly P1-P4 and the conditional edge"
+        },
+        {
+          "evidence_type": "fixed independent audit claim ledger",
+          "path": "09_audits/runs/20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "7b6a4c45a339e91c5d322aff41b96f37e3b99c87454cacde9d89ccf6269089b1",
+          "size_bytes": 14737,
+          "verdict": "five exact AUDIT_PASS records; canonical-core emptiness excluded and open"
+        }
+      ],
+      "excluded_scope": [
+        "canonical-core emptiness",
+        "periodic exclusion",
+        "aperiodic branch",
+        "N8 or root implication"
+      ],
+      "last_checked_date": "2026-08-07T01:49:17Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 periodic-divisibility r01 independent symbolic audit / fresh P8 readiness",
+      "parents": [
+        "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      ],
+      "satisfied_predicates": [
+        "integrality via suffix identities and coprimality",
+        "positivity, oddness, nonterminality, exact valuations, exact return"
+      ],
+      "scope": "every p>=1 and every positive ordered valuation word satisfying d=2^A-3^p>0, d|B, B>d; all 0<=i<=p",
+      "state": "proved",
+      "statement": "For every positive ordered word of arbitrary finite unbounded period p>=1, d>0, d|B, and B>d reconstruct positive odd integers greater than 1 with exact valuations and exact return.",
+      "strongest_implication": "Exact arbitrary-period arithmetic roundtrip only",
+      "target_path_status": "LOCAL SUPPORT ON ACTIVE PERIODIC PATH"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "dependencies": [
+        "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP"
+      ],
+      "domain_and_quantifiers": "every P1-reconstructed positive odd exact nonterminal returning cycle, arbitrary finite unbounded p>=1",
+      "edge": "implication; cycle to budget only",
+      "evidence": [
+        {
+          "evidence_type": "fixed independent symbolic audit report",
+          "path": "09_audits/runs/20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "ab6d21c2952c2bf173f83040d8ed890f2673ec83677fe99a10c6b29c31dcacab",
+          "size_bytes": 13390,
+          "verdict": "AUDIT_PASS_NARROW_PD_R01_NORMALIZATION at exactly P1-P4 and the conditional edge"
+        },
+        {
+          "evidence_type": "fixed independent audit claim ledger",
+          "path": "09_audits/runs/20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "7b6a4c45a339e91c5d322aff41b96f37e3b99c87454cacde9d89ccf6269089b1",
+          "size_bytes": 14737,
+          "verdict": "five exact AUDIT_PASS records; canonical-core emptiness excluded and open"
+        }
+      ],
+      "excluded_scope": [
+        "budget-to-cycle converse",
+        "cycle exclusion",
+        "every-prefix bound"
+      ],
+      "last_checked_date": "2026-08-07T01:49:17Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "BL-PD-R01-02-BUDGET-REDUNDANCY",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 periodic-divisibility r01 independent symbolic audit / fresh P8 readiness",
+      "parents": [
+        "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      ],
+      "satisfied_predicates": [
+        "P1 exact cycle premises",
+        "positive cyclic product cancellation",
+        "derived block budget"
+      ],
+      "scope": "every P1-reconstructed positive odd exact nonterminal returning cycle, arbitrary finite unbounded p>=1",
+      "state": "proved",
+      "statement": "Every P1-reconstructed nontrivial positive exact returning cycle satisfies 3^p*2^A<=10^p, and this derived budget supplies no independent exclusion.",
+      "strongest_implication": "Derived nonexclusionary budget only",
+      "target_path_status": "LOCAL SUPPORT; NONEXCLUSIONARY"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "dependencies": [
+        "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+        "BL-PD-R01-02-BUDGET-REDUNDANCY"
+      ],
+      "domain_and_quantifiers": "every exact positive nonterminal returning ordered word at arbitrary finite unbounded period; all proper-power descents and cyclic rotations",
+      "edge": "finite normalization with exact lifts",
+      "evidence": [
+        {
+          "evidence_type": "fixed independent symbolic audit report",
+          "path": "09_audits/runs/20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "ab6d21c2952c2bf173f83040d8ed890f2673ec83677fe99a10c6b29c31dcacab",
+          "size_bytes": 13390,
+          "verdict": "AUDIT_PASS_NARROW_PD_R01_NORMALIZATION at exactly P1-P4 and the conditional edge"
+        },
+        {
+          "evidence_type": "fixed independent audit claim ledger",
+          "path": "09_audits/runs/20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "7b6a4c45a339e91c5d322aff41b96f37e3b99c87454cacde9d89ccf6269089b1",
+          "size_bytes": 14737,
+          "verdict": "five exact AUDIT_PASS records; canonical-core emptiness excluded and open"
+        }
+      ],
+      "excluded_scope": [
+        "period bound",
+        "unchanged-B rotation",
+        "minimum uniqueness before primitivity",
+        "canonical-core emptiness"
+      ],
+      "last_checked_date": "2026-08-07T01:49:17Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 periodic-divisibility r01 independent symbolic audit / fresh P8 readiness",
+      "parents": [
+        "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      ],
+      "satisfied_predicates": [
+        "proper-power descent",
+        "primitive-state distinctness",
+        "unique minimum rotation",
+        "transformed B and finite q/i lifts"
+      ],
+      "scope": "every exact positive nonterminal returning ordered word at arbitrary finite unbounded period; all proper-power descents and cyclic rotations",
+      "state": "proved",
+      "statement": "Every proper-power exact return descends finitely to a primitive word, and each primitive exact cycle has a unique minimum rotation with transformed B, b_0=1, strict minimum inequalities, and exact finite q/i lifts.",
+      "strongest_implication": "Exact primitive/minimum normalization without finite reduction",
+      "target_path_status": "LOCAL SUPPORT ON ACTIVE PERIODIC PATH"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "dependencies": [
+        "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+        "BL-PD-R01-02-BUDGET-REDUNDANCY",
+        "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION"
+      ],
+      "domain_and_quantifiers": "existence over the selected periodic tuple family p>=1 and canonical core p>=2, with arbitrary unbounded period",
+      "edge": "bidirectional existence equivalence",
+      "evidence": [
+        {
+          "evidence_type": "fixed independent symbolic audit report",
+          "path": "09_audits/runs/20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "ab6d21c2952c2bf173f83040d8ed890f2673ec83677fe99a10c6b29c31dcacab",
+          "size_bytes": 13390,
+          "verdict": "AUDIT_PASS_NARROW_PD_R01_NORMALIZATION at exactly P1-P4 and the conditional edge"
+        },
+        {
+          "evidence_type": "fixed independent audit claim ledger",
+          "path": "09_audits/runs/20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "7b6a4c45a339e91c5d322aff41b96f37e3b99c87454cacde9d89ccf6269089b1",
+          "size_bytes": 14737,
+          "verdict": "five exact AUDIT_PASS records; canonical-core emptiness excluded and open"
+        }
+      ],
+      "excluded_scope": [
+        "emptiness of the canonical core",
+        "reverse A2 preperiod decoder",
+        "aperiodic exclusion",
+        "N8 or root implication"
+      ],
+      "last_checked_date": "2026-08-07T01:49:17Z",
+      "maturity": "valid-local-lemma",
+      "node_id": "BL-PD-R01-04-CANONICAL-EQUIVALENCE",
+      "open_predicates": [],
+      "owner_or_source": "fixed P7 periodic-divisibility r01 independent symbolic audit / fresh P8 readiness",
+      "parents": [
+        "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      ],
+      "satisfied_predicates": [
+        "forward normalization with q/i lift data",
+        "reverse P1 reconstruction and P2 budget",
+        "p=1 source boundary empty"
+      ],
+      "scope": "existence over the selected periodic tuple family p>=1 and canonical core p>=2, with arbitrary unbounded period",
+      "state": "proved",
+      "statement": "A selected periodic-obligation counterexample exists if and only if the primitive minimum-normalized arithmetic core is nonempty, for arbitrary finite unbounded period.",
+      "strongest_implication": "Selected-periodic existence equivalence only; not emptiness",
+      "target_path_status": "LOCAL SUPPORT DEFINING THE STRICT OPEN SUBOBLIGATION"
+    },
+    {
+      "auditor_or_verifier_verdict": "Excluded from the P7 audit attempt; no fixed report establishes emptiness",
+      "blocker": "No universal canonical-core emptiness theorem; P4 provides only existence equivalence",
+      "dependencies": [],
+      "domain_and_quantifiers": "all arbitrary finite unbounded periods p>=2 and all positive primitive ordered words satisfying the exact canonical arithmetic predicates",
+      "edge": "required AND premise in the audited conditional edge",
+      "evidence": [
+        {
+          "evidence_type": "fixed independent symbolic audit report",
+          "path": "09_audits/runs/20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "ab6d21c2952c2bf173f83040d8ed890f2673ec83677fe99a10c6b29c31dcacab",
+          "size_bytes": 13390,
+          "verdict": "AUDIT_PASS_NARROW_PD_R01_NORMALIZATION at exactly P1-P4 and the conditional edge"
+        },
+        {
+          "evidence_type": "fixed independent audit claim ledger",
+          "path": "09_audits/runs/20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "7b6a4c45a339e91c5d322aff41b96f37e3b99c87454cacde9d89ccf6269089b1",
+          "size_bytes": 14737,
+          "verdict": "five exact AUDIT_PASS records; canonical-core emptiness excluded and open"
+        }
+      ],
+      "excluded_scope": [
+        "bounded scans through any finite p",
+        "P4 equivalence as emptiness",
+        "budget as exclusion",
+        "proper-power normalization as emptiness"
+      ],
+      "last_checked_date": "2026-08-07T01:49:17Z",
+      "maturity": "precise-conjecture",
+      "node_id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+      "open_predicates": [
+        "universal core emptiness for arbitrary unbounded p"
+      ],
+      "owner_or_source": "fixed P7 periodic-divisibility r01 independent symbolic audit / fresh P8 readiness",
+      "parents": [
+        "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      ],
+      "satisfied_predicates": [],
+      "scope": "all arbitrary finite unbounded periods p>=2 and all positive primitive ordered words satisfying the exact canonical arithmetic predicates",
+      "state": "open",
+      "statement": "No primitive minimum-normalized positive ordered word exists for any arbitrary finite period p>=2 with d>0, d|B, B>d, b_0=1, and all strict minimum-prefix inequalities.",
+      "strongest_implication": "No exclusion; earliest strict open sub-obligation on the selected active periodic path",
+      "target_path_status": "DECISIVE OPEN CUT"
+    }
+  ],
+  "prior_baseline_node_ledger_sha256": "927f3c377452dfb28eb04250e5bc3008154f2e2a01808a8b2c570a4181566dcf",
+  "prior_baseline_run": "10_readiness/runs/20260806T234159Z__P08__F1-X__n8-r01-narrow-split-audit-readiness__r01",
+  "prior_node_count": 45,
+  "prior_nodes_canonical_sha256": "01048b49888c257827198f35c60cf8bb4d80edb24064debaa04eca774060f547",
+  "prior_nodes_preserved_exact": true,
+  "run_id": "20260807T014917Z__P08__F1-X__n8-r01-periodic-divisibility-normalization-audit-readiness__r01",
+  "schema_version": "collatz-p8-pd-r01-readiness-node-ledger/v1",
+  "semantic_lineage": "P08/F1-X/n8-r01-periodic-divisibility-normalization-audit-readiness/r01",
+  "task_id": "t_5508f41b"
+}

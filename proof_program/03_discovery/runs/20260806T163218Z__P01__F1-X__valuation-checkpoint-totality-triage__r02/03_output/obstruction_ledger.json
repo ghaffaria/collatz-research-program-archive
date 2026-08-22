@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {
+      "detail": "For every J choose N>=max(4,J+1) and n=2^N-1. For 1<=j<=J, a_i=1, A_j=j, m_j=3^j*2^{N-j}-1>1, and 3^j*2^A_j=6^j<=10^j. This is an exact author-side REF of every uniform checkpoint-index bound and every globally bounded-block route.",
+      "id": "OBSX-R02-01",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For odd N>=3, the first renewal has A_N=N+1 and m_N=(3^N-1)/2>2^N-1, while 3^N*2^{N+1}/10^N=2*(3/5)^N<1. The first renewal neither descends nor activates the checkpoint.",
+      "id": "OBSX-R02-02",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The exact odd-only prefix 7 -> 11 -> 17 -> 13 has valuations (1,1,2), A_3=4, 3^3*2^4=432<1000, and 13>7.",
+      "id": "OBSX-R02-03",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The raw prefix 27 -> 82 -> 41 -> 124 -> 62 -> 31 corresponds to odd-only valuations (1,2), A_2=3, 3^2*2^3=72<100, and 31>27.",
+      "id": "OBSX-R02-04",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The same residue 7 mod 16 has incompatible lift behavior: 7 has valuation prefix (1,1,2,3) and first checkpoint at j=4, whereas 23 has (1,1,5) and first checkpoint at j=3. A minimum representative or one residue successor does not cover all lifts.",
+      "id": "OBSX-R02-05",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "All three classes begin with a_0=1 because each is 3 mod 4, but their next odd states are 24q+11, 24q+17, and 24q+23 respectively. Universal coverage cannot be inferred from one class or one lift.",
+      "id": "OBSX-R02-06",
+      "status": "COVERAGE-REQUIRED"
+    },
+    {
+      "detail": "Arbitrarily long finite checkpoint-avoiding valuation words are realized by positive integers n=2^N-1. A compactness or inverse-limit extraction can retain the residues approaching -1 rather than a fixed positive integer, so finite-prefix coverage does not supply an infinite positive-integer witness or its exclusion.",
+      "id": "OBSX-R02-07",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "A density-zero or probability-zero exceptional set may contain the sparse infinite family 2^N-1. Distributional valuation excess cannot imply the universal target without a pointwise bridge.",
+      "id": "OBSX-R02-08",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Exact exploration of 37,500 scoped starts n<=200000 found checkpoint witnesses, with maximum observed first-checkpoint index 141 at n=156159; a separate exact scan of 187,500 scoped starts n<=1000000 found no same-index bridge counterexample. These are discovery-only finite observations and supply no infinite reduction.",
+      "id": "OBS-R02-09",
+      "status": "NOT-PROMOTION-EVIDENCE"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

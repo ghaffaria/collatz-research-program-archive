@@ -1,0 +1,7 @@
+{
+  "materialize_only_under": "98_scratch/not_evidence",
+  "operation": "replace_with_relative_symlink",
+  "path": "03_output/obstruction_ledger.json",
+  "schema_version": "collatz-nonregular-fixture-recipe/v1",
+  "target": "rejected_route_ledger.json"
+}

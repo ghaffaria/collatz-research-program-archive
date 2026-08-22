@@ -1,0 +1,12 @@
+{
+  "completed_external_action_items": 0,
+  "dissent_all_scouts_present": true,
+  "errors": [],
+  "integration_started": false,
+  "memo_count": 6,
+  "memo_inventory_exact": true,
+  "root_release_gate": "FAIL",
+  "root_state": "open",
+  "schema_version": "collatz-p2-synthesis-validation/v1",
+  "status": "PASS"
+}

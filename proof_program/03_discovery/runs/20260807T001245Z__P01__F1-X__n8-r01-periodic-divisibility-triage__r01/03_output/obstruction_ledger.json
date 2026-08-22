@@ -1,0 +1,65 @@
+{
+  "schema_version": "sentinel-obstruction-ledger/v1",
+  "entries": [
+    {
+      "id": "TERMINAL-PERIOD",
+      "status": "TRIGGERED",
+      "detail": "w=(2) gives A=2, B=1, d=1, x=1 and block ratio 6/5; divisibility does not remove the terminal state or supply the required block predicate."
+    },
+    {
+      "id": "RATIONAL-NONINTEGER",
+      "status": "TRIGGERED",
+      "detail": "w=(1,1,3) gives A=5, B=19, d=5, x=19/5 and full-block ratio 108/125; real positivity and a favorable ratio do not give integrality."
+    },
+    {
+      "id": "ROTATION-ALL-J",
+      "status": "TRIGGERED",
+      "detail": "Rotations of (1,1,3) have B=19,31,49 and starts 19/5,31/5,49/5. Rotation (3,1,1) has prefix ratios 12/5,36/25,108/125, so full-block subcriticality cannot be promoted to every rotated prefix."
+    },
+    {
+      "id": "NEGATIVE-DENOMINATOR",
+      "status": "TRIGGERED",
+      "detail": "For the all-ones word, B=3^p-2^p and d=2^p-3^p=-B<0, so x=-1 despite d|B; formal repetition or p-adic compatibility is not a positive returning state."
+    },
+    {
+      "id": "PROPER-POWER-PRIMITIVITY",
+      "status": "NOT_TRIGGERED",
+      "detail": "The candidate uses an explicit affine descent: if w=u^q and the full block returns, the one-u affine map has positive slope unequal to 1 and its qth-iterate fixed point is already its fixed point. Exact predicates then descend; no period bound is introduced."
+    },
+    {
+      "id": "DIVISIBILITY-NOT-ROUNDTRIP",
+      "status": "TRIGGERED",
+      "detail": "Bare d|B admits all-ones with x=-1 and all-two with x=1. The survivor never treats divisibility alone as roundtrip; it separately requires d>0 and B>d and exposes prefix integrality, oddness, exact valuation, nonterminality, and return derivations."
+    },
+    {
+      "id": "UNBOUNDED-P",
+      "status": "TRIGGERED",
+      "detail": "The exact p<=12 regression checked 228379 block-subcritical compositions, 159657 with d>0, and found no integral x. The horizon is explicitly non-universal and every candidate retains arbitrary p."
+    },
+    {
+      "id": "TARGET-BOUNDARY",
+      "status": "TRIGGERED",
+      "detail": "Candidate correctness, canonical-core emptiness, the periodic obligation, the aperiodic sibling, N8, N4, N2, N3, N1, F1-X, F1, F0, R, and root release remain distinct and open."
+    },
+    {
+      "id": "OBSX-PD-R01-BUDGET-REDUNDANT-ON-CYCLE",
+      "status": "TRIGGERED",
+      "detail": "For any nontrivial positive exact returning cycle, 2^A=3^p product_i(1+1/(3m_i)) and m_i>=3 imply 3^p*2^A<=10^p. Thus the A2 block budget has no extra exclusion power after exact positive nonterminal return."
+    },
+    {
+      "id": "OBSX-PD-R01-CYCLOTOMIC-NONUNIFORMITY",
+      "status": "TRIGGERED",
+      "detail": "Prime factors of d and their orders vary with unbounded (A,p), while order data alone does not control the ordered prefix sum B; no fixed finite modulus covers the family."
+    },
+    {
+      "id": "OBSX-PD-R01-LINEAR-FORM-BRIDGE-DEFICIT",
+      "status": "TRIGGERED",
+      "detail": "The exact linear form equals a positive reciprocal-state sum, but no explicit lower bound plus independently incompatible minimum-state bound is present; naming Diophantine separation does not exclude the family."
+    },
+    {
+      "id": "OBS-PD-R01-CANONICAL-CORE-OPEN",
+      "status": "OPEN",
+      "detail": "The candidate primitive minimum-normalized arithmetic core still ranges over arbitrary unbounded p; no universal emptiness mechanism was found."
+    }
+  ]
+}

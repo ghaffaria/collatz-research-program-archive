@@ -1,0 +1,13 @@
+{
+  "schema_version": "collatz-run-manifest/v1",
+  "run_id": "20260821T161551Z__P09__E3P__joint-cycle-predicate-kill-candidates__r01",
+  "exclusions": ["08_manifest/manifest.json", "08_manifest/manifest.sha256"],
+  "external_dependencies": [
+    {"path": "05_interdisciplinary/runs/20260821T155703Z__P03__E3P__joint-cycle-predicate-target-equivalence-gate__r01/08_manifest/manifest.json", "sha256": "f12b12ea0597aa21874af33e04aab5364bb5260cb25cc7f6c3cc64bac69e93f9"}
+  ],
+  "files": [
+    {"path": "03_output/FINAL_DECISION_FA.md", "size": 1773, "sha256": "76c54f726e64909aa77e22df6024baf27b5fc863b0fffe338e52bcc957277e51"},
+    {"path": "09_handoff/handoff.json", "size": 654, "sha256": "9c63ec127a5627c32148b36e8f0ec6adf0921524ecfabb6e8358abc0bc80f595"},
+    {"path": "09_handoff/open_obligations.md", "size": 333, "sha256": "3dde7a31cc58f3dcaa9a9386348e6c30a770347654aa7e1cf223cf8dda62c1c2"}
+  ]
+}

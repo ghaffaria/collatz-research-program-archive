@@ -1,0 +1,15 @@
+{
+  "P3_started": false,
+  "errors": [],
+  "final_audit_verdict": "PASS_WITH_LIMITATIONS",
+  "gate_verdict": "P2_GATE_PASS_SEALED_AUDITED",
+  "memo_count": 6,
+  "p3_admissible": false,
+  "required_artifact_count": 22,
+  "root_release_gate": "FAIL",
+  "root_theorem": "open",
+  "schema_version": "collatz-p2-premanifest-validation/v1",
+  "scout_count": 6,
+  "status": "PASS",
+  "unique_scout_contexts": 6
+}

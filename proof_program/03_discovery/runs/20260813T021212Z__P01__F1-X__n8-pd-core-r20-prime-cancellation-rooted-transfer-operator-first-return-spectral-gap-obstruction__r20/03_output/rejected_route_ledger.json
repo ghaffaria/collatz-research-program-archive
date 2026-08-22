@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "id": "TO-R20-A-POSITIVE-ROOTED-KILLED-PERRON-FROBENIUS",
+      "reason": "Rejected because an exact source creates a unit closed block; no source-independent strict contraction exists, and weighted strictness is a hidden rank or telescopes around the cycle.",
+      "witness": "L^p e_m=e_m and product_r w(s_(r+1))/w(s_r)=1."
+    },
+    {
+      "id": "TO-R20-B-FIRST-RETURN-RENEWAL-KERNEL-GENERATING-FUNCTION",
+      "reason": "Rejected because its first-return coefficient is the binary unknown cycle indicator; convergence radius or renewal packaging supplies no independent strict bound.",
+      "witness": "A p-source gives F_m(z)=z^p and K_p(m)=1; |K_p|<1 is exactly K_p=0."
+    },
+    {
+      "id": "TO-R20-C-NONCANCELLING-PERIODIC-TRACE-DYNAMICAL-DETERMINANT",
+      "reason": "Rejected because the natural counting l2 push-forward is unbounded, while lossless unfolding loses the common diagonal and no trace-class/convergence/tail theorem exists.",
+      "witness": "Infinitely many x_a=(2^a*5-1)/3 map to 5, giving norm growth sqrt(N)."
+    },
+    {
+      "id": "TO-R20-D-ACTUAL-PRIME-WEIGHTED-HARDY-HILBERT-TRANSFER",
+      "reason": "Rejected because actual-prime weights cannot be simultaneously essential, noncancelling, unit-normalized on all sources and strictly gapped without future-return normalization.",
+      "witness": "Weights one reduce to A/C; weights below one shrink the source coefficient; characters cancel or leave a unit orthogonal block."
+    },
+    {
+      "id": "ALIAS-R20-GENERIC-TRANSFER-OPERATOR-SPECTRAL-GAP-SLOGAN",
+      "reason": "Dropped because no exact state space, function space, bounded operator, source compiler, coefficient, theorem or target implication was supplied.",
+      "witness": "Deleting terminology leaves no mathematical predicate."
+    },
+    {
+      "id": "ALIAS-R20-TARGET-DEFINED-WEIGHTED-NORM",
+      "reason": "Dropped as a ranking/height alias and circular when the weight is chosen from eventual return, full-core membership or desired decay.",
+      "witness": "The strict norm inequality is precisely the unproved descent condition."
+    },
+    {
+      "id": "ALIAS-R20-FINITE-MATRIX-NUMERICAL-SPECTRUM",
+      "reason": "Dropped as a finite-state/truncation alias without an exact uniform tail reduction.",
+      "witness": "Unbounded 2^N-1 prefixes and infinite preimages escape every fixed matrix."
+    },
+    {
+      "id": "ALIAS-R20-FORMAL-ZETA-FREDHOLM-DETERMINANT",
+      "reason": "Dropped because convergence, trace class/nuclearity, multiplicity and noncancellation are absent.",
+      "witness": "A formal periodic product is not an admissible coefficient theorem."
+    },
+    {
+      "id": "ALIAS-R20-PRESSURE-MIXING-AVERAGE",
+      "reason": "Dropped because average/asymptotic statements leave pointwise exceptional roots and lack an exact coefficient bound.",
+      "witness": "A single unit source coefficient survives favorable ensemble decay."
+    },
+    {
+      "id": "ALIAS-R20-PRIME-CHARACTER-WEIGHT",
+      "reason": "Dropped as earlier reciprocity/character content or a cancelling trace when operator structure is removed.",
+      "witness": "Deleting the Hilbert wrapper leaves the same character product and no pointwise target bridge."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

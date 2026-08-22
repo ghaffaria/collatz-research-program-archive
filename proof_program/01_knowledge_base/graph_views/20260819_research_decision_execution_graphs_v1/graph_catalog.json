@@ -1,0 +1,27 @@
+{
+  "schema_version": "collatz-research-decision-execution-graph-catalog/v1",
+  "projection_date": "2026-08-19",
+  "authority": "derived_non_authoritative_projection",
+  "source_of_truth": false,
+  "proof_status_changed": false,
+  "observed_workflow": "FOCUSED_BRIDGE_V1",
+  "observed_run_id": "20260817T074450Z__W02__focused-bridge-workshop__r02",
+  "observed_stage": "FOCUSED_OPERATIONAL_HOLD",
+  "proof_candidate": "none",
+  "edge_vocabulary": [
+    "depends_on", "data", "implements", "routes_on", "decided_by",
+    "references", "join", "feedback", "writes", "reads", "supersedes",
+    "does_not_imply"
+  ],
+  "graphs": [
+    {"id":"G21","file":"graphs/21_route_decision.md","kind":"route_decision","evidence":["D01","D03","D05","D20","D21","D22"]},
+    {"id":"G22","file":"graphs/22_w2_execution.md","kind":"execution_topology","evidence":["D02","D04","D10","D12","D14","D17","D18"]},
+    {"id":"G23","file":"graphs/23_research_critical_path.md","kind":"structural_critical_path","evidence":["D03","D04","D12","D17","D18"]},
+    {"id":"G24","file":"graphs/24_feedback_retry.md","kind":"bounded_feedback","evidence":["D03","D13","D14","D18"]},
+    {"id":"G25","file":"graphs/25_ownership_write_collision.md","kind":"ownership_collision","evidence":["D02","D09","D11","D12","D14","D16","D19"]},
+    {"id":"G26","file":"graphs/26_agent_independence.md","kind":"independence_matrix","evidence":["D02","D04","D09","D10","D12"]},
+    {"id":"G27","file":"graphs/27_temporal_status_supersession.md","kind":"temporal_supersession","evidence":["D07","D08","D14","D17","D18","D19","D20","D21"]},
+    {"id":"G28","file":"graphs/28_cost_information.md","kind":"cost_information","evidence":["D03","D06","D07","D17","D18","D20","D21"]}
+  ]
+}
+

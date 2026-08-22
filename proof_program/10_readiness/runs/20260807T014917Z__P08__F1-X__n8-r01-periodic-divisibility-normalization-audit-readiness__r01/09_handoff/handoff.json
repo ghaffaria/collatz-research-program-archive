@@ -1,0 +1,152 @@
+{
+  "TCB": [
+    "frozen input bytes and SHA-256",
+    "two-snapshot lineage typing",
+    "fixed independent auditor statements at exact scope",
+    "Python standard-library JSON/hash/mode replay"
+  ],
+  "branch": "F1-X",
+  "certificate_present": false,
+  "certificate_verifier_required": false,
+  "decisive_open_cut": {
+    "bottleneck_frontier": [
+      "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+      "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+      "OBL-N8-R01-APERIODIC-IMAGE",
+      "N4-SCOPED-DOMAIN-COVERAGE",
+      "N2-CHECKPOINT-TO-ODD-DESCENT",
+      "N3-ODD-TO-RAW-SIMULATION",
+      "F1X-TO-F1-COVERAGE",
+      "F0-MAP-EQUIVALENCE"
+    ],
+    "conditional_edge": {
+      "from": [
+        "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+        "BL-PD-R01-02-BUDGET-REDUNDANCY",
+        "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+        "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      ],
+      "semantics": "AND conditional implication; P4 records the audited bidirectional existence equivalence",
+      "status": "AUDIT_PASS as conditional implication only; canonical-core emptiness remains open",
+      "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+    },
+    "cut_semantics": "AND premise on the selected active periodic normalization path",
+    "downstream_branch_cut": [
+      "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+      "OBL-N8-R01-APERIODIC-IMAGE"
+    ],
+    "exact_next_owner_question": "Is the primitive minimum-normalized arithmetic core empty for every arbitrary finite unbounded period p>=2 under d=2^A-3^p>0, d|B, B>d, b_0=1, and every strict minimum-prefix inequality; or can one exact core witness be produced, without assuming a finite period bound or treating a bounded scan as universal evidence?",
+    "exact_next_owner_question_count": 1,
+    "node": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "not_performed": [
+      "prove, assume, refute, or search canonical-core emptiness",
+      "use a finite period scan as universal evidence",
+      "prove either N8 branch exclusion or N8"
+    ],
+    "package_outcome": "READINESS_OPEN_CUT_PD_R01_CANONICAL_CORE_EMPTY",
+    "route_return": "Return this fixed readiness open cut to collatzproof for governed discovery rerouting; do not dispatch discovery from readiness.",
+    "run_id": "20260807T014917Z__P08__F1-X__n8-r01-periodic-divisibility-normalization-audit-readiness__r01",
+    "schema_version": "collatz-p8-pd-r01-decisive-open-cut/v1",
+    "selected_bounded_next_question_node": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "state": "open",
+    "strongest_surviving_result_without_cut": "P1-P4 normalization/equivalence remains a valid local result; N7 remains the strongest target-adjacent local exclusion.",
+    "task_id": "t_5508f41b",
+    "why_earliest_on_selected_active_path": "P1-P4 are audited at narrow scope; P4 is equivalence, not emptiness. The fixed path cannot establish the periodic branch exclusion until universal canonical-core emptiness is supplied for arbitrary unbounded period."
+  },
+  "exact_downstream_question": "Classify READINESS_OPEN_CUT_PD_R01_CANONICAL_CORE_EMPTY; preserve all fixed local passes and open target nodes; then route exactly one discovery question: Is the primitive minimum-normalized arithmetic core empty for every arbitrary finite unbounded period p>=2 under d=2^A-3^p>0, d|B, B>d, b_0=1, and every strict minimum-prefix inequality; or can one exact core witness be produced, without assuming a finite period bound or treating a bounded scan as universal evidence?",
+  "exact_next_owner_question_count": 1,
+  "external_review_present": false,
+  "fixed_boundary": {
+    "F0": "open",
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "open",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "formalization_present": false,
+  "hard_stop": false,
+  "immutable_transition_request_path": "00_governance/automation/runtime/requests/p8-f1x-n8-pd-r01-canonical-core-open-cut-t_5508f41b.json",
+  "next_owner": "collatzproof",
+  "next_owner_skill": "collatz-autonomous-proof-loop",
+  "next_phase": "controller classification; READINESS_OPEN_CUT returns the decisive cut to governed discovery",
+  "non_TCB": [
+    "bounded regressions as universal proof",
+    "package identity as mathematics",
+    "agent agreement",
+    "verifier non-applicability as evidence",
+    "prior readiness judgment as a new audit"
+  ],
+  "open_bridges": [
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "N1-CHECKPOINT-TOTALITY",
+    "N2-CHECKPOINT-TO-ODD-DESCENT",
+    "N3-ODD-TO-RAW-SIMULATION",
+    "F1X-SCOPED-DESCENT",
+    "F1-FIRST-DESCENT",
+    "F0-MAP-EQUIVALENCE",
+    "R-RAW-COLLATZ"
+  ],
+  "output_identities_before_manifest": [
+    {
+      "path": "03_output/decisive_open_cut.json",
+      "sha256": "83a6530eedc90fa32ea055bcd3efe89cbaac43c693d0ee5d4c10b273a5c1258e",
+      "size_bytes": 2540
+    },
+    {
+      "path": "03_output/node_ledger.json",
+      "sha256": "4b9093329945eb34c2556cc480502055f389cea708fd801ff81fedad3bcbd88e",
+      "size_bytes": 96692
+    },
+    {
+      "path": "03_output/readiness_report.md",
+      "sha256": "d17375ea68f1b5e11f15bba6fbd334b3389ac3743357d149bc227656fb172ef9",
+      "size_bytes": 10316
+    },
+    {
+      "path": "03_output/readiness_snapshot.json",
+      "sha256": "0142e9efefd35f6b14b2499a0f69eadce7253bddedf1d45c40fd7d078878f94c",
+      "size_bytes": 20372
+    },
+    {
+      "path": "05_tests/validation.json",
+      "sha256": "391c2477a3fea8ca59457d75db5e630087a092507658664c1a5d920fedfaf580",
+      "size_bytes": 1187
+    }
+  ],
+  "package_outcome": "READINESS_OPEN_CUT_PD_R01_CANONICAL_CORE_EMPTY",
+  "parent_run_ids": [
+    "20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01",
+    "20260806T234159Z__P08__F1-X__n8-r01-narrow-split-audit-readiness__r01"
+  ],
+  "phase": "P8",
+  "proof_candidate": "none",
+  "rejected_or_blocked_routes": [
+    "pure congruence without terminal mask",
+    "stabilization without all-stage nonterminality",
+    "finite/minimum-representative lifting",
+    "bounded finite-state plus bounded correction plus globally bounded block"
+  ],
+  "root_release_authority": false,
+  "root_release_gate": "FAIL",
+  "run_id": "20260807T014917Z__P08__F1-X__n8-r01-periodic-divisibility-normalization-audit-readiness__r01",
+  "schema_version": "collatz-p8-pd-r01-readiness-handoff/v1",
+  "semantic_lineage": "P08/F1-X/n8-r01-periodic-divisibility-normalization-audit-readiness/r01",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "The fixed P7 audit establishes P1-P4 as valid local symbolic results: the selected periodic counterexample family is normalized bidirectionally to a primitive unique-minimum arithmetic core for arbitrary finite unbounded period, with exact finite q/i lifts. The prior portfolio also preserves N7 as the strongest target-adjacent local exclusion. Canonical-core emptiness and every target-reaching theorem remain open.",
+  "task_id": "t_5508f41b",
+  "verifier_report_status": "not_applicable_symbolic_packet_no_certificate"
+}

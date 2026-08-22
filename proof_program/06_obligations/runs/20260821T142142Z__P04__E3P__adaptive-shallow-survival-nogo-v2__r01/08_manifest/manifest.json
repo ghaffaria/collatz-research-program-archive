@@ -1,0 +1,5 @@
+{"schema_version":"collatz-run-manifest/v1","run_id":"20260821T142142Z__P04__E3P__adaptive-shallow-survival-nogo-v2__r01","exclusions":["08_manifest/manifest.json","08_manifest/manifest.sha256"],"files":[
+{"path":"03_output/OBLIGATION_PACKET.md","size":3509,"sha256":"8e4e2ca16bce58f34e1abe76153c95edc9e65861dbcc039b3fa458f7a0615c6d"},
+{"path":"09_handoff/handoff.json","size":743,"sha256":"94afab0c08f7326064e0ae4afbe61a9a17fdb03187ff1e1456f7179562834ae8"},
+{"path":"09_handoff/open_obligations.md","size":420,"sha256":"f9fe1cae1f930abbafea2eaa2e6ee84e407eeeeee2e2eef227b747504b58e9f0"}]}
+

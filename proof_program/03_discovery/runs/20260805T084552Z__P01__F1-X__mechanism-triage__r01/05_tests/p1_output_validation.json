@@ -1,0 +1,19 @@
+{
+  "completed_agent_messages": 2,
+  "completed_external_action_items": 0,
+  "failed_collaboration_attempts": 2,
+  "failed_collaboration_effect": "no child/thread created; no completed tool item; no data returned",
+  "representation_count": 4,
+  "representation_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04"
+  ],
+  "root_release_gate": "FAIL",
+  "root_state": "open",
+  "schema_errors": [],
+  "schema_version": "collatz-p1-output-validation/v1",
+  "status": "PASS",
+  "survivor_count": 0
+}

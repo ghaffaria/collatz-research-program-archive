@@ -1,0 +1,248 @@
+{
+  "assumptions": [
+    "Raw Collatz map C(n)=n/2 for even n and C(n)=3n+1 for odd n.",
+    "Odd-only map m_(j+1)=(3m_j+1)/2^a_j with a_j=v2(3m_j+1)>=1.",
+    "State 1 is terminal; an infinite terminalized itinerary has m_j!=1 for every finite j.",
+    "One fixed positive odd start n is required throughout; varying-start families do not witness the negation.",
+    "Every-prefix budget 3^j2^A_j<=10^j is pointwise in j, not average or block-end.",
+    "Aperiodic means not eventually periodic."
+  ],
+  "bridge_deficits": [
+    "CUT-AE-R01-IMAGE-RIGIDITY: derive from one fixed positive start, exact carry recurrence, all-stage nonterminality, and nonnegative slack that the valuation word is eventually periodic or the budget fails at some finite prefix.",
+    "CUT-AE-R01-MEMORY-COMPRESSION: construct a finite or well-founded intermediate state with a proved decoder; no current card compresses unbounded carries without losing the fixed start.",
+    "CUT-AE-R01-APERIODIC-RECURRENCE: establish a recurrence/complexity restriction applying to positive ordinary-integer images, not to arbitrary compatible 2-adic words."
+  ],
+  "bridge_lemmas": [
+    "BL-AE-R01-01 (imported externally audited local contract): exact terminal-aware cylinders and diagonal stabilization characterize positive-integer image only when all-stage nonterminality is a separate conjunct.",
+    "BL-AE-R01-02 (candidate-complete author derivation): for c_j=(m_j-1)/2, 2^(a_j-1)(2c_(j+1)+1)=3c_j+2; for E_j=A_j-j, U_j=max{e:3^j2^(j+e)<=10^j}, L_j=U_j-E_j, and delta_j=U_(j+1)-U_j, L_(j+1)=L_j+delta_j+1-a_j. Hence the every-j budget is exactly L_j>=0.",
+    "BL-AE-R01-03 (candidate-complete countermodel): a_j=2 iff j+1 is a power of two at least 4 and a_j=1 otherwise is aperiodic, has E_j=max(0,floor(log2 j)-1), and satisfies 3^j2^A_j<=10^j for every j>=1."
+  ],
+  "claim_statuses": {
+    "BL-AE-R01-01": "externally-audited at exact imported narrow scope",
+    "BL-AE-R01-02": "candidate-complete author derivation; not independently audited",
+    "BL-AE-R01-03": "candidate-complete author countermodel; not independently audited",
+    "CUT-AE-R01-IMAGE-RIGIDITY": "open decisive cut",
+    "F0": "open",
+    "F1": "open",
+    "F1-X": "open",
+    "N8": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open",
+    "R": "open"
+  },
+  "excluded_scope": [
+    "Periodic itineraries and periodic divisibility obstruction.",
+    "Even-start variants, negative integers, and arbitrary 2-adic starts.",
+    "N4/N2/N3 checkpoint/lifting construction.",
+    "Compiler, verifier, auditor, readiness, or root-release verdicts.",
+    "Any conclusion from the scratch diagnostics beyond the finite predicates explicitly executed."
+  ],
+  "falsifiers": [
+    {
+      "id": "DELETE-FIXED-START",
+      "predicate": "Any route using a family n_N or n_k rather than one fixed positive start is invalid; n_N=2^N-1 realizes only a varying-start finite near-critical prefix.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "DELETE-POSITIVE-INTEGER-IMAGE",
+      "predicate": "Any route omitting diagonal positive-integer image membership is invalid; the all-ones chain has inverse limit -1 in Z_2 and the sparse aperiodic word has compatible nonstabilizing residues.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "DELETE-ALL-STAGE-NONTERMINALITY",
+      "predicate": "Any route inferring an infinite itinerary from cylinder compatibility or residue stabilization alone is invalid; (4,2,2,...) stabilizes at 5 but reaches terminal state 1 after the first symbol.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "DELETE-EVERY-J-BUDGET",
+      "predicate": "Any route replacing all-prefix control by average, density, subsequence, or block-end control is invalid; rotations can pass block totals while failing early prefixes.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "DELETE-APERIODICITY",
+      "predicate": "Any route allowing eventual periodicity is out of scope; (1,1,3)^infinity has block budget ratio 108/125 and belongs to the separately open periodic branch.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "DELETE-SCOPED-LIFT-AND-DECODER",
+      "predicate": "Any quotient or finite state route omitting a fixed-start lift/decoder is invalid; starts 7 and 23 share initial valuations (1,1) but then diverge.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROUNDTRIP-TARGET-BOUNDARY",
+      "predicate": "Any route conflating representation correctness, positive-image rigidity, aperiodic exclusion, periodic exclusion, N8, N4/N2/N3, and F1-X/F1/F0/R is invalid.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FINITE-COMPUTATION-NONPROMOTION",
+      "predicate": "Any finite scan, symbolic regression, or compiled artifact used as a universal image-exclusion result is invalid without a finite-reduction theorem and independent replay.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "No tournament card supplied an invariant strong enough to exclude one fixed positive aperiodic image.",
+    "The sparse aperiodic word is an abstract symbolic countermodel to budget-only routes, not a positive-integer orbit.",
+    "Carry/slack state is infinite and no finite decoder preserving all required semantics was constructed.",
+    "The aperiodic branch and N8 remain open; zero survivors is an ordinary mathematical route failure."
+  ],
+  "nonclaims": [
+    "No proof of aperiodic image exclusion, N8, F1-X, F1, F0, R, or the Collatz conjecture is claimed.",
+    "No machine compilation, finite scan, agent agreement, or schema validation is mathematical evidence for the open cut.",
+    "No claim is made that the five-card catalog exhausts all possible approaches."
+  ],
+  "open_obligations": [
+    "CUT-AE-R01-IMAGE-RIGIDITY",
+    "CUT-AE-R01-MEMORY-COMPRESSION",
+    "CUT-AE-R01-APERIODIC-RECURRENCE",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "N8",
+    "N4",
+    "N2",
+    "N3",
+    "F1-X",
+    "F1",
+    "F0",
+    "R"
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": "DEF-AE-R01-SCOPE",
+        "status": "candidate",
+        "to": "BL-AE-R01-02"
+      },
+      {
+        "from": "BL-AE-R01-01",
+        "status": "open",
+        "to": "CUT-AE-R01-IMAGE-RIGIDITY"
+      },
+      {
+        "from": "BL-AE-R01-02",
+        "status": "open",
+        "to": "CUT-AE-R01-IMAGE-RIGIDITY"
+      },
+      {
+        "from": "BL-AE-R01-03",
+        "status": "obstruction-requires-positive-image-input",
+        "to": "CUT-AE-R01-IMAGE-RIGIDITY"
+      },
+      {
+        "from": "CUT-AE-R01-IMAGE-RIGIDITY",
+        "status": "open",
+        "to": "OBL-N8-R01-APERIODIC-IMAGE"
+      },
+      {
+        "from": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open-and-requires-periodic-branch",
+        "to": "N8"
+      },
+      {
+        "from": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open",
+        "to": "N8"
+      },
+      {
+        "from": "N8",
+        "status": "open-and-requires-N4-N2-N3",
+        "to": "F1-X/F1/F0/R"
+      },
+      {
+        "from": "N4/N2/N3",
+        "status": "open",
+        "to": "F1-X/F1/F0/R"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "DEF-AE-R01-SCOPE",
+        "statement": "Fixed positive odd start; terminalized map; a_j>=1; every-prefix budget; aperiodic word.",
+        "status": "imported"
+      },
+      {
+        "id": "BL-AE-R01-01",
+        "statement": "Local exact cylinders, diagonal stabilization, and all-stage nonterminality translate the one fixed integer image exactly.",
+        "status": "externally-audited"
+      },
+      {
+        "id": "BL-AE-R01-02",
+        "statement": "Carry/slack recurrence translates exact dynamics and every-prefix budget without average drift.",
+        "status": "candidate-complete"
+      },
+      {
+        "id": "BL-AE-R01-03",
+        "statement": "An explicit aperiodic abstract word passes the every-prefix budget, so budget plus aperiodicity alone cannot close the target.",
+        "status": "candidate-complete"
+      },
+      {
+        "id": "CUT-AE-R01-IMAGE-RIGIDITY",
+        "statement": "Positive fixed-start images with nonnegative slack cannot remain aperiodic forever.",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "statement": "Exclude every fixed positive-integer aperiodic subcritical nonterminal image.",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "statement": "Separate periodic branch; untouched by this run.",
+        "status": "open"
+      },
+      {
+        "id": "N8",
+        "statement": "Requires both periodic and aperiodic branch exclusions.",
+        "status": "open"
+      },
+      {
+        "id": "N4/N2/N3",
+        "statement": "Scoped lifting and checkpoint infrastructure remain open.",
+        "status": "open"
+      },
+      {
+        "id": "F1-X/F1/F0/R",
+        "statement": "Target-reaching chain remains open.",
+        "status": "open"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "Exact affine cylinders r_j mod 2^(A_j+1), least-residue diagonal stabilization, and the independent all-stage terminal mask; exact local semantics but no exclusion mechanism for a stabilized aperiodic chain.",
+      "id": "R01-A-PREFIX-CYLINDER-DIAGONAL",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Carry states c_j=(m_j-1)/2 and slack L_j=U_j-E_j with identities 2^(a_j-1)(2c_(j+1)+1)=3c_j+2 and L_(j+1)=L_j+delta_j+1-a_j; Markovian but infinite-state and unbounded-memory.",
+      "id": "R01-B-CARRY-SLACK-AUTOMATON",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Sparse-defect words with a_j=2 at powers of two and 1 otherwise satisfy every-prefix budget and are provably aperiodic; factor complexity exposes structure but not positive-integer image exclusion.",
+      "id": "R01-C-LOW-COMPLEXITY-APERIODIC-SUBSHIFT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Decompose the word into near-critical runs separated by valuation defects and compare block growth; block data loses prefix phase, fixed-start carries, and image membership.",
+      "id": "R01-D-RENEWAL-BLOCK-DEFECT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Track residues/carries/slack modulo bounded data and seek a finite aperiodicity obstruction; no finite quotient was found with a proved decoder that preserves fixed start, all-prefix budget, and terminal semantics.",
+      "id": "R01-E-FINITE-QUOTIENT-DECODER",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "NO_GO_MATHEMATICAL: preserve all five killed cards and route a genuinely new sibling mechanism from the fixed IMAGE-RIGIDITY cut; do not pause and do not send to compiler/auditor.",
+    "valid": true
+  }
+}

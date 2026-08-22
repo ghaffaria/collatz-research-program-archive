@@ -1,0 +1,50 @@
+{
+  "calibrated_verdict": "proof-candidate-no-gap-found-in-this-audit",
+  "claim_statuses": {
+    "A1/BL-N8-R01-01": "AUDIT_PASS",
+    "A2/BL-N8-R01-02": "AUDIT_PASS",
+    "A3/BL-N8-R01-03-SPLIT": "AUDIT_PASS",
+    "EDGE/BL-N8-R01-03-AND-TO-N8": "AUDIT_PASS"
+  },
+  "created_at_utc": "2026-08-06T22:42:18Z",
+  "evidence_paths": [
+    "03_output/audit_report.md",
+    "03_output/findings.json",
+    "03_output/claim_ledger.json",
+    "05_tests/validation.json",
+    "08_manifest/manifest.json",
+    "08_manifest/manifest.sha256",
+    "09_handoff/postfreeze_replay.json"
+  ],
+  "hard_stop": false,
+  "next_action": "Classify the fixed narrow AUDIT_PASS only. A readiness transition may consume this fixed report while both branch exclusions, N8, and all target-reaching nodes remain open.",
+  "next_owner": "collatzproof",
+  "next_skill": "collatz-autonomous-proof-loop",
+  "nonclaims": [
+    "No branch exclusion is proved.",
+    "No finite reduction or period bound is supplied.",
+    "No N8, F1-X, F1, R, or Collatz theorem is proved.",
+    "Package validation and bounded scans are not theorem evidence."
+  ],
+  "open_obligations": [
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "N4",
+    "N1",
+    "N2",
+    "N3",
+    "F1-X",
+    "F1",
+    "F0",
+    "R"
+  ],
+  "package_outcome": "AUDIT_PASS_NARROW_N8_R01_SPLIT",
+  "proof_candidate": "none",
+  "root_release_gate": "FAIL",
+  "run_id": "20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-n8-r01-handoff/v1",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "A1 is an exact budget recoding; A2 is a valid forward compiler for every eventually-periodic N8 witness; A3 plus both separately open exclusions conditionally implies N8. Neither exclusion nor N8 is proved.",
+  "task_id": "t_5e456cc6"
+}

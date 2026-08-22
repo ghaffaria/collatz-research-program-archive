@@ -1,0 +1,5 @@
+{"schema_version":"collatz-run-manifest/v1","run_id":"20260821T144052Z__P08__E3P__adaptive-shallow-factorwise-nogo-v3__r01","exclusions":["08_manifest/manifest.json","08_manifest/manifest.sha256"],"external_dependencies":[
+{"path":"06_obligations/runs/20260821T143302Z__P04__E3P__adaptive-shallow-factorwise-nogo-v3__r01/08_manifest/manifest.json","sha256":"78f795244acc5d70d755ae8e409e9386a1270dce8ab8374f28c31b8ee8247144"},
+{"path":"09_audits/runs/20260821T143302Z__P07__E3P__adaptive-shallow-factorwise-nogo-v3__r01/08_manifest/manifest.json","sha256":"8189ce81aaa1e38770156523088d9a687d3189adb47a45b819c1bcb8f714c828"}],"files":[
+{"path":"03_output/READINESS_ASSESSMENT.md","size":24966,"sha256":"0a2f9324daf22c31d7813fe732eae38d5e2b004b260f593561c1ec21405d3571"},
+{"path":"09_handoff/handoff.json","size":348,"sha256":"951d9021dc655a3dbc47e48b32c6a59a59f1532c4f1c7095497dceddf3a75384"}]}

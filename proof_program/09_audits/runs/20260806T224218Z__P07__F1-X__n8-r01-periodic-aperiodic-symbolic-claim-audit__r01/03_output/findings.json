@@ -1,0 +1,70 @@
+{
+  "calibrated_verdict": "proof-candidate-no-gap-found-in-this-audit",
+  "claim_statuses": {
+    "A1/BL-N8-R01-01": "AUDIT_PASS",
+    "A2/BL-N8-R01-02": "AUDIT_PASS",
+    "A3/BL-N8-R01-03-SPLIT": "AUDIT_PASS",
+    "EDGE/BL-N8-R01-03-AND-TO-N8": "AUDIT_PASS"
+  },
+  "counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  },
+  "findings": [],
+  "first_exact_failed_predicates": {},
+  "fixed_boundary": {
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "next_route": "return fixed narrow audit pass to collatzproof; readiness may assess only this fixed pass while keeping both branch obligations and N8 open",
+  "no_actionable_findings": true,
+  "package_outcome": "AUDIT_PASS_NARROW_N8_R01_SPLIT",
+  "pass_evidence": [
+    {
+      "evidence": "exact max, equivalence, floor identity, and increment proof",
+      "id": "PASS-A1"
+    },
+    {
+      "evidence": "exact block indexing and forward source predicates",
+      "id": "PASS-A2-AFFINE"
+    },
+    {
+      "evidence": "backward Q_2 contraction with rational injection; positive denominator and return",
+      "id": "PASS-A2-Q2"
+    },
+    {
+      "evidence": "necessary block inequality from original every-j indices; no rotation strengthening",
+      "id": "PASS-A2-BLOCK"
+    },
+    {
+      "evidence": "exhaustive disjoint split retaining the original source object",
+      "id": "PASS-A3"
+    },
+    {
+      "evidence": "correct AND contradiction; periodic obligation covers every A2 output",
+      "id": "PASS-EDGE"
+    }
+  ],
+  "residual_risks": [
+    "no proof-assistant formalization",
+    "no second independent auditor",
+    "period p unbounded",
+    "aperiodic branch remains substantial",
+    "bounded regressions have no universal force"
+  ],
+  "run_id": "20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-n8-r01-findings/v1",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "A1 is an exact budget recoding; A2 is a valid forward compiler for every eventually-periodic N8 witness; A3 plus both separately open exclusions conditionally implies N8. Neither exclusion nor N8 is proved."
+}

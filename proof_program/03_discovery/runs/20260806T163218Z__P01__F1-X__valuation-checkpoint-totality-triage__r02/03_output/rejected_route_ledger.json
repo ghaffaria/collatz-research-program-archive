@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "id": "RR-R02-01",
+      "reason": "The direct valuation-slack object has exact semantics and an exact target bridge, but its required correctness theorem is precisely universal checkpoint totality. It adds no non-circular totality mechanism and therefore fails the measurable-advantage gate as a live route.",
+      "witness": "For every proposed global bound J, n=2^N-1 with N>=max(4,J+1) keeps Q_j=3^j*2^A_j/10^j=(3/5)^j<=1 through j=J."
+    },
+    {
+      "id": "RR-R02-02",
+      "reason": "Affine congruence cylinders exactly encode finite valuation prefixes, but finite-word realizability and compactness do not characterize the positive-integer image of an infinite bad word. The missing lifting/exclusion theorem is the decisive cut itself.",
+      "witness": "The compatible bad prefixes supplied by 2^N-1 approach the all-ones low-valuation pattern while their starts vary without yielding one fixed positive integer represented by every prefix."
+    },
+    {
+      "id": "RR-R02-03",
+      "reason": "First-renewal and bounded renewal-block mechanisms are structurally defeated; permitting unbounded adaptive renewals without a new well-founded quantity merely renames checkpoint totality.",
+      "witness": "For every odd N>=3, the first renewal of 2^N-1 has A_N=N+1, checkpoint ratio 2*(3/5)^N<1, and m_N>n_N; the concrete cases 7 and 27 also fail their natural renewal tests."
+    },
+    {
+      "id": "RR-R02-04",
+      "reason": "Probability, density, 2-adic genericity, and average drift change the universal quantifier and lose individual positive-integer starts. No pointwise lifting theorem was supplied.",
+      "witness": "The infinite sparse family 2^N-1 supports arbitrarily long adverse prefixes and may remain inside any exceptional set allowed by an almost-all statement."
+    },
+    {
+      "id": "RR-R02-05",
+      "reason": "The prohibited finite-state plus bounded correction plus globally bounded block-length architecture remains killed and was not admitted to the tournament.",
+      "witness": "OBSX-R02-01 gives adverse prefixes longer than every globally bounded block while preserving the scoped residue 15 mod 16."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

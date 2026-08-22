@@ -1,0 +1,60 @@
+{
+  "entries": [
+    {
+      "detail": "Counting each cancellation digit as demand beyond common input valuation makes def>0 by definition. DELETE-CUT-INTERACTION preserves it, so it is not a global cut obstruction.",
+      "id": "OBSX-R10-DEFINITIONAL-LOCAL-DEFICIT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For every nonzero-q tag interval, positive and negative valuation changes satisfy alpha_u+sum G=alpha_v+sum L. The exact flow system forces equality, not strict deficit.",
+      "id": "OBSX-R10-EXACT-FLOW-EQUALITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Fresh-prime Hall deficiency, congruence-row dependence, and determinant valuation deficit are compatible with exact arithmetic. Deficit alone is not inconsistency.",
+      "id": "OBSX-R10-DEFICIENCY-COMPATIBLE-WITH-SOLUTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Sparse/short typed branches and fresh-prime events provide no law forcing two separately essential cross-position records before orientation.",
+      "id": "OBSX-R10-TWO-NONLOCAL-INCIDENCES-UNFORCED",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Denominator-cleared rotations of rational (1,2,2) preserve local event, Hall, congruence, and determinant shapes, defeating integer-prime essentiality for four cards.",
+      "id": "OBSX-R10-RATIONAL-CLEARING",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rotations of (1,1,3) reroot/permutate Hall, flow, rank, and determinant data; tag_0 imports positivity but does not force the deficit.",
+      "id": "OBSX-R10-TAG-REROOTING",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 47 prefix has 37 positive-kappa events and 19 distinct freshly-created odd primes. Singleton deficit does not imply repeated providers or contradiction.",
+      "id": "OBSX-R10-FRESH-PRIME-ALPHABET",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Arbitrarily long valuation-one prefixes defeat fixed cut resources, prime alphabets, windows, moduli, and bounded corrections.",
+      "id": "OBSX-R10-UNBOUNDED-2N1",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 7/23 collision defeats bounded decoders; retaining exact residual units and source values repairs decoding only by lossless source reconstruction.",
+      "id": "OBSX-R10-LOSSLESS-OR-COLLISION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Deleting an event/cut, dependent row, or determinant block does not preserve affine constant-one recurrence, integrality, positivity, minimum, primitive/proper-power, terminal, rotation, or C2 types.",
+      "id": "OBSX-R10-DEFICIT-NONSIMULATION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Every card fails at least one of cancellation, integer, tag, I1, I2, cut-interaction, strict inevitability, or target-lift predicates.",
+      "id": "OBSX-R10-SIX-DELETIONS",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

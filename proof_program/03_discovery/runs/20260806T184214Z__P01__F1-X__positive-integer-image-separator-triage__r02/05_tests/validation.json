@@ -1,0 +1,70 @@
+{
+  "certificate": {
+    "machine_ready_obligation": false,
+    "present": false,
+    "verifier_required": false
+  },
+  "exact_regressions": {
+    "engine": "Python 3.10.18 exact integers and fractions.Fraction",
+    "mandatory_hostile_results": "PASS",
+    "nesting_checks": 336,
+    "terminal_filter_checks": 7140,
+    "total_lifts": 7140,
+    "words": 340
+  },
+  "fixed_boundary": {
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N8": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "identity_preflight": {
+    "all_size_and_sha256_match": true,
+    "checked": 30,
+    "duplicate_r02_run_absent_before_scaffold": true,
+    "source_identities_unchanged": true
+  },
+  "inventory": {
+    "budget_pass": true,
+    "content_bytes_before_validation": 104799,
+    "exact_pre_validation_file_set": true,
+    "expected_content_file_count_after_validation": 16,
+    "maximum_canonical_run_bytes": 67108864,
+    "no_credential_pattern": true,
+    "no_hardlinks": true,
+    "no_path_escape": true,
+    "no_symlinks": true,
+    "pre_validation_regular_file_count": 15,
+    "regular_files_only": true,
+    "utf8_and_json_parse": true
+  },
+  "package_outcome": "P1_AUTHOR_REVISION_CANDIDATE_READY",
+  "required_predicates": {
+    "N5_reserved_for_abstract_chain_translation": true,
+    "N8_and_target_nodes_left_open": true,
+    "R1_both_congruence_directions_exposed": true,
+    "all_mandatory_hostile_regressions_recorded": true,
+    "all_scoped_lifts_retained": true,
+    "all_stage_nonterminality_not_inferred_from_stabilization": true,
+    "compatibility_nesting_cofinality_positivity_oddness_recorded": true,
+    "earlier_terminal_shadows_explicitly_excluded": true,
+    "endpoint_terminal_state_allowed": true,
+    "exact_downstream_independent_audit_question_present": true,
+    "finite_execution_not_promoted": true,
+    "fixed_C3_C4_audit_paths_and_hashes_imported": true,
+    "minimal_N6_to_N7_edge_on_positive_odd_starts": true,
+    "pure_Z2_membership_separate_from_terminalized_membership": true,
+    "target_lock_and_negation_present": true,
+    "terminalized_and_totalized_semantics_separate": true
+  },
+  "result": "ACCEPT",
+  "run_id": "20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02",
+  "schema_version": "collatz-p1-piis-r02-pre-manifest-validation/v1",
+  "validation_scope": "identity, completeness, containment, required semantic markers, and exact finite regressions only; not mathematical correctness"
+}

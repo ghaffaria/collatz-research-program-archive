@@ -1,0 +1,21 @@
+{
+  "run_id": "20260821T155703Z__P03__E3P__joint-cycle-predicate-target-equivalence-gate__r01",
+  "parent_run_ids": [
+    "20260821T154353Z__P01__E3P__joint-cycle-predicate-theorem-design__r01",
+    "20260821T144815Z__P09__E3P__adaptive-shallow-factorwise-kill-subclass__r01"
+  ],
+  "phase": "P3",
+  "branch": "E_failure_modes",
+  "node_id": "JOINT-CYCLE-PREDICATE-AND-COVERAGE-v1",
+  "decision": "KILL-CANDIDATES",
+  "promotion_count": 0,
+  "P4_authorized": false,
+  "E3P": "OPEN",
+  "E3A": "OPEN",
+  "raw_root": "OPEN",
+  "strongest_evidence": "valid-local-result for the scoped tournament decision",
+  "next_phase": "fresh P1 discovery/scoping only",
+  "next_node": "E3A-FIXED-POSITIVE-APERIODIC-ESCAPE-v1",
+  "dispatch_authority": false,
+  "downstream_question": "Can one formulate at most one non-tautological fixed-positive pointwise escape lemma with a mechanism distinct from restating no injective no-descent orbit?"
+}

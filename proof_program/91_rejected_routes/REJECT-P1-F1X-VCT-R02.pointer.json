@@ -1,0 +1,32 @@
+{
+  "schema_version": "collatz-rejected-route-pointer/v1",
+  "pointer_id": "REJECT-P1-F1X-VCT-R02",
+  "status": "rejected-mechanism-set",
+  "scope": "The listed r02 mechanisms are rejected as live routes for closing the checkpoint-totality cut; exact finite identities and candidate bridge lemmas remain reusable only under their stated author-side scope.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260806T163218Z__P01__F1-X__valuation-checkpoint-totality-triage__r02/03_output/rejected_route_ledger.json",
+    "size_bytes": 2254,
+    "sha256": "b06d515d21d51dd25e606a4e24ae634ff40342a1ca2229d2d25f331557e09677"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260806T163218Z__P01__F1-X__valuation-checkpoint-totality-triage__r02/08_manifest/manifest.json",
+    "sha256": "10f833fac7ce653f7d1082a81f0cc76d3696d59c65fc1e3ba72997890c856e52"
+  },
+  "entry_ids": [
+    "RR-R02-01",
+    "RR-R02-02",
+    "RR-R02-03",
+    "RR-R02-04",
+    "RR-R02-05"
+  ],
+  "prohibited_revival_without_new_hypothesis": [
+    "uniform checkpoint index",
+    "first-renewal forcing",
+    "globally bounded renewal blocks",
+    "minimum-representative residue reasoning",
+    "finite-cylinder compactness without a positive-integer image/lifting theorem",
+    "distributional-to-universal promotion",
+    "finite-state plus bounded correction plus globally bounded block length"
+  ],
+  "recorded_at_utc": "2026-08-06T16:54:03Z"
+}

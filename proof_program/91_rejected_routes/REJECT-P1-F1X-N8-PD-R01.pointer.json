@@ -1,0 +1,36 @@
+{
+  "schema_version": "collatz-rejected-route-pointer/v1",
+  "pointer_id": "REJECT-P1-F1X-N8-PD-R01",
+  "status": "rejected-mechanism-set",
+  "scope": "The listed P1 periodic-divisibility r01 mechanisms are rejected as universal cycle-exclusion routes at arbitrary unbounded period. The arithmetic-cycle normal-form survivor is not rejected, but remains unaudited candidate material and does not establish canonical-core emptiness or either N8 branch exclusion.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260807T001245Z__P01__F1-X__n8-r01-periodic-divisibility-triage__r01/03_output/rejected_route_ledger.json",
+    "size_bytes": 2748,
+    "sha256": "563e88ad35d14ce9a2cef68e569559eaaaaaa90059fb56a8353b0e7f38a6f87f"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260807T001245Z__P01__F1-X__n8-r01-periodic-divisibility-triage__r01/08_manifest/manifest.json",
+    "sha256": "c9d322ef24afc9c5f2ca27ae9e2df0d1aa793b50d404aaf7cd9cffe65cb00563"
+  },
+  "entry_ids": [
+    "RR-PD-R01-BLOCK-BUDGET-AS-EXCLUSION",
+    "RR-PD-R01-BARE-DIVISIBILITY",
+    "RR-PD-R01-CYCLOTOMIC-ORDER-SIEVE",
+    "RR-PD-R01-RECIPROCAL-LINEAR-FORM-CLOSURE",
+    "RR-PD-R01-PRIMITIVE-WITHOUT-DESCENT",
+    "RR-PD-R01-ROTATION-WITHOUT-STATE-ACCOUNTING",
+    "RR-PD-R01-BOUNDED-P-ENUMERATION",
+    "RR-PD-R01-INHERITED-KILLED-FAMILIES"
+  ],
+  "prohibited_revival_without_new_hypothesis": [
+    "block budget promoted to independent cycle exclusion after exact return",
+    "bare divisibility promoted to positive exact roundtrip",
+    "fixed-modulus or bounded-factor cyclotomic closure over unbounded p",
+    "unnamed Diophantine or logarithmic gap without an exact imported theorem and incompatible state bound",
+    "primitive reduction without proper-power descent",
+    "cyclic rotation without transformed B and start-state accounting",
+    "finite p enumeration promoted to universality",
+    "finite-state, density, probability, or agent agreement promoted to an unbounded universal theorem"
+  ],
+  "recorded_at_utc": "2026-08-07T00:38:50Z"
+}

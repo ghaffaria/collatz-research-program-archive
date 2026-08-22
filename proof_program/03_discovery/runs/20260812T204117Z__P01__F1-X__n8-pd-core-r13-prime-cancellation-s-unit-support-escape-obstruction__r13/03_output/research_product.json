@@ -1,0 +1,230 @@
+{
+  "assumptions": [
+    "Prompt-locked raw/odd-only map semantics, exact cyclic candidate formulas, exact-return typing, q/c equations, cancellation signs/zeros/units/kappa, tag_0, terminal/proper-power/rotation/C2 types, and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r12 package is the immediate mathematical handoff; r01-r12 claims remain at exact scopes and statuses.",
+    "Prompt candidates and diagnostic prefixes are not assumed integral returns; universal mechanisms are tested conditionally on an in-scope exact integer return, and non-return examples only attack claimed derivations from weaker source data.",
+    "Bang-Zsigmondy and rational S-unit finiteness are frozen as exact theorem cards for hypothesis testing, not as imported evidence: this package supplies no exact bibliographic source or independent audit for them.",
+    "All r13 calculations and derivations are discovery-side observations, candidate lemmas, obstructions, or author-side REF route decisions pending independent review."
+  ],
+  "bridge_deficits": [
+    "Every exact affine relation exhibits a capture-escape dichotomy: fixing support before the output makes closure unproved and false on exact prefix families; adding output support after factorization makes escape impossible by definition.",
+    "The exact cyclic c-term identity confines only the primes already put into S_C; neither primitive-divisor nor S-unit finiteness forces an outside prime on that identical typed object.",
+    "Primitive divisor means new relative to earlier sequence terms, not outside the support of the current term, denominator d, or source numerators divisible by d.",
+    "Genuine support growth on the 2^N-1 family is compatible with valid long prefixes and supplies no contradiction without a separately derived cyclic support-closure theorem.",
+    "No card makes integer-prime cancellation, tag_0, and two separate nonlocal dependencies jointly essential to both confinement and escape.",
+    "No escaped prime replays integrality, positivity, original minimum, all affine transitions, terminal/proper-power/rotation/C2 typing, or decodes a strictly smaller valid target."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R13-01-AFFINE-SUPPORT-CAPTURE-ESCAPE-DICHOTOMY: for nonzero terms in 3q_r+c_r=2^(b_r)q_(r+1), pre-output support closure is an extra proposition; if S is enlarged by supp(q_(r+1)), the S-unit predicate becomes true but a prime outside S cannot be furnished by the same equation. Candidate-complete author-side logical decomposition with zero branches explicit; no target closure.",
+    "LEM-C-UFR-R13-02-CYCLIC-C-TERM-IDENTITY: with s_r=sum_(i<r)b_i, q_0=q_p=0 implies sum_(r=0)^(p-1) 3^(p-1-r)2^(s_r)c_r=0. Candidate-complete author-side algebraic identity; necessary, not a reversible decoder, and support-captive under S_C.",
+    "LEM-C-UFR-R13-03-PRIMITIVE-DIVISOR-DIRECTION-BARRIER: a prime primitive for a current sequence term is outside earlier-term support but belongs to current-term support; an S-unit law that includes the current term captures it, while a law using only prior support is falsified rather than contradicted by its appearance. Candidate-complete author-side implication audit.",
+    "LEM-C-UFR-R13-04-ALL-ONES-PREFIX-SUPPORT-GROWTH: q_j=2^(N-j)(3^j-2^j) on m=2^N-1 valuation-one prefixes; conditional on the exact Bang-Zsigmondy card, every j>1 contributes an odd prime absent from earlier differences. Candidate route observation, target-disconnected and not independently audited.",
+    "BR-UFR-R13-05-SUPPORT-ESCAPE-TO-UNIFORM-REJECTION remains open: OBL-UFR-R13-01 AND OBL-UFR-R13-02 AND OBL-UFR-R13-03 would imply the program cut only if confinement and escape concern the identical source-defined support and the escaped prime yields a typed internal contradiction or well-founded target descent. No r13 card closes these premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R13-PRIME-CANCELLATION-S-UNIT-SUPPORT-ESCAPE-OBSTRUCTION": "author-side REF for five exact r13 representations; hypothesis class not universally refuted",
+    "LEM-C-UFR-R13-01/02/03": "candidate-complete author-side at exact logical/algebraic scopes; no target closure",
+    "LEM-C-UFR-R13-04": "candidate observation conditional on a theorem card; target-disconnected",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches": "open",
+    "OBL-UFR-R13-01/02/03": "open at required total/universal/target-connection scopes"
+  },
+  "excluded_scope": [
+    "Any support set selected or enlarged after desired escape, future return, target rejection, full-core membership, source-minimum truth beyond tag_0, or solver output.",
+    "Any character/reciprocity, involution/parity, Hall/rank/flow/determinant/forest/capacity, additive-charge alias, or theorem label without exact statement and hypothesis map.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation, and root release.",
+    "Promotion of bounded diagnostics, rational anti-generalizations, exact arithmetic, hashes, package validation, or theorem-card agreement to a universal conclusion."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-SUPPORT-CAPTURE",
+      "predicate": "Exact replay of b=(1,2,2) and rotations gives q supports containing denominator prime 5 and cleared global c-term relations [7,-3,-4], [-3,-4,7], and [-9,17,-8]. Zero boundaries and units are explicit. The finite support changes under rerooting, while the global sum remains zero; no tag-essential escape law or integer-prime contradiction follows. These rational cards are anti-generalizations, not integer target witnesses.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-TAG-ORIENTATION",
+      "predicate": "Exact replay of b=(1,1,3) rotations gives cleared global relations [3,2,-5], [9,-25,16], and [-5,3,2]. S_C is {2,3,5}; the identity persists under rerooting and support confinement is tautological. Original-minimum tag_0 does not make a primitive prime appear outside the identical support.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-PREOUTPUT-SUPPORT-ESCAPE",
+      "predicate": "For m=16k+11, q=(0,8k+6,2k+2), c=(16k+12,-16k-10), the exact second equation is 4q_2=3q_1+c_1. For every odd prime ell>=5, k=ell-1 gives q_2=2ell while ell divides neither 6q_1=12(4ell-1) nor c_1=-2(8ell-3). Thus any pre-output support-closure law from the local inputs fails on an unbounded exact prefix family; adding q_2 support afterward makes escape vacuous. Prefixes are not returns.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-SUPPORT-CAPTURE-DIAGNOSTIC",
+      "predicate": "The exact 34-step odd-only replay from 47 (non-return, q_34=-24) has 41 positive-kappa digits across 37 source events and 20 actual odd-prime labels after typed zero boundaries are excluded. The nonzero q support has 21 primes; c takes values 48,-46,-234,-610 with support {2,3,5,13,23,61}. Nineteen steps introduce a q_(r+1) prime absent from accumulated pre-output inputs. Full post-hoc union support captures all of them and leaves nothing for an escape theorem to contradict.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-PRIMITIVE-SUPPORT-GROWTH",
+      "predicate": "For m=2^N-1, q_j=2^(N-j)(3^j-2^j) through the valuation-one prefix. The exact primitive-divisor theorem card predicts a new odd prime for each j>1, and exact computations through j=12 display the support growth. This defeats fixed support alphabets/tables and shows that genuine escape can coexist with valid dynamics; it does not reject an exact return unless a separate cyclic closure law is established.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-SUPPORT-DECODER",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1), q_1/q_2 structural positions, and first prime-5 cancellation, but then valuations diverge (2 versus 5). Five-step q supports are {2,3,5} and {2,3,5,11}; c supports are {2,3,5,17} and {2,3,11,37,149}. A bounded support decoder collides incompatible lifts; retaining the complete source restores decoding but supplies no escape theorem or smaller target.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ZERO-DEGENERATE-C2",
+      "predicate": "Terminal (2) has q=(0,0), c=0 and only the degenerate 0=0 identity. Proper power (2,2)->(2), zero boundaries, repeated/single-prime cards, and degenerate minimal subsums likewise have empty or repeated unit systems; all-ones prefixes have growth but no cyclic return. Rotation, primitive/proper-power, terminal, and C2 empty/nonempty branches require separate total typing. No theorem may treat zero as an S-unit or a degenerate subsum as nondegenerate.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-EIGHT-DELETION-AND-ANTI-ALIAS-SUITE",
+      "predicate": "Across A-E: deleting cancellation provenance leaves B/C/E and exposes their nonessentiality; rational clearing survives when integer-prime data is deleted; deleting tag reroots A/B/C/E and destroys no contradiction; deleting I1 or I2 removes syntax but there was no target implication; deleting the escape theorem leaves only identities; deleting actual prime labels makes D's primitive prime unformulable; deleting exception handling invalidates theorem applications. Character/parity/capacity/rank/determinant/forest/charge aliases were excluded. No card passes all deletions, identical support typing, theorem hypotheses, and target lift.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only SUE-R13-A/B/C/D/E, not every S-unit, primitive-divisor, support-growth, cancellation, or uniform-family mechanism.",
+    "The four narrow candidate lemmas are author-side identities/barriers or a theorem-conditional observation and do not force a source contradiction or target descent.",
+    "The 47, 7/23, 16k+11, and 2^N-1 computations are bounded/prefix diagnostics; rational words are anti-generalizations; none is an in-scope exact-return counterexample.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that a primitive-divisor or S-unit theorem produces a contradiction merely because a new prime or finiteness statement exists.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, agent agreement, Lean, or solver output is independent verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R13-01 remains open for a total source-generated exact S-unit/multiplicative-support object with signs, zeros, denominators, local and cyclic equations, tag, terminal/proper-power/rotation/C2 semantics, arbitrary-p totality, and no post-hoc support choice.",
+    "OBL-UFR-R13-02 remains open: a fully stated and sourced escape theorem must apply to the identical confined support and force an actual odd prime outside it for every exact return using integer-prime data, tag_0, and two separately essential nonlocal dependencies.",
+    "OBL-UFR-R13-03 remains open: turn a genuine escaped prime into an internal source contradiction or strictly smaller valid target under an explicit well-founded measure or typed terminal exception.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, N8, N1, N4, F1-X, F1, F0, and R remain open.",
+    "HYP-UFR-R14-PRIME-CANCELLATION-ARCHIMEDEAN-LOCAL-HEIGHT-SEPARATION-OBSTRUCTION is only a proposed sibling for controller classification; it has no present evidence or route authority."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R13-01-SOURCE-GENERATED-S-UNIT-OBJECT-CORRECTNESS",
+          "OBL-UFR-R13-02-UNAVOIDABLE-INTEGER-TAG-NONLOCAL-SUPPORT-ESCAPE",
+          "OBL-UFR-R13-03-SUPPORT-ESCAPE-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r12 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package identity replay passed"
+      },
+      {
+        "id": "LEM-C-UFR-R13-01/02/03",
+        "status": "candidate-complete author-side logical/algebraic barriers; no target closure"
+      },
+      {
+        "id": "LEM-C-UFR-R13-04",
+        "status": "candidate theorem-conditional prefix support growth; no target closure"
+      },
+      {
+        "id": "OBL-UFR-R13-01-SOURCE-GENERATED-S-UNIT-OBJECT-CORRECTNESS",
+        "status": "open universally; author-side REF for SUE-R13-A/B/C/D/E"
+      },
+      {
+        "id": "OBL-UFR-R13-02-UNAVOIDABLE-INTEGER-TAG-NONLOCAL-SUPPORT-ESCAPE",
+        "status": "open universally; no identical-support confinement-plus-escape law"
+      },
+      {
+        "id": "OBL-UFR-R13-03-SUPPORT-ESCAPE-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+        "status": "open universally; no r13 target decoder/descent"
+      },
+      {
+        "id": "BR-UFR-R13-05-SUPPORT-ESCAPE-TO-UNIFORM-REJECTION",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "Source object at position r is the exact signed triple T_A(r)=(3q_r,c_r,-2^(b_r)q_(r+1)) with equation E_A: 3q_r+c_r-2^(b_r)q_(r+1)=0. Zero terms are typed separately. For nonzero terms define support as numerator/denominator prime support after reduction. The prospective pre-output set is S_pre(r)={2,3} union supp(q_r) union supp(c_r), fixed before factoring q_(r+1). I1 is the incoming q_r dependency and I2 is the coefficient c_r=(3-2^b_r)m+1. If every term is to be an S_pre-unit, one must derive supp(q_(r+1)) subset S_pre. But the inherited local equations do not imply this: in the exact symbolic prefix m=16k+11, q_1=8k+6, c_1=-16k-10, q_2=2k+2, choosing k=ell-1 for any odd prime ell>=5 makes ell divide q_2 while ell divides neither 6q_1 nor c_1. This prefix is not a return, so it is an obstruction to the proposed hypothesis map from local affine/cancellation data, not a Collatz counterexample. Enlarging S_A after factoring q_(r+1) makes the S-unit predicate true but makes escaped support impossible by definition. Signed normalized U,V,kappa refine the same equality at ell and do not close the global support law. Deleting tag_0 leaves the local equation unchanged; deleting either nonlocal input still leaves an equation but no target contradiction. First failure: SOURCE_SUPPORT_LAW_NOT_DERIVED_WITHOUT_POST_HOC_OUTPUT_SUPPORT. DEF-C/author-side REF as survivor; exact arithmetic non-TCB; target lift absent.",
+      "id": "SUE-R13-A-LOCAL-CAUSAL-SUPPORT-CLOSURE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Let s_r=sum_(i<r)b_i and t_r=3^(p-1-r)2^(s_r)c_r. Iterating y_r=2^(s_r)q_r gives y_(r+1)=3y_r+2^(s_r)c_r, so q_0=q_p=0 yields the exact source identity E_B: sum_r t_r=0. Set S_C={2,3} union union_r supp(c_r), with signs and zero c_r represented outside the S-unit group; nonzero t_r are rational S_C-units. I1 is the cyclic endpoint q_0=q_p=0 and I2 is the ordered full coefficient sequence. The identity is a candidate-complete author-side algebraic consequence and uses arbitrary finite p, but S_C contains every prime of every retained term by construction. No primitive-divisor theorem on those same terms can force a prime outside S_C. Using only earlier c-terms restores possible escape but destroys the source-support predicate for the next term. Rational rotations give primitive cleared relations [7,-3,-4],[-3,-4,7],[-9,17,-8] for (1,2,2) and [3,2,-5],[9,-25,16],[-5,3,2] for (1,1,3), demonstrating rotation-sensitive term support while the vanishing identity survives rerooting. Thus tag_0 is not essential to existence of E_B, and E_B is necessary but not reversible to all local affine transitions. First failure: SUPPORT_ESCAPE_THEOREM_HAS_FALSE_OR_VACUOUS_CONCLUSION_ON_IDENTICAL_S_C. LEM-C identity/author-side REF as survivor; no target decoder; non-TCB.",
+      "id": "SUE-R13-B-GLOBAL-CYCLIC-C-TERM-S-UNIT-IDENTITY",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Use d=2^A-3^p>0 and exact numerators B_r with x_r=B_r/d. For an exact integer return, d divides every B_r, so S_B={2,3} union union_r supp(B_r) confines support(d) after exact source divisibility. Put g=gcd(A,p). When g>1, d=(2^(A/g))^g-(3^(p/g))^g. The fully stated Bang-Zsigmondy theorem card is: for coprime integers a>b>0 and n>1, a^n-b^n has a prime divisor absent from every a^k-b^k, 1<=k<n, except n=2 with a+b a power of two, or n=6 with (a,b)=(2,1). Here coprimality and a>b follow from d>0; neither exception applies. The theorem therefore forces a primitive prime of d relative to earlier exponential differences, not a prime outside supp(d) or S_B. If S excludes d/B support to seek a contradiction, exact-return integrality no longer gives an S-unit predicate. If g=1 there is no n>1 theorem input. Proper-power words emphasize, rather than repair, this mismatch. Bounded examples d=175,943,3367,15655,32525 show primitive factors remain factors of d and hence of any divisible B_r. First failure: PRIMITIVE_RELATIVE_TO_EARLIER_SEQUENCE_DOES_NOT_MEAN_OUTSIDE_IDENTICAL_SOURCE_SUPPORT. Candidate theorem application only, provenance not independently audited; cancellation digits and tag_0 are nonessential; target lift absent.",
+      "id": "SUE-R13-C-DENOMINATOR-EXPONENTIAL-PRIMITIVE-DIVISOR",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For m=2^N-1, the first N-1 odd-only valuations equal one and x_j=3^j2^(N-j)-1, q_j=2^(N-j)(3^j-2^j). Let S_(<j)={2,3} union union_(1<=i<j)supp(q_i). The same fully stated Bang-Zsigmondy theorem with (a,b,n)=(3,2,j) has neither exception and forces an actual odd primitive prime ell_j dividing q_j outside S_(<j) for every j>1. This is genuine predeclared support escape on an explicit family; computations for j=2..12 locate 5,19,13,211,7,(29 or 71),97,1009,11,(23 or 331),61. But SOURCE SUPPORT LAW supp(q_j) subset S_(<j) is false, not contradictory, and the family consists of arbitrarily long valid prefixes rather than in-scope exact returns. I1 is the all-ones valuation cylinder and I2 the explicit q_j formula; deleting either removes the calculation, while deleting tag_0 only reroots a prefix and no cyclic target is decoded. First failure: SUPPORT_ESCAPE_HAS_NO_SOURCE_CLOSURE_CONTRADICTION_AND_NO_EXACT_RETURN_SCOPE. Candidate support-growth observation conditional on the exact theorem card; not a survivor; non-TCB.",
+      "id": "SUE-R13-D-ALL-ONES-PREFIX-PRIMITIVE-SUPPORT-GROWTH",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Partition the nonzero t_r of E_B into inclusion-minimal vanishing subsums. Normalize one term in each component to obtain a_1u_1+...+a_nu_n=1 with rational S_C-units and no nonempty proper vanishing subsum. The exact S-unit theorem card tested is: for a fixed finite prime set S, fixed n>=2, and fixed nonzero rational coefficients a_i, the equation sum a_i u_i=1 has only finitely many nondegenerate rational S-units (u_i). All zeros, repeated terms, units, and degenerate subsums must be split first. Even granting this frozen statement, its conclusion is finiteness for fixed S,n,a_i; it forces no prime outside S, no contradiction for one solution, and no uniform bound when p, S_C, coefficients, and the partition vary with the source. Choosing coefficients or S after the full factorization makes the theorem applicable but target-vacuous. I1 is the cyclic vanishing identity and I2 minimal-subsum nondegeneracy; both are needed for theorem syntax, but tag_0, cancellation provenance, and integer-prime U,V,kappa data are not essential. First failure: THEOREM_CONCLUSION_IS_FINITENESS_NOT_SUPPORT_ESCAPE_OR_TARGET_DESCENT. Candidate theorem card has no exact source/audit in this package and is not evidence; author-side REF as survivor.",
+      "id": "SUE-R13-E-MINIMAL-VANISHING-SUBSUM-FINITENESS",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for identity/package replay and r13 classification. Preserve r01-r13, every exact support-capture/primitive-direction obstruction, and all open target nodes. Proposed genuinely different sibling for controller classification: HYP-UFR-R14-PRIME-CANCELLATION-ARCHIMEDEAN-LOCAL-HEIGHT-SEPARATION-OBSTRUCTION, testing an exact product-formula/height inequality and effective linear-form separation on the affine return data rather than S-unit support escape, primitive divisors, characters, parity, capacity, determinant, forest, or additive charge. Do not pause and do not route to compiler.",
+    "valid": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "20260821T161551Z__P09__E3P__joint-cycle-predicate-kill-candidates__r01",
+  "parent_run_ids": [
+    "20260821T155703Z__P03__E3P__joint-cycle-predicate-target-equivalence-gate__r01",
+    "20260821T154353Z__P01__E3P__joint-cycle-predicate-theorem-design__r01"
+  ],
+  "phase": "P9",
+  "node_id": "JOINT-CYCLE-PREDICATE-AND-COVERAGE-v1",
+  "decision": "KILL-CANDIDATES",
+  "promotion_count": 0,
+  "P4_authorized": false,
+  "E3P": "OPEN",
+  "E3A": "OPEN",
+  "raw_root": "OPEN",
+  "next_node": "E3A-FIXED-POSITIVE-APERIODIC-ESCAPE-v1",
+  "next_phase": "P1 discovery/scoping",
+  "dispatch_authority": false,
+  "state_or_registry_mutated": false
+}

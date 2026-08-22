@@ -1,0 +1,75 @@
+{
+  "content_size_bytes": 141491,
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "435d8aa0ba8ee4006b428af4d7b3c8246d3cf010578dde0e2d654dddcff87843",
+      "size_bytes": 37227
+    },
+    {
+      "path": "01_contract/readiness_contract.md",
+      "sha256": "7ec56019baa5b1e5768c7ff4646a607742564559213e95da07568565707d02cf",
+      "size_bytes": 2245
+    },
+    {
+      "path": "03_output/readiness_report.md",
+      "sha256": "9e12a4a307914b984ffce8f7d5148c588dba2eb5ef71179b9f798eceaf02f242",
+      "size_bytes": 10134
+    },
+    {
+      "path": "03_output/readiness_snapshot.json",
+      "sha256": "b064c6b13c3cf6857b0c18564c09725486bade5a8491c5e120503c102f43ad9d",
+      "size_bytes": 13547
+    },
+    {
+      "path": "03_output/node_ledger.json",
+      "sha256": "c6fb8ea411754d5a2e857d3e28bef7cbf5472d021e333557a3dfb3c774601755",
+      "size_bytes": 67926
+    },
+    {
+      "path": "03_output/decisive_open_cut.json",
+      "sha256": "7e18e0e0b10184dde39d9b239188d4a1cd606e196f751200e8c5114c2ec5c723",
+      "size_bytes": 1554
+    },
+    {
+      "path": "05_tests/validation.json",
+      "sha256": "f7843322fb8b9ecb2eb40884afb1e37ce28f54435d55a70e7aa8cd894d87df12",
+      "size_bytes": 1609
+    },
+    {
+      "path": "06_logs/commands.md",
+      "sha256": "86a8f4639612af9d6fd4a081000661579ed8e42ec5fca50d906f9449377f13a3",
+      "size_bytes": 1430
+    },
+    {
+      "path": "07_environment/environment.json",
+      "sha256": "b40522c4e6a808c1b51e8c0368a140088aba23143ed5f5a3364fe4ed4d67ac37",
+      "size_bytes": 760
+    },
+    {
+      "path": "09_handoff/handoff.json",
+      "sha256": "1d178ac95e26ee76bacc3bc66e90d42322a5bd3ae7a3b6d9617ba24a2b5e05eb",
+      "size_bytes": 5059
+    }
+  ],
+  "entry_count": 10,
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest and is excluded from manifest ledger"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "created after freeze and replays manifest, sidecar, modes, exact file set, two-snapshot identity, fixed outcome, and boundaries"
+    }
+  ],
+  "fixture_id": "20260806T205724Z__P08__F1-X__piis-r02-narrow-audit-readiness__r02",
+  "maximum_canonical_run_bytes": 67108864,
+  "package_outcome": "READINESS_OPEN_CUT_PIIS_R02_N8",
+  "schema_version": "collatz-p8-piis-r02-readiness-manifest/v2",
+  "semantic_lineage": "P08/F1-X/piis-r02-narrow-audit-readiness/r02"
+}

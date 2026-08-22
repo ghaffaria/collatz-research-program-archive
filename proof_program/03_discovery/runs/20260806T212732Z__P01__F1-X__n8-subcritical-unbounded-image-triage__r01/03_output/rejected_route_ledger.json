@@ -1,0 +1,35 @@
+{
+  "entries": [
+    {
+      "id": "RR-N8-R01-BEATTY-BUDGET-ONLY",
+      "reason": "The exact prefix budget retains every j but has no fixed-positive image mechanism; its required image exclusion is N8 restated on another alphabet.",
+      "witness": "all-ones inverse limit -1 and varying-start prefixes 2^N-1"
+    },
+    {
+      "id": "RR-N8-R01-CYLINDER-CARRY-AS-CLOSURE",
+      "reason": "The carry identity is exact, but fixed-positive image iff eventual carry zero; the proposed carry-nonquiescence bridge is equivalent to the decisive cut and supplies no strict advantage.",
+      "witness": "30,948 exact extension checks pass, yet the missing universal nonquiescence predicate is unchanged in force"
+    },
+    {
+      "id": "RR-N8-R01-REAL-RATE-COCYCLE",
+      "reason": "An exact real cocycle or negative-average heuristic is not a pointwise well-founded ranking and does not turn unbounded E into a checkpoint rate.",
+      "witness": "abstract period (1,1,3) has E_(3t)=2t and block ratio 108/125"
+    },
+    {
+      "id": "RR-N8-R01-BLOCK-AVERAGE-PROMOTION",
+      "reason": "A block-average or asymptotic rate loses the mandatory all-j quantifier.",
+      "witness": "rotation (3,1,1) has block ratio 108/125 but violates the first two prefix inequalities"
+    },
+    {
+      "id": "RR-N8-R01-NORMALIZED-RESIDUE-CONVERGENCE",
+      "reason": "Convergence of normalized residues along a cofinal subsequence does not imply eventual stabilization when extension bits can occur sparsely; exact cylinder recurrence is indispensable.",
+      "witness": "compatible abstract moduli can jump over sparse nonzero extension bits while normalized selected residues tend to zero"
+    },
+    {
+      "id": "RR-N8-R01-INHERITED-KILLED-FAMILY",
+      "reason": "No new hypothesis defeats the frozen structural witnesses, so every predecessor killed mechanism remains outside the live route.",
+      "witness": "pure congruence terminality; stabilization alone; finite-cylinder compactness without positive image; unbounded-E rate; uniform checkpoint index; first-renewal forcing; globally bounded renewal blocks; minimum representatives; bounded finite-state correction; distributional or finite-computation promotion"
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

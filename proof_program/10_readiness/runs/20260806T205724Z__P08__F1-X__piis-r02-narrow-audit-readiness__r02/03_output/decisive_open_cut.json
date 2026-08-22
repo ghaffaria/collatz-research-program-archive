@@ -1,0 +1,28 @@
+{
+  "action": "Return N8 to obstruction-first discovery; do not search or prove it in this readiness role.",
+  "bottleneck_frontier": [
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "N2-CHECKPOINT-TO-ODD-DESCENT",
+    "N3-ODD-TO-RAW-SIMULATION",
+    "F1X-TO-F1-COVERAGE",
+    "F0-MAP-EQUIVALENCE"
+  ],
+  "evidence_present": false,
+  "node_id": "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+  "not_performed": [
+    "prove N8",
+    "assume N8",
+    "refute N8",
+    "search N8"
+  ],
+  "obligation_id": "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE",
+  "route_return": "READINESS_OPEN_CUT sends N8 to controller, which should route fresh obstruction-first discovery.",
+  "run_id": "20260806T205724Z__P08__F1-X__piis-r02-narrow-audit-readiness__r02",
+  "schema_version": "collatz-p8-piis-r02-decisive-open-cut/v2",
+  "state": "open",
+  "statement": "No scoped fixed positive odd integer has an infinite nonterminal exact itinerary with E_j unbounded and 3^j*2^(j+E_j)<=10^j for every j.",
+  "strongest_surviving_result_without_cut": "N7 excludes bounded-E infinite nonterminal exact itineraries for every fixed positive odd start; C1-C4 and N5A/N5B provide exact local semantics/translation only.",
+  "task_id": "t_31af29fd",
+  "why_earliest_on_active_route": "N7 closes only the bounded-E bad-image branch. N8 is the first unresolved mathematical exclusion on the selected PIIS bad-image split; without it checkpoint totality cannot follow. N4 and target bridges remain downstream/open and are separately listed in the bottleneck frontier."
+}

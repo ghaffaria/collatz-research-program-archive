@@ -1,0 +1,74 @@
+{
+  "schema_version": "collatz-phase-run-manifest/v1",
+  "run_id": "20260804T153207Z__P00__baseline__target-dag-lock__r01",
+  "phase": "P0",
+  "created_at_utc": "2026-08-04T15:32:07Z",
+  "finalized_at_utc": "2026-08-04T15:45:13Z",
+  "canonical_run_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01",
+  "previous_program_state_sha256": "883a45e3e583b1cecd012651a976acafbdef1444453370347996af06bb4a4d63",
+  "status_at_manifest_time": "PENDING_DETACHED_GATE",
+  "mathematical_claim": "none-new; frozen prior verdicts imported at narrow scope only",
+  "common_input_manifest_sha256": "610d22f85b60288960ed5935272fbb908c1b2fb896715abd59e7b88d7566eb30",
+  "gate_candidate_sha256": "85b09e517efa57b112d3ea7031b3b5d6bc19180f950973d6837ec85c338ddb3c",
+  "file_count": 25,
+  "total_size_bytes": 139193,
+  "hash_algorithm": "SHA-256",
+  "path_basis": "relative to canonical_run_path",
+  "layout_directories": [
+    "00_input",
+    "01_contract",
+    "02_source",
+    "03_output",
+    "04_certificate",
+    "05_tests",
+    "06_logs",
+    "07_environment",
+    "08_manifest",
+    "09_handoff"
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by detached sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "sidecar excluded from manifest coverage because it binds manifest.json"
+    }
+  ],
+  "entries": [
+    {"path":"00_input/inherited_sources.sha256","size_bytes":9976,"sha256":"91ef3af29e3c23ab11e355978c2c14fd7997772af49396e4c4aae2ba161a6c34","scope":"inherited individual source identities"},
+    {"path":"00_input/input_inventory.jsonl","size_bytes":25973,"sha256":"4c61b5004f610d836f07eddf16c4da246b68f0373940570cea0c0da0b15b310e","scope":"Phase-0 source and artifact inventory"},
+    {"path":"01_contract/claim_and_status_policy.md","size_bytes":4412,"sha256":"121d5aa01d72c29f022421e7684ba6eaaef7951c23edb82891999e9df8788ed6","scope":"claim vocabulary and promotion policy"},
+    {"path":"01_contract/handoff_schemas.md","size_bytes":4068,"sha256":"5f23541b5c751807000a43a81ccda0f54ca923c632efc919a1e851bf34bcb99c","scope":"future phase packet schemas"},
+    {"path":"01_contract/phase_0_contract.md","size_bytes":5385,"sha256":"ca8ea6e7058a618812c7cd6eed71048e637376bfd3d8b56fd50c8479071070aa","scope":"Phase-0 authority, scope, acceptance, finalization"},
+    {"path":"01_contract/role_independence_and_budget_plan.md","size_bytes":4035,"sha256":"512bdf2449219eb87af273a8636b2da6db6a136763453fe9c506d8c2126b44ce","scope":"role firewall and future budgets"},
+    {"path":"03_output/assessment_snapshot.md","size_bytes":4604,"sha256":"b7a298118761c25ac8a4fb013d4fe58ad0bff2d3a3e304a41f44fb82d8fcb2c1","scope":"baseline assessment without new verdict"},
+    {"path":"03_output/baseline_proof_obligation_dag.md","size_bytes":2862,"sha256":"6345609f4757d22c608dc00589c6416cf100ab407ad352398b622dc1eb3f9b38","scope":"root routes and open cuts"},
+    {"path":"03_output/blocked_and_rejected_route_ledger.md","size_bytes":3797,"sha256":"05c98b8a96edc0435a197a982e696d5f905ed524f56b10c02c6ca3a11b104b3a","scope":"route obstructions and successor rules"},
+    {"path":"03_output/collatz_adversarial_suite.md","size_bytes":4118,"sha256":"2e019fab6e2c3dc61f62379f152f0e4c91e8e8c3ec8d0c66ce0076ee8524748d","scope":"claim-scoped adversarial checks"},
+    {"path":"03_output/cycle_objective_decision.md","size_bytes":3682,"sha256":"2079f9c7663a2bf513bc5a80d187a66c08c1cb5023562bec379f21cedb19c0e0","scope":"information-value decision and alternatives"},
+    {"path":"03_output/map_and_iteration_conventions.md","size_bytes":3075,"sha256":"33a31f634bf6ccd345bdf290b5684aa2adb4df4e159c88245245b894024270ac","scope":"raw and derived map contracts"},
+    {"path":"03_output/node_ledger.csv","size_bytes":4469,"sha256":"e465557a08424375ab21d7aecdecd2eb31f413b15e7c684a0d3ce09dae656f2a","scope":"node states, origins, dependencies, gaps"},
+    {"path":"03_output/target_and_negation_card.md","size_bytes":2307,"sha256":"fc3787b5c222a47ce0eba666d514fd6c1efd2192ffc924daa9dae0f7f870ed91","scope":"root theorem, negation, terminal, F1"},
+    {"path":"06_logs/commands.jsonl","size_bytes":9473,"sha256":"8d56ca9bc88c5edcf960a01bc19f95c64ecee3181a5807cfd5d4a4867c3071e6","scope":"material reconnaissance and authoring command ledger"},
+    {"path":"06_logs/discrepancies.md","size_bytes":4060,"sha256":"2663a21f12fbb2ff314321aabe9de5494b89709056142c5586281a504f5c5158","scope":"identity, provenance, and capability discrepancies"},
+    {"path":"06_logs/failures.md","size_bytes":1964,"sha256":"b3459732b66cda577b8159546fe78af8877d0e999c0c7597a841942ebc745247","scope":"controlled reconnaissance failures and non-actions"},
+    {"path":"07_environment/platform_snapshot.txt","size_bytes":876,"sha256":"426c86829ba3a02ef80d5b09b68bad3783b47409610ea0421cc5924cf7884916","scope":"current host snapshot"},
+    {"path":"07_environment/toolchain_probe.json","size_bytes":4690,"sha256":"25581b2ec4e04758466033e51807c79111379f0eda4a0dccb0ce6a8e0b379c41","scope":"current version/import/help capability inventory"},
+    {"path":"09_handoff/COMMON_BRIEF-v1.md","size_bytes":7922,"sha256":"72a3fbee146845a3e1f853cbc26647a6f6d581c3d9e99f1ccb27f8d97b8422b0","scope":"shared sealed P1/P2 brief and prompts"},
+    {"path":"09_handoff/COMMON_INPUT_MANIFEST-v1.json","size_bytes":15267,"sha256":"610d22f85b60288960ed5935272fbb908c1b2fb896715abd59e7b88d7566eb30","scope":"identical P1/P2 input identity"},
+    {"path":"09_handoff/GATE_CANDIDATE.md","size_bytes":2307,"sha256":"85b09e517efa57b112d3ea7031b3b5d6bc19180f950973d6837ec85c338ddb3c","scope":"pending neutral detached-gate criteria"},
+    {"path":"09_handoff/handoff.json","size_bytes":4540,"sha256":"b835dbbca25489e9b3990cf8177f133e84c4c07e04893e35e62d3badae8a4fcb","scope":"P0 to future P1/P2 handoff"},
+    {"path":"09_handoff/open_obligations.md","size_bytes":2388,"sha256":"eaf9a3a17d9d6225970fffcb4f825537f9042ac52a140fe087a4a9fa85016833","scope":"open mathematical, bridge, evidence, and program obligations"},
+    {"path":"09_handoff/phase_1_and_2_execution_plan.md","size_bytes":2943,"sha256":"7a3707ebb2b245fad092e3123e150b9ad37f14fb564509c4c244edb6c5be95cf","scope":"sealed future execution plan; not executed"}
+  ],
+  "forbidden_content_attestation": {
+    "cache_files_in_entries": false,
+    "virtual_environments_in_entries": false,
+    "build_trees_in_entries": false,
+    "temporary_files_in_entries": false,
+    "unidentified_binaries_in_entries": false,
+    "phase1_or_phase2_outputs_in_entries": false
+  }
+}

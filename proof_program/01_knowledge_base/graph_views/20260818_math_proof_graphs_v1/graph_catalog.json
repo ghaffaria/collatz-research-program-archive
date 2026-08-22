@@ -1,0 +1,35 @@
+{
+  "schema_version": "collatz-math-proof-graph-catalog/v1",
+  "projection_date": "2026-08-18",
+  "authority": "derived_read_only_projection",
+  "source_of_truth": false,
+  "proof_status_changed": false,
+  "root_status": "open",
+  "proof_candidate": "none",
+  "root_release_gate": "FAIL",
+  "status_vocabulary": ["OPEN", "UNKNOWN", "LOCAL", "CONDITIONAL", "REFUTED", "HYP"],
+  "edge_vocabulary": [
+    "depends_on", "requires_bridge", "conditionally_implies", "does_not_imply",
+    "refines", "covers", "excludes", "falsifies", "blocks", "weakens",
+    "translates_to", "abstracts_to", "loses", "preserves", "tested_by",
+    "exposes", "suggests_next", "alternative_to", "supersedes", "duplicates"
+  ],
+  "graphs": [
+    {"id":"G01","file":"graphs/01_proof_obligation_open_cut.md","kind":"proof_obligation_dag","evidence":["E01","E02","E03","E04","E05"]},
+    {"id":"G02","file":"graphs/02_decisive_cut_sets.md","kind":"working_cut_projection","evidence":["E01","E02","E05"]},
+    {"id":"G03","file":"graphs/03_missing_bridges.md","kind":"bridge_deficit","evidence":["E02","E05","E06"]},
+    {"id":"G04","file":"graphs/04_domains_and_quantifiers.md","kind":"scope_graph","evidence":["E04","E06","E07"]},
+    {"id":"G05","file":"graphs/05_representation_translations.md","kind":"translation_graph","evidence":["E04","E06"]},
+    {"id":"G06","file":"graphs/06_information_loss.md","kind":"abstraction_loss_graph","evidence":["E04","E06","E07"]},
+    {"id":"G07","file":"graphs/07_claim_attack_graph.md","kind":"falsifier_graph","evidence":["E07","E11","E12"]},
+    {"id":"G08","file":"graphs/08_counterexample_propagation.md","kind":"impact_graph","evidence":["E05","E06","E07"]},
+    {"id":"G09","file":"graphs/09_periodic_vs_aperiodic.md","kind":"failure_mode_split","evidence":["E01","E02","E04","E05"]},
+    {"id":"G10","file":"graphs/10_result_obstruction_next.md","kind":"research_frontier_graph","evidence":["E05","E07"]},
+    {"id":"G11","file":"graphs/11_minimal_assumptions.md","kind":"assumption_graph","evidence":["E04","E06","E08"]},
+    {"id":"G12","file":"graphs/12_alternative_routes.md","kind":"route_graph","evidence":["E01","E05","E12"]},
+    {"id":"G13","file":"graphs/13_idea_genealogy.md","kind":"route_lineage_graph","evidence":["E02","E05","E11"]},
+    {"id":"G14","file":"graphs/14_unknown_frontier.md","kind":"unknown_frontier","evidence":["E02","E03","E05","E09"]},
+    {"id":"G15","file":"graphs/15_experiment_to_theorem.md","kind":"evidence_promotion_graph","evidence":["E01","E07","E11"]}
+  ]
+}
+

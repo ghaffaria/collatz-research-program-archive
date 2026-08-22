@@ -1,0 +1,184 @@
+{
+  "adversarial_results": {
+    "exact_replay": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/05_tests/falsifier_replay_results.json",
+      "sha256": "2f119fbfda99f6f95b1a7e9619f2cc76c32171df4421e3c13a0935a2bc3975ab",
+      "size_bytes": 656
+    },
+    "mandatory_family": "2^N-1 handled symbolically for arbitrary N; finite replay is diagnostic only",
+    "report": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/03_output/falsifier_report.md",
+      "sha256": "c973a55920ae950c60d67d0fe08547fd300c5587cc002e394dff2eae423d6356",
+      "size_bytes": 1553
+    }
+  },
+  "branch_id": "F_first_descent/F1-X",
+  "bridge_deficit": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/03_output/bridge_deficit.md",
+    "sha256": "d9879d5bb7e7b147293a216388f799d67e375319977d40e9abb1e35ef47b1f03",
+    "size_bytes": 961
+  },
+  "budget": {
+    "contexts": 1,
+    "continuation": "none",
+    "representations": "3-6",
+    "survivors": "0-2"
+  },
+  "candidate_representations": [
+    {
+      "bridge_deficit": "A residual-specific pointwise coverage lemma, not another exponent or density improvement.",
+      "decision": "kill",
+      "exact_advantage": "Inverse recurrences can become finite families of exact rational inequalities with small, independently replayable witness vectors.",
+      "falsifier_result": "Let `A` be the positive integers excluding the powers of two. Its complement has only logarithmically many elements up to a bound, so `A` has density one and strong counting lower bounds, yet it misses infinitely many integers. Thus counting strength alone cannot imply pointwise coverage.",
+      "packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/03_output/representation_packets/R01.md",
+        "sha256": "7728d44ca77bcff02b68af527a927a882520a8114579e622218ded839d4e17d3",
+        "size_bytes": 1270
+      },
+      "representation_id": "R01",
+      "status": "REF",
+      "title": "Inverse-tree rational-LP counting bridge"
+    },
+    {
+      "bridge_deficit": "A noncircular, exact bound on cumulative renewal debt `v2(m+1)-a`; the current natural block claim has an explicit counterexample.",
+      "decision": "rework",
+      "exact_advantage": "The correction `v2(n+1)` is unbounded and decreases exactly along an arbitrarily long odd shortcut run, so the object lies outside the registered bounded finite-state and bounded-correction no-go class.",
+      "falsifier_result": "For `27 mod 16=11`, the shortcut trace is `27->41->62->31`. The values are `B(27)=108`, `B(41)=82`, `B(62)=62`, and `B(31)=992`. Thus the maximal return block increases `B` from 108 to 992.",
+      "packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/03_output/representation_packets/R02.md",
+        "sha256": "cf2ff9dfecda3caee43ff946c9f23b3a8681ab6a4c3c5b8229dd6944effbffed",
+        "size_bytes": 926
+      },
+      "representation_id": "R02",
+      "status": "OBS",
+      "title": "Unbounded run-length compensated adaptive rank"
+    },
+    {
+      "bridge_deficit": "A finite-termination argument for cylinder refinement restricted to positive-integer codes, without importing almost-everywhere shift behavior.",
+      "decision": "kill",
+      "exact_advantage": "For a fixed word, the representation gives an exact congruence class, exact affine trace, and an all-lifts descent inequality rather than a representative calculation.",
+      "falsifier_result": "The exact formula `T^j(n_N)=3^j*2^(N-j)-1` shows every prefix through depth `K` is above the start. Hence no fixed-depth contracting-cylinder cover exists.",
+      "packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/03_output/representation_packets/R03.md",
+        "sha256": "b41bf98262914bbbd0268d0903dad1ac8ead41c41f93757fec37529a68e9513a",
+        "size_bytes": 1107
+      },
+      "representation_id": "R03",
+      "status": "REF",
+      "title": "Finite 2-adic parity cylinders with affine cocycles"
+    },
+    {
+      "bridge_deficit": "A different well-quasi-order preserved by exact shortcut transitions and strong enough to control finite hitting; no such order is supplied.",
+      "decision": "kill",
+      "exact_advantage": "If monotonicity held, the finite-basis property would replace infinitely many binary states by finitely many minimal obstructions while retaining an unbounded word space.",
+      "falsifier_result": "Binary `7` is `111`, a subsequence of binary `11`, which is `1011`. Yet `T(7)=11` has word `1011`, while `T(11)=17` has word `10001`; `1011` is not a subsequence of `10001` because the latter has only two `1` bits.",
+      "packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/03_output/representation_packets/R04.md",
+        "sha256": "9d07424a5144cadec429ba75e029641551abc7e8a2d8f79cdb24a6966a1a61ca",
+        "size_bytes": 1042
+      },
+      "representation_id": "R04",
+      "status": "REF",
+      "title": "Fresh binary-word well-quasi-order rewrite model"
+    }
+  ],
+  "common_manifest_sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1",
+  "context_policy": "fresh codex exec --ephemeral; zero-read filesystem; injected verified bytes; external research surfaces disabled",
+  "cycle_outcome": "no-survivor",
+  "decision": "kill",
+  "exact_advantage": [
+    "Inverse recurrences can become finite families of exact rational inequalities with small, independently replayable witness vectors.",
+    "The correction `v2(n+1)` is unbounded and decreases exactly along an arbitrarily long odd shortcut run, so the object lies outside the registered bounded finite-state and bounded-correction no-go class.",
+    "For a fixed word, the representation gives an exact congruence class, exact affine trace, and an all-lifts descent inequality rather than a representative calculation.",
+    "If monotonicity held, the finite-basis property would replace infinitely many binary states by finitely many minimal obstructions while retaining an unbounded word space."
+  ],
+  "from_phase": "P1 Discovery",
+  "gate_verdict": "P1_GATE_PASS_NO_SURVIVOR",
+  "latency_seconds": 853,
+  "leakage_check": {
+    "completed_external_action_items": 0,
+    "failed_attempt_effect": "no child/thread created; no completed tool item; no data returned",
+    "failed_collaboration_attempts": 2,
+    "forbidden_sibling_hits": 0,
+    "p2_seen": false,
+    "platform_instruction_tcb": "hash-reviewed fixed Codex system/developer instructions; no sibling research artifact"
+  },
+  "mathematical_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "closed_nodes": [],
+    "root_release_gate": "FAIL",
+    "root_theorem": "open"
+  },
+  "model": "gpt-5.6-sol",
+  "morphology": "universal-existential, infinite arithmetic domain, local-to-global and nonuniform-time bridge",
+  "objective_id": "OBJ-001-F1X-MECHANISM-TRIAGE",
+  "obstruction_or_falsifier": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/03_output/obstruction_first_report.md",
+    "sha256": "624ce8d8477eb5430f3322f718256a1ac66e4606cec8a2e1e2226551f035f4e7",
+    "size_bytes": 1598
+  },
+  "open_obligations": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/09_handoff/open_obligations.md",
+    "sha256": "973e51e88c2db85885439ae93279b05f7a6115d7cc184466ce9e52cb30b65671",
+    "size_bytes": 1055
+  },
+  "output": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/02_source/p1_agent_response.json",
+    "sha256": "a4d4dbe91d9f496ae4f032da0f5aae26775def18d3e90bd4d10827c9a3640136",
+    "size_bytes": 26849
+  },
+  "output_validation": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/05_tests/p1_output_validation.json",
+    "sha256": "dbafec587207ec0f82a8766c7bc66f57de9bf4a28333b415249da5b401302fae",
+    "size_bytes": 495
+  },
+  "p3_input_proposal": {
+    "P1_survivor_packets": [],
+    "P3_started": false,
+    "status": "no P1 survivor is eligible for P3"
+  },
+  "prompt": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/01_contract/p1_role_prompt.md",
+    "sha256": "75860e1d75dd05bfcb17d46b70cdb6cadccb2f860b5339cf571a7dc11404e5d1",
+    "size_bytes": 2372
+  },
+  "prompt_injection": {
+    "reconstruction_script": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/02_source/build_injected_prompt.sh",
+      "sha256": "e6fafa84eb2faf80d1483ef88e0a07fdf09f2c1d47a344e9b2e781a56aa644ba",
+      "size_bytes": 1515
+    },
+    "sha256": "6858230def521ba8741015a791b451bd67c632c5e1be2ae493fabebb1d371ba3",
+    "size_bytes": 655055
+  },
+  "rejected_candidates": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/03_output/rejected_candidate_ledger.md",
+    "sha256": "252e85f766414e495bec5fa234468a39442cc6c719c5a7fb71707732dcab0c42",
+    "size_bytes": 882
+  },
+  "run_id": "20260805T084552Z__P01__F1-X__mechanism-triage__r01",
+  "runtime": {
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "codex": "codex-cli 0.146.0-alpha.9.2",
+    "reasoning_effort": "ultra"
+  },
+  "schema_version": "collatz-p1-branch-packet/v1",
+  "sub_dag": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/03_discovery/runs/20260805T084552Z__P01__F1-X__mechanism-triage__r01/03_output/morphology_and_initial_dag.md",
+    "sha256": "151b2d433e9ffa696f605e9ef6a0aac08b377cf334dba1eda5d1b6c38299a259",
+    "size_bytes": 1568
+  },
+  "survivor_packets": [],
+  "target_statement": "For every integer n>1 with n mod 16 in {7,11,15}, there exists k>=1 such that raw C^k(n)<n; every positive lift is in scope and descent is below the original start.",
+  "token_cost_or_not_observable": {
+    "monetary_cost": "not-observable-from-agent-harness",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 333312,
+      "input_tokens": 504860,
+      "output_tokens": 35635,
+      "reasoning_output_tokens": 22210
+    }
+  }
+}

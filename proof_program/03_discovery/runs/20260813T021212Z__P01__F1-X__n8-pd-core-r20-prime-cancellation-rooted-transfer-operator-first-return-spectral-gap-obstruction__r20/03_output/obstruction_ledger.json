@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "detail": "An exact p-return gives L^p e=e, so the same bounded operator range cannot have norm or spectral radius strictly below one.",
+      "id": "OBSX-R20-UNIT-CLOSED-BLOCK-FORBIDS-STRICT-GAP",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Positive edge-weight ratios multiply to one around a closed path; a uniform strict weighted contraction is a hidden descent claim and cannot coexist with the unit coefficient.",
+      "id": "OBSX-R20-WEIGHTED-CYCLE-RATIOS-TELESCOPE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For each root the first-return coefficient is binary; requiring it below one restates absence of the exact return unless an independent theorem supplies the estimate.",
+      "id": "OBSX-R20-DETERMINISTIC-RENEWAL-IS-CYCLE-INDICATOR",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "A source gives the polynomial z^p, which is entire; all-return renewal gives 1/(1-z^p), so generic convergence does not exclude the source.",
+      "id": "OBSX-R20-FIRST-RETURN-SERIES-RADIUS-NONDISCRIMINATING",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The odd preimages x_a=(2^a*5-1)/3 for odd a>=3 make the counting push-forward unbounded on l2.",
+      "id": "OBSX-R20-COUNTING-L2-INFINITE-INDEGREE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Keeping complete histories/prime labels orthogonal repairs collisions but prevents return to one identical diagonal basis state; resetting labels recovers trace while losing information.",
+      "id": "OBSX-R20-LOSSLESS-HISTORY-VERSUS-DIAGONAL-TRACE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No boundedness, nuclearity/trace class, convergence, multiplicity or tail theorem licenses formal periodic-orbit traces or determinants.",
+      "id": "OBSX-R20-FORMAL-TRACE-DETERMINANT-ZETA",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Signed or complex trace sums can cancel one source contribution unless labels remain orthogonal; orthogonality restores a unit closed block and no gap.",
+      "id": "OBSX-R20-SIGNED-COMPLEX-CANCELLATION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Positive unit weights are nonessential, contractive weights shrink the required source coefficient, and character weights cancel or reduce to an earlier route.",
+      "id": "OBSX-R20-PRIME-WEIGHT-TRILEMMA",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Weights, killed sets, completed prime supports or coefficient normalizations selected by eventual return/full-core membership use the target as an oracle.",
+      "id": "OBSX-R20-FUTURE-RETURN-NORMALIZATION-CIRCULAR",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Unrooted orbit traces miscount rotations; rooted recovery fixes multiplicity but supplies no strict estimate.",
+      "id": "OBSX-R20-ROOT-ROTATION-MULTIPLICITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 47 trace and symbolic prefixes must be rejected before entering a trace, determinant or first-return coefficient.",
+      "id": "OBSX-R20-NONCLOSURE-PRECEDES-PERIODIC-COEFFICIENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 2^N-1 and 16k+11 stresses defeat fixed windows, compact state blocks, bounded support and finite tail/exception regimes.",
+      "id": "OBSX-R20-UNBOUNDED-PREFIX-TAIL-SUPPORT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No exact transfer-operator/renewal/trace/spectral theorem and complete uniform hypothesis map is imported.",
+      "id": "OBSX-R20-EXTERNAL-THEOREM-PROVENANCE-ABSENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No card combines total compiler, independent strict identical-coefficient estimate, full exception control and exact all-source target implication.",
+      "id": "OBSX-R20-NO-SAME-COEFFICIENT-TARGET-BRIDGE",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

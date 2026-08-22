@@ -1,0 +1,75 @@
+{
+  "calibrated_verdict": "proof-candidate-no-gap-found-in-this-audit",
+  "claim_statuses": {
+    "EDGE/PD-R01-CANONICAL-EMPTY-TO-PERIODIC-EXCLUSION": "AUDIT_PASS",
+    "P1/BL-PD-R01-01-ARITHMETIC-ROUNDTRIP": "AUDIT_PASS",
+    "P2/BL-PD-R01-02-BUDGET-REDUNDANCY": "AUDIT_PASS",
+    "P3/BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION": "AUDIT_PASS",
+    "P4/BL-PD-R01-04-CANONICAL-EQUIVALENCE": "AUDIT_PASS"
+  },
+  "counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  },
+  "findings": [],
+  "first_exact_failed_predicates": {},
+  "fixed_boundary": {
+    "F0": "open",
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "open",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "next_route": "return fixed narrow audit pass to collatzproof; route only this fixed pass and fixed evidence to readiness",
+  "no_actionable_findings": true,
+  "package_outcome": "AUDIT_PASS_NARROW_PD_R01_NORMALIZATION",
+  "pass_evidence": [
+    {
+      "evidence": "suffix composition, coprime divisibility, positivity, parity, exact valuation, nonterminality, and return all derived",
+      "id": "PASS-P1"
+    },
+    {
+      "evidence": "exact cyclic product cancellation and correct <= direction; budget explicitly nonexclusionary",
+      "id": "PASS-P2"
+    },
+    {
+      "evidence": "exact affine fixed-point descent in both slope ranges; finite primitive-root termination",
+      "id": "PASS-P3-POWER"
+    },
+    {
+      "evidence": "primitive repeated-state contradiction, unique minimum, b_0=1, transformed B, strict inequalities, q/i lifts",
+      "id": "PASS-P3-MINIMUM"
+    },
+    {
+      "evidence": "both existence directions and p=1 boundary; arbitrary unbounded p retained",
+      "id": "PASS-P4"
+    },
+    {
+      "evidence": "correct AND implication; canonical-core emptiness remains open",
+      "id": "PASS-EDGE"
+    }
+  ],
+  "residual_risks": [
+    "no proof-assistant formalization",
+    "no second independent auditor",
+    "period p remains unbounded",
+    "canonical-core emptiness may retain the full nontrivial-cycle difficulty",
+    "bounded regressions have no universal force"
+  ],
+  "run_id": "20260807T010426Z__P07__F1-X__n8-r01-periodic-divisibility-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-pd-r01-findings/v1",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "P1-P4 validly normalize exactly the selected periodic counterexample family to the primitive minimum-rotated arithmetic core at arbitrary unbounded period. Core emptiness and every target node remain open."
+}

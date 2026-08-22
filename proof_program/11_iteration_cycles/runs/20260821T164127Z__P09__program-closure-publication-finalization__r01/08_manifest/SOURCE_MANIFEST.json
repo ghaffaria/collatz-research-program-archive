@@ -1,0 +1,43 @@
+{
+  "file_count": 6,
+  "files": [
+    {
+      "path": "00_input/CLOSURE_AUTHORITY.md",
+      "sha256": "0aa0c82ddd7b6843c3c97b96f58a2f7ffd13afa54fe845baa2d3cf061b866cac",
+      "size": 589
+    },
+    {
+      "path": "03_output/FINAL_PROJECT_CLOSURE_AND_PUBLICATION_REPORT_FA.md",
+      "sha256": "c83688327cdf8883a2bdef197691a6ec3723d1938e3ffdf9f51d4052c33ee0c3",
+      "size": 12187
+    },
+    {
+      "path": "06_logs/INITIAL_DRAIN_SNAPSHOT.md",
+      "sha256": "3411063f6fe7c6b3eb05aa83cea2c401d005b766e95fefe4f1ff362fdfeb046c",
+      "size": 992
+    },
+    {
+      "path": "06_logs/POST_STOP_SNAPSHOT.md",
+      "sha256": "6831581023bf427d9008fffe90a78430e726a5ce8cd3ad1fc3bc5a25d0bf4821",
+      "size": 1788
+    },
+    {
+      "path": "06_logs/PRE_STOP_SNAPSHOT.md",
+      "sha256": "bab91ec620797f030df9584cbf09d55065eac7c42f3272222246deb97158b956",
+      "size": 1774
+    },
+    {
+      "path": "09_handoff/handoff.json",
+      "sha256": "e5b79b6d35a348620fa93ba094a4058915fa47a5e71688d8e599ddcdce98a4a7",
+      "size": 770
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "manifest_self_exclusion": [
+    "08_manifest/SOURCE_MANIFEST.json",
+    "08_manifest/SOURCE_MANIFEST.sha256"
+  ],
+  "root_name": "20260821T164127Z__P09__program-closure-publication-finalization__r01",
+  "schema": "collatz-program-closure-manifest/v1",
+  "total_bytes": 18100
+}

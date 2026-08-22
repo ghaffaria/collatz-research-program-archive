@@ -1,0 +1,52 @@
+{
+  "arithmetic": "unbounded Python integers, exact equality and Fraction only",
+  "odd_first_return_exponents_checked": [
+    5,
+    257
+  ],
+  "proof_claim": false,
+  "s02_trace": {
+    "checkpoint_triggers": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "odd_values": [
+      7,
+      11,
+      17,
+      13,
+      5
+    ],
+    "valuations": [
+      1,
+      1,
+      2,
+      3
+    ]
+  },
+  "s05_model_cylinder_measures_N_4_to_16": {
+    "10": "1/64",
+    "11": "1/128",
+    "12": "1/256",
+    "13": "1/512",
+    "14": "1/1024",
+    "15": "1/2048",
+    "16": "1/4096",
+    "4": "1",
+    "5": "1/2",
+    "6": "1/4",
+    "7": "1/8",
+    "8": "1/16",
+    "9": "1/32"
+  },
+  "s06_endpoint_note": "the 2N+1 endpoint also remains above start on checked odd/even N; this mutation is not a semantic falsifier",
+  "schema_version": "collatz-p2-falsifier-replay/v1",
+  "status": "PASS",
+  "two_power_family_exponents_checked": [
+    4,
+    256
+  ],
+  "two_power_scope": "finite replay of separately stated symbolic identities; not universal evidence"
+}

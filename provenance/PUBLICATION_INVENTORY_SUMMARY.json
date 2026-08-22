@@ -1,0 +1,23 @@
+{
+  "classification_counts": {
+    "EXCLUDE": 1764,
+    "MAIN_REPOSITORY": 36,
+    "POINTER_ONLY": 8804,
+    "REDACT_AND_PUBLISH": 853
+  },
+  "classification_source_bytes": {
+    "EXCLUDE": 63324588,
+    "MAIN_REPOSITORY": 3004467,
+    "POINTER_ONLY": 6315833953,
+    "REDACT_AND_PUBLISH": 5438040
+  },
+  "exclusion_ledger_sha256": "32128db1f5bbe7c96e22871dc58eacd231e268209b8edc128ab6a8a8c212ce17",
+  "inventory_sha256": "c4b5ac391bcc5eb6d4eba64b632d9780b2fe7d20e0e73e14ebf8e6c1d3e71b11",
+  "manifest_note": "Public repository manifests and their sidecars are generated later and excluded from their own content ledgers.",
+  "redaction_ledger_sha256": "5879125c0ffae5bf957e02511ef2105079dd82a7fbe76dcad20cbf7ae98bb4c7",
+  "schema": "collatz-publication-inventory/v1",
+  "source_file_count": 11457,
+  "source_root": "[LOCAL_PROJECT_ROOT]/proof_program",
+  "source_total_bytes": 6387601048,
+  "symlink_count": 4
+}

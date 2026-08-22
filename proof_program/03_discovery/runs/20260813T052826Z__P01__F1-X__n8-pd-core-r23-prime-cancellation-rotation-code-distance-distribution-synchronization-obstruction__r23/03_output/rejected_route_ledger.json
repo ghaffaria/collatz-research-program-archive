@@ -1,0 +1,60 @@
+{
+  "entries": [
+    {
+      "id": "CODE-R23-A-ROOTED-CYCLIC-ROTATION-HAMMING-DISTANCE-DISTRIBUTION",
+      "reason": "Rejected because lossless raw distance is serialization/alignment dependent, while semantic projection loses exact decoding and long one-defect prefixes have constant rotation distance/unbounded lists.",
+      "witness": "122/113 exact matrices and the p-word pairwise-distance-4 rooted parsed stress family."
+    },
+    {
+      "id": "CODE-R23-B-SELF-SYNCHRONIZING-RECORD-CUT-EDIT-DISTANCE",
+      "reason": "Rejected because every p-record stream has relative adjacent-cut edit distance at most 2/p, with no incompatible source lower bound or target decoder.",
+      "witness": "Delete and reinsert the shortest record; 122 and 113 exact edit off-diagonals are 44 and 48."
+    },
+    {
+      "id": "CODE-R23-C-ACTUAL-PRIME-EVENT-INCIDENCE-ERROR-PATTERN",
+      "reason": "Rejected because incidence can be empty/constant and is lossy, while full typed prime serialization has no source-forced nonartificial metric restriction.",
+      "witness": "7 rows [0,1,1] have rotation distance 2; 23 rows [1,1,1] have rotation distance 0."
+    },
+    {
+      "id": "ALIAS-R23-GENERIC-APPLY-PLOTKIN-JOHNSON-SPHERE-PACKING",
+      "reason": "Dropped because no explicit source-forced crossing constants, exact theorem statement, finite-length hypotheses or same-code map were supplied.",
+      "witness": "All generic bounds considered permit the observed codes."
+    },
+    {
+      "id": "ALIAS-R23-ROOT-INDEX-CHECKSUM-SEPARATION",
+      "reason": "Dropped because markers, indices, repetition and checksums manufacture distance without recurrence content.",
+      "witness": "113 rootless valuation distance 2 becomes parsed rooted distance 4 solely through root-label movement."
+    },
+    {
+      "id": "ALIAS-R23-APPENDED-SYNCHRONIZATION-STRING",
+      "reason": "Dropped because appended redundancy guarantees syntax rather than deriving synchronization from the source.",
+      "witness": "Deleting the appended structure destroys the property while source bytes are unchanged."
+    },
+    {
+      "id": "ALIAS-R23-FIXED-LENGTH-RATE-DISTANCE-LIST",
+      "reason": "Dropped because p, integer lengths, prime support and record lengths are unbounded and no uniform reduction fixes the parameters.",
+      "witness": "16k+11 field lengths and 2^N-1 list size are unbounded."
+    },
+    {
+      "id": "ALIAS-R23-PRIME-PRIVATE-BLOCK-PADDING",
+      "reason": "Dropped because assigning each actual prime/value a private padded block creates tautological Hamming separation with source-dependent width.",
+      "witness": "Prime renaming and deletion change syntax without target semantics."
+    },
+    {
+      "id": "ALIAS-R23-PREFIX-KMP-AUTOMATON",
+      "reason": "Dropped as finite-state/prefix-matching syntax rather than a distance-distribution theorem with exact target implication.",
+      "witness": "Deleting edit/coding vocabulary leaves a cut-matching automaton and no all-source descent."
+    },
+    {
+      "id": "ALIAS-R23-CODE-STATISTIC-AS-DESCENT",
+      "reason": "Dropped because code length, distance, overlap and list size are not standard well-founded measures on prompt-typed positive-integer cyclic targets.",
+      "witness": "No exact decoder produces a smaller valid target."
+    },
+    {
+      "id": "ALIAS-R23-DISTANCE-OF-NONCLOSED-TRACE",
+      "reason": "Dropped because 47->23 and long valuation prefixes are outside the exact cyclic source range.",
+      "witness": "Closure replay fails before code admission."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

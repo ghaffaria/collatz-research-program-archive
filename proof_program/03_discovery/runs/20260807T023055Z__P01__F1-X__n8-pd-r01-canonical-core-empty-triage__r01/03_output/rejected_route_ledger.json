@@ -1,0 +1,40 @@
+{
+  "schema_version": "sentinel-rejected-route-ledger/v1",
+  "entries": [
+    {
+      "id": "RR-PD-CORE-R01-MINIMUM-EXCURSION-RESTATEMENT",
+      "reason": "The h_j recurrence is invertible and no-positive-excursion is exactly the source core after a coordinate change.",
+      "witness": "h_0=h_p=0, h_j>0, 2^b_j h_(j+1)-3h_j=(3-2^b_j)m+1"
+    },
+    {
+      "id": "RR-PD-CORE-R01-PREFIX-RECORD-RESTATEMENT",
+      "reason": "For positive q_j the record condition is just the existing strict prefix inequality divided by positive quantities; for q_j<=0 it is automatic.",
+      "witness": "b=1 prefixes have q_j=2^j-3^j<0, including arbitrary 2^N-1 growth prefixes"
+    },
+    {
+      "id": "RR-PD-CORE-R01-VARIABLE-MODULUS-ZERO-SUM",
+      "reason": "The zero-sum walk exactly recognizes divisibility but loses d sign, B>d, Archimedean order, and minimum semantics; the modulus is unbounded and word-dependent.",
+      "witness": "(2,2) modulo 7 and all-ones modulo |d| are closed zero-sum walks but yield terminal x=1 and negative x=-1"
+    },
+    {
+      "id": "RR-PD-CORE-R01-RUN-DROP-STANDALONE",
+      "reason": "Run/drop compression supplies no well-founded reduction or globally bounded memory, and identical initial run length does not determine the next valley.",
+      "witness": "7 has valuations 1,1,2 and remains above start after first drop; 23 has 1,1,5 and falls to 5; 2^N-1 has arbitrary initial one-run"
+    },
+    {
+      "id": "RR-PD-CORE-R01-ENVELOPE-AS-UNIVERSAL-SIEVE",
+      "reason": "The exact envelope gives a finite start set for each fixed p but cannot exclude all periods by its maximum test.",
+      "witness": "E_70(3)<2<=E_71(3) and rho_p<2, so every p>=71 passes the envelope at m=3"
+    },
+    {
+      "id": "RR-PD-CORE-R01-BOUNDED-SCANS-AS-EMPTINESS",
+      "reason": "Neither the p<=14 word scan nor p<=200 start scan has a finite-to-infinite theorem or period cap.",
+      "witness": "the target quantifies over arbitrary finite unbounded p"
+    },
+    {
+      "id": "RR-PD-CORE-R01-INHERITED-KILLED-ROUTES",
+      "reason": "No new exact hypothesis defeats the fixed witnesses against bare divisibility, fixed modulus, unnamed linear forms, unbridged primitive/rotation reductions, bounded finite-state correction, probability, or agent agreement.",
+      "witness": "fixed predecessor obstruction and rejected-route ledgers plus the eight hostile slots"
+    }
+  ]
+}

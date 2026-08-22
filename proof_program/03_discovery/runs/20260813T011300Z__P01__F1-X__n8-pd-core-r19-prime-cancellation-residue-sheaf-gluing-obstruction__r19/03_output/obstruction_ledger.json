@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "detail": "Every exact source reduces compatibly at every modulus and restricts compatibly to every cyclic arc, so raw local data already glue.",
+      "id": "OBSX-R19-EXACT-SOURCE-AUTOMATIC-GLOBAL-SECTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Transition functions h_j h_i^(-1) compiled from one global source are a Cech coboundary and have zero class.",
+      "id": "OBSX-R19-GLOBALLY-DERIVED-COCYCLE-COBOUNDARY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Closure requires W(x_0)=x_0, not W=id; d>0 makes affine holonomy nonidentity without obstructing a fixed-point section.",
+      "id": "OBSX-R19-NONIDENTITY-HOLONOMY-STILL-HAS-FIXED-SECTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The coherent residue family (-1 mod n)_n is global but is not the image of a positive standard integer.",
+      "id": "OBSX-R19-PROFINITE-GLOBAL-POINT-NOT-POSITIVE-INTEGER",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Adding exact Archimedean positivity and integer representatives restores the original global source rather than deriving a new obstruction.",
+      "id": "OBSX-R19-MIXED-INFINITE-PLACE-REPLAYS-SOURCE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Independent finite-level sections or witness times do not constitute one compatible family or one standard target.",
+      "id": "OBSX-R19-LOCAL-WITNESSES-MAY-VARY-BY-MODULUS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Choosing site, cover, coefficients or obstruction after desired rejection makes the class target-defined rather than source-derived.",
+      "id": "OBSX-R19-SITE-COVER-CLASS-POSTHOC-CIRCULARITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rigid prime labels glue with the source; quotienting or anonymizing them can create classes only by losing decisive source semantics.",
+      "id": "OBSX-R19-ACTUAL-PRIME-DATA-RIGID-OR-LOSSY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Unmarked cyclic covers lose the original minimum, while marked covers receive the root globally from the source.",
+      "id": "OBSX-R19-ROOTED-CYCLE-VERSUS-ROTATION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 47 trace and symbolic prefixes must be excluded before any cycle-section or obstruction theorem is applied.",
+      "id": "OBSX-R19-NONCLOSURE-PRECEDES-GLUING",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 2^N-1 and 16k+11 stresses defeat fixed modulus, support, cover, bounded interval and finite exception regimes.",
+      "id": "OBSX-R19-UNBOUNDED-MODULUS-SUPPORT-COVER",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No exact sheaf/descent/local-global/cohomology/effectivity/admissible-image theorem and complete hypothesis map is imported.",
+      "id": "OBSX-R19-EXTERNAL-THEOREM-PROVENANCE-ABSENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Removing sheaf terminology from A leaves a residue inverse system and the already-known standard-reflection deficit.",
+      "id": "OBSX-R19-INVERSE-LIMIT-COMPACTNESS-ALIAS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "B/C/D reduce respectively to earlier prime-character/support/height or affine mechanisms when the explicit gluing structure is deleted.",
+      "id": "OBSX-R19-CHARACTER-SUNIT-HEIGHT-AFFINE-ALIASES",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No all-source contradiction and no strictly smaller valid standard target under a well-founded measure is decoded.",
+      "id": "OBSX-R19-NO-TARGET-BRIDGE",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

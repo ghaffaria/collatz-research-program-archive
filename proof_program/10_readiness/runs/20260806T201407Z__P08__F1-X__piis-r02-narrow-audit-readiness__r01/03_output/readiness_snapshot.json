@@ -1,0 +1,314 @@
+{
+  "assessed_at_utc": "2026-08-06T20:14:07Z",
+  "assessment_limits": "No network or external literature search; only fixed workspace artifacts through the source cutoff were used. The technical abort prevents promotion of this advisory mapping into a completed P8 readiness transition.",
+  "assurance_axes": {
+    "community_status": "unassessed",
+    "logical_audit": "one independent symbolic audit reports no gap in six fixed predicates only; target-reaching chain has open/unaudited nodes",
+    "machine_assurance": "no certificate, solver proof, or kernel check; bounded exact-integer regression is falsification evidence only",
+    "peer_review": "none imported",
+    "publication_maturity": "frozen local research/audit/readiness artifacts; not a root proof-candidate package",
+    "reproducibility": "P7 package manifest replay passes; P7 live source identity conjunction fails on four authorized-current mutable paths, forcing technical abort under the launch contract",
+    "theorem_strength": "valid local symbolic lemmas; root universal theorem open"
+  },
+  "conditional_routes": [
+    "The F route is a valid conditional architecture only if all F0/F1/F2 obligations close.",
+    "The PIIS checkpoint subroute conditionally reaches N1 only if N7, N8, and N4 all close and downstream implications are audited."
+  ],
+  "dependency_deletion": [
+    {
+      "deletion": "remove N5A/N5B from fixed-start edge",
+      "result": "N6=>N7 remains valid and audited; N5 is not a dependency"
+    },
+    {
+      "deletion": "remove all-stage nonterminality from N5A/N5B translation",
+      "result": "translation fails at (4,2,2,...)"
+    },
+    {
+      "deletion": "remove N8 from N7 AND N8 AND N4 => N1",
+      "result": "unbounded-excess subcritical branch remains, so N1 does not follow"
+    },
+    {
+      "deletion": "remove N4",
+      "result": "all lifts of residues 7,11,15 are no longer covered"
+    }
+  ],
+  "first_failed_technical_predicate": "LIVE_P7_SOURCE_IDENTITY_MATCH[00_governance/state/program_state.json] failed: expected size_bytes=6985 sha256=8685db0c8b8b144e3b3f2be68ab5a9125fe1cb6b3f0c9aa7034e55c6b2656b6d; observed size_bytes=8676 sha256=a25dd82414eeaac529f65de93718adb5f5df41b2aceb6b010bc11c64ca362d3f",
+  "fixed_boundary": {
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "hostile_boundary_cases": [
+    "(4,2)",
+    "(4,2,2,...)",
+    "all-ones inverse limit -1",
+    "varying starts 2^N-1",
+    "(1,1,3)^infinity",
+    "endpoint 1 with no later valuation",
+    "all lifts of residues 7,11,15"
+  ],
+  "map_convention": {
+    "equivalence_status": "separate open evidence obligation F0 in this fixed snapshot",
+    "raw": "C(n)=n/2 if n even; C(n)=3n+1 if n odd",
+    "root_target": "forall n in Z_{>0}, exists k>=0, C^k(n)=1",
+    "terminalized_odd_only": "S(m)=(3m+1)/2^v2(3m+1) for odd m>1; stop at 1"
+  },
+  "minimal_next_actions": [
+    {
+      "action": "Issue a versioned governance repair that either supplies immutable historical snapshots for the four P7 state/registry identities or explicitly defines a two-snapshot replay predicate separating P7 historical inputs from current controller state; then relaunch a fresh P8 revision.",
+      "owner": "collatzproof controller",
+      "priority": 1,
+      "target_node": "TECH-P8-LIVE-P7-SOURCE-IDENTITY-v1"
+    },
+    {
+      "action": "Decisively test the fixed-positive unbounded-but-subcritical itinerary exclusion without finite horizons, minimum representatives, or abstract chains lacking fixed-positive realizability.",
+      "owner": "future discovery after repaired readiness classification",
+      "priority": 2,
+      "target_node": "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION"
+    }
+  ],
+  "package_outcome": "READINESS_ABORTED_TECHNICAL",
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "children": [
+          "ROUTE-F-FIRST-DESCENT-v1",
+          "ROUTE-E-FAILURE-MODES",
+          "ROUTE-D-DIRECT"
+        ],
+        "parent": "R-COLLATZ-RAW-v1",
+        "semantics": "OR"
+      },
+      {
+        "children": [
+          "F0-MAP-EQUIVALENCE",
+          "F1-UNIVERSAL-FIRST-DESCENT",
+          "F2-STRONG-INDUCTION-BRIDGE"
+        ],
+        "parent": "ROUTE-F-FIRST-DESCENT-v1",
+        "semantics": "AND"
+      },
+      {
+        "children": [
+          "F1X-SCOPED-FIRST-DESCENT",
+          "F1X-TO-F1-COVERAGE"
+        ],
+        "parent": "F1-UNIVERSAL-FIRST-DESCENT",
+        "semantics": "AND/implication"
+      },
+      {
+        "children": [
+          "N1-CHECKPOINT-TOTALITY",
+          "N2-CHECKPOINT-TO-ODD-DESCENT",
+          "N3-ODD-TO-RAW-SIMULATION",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "parent": "F1X-SCOPED-FIRST-DESCENT",
+        "semantics": "AND"
+      },
+      {
+        "children": [
+          "N7-BOUNDED-EXCESS-EXCLUSION",
+          "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "parent": "N1-CHECKPOINT-TOTALITY",
+        "semantics": "AND sufficient architecture"
+      },
+      {
+        "children": [
+          "N6-TERMINALITY-OR-UNBOUNDED-EXCESS",
+          "N6_TO_N7_MINIMAL_FIXED_START_EDGE"
+        ],
+        "parent": "N7-BOUNDED-EXCESS-EXCLUSION",
+        "semantics": "implication"
+      },
+      {
+        "children": [
+          "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER",
+          "R02-C3/BL-PIIS-R02-03-DIAGONAL-STABILIZATION",
+          "R02-C4/BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE",
+          "ALL-STAGE-NONTERMINAL-MASK"
+        ],
+        "parent": "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION",
+        "semantics": "equivalence / AND on left"
+      },
+      {
+        "children": [
+          "E0-COUNTEREXAMPLE-DICHOTOMY",
+          "E1-NO-NONTRIVIAL-CYCLES",
+          "E2-NO-UNBOUNDED-NONPERIODIC-ORBIT"
+        ],
+        "parent": "ROUTE-E-FAILURE-MODES",
+        "semantics": "AND"
+      }
+    ],
+    "root_semantics": "OR across routes F, E, and D"
+  },
+  "refuted_or_strategy_blocked_subroutes": [
+    {
+      "state": "refuted",
+      "subroute": "pure congruence equals terminalized prefix",
+      "witness": "(4,2): n=5 is a terminal shadow while n=133 is retained"
+    },
+    {
+      "state": "refuted",
+      "subroute": "stabilization alone implies infinite terminalized itinerary",
+      "witness": "(4,2,2,...): residues stabilize at 5 but all-stage nonterminality fails"
+    },
+    {
+      "state": "refuted at abstract-chain scope",
+      "subroute": "abstract unbounded E alone implies checkpoint activation",
+      "witness": "(1,1,3)^infinity has unbounded E_(3t)=2t and block ratio 108/125; no fixed-positive realizability is supplied"
+    },
+    {
+      "state": "strategy-blocked",
+      "subroute": "finite/minimum-representative lifting",
+      "witness": "distinct lifts such as 7 and 23 have different prefixes; all lifts remain required"
+    },
+    {
+      "state": "strategy-blocked",
+      "subroute": "finite regression promotes universal target",
+      "witness": "no finite-reduction theorem exists"
+    }
+  ],
+  "release_gates": [
+    {
+      "evidence": "P0 target card and P8 contract",
+      "gate": "exact root/map/quantifiers frozen",
+      "status": "PASS"
+    },
+    {
+      "evidence": "N8, N4, F1-X, F1, R and other route obligations open",
+      "gate": "complete target-reaching logical route closed",
+      "status": "FAIL"
+    },
+    {
+      "evidence": "decisive universal bridge N8 is absent",
+      "gate": "no unresolved fatal or major core issue",
+      "status": "FAIL"
+    },
+    {
+      "evidence": "P7 audit covers six local predicates only; target lifting unassessed",
+      "gate": "independent statement/quantifier/model-lifting audit",
+      "status": "FAIL"
+    },
+    {
+      "evidence": "symbolic packet has no certificate; no verifier pass is inferred",
+      "gate": "material machine certificates exactly replayed",
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "evidence": "local symbolic TCB disclosed; no formal axiom/TCB audit",
+      "gate": "trusted computing base and axioms disclosed",
+      "status": "PARTIAL"
+    },
+    {
+      "evidence": "LIVE_P7_SOURCE_IDENTITY_MATCH[00_governance/state/program_state.json] failed: expected size_bytes=6985 sha256=8685db0c8b8b144e3b3f2be68ab5a9125fe1cb6b3f0c9aa7034e55c6b2656b6d; observed size_bytes=8676 sha256=a25dd82414eeaac529f65de93718adb5f5df41b2aceb6b010bc11c64ca362d3f",
+      "gate": "clean reproducibility from frozen dependencies",
+      "status": "FAIL"
+    },
+    {
+      "evidence": "P7 manifest and P8 package identities replay; not a root package",
+      "gate": "immutable sources, outputs, checks, and hashes",
+      "status": "PASS_LOCAL_PACKAGE_ONLY"
+    },
+    {
+      "evidence": "only local research/audit/readiness packets exist",
+      "gate": "human-readable root manuscript and limitations",
+      "status": "FAIL"
+    },
+    {
+      "evidence": "one fresh P7 symbolic audit; no second independent auditor",
+      "gate": "mathematically independent additional review",
+      "status": "UNKNOWN"
+    },
+    {
+      "evidence": "bounded regressions only and no target certificate",
+      "gate": "independent clean replay or diverse checker when computation is material",
+      "status": "FAIL"
+    },
+    {
+      "evidence": "none imported",
+      "gate": "external peer review",
+      "status": "FAIL"
+    },
+    {
+      "evidence": "unassessed; cannot be self-issued",
+      "gate": "specialist-community acceptance",
+      "status": "UNKNOWN"
+    }
+  ],
+  "root": {
+    "external_root_release_gate_reached": false,
+    "node_id": "R-COLLATZ-RAW-v1",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL",
+    "status": "open"
+  },
+  "route_states": [
+    {
+      "bottleneck_frontier": [
+        "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+        "N4-SCOPED-DOMAIN-COVERAGE",
+        "N2-CHECKPOINT-TO-ODD-DESCENT audit",
+        "N3-ODD-TO-RAW-SIMULATION audit",
+        "F1X-TO-F1-COVERAGE"
+      ],
+      "decisive_open_cut": [
+        "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION"
+      ],
+      "route": "F first descent",
+      "state": "live-open",
+      "strongest_surviving_result": "N7 bounded-excess exclusion on fixed positive odd starts plus exact local cylinder/terminal translations"
+    },
+    {
+      "bottleneck_frontier": [
+        "E0 evidence audit",
+        "E1",
+        "E2"
+      ],
+      "decisive_open_cut": [
+        "E1-NO-NONTRIVIAL-CYCLES",
+        "E2-NO-UNBOUNDED-NONPERIODIC-ORBIT"
+      ],
+      "route": "E failure modes",
+      "state": "live-unassessed",
+      "strongest_surviving_result": "none imported in this fixed P7 packet"
+    },
+    {
+      "bottleneck_frontier": [
+        "candidate definition"
+      ],
+      "decisive_open_cut": [
+        "scoped direct candidate with exposed dependencies"
+      ],
+      "route": "D direct/new",
+      "state": "no-candidate",
+      "strongest_surviving_result": "none"
+    }
+  ],
+  "run_id": "20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01",
+  "schema_version": "collatz-p8-piis-r02-readiness-snapshot/v1",
+  "source_cutoff": "2026-08-06T19:51:51Z",
+  "strongest_currently_supported_result": {
+    "class": "valid-local-result",
+    "limitations": [
+      "no N8 conclusion",
+      "no checkpoint totality",
+      "no scoped lift coverage",
+      "no F1-X/F1/R implication",
+      "no certificate or formalization"
+    ],
+    "statement": "At their frozen scopes, R02-C1 through R02-C4, the minimal N6=>N7 fixed-start edge, and the N5A/N5B abstract-chain translation retain AUDIT_PASS. N7 excludes bounded-excess infinite nonterminal itineraries for each fixed positive odd start."
+  },
+  "task_id": "t_dd91be6d"
+}

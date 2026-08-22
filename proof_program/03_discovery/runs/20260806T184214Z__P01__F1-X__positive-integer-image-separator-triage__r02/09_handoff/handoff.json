@@ -1,0 +1,121 @@
+{
+  "schema_version": "collatz-p1-piis-r02-author-revision-handoff/v1",
+  "run_id": "20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02",
+  "task_id": "t_d7fa65ad",
+  "predecessor_controller_task_id": "t_b59c0a48",
+  "predecessor_audit_task_id": "t_5e67381a",
+  "parent_run_ids": [
+    "20260806T171951Z__P01__F1-X__positive-integer-image-separator-triage__r01",
+    "20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01"
+  ],
+  "phase": "P1",
+  "branch": "F1-X",
+  "semantic_lineage": "P01/F1-X/positive-integer-image-separator-triage/r02",
+  "package_outcome": "P1_AUTHOR_REVISION_CANDIDATE_READY",
+  "narrow_claim": "Author-side terminal-scope repair only: separate totalized exact cylinders from terminalized-prefix masks, separate pure diagonal Z_2 stabilization from all-stage terminalized-itinerary membership, and record the minimal N6=>N7 edge on fixed positive odd starts.",
+  "node_ids": [
+    "BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER",
+    "BL-PIIS-R02-02-TERMINAL-AWARE-EXACT-CYLINDER",
+    "BL-PIIS-R02-03-DIAGONAL-STABILIZATION",
+    "BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE",
+    "N5A-Z2-DIAGONAL-MEMBERSHIP",
+    "N5B-INFINITE-TERMINALIZED-IMAGE",
+    "N6-NEW-UNBOUNDED-STATE-INVARIANT",
+    "N7-BOUNDED-EXCESS-BAD-IMAGE-EXCLUSION"
+  ],
+  "candidate_statuses": {
+    "BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER": "candidate-complete author-side; fresh audit required",
+    "BL-PIIS-R02-02-TERMINAL-AWARE-EXACT-CYLINDER": "candidate-complete author-side; fresh audit required",
+    "BL-PIIS-R02-03-DIAGONAL-STABILIZATION": "candidate-complete author-side; fresh audit required",
+    "BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE": "candidate-complete author-side; fresh audit required",
+    "C3/LEM-PIIS-R01-03": "imported AUDIT_PASS on fixed positive odd starts only",
+    "C4/BL-PIIS-R01-04": "imported AUDIT_PASS as exact identity only"
+  },
+  "source_audit_identities": [
+    {
+      "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/audit_report.md",
+      "size_bytes": 11405,
+      "sha256": "402158452bc39845f1a5f7e82a08d0d0cba14e29b246b4aa5a9af734e5f397c7"
+    },
+    {
+      "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+      "size_bytes": 16070,
+      "sha256": "df2a273e6b8e1947db1eb188dfabd91d976467a6eda899998603512a1d2a5f22"
+    }
+  ],
+  "output_identities": [
+    {
+      "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+      "size_bytes": 21491,
+      "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92"
+    },
+    {
+      "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.json",
+      "size_bytes": 15554,
+      "sha256": "4748283932a3f1c69b7619ef59002446f20d07d45a13bbd5b2588f0666765967"
+    },
+    {
+      "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/obstruction_ledger.json",
+      "size_bytes": 3719,
+      "sha256": "25f46c332c2bc2a37c4ab30ff4a2cb3069dd63ad497931c19d218ae4418bef3c"
+    },
+    {
+      "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/rejected_route_ledger.json",
+      "size_bytes": 3181,
+      "sha256": "9c010b640fca7bf540cf7434fe229412e8185b105901f25401af34f03713a0ce"
+    },
+    {
+      "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/05_tests/regression.py",
+      "size_bytes": 8743,
+      "sha256": "77b7f9931ec373d0816e2c19708938c764c20c3ea0e3e559bbbb30bb4af78073"
+    },
+    {
+      "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/05_tests/regression_output.json",
+      "size_bytes": 8932,
+      "sha256": "a9d4c506383948410487741507518730aaad2cf113fbf4e46652f84e8a809bd8"
+    },
+    {
+      "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/09_handoff/open_obligations.md",
+      "size_bytes": 1894,
+      "sha256": "6d807b21d6c7099f66c6ce4e9f16de6145613acf6fb979e69e957a85d1bf20a2"
+    }
+  ],
+  "strongest_author_side_candidate_result": "The exact final congruence characterizes the totalized algebraic word; adding m_k!=1 for k<j characterizes a genuine terminalized finite prefix. For an infinite compatible chain, eventual least-residue stabilization characterizes pure diagonal positive-integer membership, while stabilization plus m_k!=1 for every k characterizes infinite terminalized-word membership. These are candidate statements, not audit verdicts.",
+  "minimal_dag_edge": "N6-NEW-UNBOUNDED-STATE-INVARIANT => N7-BOUNDED-EXCESS-BAD-IMAGE-EXCLUSION on fixed positive odd starts",
+  "role_of_corrected_N5": "separate abstract-compatible-chain to fixed-positive-odd all-stage-nonterminal translation; not a dependency of fixed-start N7",
+  "obstructions_and_rejected_routes": [
+    "word (4,2) terminal shadow",
+    "chain (4,2,2,...) stabilization shadow",
+    "all-ones limit -1 in Z_2",
+    "varying starts 2^N-1",
+    "periodic unbounded-but-subcritical word (1,1,3)^infinity",
+    "minimum-representative and finite-horizon promotion",
+    "all predecessor r01 killed routes"
+  ],
+  "evidence_type": "symbolic author-side candidate derivations plus exact finite falsification/regression; imported narrow P7 audit statuses fixed by hash",
+  "computation_scope": "7140 exact sample round trips and terminal-filter checks, 336 nesting checks, and mandatory hostile arithmetic; not universal evidence",
+  "certificate": {
+    "present": false,
+    "machine_ready_obligation": false,
+    "compiler_or_verifier_route": false
+  },
+  "next_phase": "controller classification then fresh independent symbolic audit if accepted",
+  "next_owner": "collatzproof",
+  "next_owner_skill": "collatz-autonomous-proof-loop",
+  "requested_independent_role": "collatzauditor",
+  "exact_downstream_question": "On the frozen positive-word, compatible-chain, and fixed-positive-odd domains, are BL-PIIS-R02-01 through BL-PIIS-R02-04 valid with the stated totalized versus terminalized semantics, both congruence directions, compatibility/nesting, cofinal moduli, diagonal positivity/oddness, and all-stage nonterminal condition? Does the corrected DAG record N6=>N7 as the minimal fixed-start edge while using N5 only for abstract-chain translation? Preserve N8, checkpoint totality, F1-X, F1, and R as open and propose no desired verdict.",
+  "reviewer_independence": "fresh auditor profile; exact frozen bytes and hashes; no desired verdict; re-import only with exact verdict, scope, assumptions, report text, and report digest",
+  "fixed_boundary": {
+    "p3_admissible": false,
+    "p3_started": false,
+    "integration_started": false,
+    "N8": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "root_release_authority": false
+}

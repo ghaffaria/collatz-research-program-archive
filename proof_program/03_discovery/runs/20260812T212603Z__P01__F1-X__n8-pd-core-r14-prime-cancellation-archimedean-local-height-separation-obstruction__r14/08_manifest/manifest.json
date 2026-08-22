@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "e834e9becf20fdf8b1c426fbe09659cf922bf57702598e6ce7a81e217253b72d",
+      "size_bytes": 877
+    },
+    {
+      "path": "00_input/visibility_ledger.json",
+      "sha256": "c8f95c17553f2fe16c1569f89ab1478106736e7a27aebc047339cad513dfa41e",
+      "size_bytes": 9306
+    },
+    {
+      "path": "01_contract/role_control.md",
+      "sha256": "84a98f7fcbf76ef792829367fcc2de1372e4b04922cffadcafac865a6dcf3ced",
+      "size_bytes": 2683
+    },
+    {
+      "path": "01_contract/target_card_identity.json",
+      "sha256": "3429d9e295ab3d213372a320ee241657037d59b6efc1e06bec9f6c4c793a715d",
+      "size_bytes": 311
+    },
+    {
+      "path": "03_output/research_product.json",
+      "sha256": "17118df595b9f9f2e6f4bb4f0be53754267b1860879eb3bc3632b76982b843eb",
+      "size_bytes": 22818
+    },
+    {
+      "path": "03_output/research_product.md",
+      "sha256": "2c9daf83235a9e7290502abf74d934c18b4f77d50b815ed33e30a936796379f8",
+      "size_bytes": 6935
+    },
+    {
+      "path": "03_output/obstruction_ledger.json",
+      "sha256": "5c82574dba850cf0edfcd5ff63f61e2472952ecba3d64c7845fbd20d6b1a0e95",
+      "size_bytes": 2889
+    },
+    {
+      "path": "03_output/rejected_route_ledger.json",
+      "sha256": "044350b81c0e8a782d812fe88360d3ebf01d33975d0343e54d67a5ac28aa242a",
+      "size_bytes": 2621
+    },
+    {
+      "path": "09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    }
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest and is excluded from the manifest ledger"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "created after freeze and binds manifest plus sidecar"
+    }
+  ],
+  "fixture_id": "20260812T212603Z__P01__F1-X__n8-pd-core-r14-prime-cancellation-archimedean-local-height-separation-obstruction__r14",
+  "schema_version": "collatz-p1-fixture-manifest/v1"
+}

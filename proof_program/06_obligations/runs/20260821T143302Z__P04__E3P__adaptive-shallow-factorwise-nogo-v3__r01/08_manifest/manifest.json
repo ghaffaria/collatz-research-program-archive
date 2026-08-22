@@ -1,0 +1,7 @@
+{"schema_version":"collatz-run-manifest/v1","run_id":"20260821T143302Z__P04__E3P__adaptive-shallow-factorwise-nogo-v3__r01","exclusions":["08_manifest/manifest.json","08_manifest/manifest.sha256"],"external_dependencies":[
+{"path":"03_discovery/runs/20260821T140811Z__P01__E_failure_modes__e3p-all-periods__r01/08_manifest/manifest.json","sha256":"398198026ff3bdcd4f700548d449f40f90448d98794bc05207ea8c70d40539f9"},
+{"path":"04_multidisciplinary/runs/20260821T140811Z__P02__E_failure_modes__e3p-all-periods__r01/08_manifest/manifest.json","sha256":"763bba99fcd747e74f53c92de86fa3930832734b45c3393e08c4bc79e574c340"},
+{"path":"09_audits/runs/20260821T142451Z__P07__E3P__adaptive-shallow-factorwise-nogo-v2__r01/03_output/AUDIT_REPORT.md","sha256":"3928337eb0b7f74d44bf52429efb4afb4165c24a40ef00a60017c56efdd7ecdf"}],"files":[
+{"path":"00_input/DEPENDENCY_LOCK.md","size":1416,"sha256":"3c3fd6edb187bf299be7f9854a4c9f184caee9c30e6a88d0e28962ebe7367f51"},
+{"path":"03_output/OBLIGATION_PACKET.md","size":3176,"sha256":"c44ecd3d37a0f4439c40a79450dcfca4db53a9c9b8457b7ca404900c42154ce1"},
+{"path":"09_handoff/handoff.json","size":498,"sha256":"ac136531dd9ade29122b8e65c6006176c340daa92a9dc07971615e2ca1d773eb"}]}

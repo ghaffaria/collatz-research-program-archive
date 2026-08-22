@@ -1,0 +1,41 @@
+{
+  "schema_version": "collatz-obstruction-pointer/v1",
+  "pointer_id": "OBS-P1-F1X-PIIS-R02",
+  "status": "active-terminal-scope-obstruction-set-with-unaudited-r02-candidates",
+  "scope": "P1 F1-X PIIS terminal-scope author revision r02. The entries preserve the exact r01 terminal-shadow and DAG-inflation failures plus inherited quantifier/rate obstructions. They do not refute the revised two-layer candidates, N8, checkpoint totality, F1-X, F1, or R.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/obstruction_ledger.json",
+    "size_bytes": 3719,
+    "sha256": "25f46c332c2bc2a37c4ab30ff4a2cb3069dd63ad497931c19d218ae4418bef3c"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/08_manifest/manifest.json",
+    "sha256": "ba60e356a45805824145bd2e1342a12017855fb098cde7c5e65d5477fa001197"
+  },
+  "entry_ids": [
+    "OBSX-PIIS-R02-01-TERMINAL-SHADOW",
+    "OBSX-PIIS-R02-02-STABILIZATION-SHADOW",
+    "OBSX-PIIS-R02-03-DAG-INFLATION",
+    "OBSX-PIIS-R02-04-ALL-ONES",
+    "OBSX-PIIS-R02-05-VARYING-TWO-POWER-FAMILY",
+    "OBSX-PIIS-R02-06-PERIODIC-113",
+    "OBSX-PIIS-R02-07-LIFT-COMPLETENESS",
+    "OBSX-PIIS-R02-08-TERMINAL-ENDPOINT",
+    "OBS-PIIS-R02-09-FINITE-EXECUTION"
+  ],
+  "candidate_statements_pending_audit": [
+    "BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER",
+    "BL-PIIS-R02-02-TERMINAL-AWARE-EXACT-CYLINDER",
+    "BL-PIIS-R02-03-DIAGONAL-STABILIZATION",
+    "BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE"
+  ],
+  "decisive_open_cut": "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE",
+  "root_state": {
+    "N8": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open"
+  },
+  "recorded_at_utc": "2026-08-06T19:06:55Z"
+}

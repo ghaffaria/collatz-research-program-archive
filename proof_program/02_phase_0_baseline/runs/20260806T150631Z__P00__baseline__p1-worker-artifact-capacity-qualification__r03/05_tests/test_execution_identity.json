@@ -1,0 +1,10 @@
+{
+  "all_commands_bounded": true,
+  "command_count": 15,
+  "executed_at_utc": "2026-08-06T15:17:20.205845Z",
+  "network_used": false,
+  "python_executable": "/usr/local/bin/python",
+  "python_version": "3.10.18 (main, Sep  9 2025, 00:23:45) [GCC 14.2.0]",
+  "runner_sha256": "0fd73aaa8a0c5b277482d90d86c515973d59fa35bf9b84b4ae6ee09847ce75c9",
+  "schema_version": "collatz-p0-artifact-test-execution/v1"
+}

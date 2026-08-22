@@ -1,0 +1,52 @@
+{
+  "schema_version": "collatz-p1-checkpoint-ledger/v1",
+  "stages": [
+    {
+      "stage": "scaffold_created",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "input_identity_replayed",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "representations_recorded",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "falsifiers_recorded",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "survivor_selection_recorded",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "ledgers_recorded",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "dag_snapshot_recorded",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "package_validated",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "manifest_frozen",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": "postfreeze_replay_passed",
+      "status": "COMPLETE"
+    }
+  ],
+  "lifecycle": {
+    "scaffold_created": true,
+    "work_started": true,
+    "package_frozen": true,
+    "postfreeze_replay_completed": true,
+    "postfreeze_replay_passed": true
+  }
+}

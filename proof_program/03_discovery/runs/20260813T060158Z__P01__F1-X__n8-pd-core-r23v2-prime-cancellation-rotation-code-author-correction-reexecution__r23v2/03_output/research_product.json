@@ -1,0 +1,273 @@
+{
+  "assumptions": [
+    "The only conditional source is exactly the prompt-typed nonterminal odd-positive-integer cyclic return; no existence or absence claim is promoted.",
+    "The fixed grammar and ordinary Hamming/Levenshtein metrics use exact source-independent conventions; no hidden padding, checksums, private prime blocks or favorable alignment are allowed.",
+    "The r22 handoff is imported only at its identity-valid qualified-validator-accepted narrow zero-survivor scope.",
+    "Fresh diagnostics are author-side exact computation, not independent verification; the failed r23-v1 package is provenance only."
+  ],
+  "bridge_deficits": [
+    "No card makes exact recurrence, odd integrality, strict root and actual-prime cancellation indispensable to a nonartificial metric predicate.",
+    "No exact source law forces lower separation, forbidden distances, low overlap, bounded lists, comma-free synchronization, or another quantitative C2 predicate on the same complete words.",
+    "No closure/minimum/integrality/cancellation law independently forces an incompatible C3 predicate on exactly the same alignment and metric.",
+    "Full symbol distances depend on unbounded length-tagged grammar and cut alignment; artifact-stripped semantic/incidence projections lose exact decoding.",
+    "The corrected nonclosed 2^N-1 prefix family has constant parsed distance and unbounded radius-4 lists, but transferring it to closed sources requires a separate theorem.",
+    "No external coding/list/synchronization theorem is imported with exact statement, provenance, constants, equality cases, and arbitrary-source hypothesis map; theorem_provenance=NOT_IMPORTED.",
+    "No code collision, edit cost, Hamming weight, overlap or list certificate decodes to a strictly smaller prompt-typed target under a standard well-founded measure."
+  ],
+  "bridge_lemmas": [
+    "OBS-R23V2-01-TOTAL-LENGTH-TAGGED-SOURCE-SERIALIZER: candidate-complete parser/serializer and replay contract; exact tooling correctness is separate from theorem connection.",
+    "OBS-R23V2-02-FRESH-COMPLETE-ROTATION-DIAGNOSTICS: exact finite complete-stream 122/113 Hamming, overlap, edit, ordered enumerator and parsed-field data; no incompatible bounds.",
+    "LEM-C-UFR-R23V2-03-CORRECTED-2NMINUS1-ROOTED-ROTATION-LIST: exact corrected N-1-one/one-exceptional prefix identity and constant-distance/unbounded-list obstruction; no closure claim.",
+    "LEM-C-UFR-R23V2-04-ADJACENT-RECORD-CUT-EDIT-BOUND: exact content-free adjacent-cut relative bound <=2/p; obstruction rather than target implication.",
+    "OBS-R23V2-05-TYPED-KAPPA-INCIDENCE-DECODER-GAP: fresh typed 7/23 cancellation diagnostics show equal coarse rotation geometry with unequal full records.",
+    "BR-UFR-R23V2-06-CODE-CONFLICT-TO-FAMILY-REJECTION: candidate schema requiring OBL-UFR-R23-01/02/03 jointly; no card instantiates it."
+  ],
+  "claim_statuses": {
+    "CODE-R23V2-A": "author-side REF: complete raw distance is grammar/alignment sensitive; semantic projection is lossy; corrected prefix rotations have constant distance and unbounded lists",
+    "CODE-R23V2-B": "author-side REF: universal adjacent-cut edit closeness has no incompatible source lower bound or target decoder",
+    "CODE-R23V2-C": "author-side REF: typed incidence is lossy/nonessential while full events only serialize and supply no forced metric conflict",
+    "F-R23-05-V1": "author-side REF: frozen r23-v1 predicate falsely said the first N valuations from 2^N-1 are all 1; failed package retained unchanged and excluded from mathematical evidence",
+    "HYP-UFR-R23-PRIME-CANCELLATION-ROTATION-CODE-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-OBSTRUCTION": "author-side REF for exactly the three r23v2 cards; narrow zero-survivor route result, not independent verdict or universal coding no-go",
+    "audit_route_authorized": "false",
+    "compiler_route_authorized": "false",
+    "integration_started": "false",
+    "machine_ready_obligation": "false",
+    "p3_admissible": "false",
+    "p3_started": "false",
+    "theorem_provenance": "NOT_IMPORTED for all external coding/list/synchronization theorems"
+  },
+  "excluded_scope": [
+    "Classification, P2/P3 integration, compilation, certificate verification, independent audit, readiness, formalization, proof-state mutation, successor-card creation, and root release.",
+    "Random or sampled code claims, asymptotic coding bounds, fixed-period searches, appended synchronization/checksum/outer codes, private prime blocks, source-dependent padding, and favorable cut selection.",
+    "Any inference that rational pseudocycles, the 47 trace, or nonclosed 2^N-1 prefixes are positive-integer closed nonterminal cycles.",
+    "Any universal no-go for coding, distance distributions, synchronization, list decoding, or prime-event methods beyond the three frozen r23v2 cards."
+  ],
+  "falsifiers": [
+    {
+      "id": "F-R23V2-01-RATIONAL-122-AND-ROTATIONS",
+      "predicate": "Fresh complete length-tagged compilation of b=(1,2,2), rational states (23,37,29)/5, gives record lengths [688,1136,724], total length 2548, event counts [2,3,2], raw-symbol Hamming matrix [[0,1143,1205],[1143,0,1212],[1205,1212,0]], overlap matrix [[2548,1405,1343],[1405,2548,1336],[1343,1336,2548]], and Levenshtein matrix [[0,480,480],[480,0,566],[480,566,0]]. The parsed (root,b) matrix has off-diagonal 4. Every word parses, but exact replay rejects integer-source membership. Compatible metrics do not replace integrality.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23V2-02-ROTATED-113-ROOT-LOSS",
+      "predicate": "Fresh complete compilation of b=(1,1,3), rational states (19,31,49)/5, gives record lengths [686,858,510], total length 2054, event counts [2,2,1], Hamming matrix [[0,897,1047],[897,0,1011],[1047,1011,0]], overlap [[2054,1157,1007],[1157,2054,1043],[1007,1043,2054]], and edit matrix [[0,410,461],[410,0,460],[461,460,0]]. Unrooted valuation rotations have off-diagonal 2; adding the one-hot root field makes it 4 by label movement. Exact minimum and integrality remain decoder predicates rather than metric consequences.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23V2-03-16K11-UNBOUNDED-LENGTH",
+      "predicate": "Independently expanded m=16k+11: b=(1,2), q=(0,8k+6,2k+2), c=(16k+12,-16k-10) on the first two steps. Exact k=0,...,12 replay passed. Canonical integer, rational, and event record lengths grow with k and actual-prime support changes. No fixed block length, rate, relative distance, radius, padding width, or theorem constant is source-forced; future-dependent alignment/padding is circular.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23V2-04-47-NONCLOSURE",
+      "predicate": "Fresh exact odd-only replay from 47 takes 34 steps to 23 rather than 47. Closure rejection precedes code admission. Its trace can stress local/fixed-bound claims but is not a cyclic source and cannot support a closed-source conclusion.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23V2-05-CORRECTED-2NMINUS1-ROTATION-LIST",
+      "predicate": "Corrected author-side candidate lemma: for every N>=2, m=2^N-1 has first-N valuation vector [1,...,1,1+v2(3^N-1)] with exactly N-1 ones and one final exceptional entry. The identity x_r=3^r2^(N-r)-1 and parity factorization were rederived. For N=2,...,12, exact vectors, all N-by-N parsed (root,b) matrices with off-diagonal 4, distance enumerators {0:N,4:N(N-1)}, overlap enumerators, and radius-4 list size N at every center passed. Relative distance is 4/N. It is a valid nonclosed prefix stress family; closure is not claimed.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23V2-06-7-23-TYPED-CANCELLATION-INCIDENCE",
+      "predicate": "Starts 7 and 23 share valuations (1,1) and diverge at 2 versus 5. Under fresh typed (a,g,h,U,V,kappa) events, the positive-kappa incidence has exactly one 1 at time 1 for prime 5 in both cases (coordinate sets [3,5] and [3,5,37]); every nonidentical rotation has distance 2 and every radius-2 list has size 3. Full events distinguish values and prime 37, but the metric projection loses them; restoring full typed serialization supplies decode without a source-forced prime-essential distance conflict.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23V2-07-EXCEPTION-BRANCH-SUITE",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones, rotations, zero summands, same/opposite signs, terminal zero sum, undefined valuations/units, single/repeated actual primes, prime renaming, C2 empty/nonempty, boundary, small-period, delimiter, padding, and exceptional-valuation branches were replayed. Rootless proper-power and all-ones rotations coincide; root labels add bounded artifact distance; no branch-complete contradiction results.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R23V2-08-DELETION-CIRCULARITY-ANTI-ALIAS",
+      "predicate": "Separately deleting source compiler, root/order, actual-prime typing, metric/distribution, separation side, overlap/list side, theorem/constants, artifact accounting, exception semantics, or target bridge destroys the proposed implication. Deleting coding vocabulary leaves only exact serialization, generic cut editing, lossy incidence, finite-state syntax, affine divisibility, or an asserted statistic. Failed r23-v1 is preserved rather than repaired or reused; no alias survives as a new route.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "The exact source compiler is a lossless serialization; the found metric properties are grammar artifacts or lossy projections rather than recurrence-forced structure.",
+    "The corrected 2^N-1 statement concerns a valid unbounded nonclosed prefix family only and supplies no hypothetical closed-source theorem.",
+    "The adjacent-cut edit lemma is an obstruction to uniform separation, not a contradiction with source closure.",
+    "Fresh finite diagnostics and qualified package acceptance do not independently assess claim-level mathematics.",
+    "No survivor, imported uniform theorem chain, machine-ready obligation, exact target descent, proof candidate, compiler route or audit route exists."
+  ],
+  "nonclaims": [
+    "No Collatz theorem, nontrivial-cycle absence, canonical-core emptiness, or root implication is established or refuted.",
+    "No coding, synchronization, list-decoding, or cancellation theorem is imported, independently audited, or established by this package.",
+    "Validator acceptance and diagnostic execution attest only exact package/finite-computation predicates at author-side scope.",
+    "The zero-survivor decision concerns only CODE-R23V2-A/B/C and closes no program node."
+  ],
+  "open_obligations": [
+    "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER",
+    "OBL-UFR-R23-02-UNIFORM-SOURCE-FORCED-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-CONFLICT",
+    "OBL-UFR-R23-03-CODE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION",
+    "OBL-UFR-R22-01/02/03; OBL-UFR-R21-01/02/03; OBL-UFR-R20-01/02/03; OBL-UFR-R19-01/02/03 remain open.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION; OBL-PD-R01-CANONICAL-CORE-EMPTY; OBL-N8-R01-PERIODIC-DIVISIBILITY; OBL-N8-R01-APERIODIC-IMAGE; N8; N1-CHECKPOINT-TOTALITY; N4-SCOPED-DOMAIN-COVERAGE; F1-X; F1; F0; R."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER",
+          "OBL-UFR-R23-02-UNIFORM-SOURCE-FORCED-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-CONFLICT",
+          "OBL-UFR-R23-03-CODE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "semantics": "candidate AND implication; all three obligations remain open",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "OBS-R23V2-01-TOTAL-LENGTH-TAGGED-SOURCE-SERIALIZER",
+          "OBS-R23V2-02-FRESH-COMPLETE-ROTATION-DIAGNOSTICS",
+          "LEM-C-UFR-R23V2-03-CORRECTED-2NMINUS1-ROOTED-ROTATION-LIST",
+          "LEM-C-UFR-R23V2-04-ADJACENT-RECORD-CUT-EDIT-BOUND",
+          "OBS-R23V2-05-TYPED-KAPPA-INCIDENCE-DECODER-GAP"
+        ],
+        "semantics": "author-side definition/diagnostic/obstruction evidence only; no exact-cycle rejection or target implication",
+        "to": "r23v2 representation tournament"
+      },
+      {
+        "from": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "program implication remains open and is not established here",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      }
+    ],
+    "nodes": [
+      {
+        "dependencies": [],
+        "id": "OBS-R23V2-01-TOTAL-LENGTH-TAGGED-SOURCE-SERIALIZER",
+        "proposition": "The frozen Sigma={0,1,2,3} length-tagged grammar parses all finite declared records, rejects malformed inputs, retains complete time and actual-prime typed data, and permits index-sort plus exact replay. This is tool correctness/serialization only, not a metric advantage.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [
+          "OBS-R23V2-01-TOTAL-LENGTH-TAGGED-SOURCE-SERIALIZER"
+        ],
+        "id": "OBS-R23V2-02-FRESH-COMPLETE-ROTATION-DIAGNOSTICS",
+        "proposition": "Fresh exact finite 122/113 complete-stream Hamming, overlap, Levenshtein, ordered-enumerator, root/b, and deletion-insertion diagnostics have the displayed values; they are mutually compatible and author-side only.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "LEM-C-UFR-R23V2-03-CORRECTED-2NMINUS1-ROOTED-ROTATION-LIST",
+        "proposition": "For N>=2, the first N valuations from 2^N-1 are N-1 ones followed by 1+v2(3^N-1); their N rooted parsed rotations have pairwise field-Hamming distance 4 and radius-4 list size N. This is prefix-only, not closed-source evidence.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [
+          "OBS-R23V2-01-TOTAL-LENGTH-TAGGED-SOURCE-SERIALIZER"
+        ],
+        "id": "LEM-C-UFR-R23V2-04-ADJACENT-RECORD-CUT-EDIT-BOUND",
+        "proposition": "Every p-record circular word has an adjacent record-boundary cut pair at relative Levenshtein distance at most 2/p by deleting and reinserting a shortest record.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "OBS-R23V2-05-TYPED-KAPPA-INCIDENCE-DECODER-GAP",
+        "proposition": "Fresh 7/23 typed cancellation events give the same one-event positive-kappa rotation geometry while full events differ; incidence loses source decoding and full serialization supplies no forced metric crossing.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER",
+        "proposition": "Produce a total exact compiler/decoder whose metric, root, recurrence, integrality and actual-prime semantics participate decisively rather than as labels or artifacts. The serializer part is candidate-complete; decisive metric semantics remain open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER"
+        ],
+        "id": "OBL-UFR-R23-02-UNIFORM-SOURCE-FORCED-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-CONFLICT",
+        "proposition": "Prove explicit incompatible same-code separation and overlap/list/synchronization predicates for arbitrary unbounded period, height, length and prime support, with exact provenance and checker.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER",
+          "OBL-UFR-R23-02-UNIFORM-SOURCE-FORCED-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-CONFLICT"
+        ],
+        "id": "OBL-UFR-R23-03-CODE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION",
+        "proposition": "Lift a same-code conflict or collision to all-source contradiction or strict decrease to a smaller prompt-typed target under a standard well-founded measure.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R19/R20/R21/R22",
+        "proposition": "All preserved residue-sheaf, transfer-operator, semialgebraic/SOS and additive/Freiman route obligations remain open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R23-01-EXACT-SOURCE-TO-ROOTED-FINITE-ROTATION-CODE-COMPILER",
+          "OBL-UFR-R23-02-UNIFORM-SOURCE-FORCED-DISTANCE-DISTRIBUTION-SYNCHRONIZATION-CONFLICT",
+          "OBL-UFR-R23-03-CODE-OBSTRUCTION-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "proposition": "Reject every prompt-typed nonterminal exact cyclic source or produce a strictly smaller valid standard target.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "proposition": "Canonical-core emptiness remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "proposition": "N8 periodic-divisibility branch remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "proposition": "N8 aperiodic-image branch remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "proposition": "All downstream program targets remain open; proof_candidate=none and root release is forbidden.",
+        "status": "open"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "REJECTED. Object and compiler: one fixed alphabet {0,1,2,3}; length-tagged canonical time/event records; every source integer, rational, prime, sign, zero/defined branch, a,g,h,U,V,kappa, root, index, recurrence and closure tag is represented. All p record-boundary rotations have equal total length; Hamming alignment starts at the declared cut. Parsing each stream, sorting original indices and primes, and replaying every source equation gives the claimed exact decoder; malformed strings are rejected. Finite certificates on 122/113 include complete word lengths, event counts, pairwise Hamming, overlap, edit matrices, ordered enumerators, parsed root/b matrices, and list sizes. Information loss: none in the full stream, but raw distance is dominated by variable-length grammar, delimiters, field tags and alignment. Artifact-stripped (root,b) distance is lossy. The corrected 2^N-1 prefix family gives N rotations pairwise field distance 4, relative distance 4/N, radius-4 list N. Source-forced lower separation C2 is absent; closure-derived incompatible C3 is absent; theorem provenance is NOT_IMPORTED; no arbitrary-source constants cross; target implication and finite reduction are absent. First failed predicate: OBL-UFR-R23-02 on the same lossless/nonartificial metric. Deleting root/indices loses decode; keeping them manufactures bounded distance; deleting full values loses source recovery.",
+      "id": "CODE-R23V2-A-ROOTED-CYCLIC-RECORD-BOUNDARY-HAMMING-DISTRIBUTION",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. Object and compiler/decoder are exactly A, but legal record cuts use ordinary unit insertion/deletion/substitution Levenshtein cost, with delimiters charged and no checksum, outer code, repetition, private synchronization word, or padding. Complete 122 edit matrix is [[0,480,480],[480,0,566],[480,566,0]] and 113 is [[0,410,461],[410,0,460],[461,460,0]], with ordered enumerators and exact overlaps recorded. For W=R_0...R_(p-1), delete R_0 and insert it at the end to get d_edit(W,R_1...R_(p-1)R_0)<=2|R_0|; minimizing over records gives an adjacent cut with relative edit distance <=2/p. This content-free upper bound obstructs uniform positive relative synchronization separation, but it conflicts with no independently source-forced lower bound. Delimiters guarantee grammar, not recurrence-driven synchronization. No close pair decodes to a smaller prompt-typed target. First failed predicates: same-word C2/C3 crossing and OBL-UFR-R23-03. Deleting delimiters breaks parsing; appending redundancy is artificial; deleting metric terminology leaves a generic cut operation.",
+      "id": "CODE-R23V2-B-SELF-SYNCHRONIZING-RECORD-CUT-LEVENSHTEIN",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. Lossless component: sorted actual-prime event records with prime identity, branch, a,g,h,U,V,kappa plus complete time records and exact decoder. Metric component: a declared binary grid indexed by time and sorted actual prime, here indicating defined kappa>0; absent events are zero and rotations shift time rows. Full pairwise matrix/enumerator/list data were recomputed for starts 7 and 23. Both have one positive-kappa entry at time 1 for prime 5; each rotation matrix has off-diagonal 2 and radius-2 list size 3, despite different full typed events and prime coordinate sets. The binary projection forgets units, exponents, values and source recovery. Restoring full values gives lossless serialization but no prime-essential separation/list theorem; private fixed-width prime blocks and prime renaming manufacture syntax. C2/C3, theorem provenance, arbitrary support treatment, and target implication fail. Deleting prime fields leaves recurrence/closure semantics, so prime events are not decisive in the found metric mechanism.",
+      "id": "CODE-R23V2-C-ACTUAL-PRIME-EVENT-INCIDENCE-ERROR-PATTERN",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Route this fresh identity-valid r23v2 package to collatzproof for narrow NO_GO_MATHEMATICAL classification and selection of one genuinely different sibling route. Ordinary zero-survivor discovery is not a pause; compiler, verifier, auditor, readiness, integration, state mutation, and root release are unauthorized.",
+    "valid": true
+  }
+}

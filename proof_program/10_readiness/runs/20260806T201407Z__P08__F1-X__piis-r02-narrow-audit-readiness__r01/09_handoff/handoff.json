@@ -1,0 +1,133 @@
+{
+  "TCB": [
+    "frozen workspace bytes",
+    "SHA-256 and exact byte sizes",
+    "Python 3.10.18 JSON/hash/mode replay",
+    "fixed independent P7 audit statements at exact scope"
+  ],
+  "assumptions": [
+    "fixed P7 bytes and imported verdict scopes",
+    "raw map and P0 target card",
+    "terminalized odd-only semantics stop at 1",
+    "no exception to required 32-path live identity replay"
+  ],
+  "branch": "F1-X",
+  "certificate_present": false,
+  "certificate_verifier_required": false,
+  "decisive_open_cut": {
+    "evidence_present": false,
+    "exact_statement": "No scoped fixed positive odd integer has an infinite nonterminal exact itinerary with E_j unbounded and 3^j*2^(j+E_j)<=10^j for every j.",
+    "necessary_for": "PIIS route from N7 to N1 checkpoint totality",
+    "node_id": "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+    "obligation_id": "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "state": "open",
+    "strongest_surviving_result_without_cut": "N7 excludes bounded-excess infinite nonterminal exact itineraries for every fixed positive odd start; C1-C4 and N5A/N5B provide only exact local semantics/translation.",
+    "why_decisive": "N7 removes only bounded E. Without N8 the unbounded-but-subcritical branch remains and checkpoint totality does not follow."
+  },
+  "exact_downstream_question": "Classify READINESS_ABORTED_TECHNICAL. The first failed predicate is the live P7 source identity for 00_governance/state/program_state.json: P7 recorded the pre-controller state while the current file exactly matches the separately frozen P8 state. Freeze historical snapshots or revise the launch contract to define historical-versus-current state replay explicitly, preserve this run, and relaunch a fresh P8 revision without weakening any mathematical predicate.",
+  "external_review_present": false,
+  "first_failed_predicate": "LIVE_P7_SOURCE_IDENTITY_MATCH[00_governance/state/program_state.json] failed: expected size_bytes=6985 sha256=8685db0c8b8b144e3b3f2be68ab5a9125fe1cb6b3f0c9aa7034e55c6b2656b6d; observed size_bytes=8676 sha256=a25dd82414eeaac529f65de93718adb5f5df41b2aceb6b010bc11c64ca362d3f",
+  "fixed_boundary": {
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "formalization_present": false,
+  "hard_stop": false,
+  "mathematical_question_after_repair": "After the controller repairs the historical-versus-current identity replay contract, can discovery prove or falsify, for one fixed scoped positive odd n (including every lift 16q+r with r in {7,11,15}), that an infinite terminalized exact itinerary cannot have E_j unbounded while 3^j*2^(j+E_j)<=10^j for every j, without using finite horizons, minimum representatives, or abstract chains lacking fixed-positive realizability?",
+  "narrow_claim": "Portfolio/readiness mapping of the fixed P7 narrow local audit pass, with no target promotion.",
+  "next_owner": "collatzproof",
+  "next_owner_skill": "collatz-autonomous-proof-loop",
+  "next_phase": "controller classification and versioned technical governance repair",
+  "non_TCB": [
+    "agent agreement",
+    "bounded regressions as universal proof",
+    "package validation as mathematical correctness",
+    "verifier non-applicability as evidence",
+    "current readiness judgment as peer review"
+  ],
+  "open_bridges": [
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "N2 implication audit",
+    "N3 simulation audit",
+    "F1-X",
+    "F1",
+    "R"
+  ],
+  "output_identities": [
+    {
+      "path": "10_readiness/runs/20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01/00_input/input_identity_replay.json",
+      "sha256": "1c5497325d8f957bff2e1478ab8ab15c79f543dfaa55e924cfe9fdb66cbe88e5",
+      "size_bytes": 28387
+    },
+    {
+      "path": "10_readiness/runs/20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01/01_contract/readiness_contract.md",
+      "sha256": "cc936168cbea318f67784aa2cce7107e33cb7c82912b6aed56c50476a801d99a",
+      "size_bytes": 2633
+    },
+    {
+      "path": "10_readiness/runs/20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01/03_output/readiness_report.md",
+      "sha256": "215f79e0f21c6e24b5ee5e3e98399d3ebd9186935503b143d327032bb707687f",
+      "size_bytes": 9294
+    },
+    {
+      "path": "10_readiness/runs/20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01/03_output/readiness_snapshot.json",
+      "sha256": "76dd8faed44d9f9b2cf42cac4127d65d77d490518a26ceb5eb2d19c110d84571",
+      "size_bytes": 11882
+    },
+    {
+      "path": "10_readiness/runs/20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01/03_output/node_ledger.json",
+      "sha256": "92a1760b1e291ea7f9219fc6c2e010f3d504d96b2271565cac66a6c77babcb42",
+      "size_bytes": 53709
+    },
+    {
+      "path": "10_readiness/runs/20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01/03_output/decisive_open_cut.json",
+      "sha256": "d028bc44168e6c2058d807ac38692e2a67081c47780a4e6ce42840564d2eb528",
+      "size_bytes": 2404
+    },
+    {
+      "path": "10_readiness/runs/20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01/05_tests/validation.json",
+      "sha256": "d75c302eee60e3bceab3e1350dac024d5f89a41386e069a03ded1a2812069097",
+      "size_bytes": 2329
+    },
+    {
+      "path": "10_readiness/runs/20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01/06_logs/commands.md",
+      "sha256": "e4738a787cc00c4e136b20b7269618cd878a7ef18d0ef010d994cbd066a3fc20",
+      "size_bytes": 1776
+    },
+    {
+      "path": "10_readiness/runs/20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01/07_environment/environment.json",
+      "sha256": "f7f7d3a6ffb0a097832c1792b848b69b91b1241427fb1afda7ceb30c6e725e7a",
+      "size_bytes": 1198
+    }
+  ],
+  "package_outcome": "READINESS_ABORTED_TECHNICAL",
+  "parent_run_ids": [
+    "20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01"
+  ],
+  "phase": "P8",
+  "rejected_or_blocked_routes": [
+    "pure congruence equals terminalized prefix",
+    "stabilization alone implies infinite terminalized itinerary",
+    "abstract unbounded E alone implies checkpoint activation",
+    "finite/minimum-representative lifting",
+    "finite regression promotes universal target"
+  ],
+  "root_release_authority": false,
+  "run_id": "20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01",
+  "schema_version": "collatz-p8-piis-r02-readiness-handoff/v1",
+  "semantic_lineage": "P08/F1-X/piis-r02-narrow-audit-readiness/r01",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "At their frozen scopes, R02-C1 through R02-C4, the minimal N6=>N7 fixed-start edge, and the N5A/N5B abstract-chain translation retain AUDIT_PASS. N7 excludes bounded-excess infinite nonterminal itineraries for each fixed positive odd start.",
+  "task_id": "t_dd91be6d",
+  "verifier_report_status": "not_applicable_symbolic_packet_no_certificate"
+}

@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "detail": "Exact rational states (23,37,29)/5 and all three rotations replay recurrence but fail integer-source admission. Canonical q interpolation gives two forced nodes and candidate dominant indices 3,2,3, hence no strict conflict; sidecar integrality remains external.",
+      "id": "F-R24-01-RATIONAL-122-ROTATIONS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Exact rotations of (1,1,3), states (19,31,49)/5, give two forced return nodes and candidate dominant indices 2,3,3. Root/cut changes coefficients; no rotation-uniform strict margin and no integer-source promotion.",
+      "id": "F-R24-02-RATIONAL-113-ROOT-CUTS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For k=0,...,12, exact q=(0,8k+6,2k+2) interpolation has degree 2 but its largest minimum v3 index alternates between 1 and 2 as coefficients 15k+11 and -(7k+5) vary. Heights and prime support change; fixed ell=3 is not cancellation-essential and no source-forced zero count grows.",
+      "id": "F-R24-03-16K11-HEIGHT-SUPPORT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Exact odd-only replay from 47 reaches 23 after 34 steps, not 47. It is rejected before closed-source admission and only stresses local-return interpolation claims.",
+      "id": "F-R24-04-47-NONCLOSURE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For N=2,...,12, exact first-N valuations are N-1 ones then 1+v2(3^N-1); the prefix is nonclosed. Canonical q interpolant degree is N and candidate dominant index values 1,3,4,4,6,6,7,9,9,10,12 show unbounded analytic complexity rather than a uniform strict zero bound.",
+      "id": "F-R24-05-CORRECTED-2NMINUS1-COMPLEXITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Starts 7 and 23 share valuations (1,1) and diverge at 2 versus 5. Coarse local analytic observables alias the common prefix; retaining complete typed events restores distinction only through the sidecar, without a same-function zero conflict.",
+      "id": "F-R24-06-7-23-LOCAL-ALIAS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Terminal (2), proper power (2,2), all-ones, zero-summand, same/opposite-sign, terminal-zero, undefined valuation/unit, empty/single/repeated/renamed prime, boundary, multiple-zero, small-characteristic, small-period and malformed branches were typed. Residual germs include the zero polynomial and dominant index undefined; no exception-complete strict bound exists.",
+      "id": "F-R24-07-EXCEPTION-BRANCH-SUITE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Deleting analytic structure reduces A to finite differences and B to a recurrence identity; deleting zero bounds removes every conflict; replacing source-native compilation by interpolation creates A; deleting root/target loses correctness; deleting actual-prime typing does not affect found mechanisms. Comparisons against r01-r23v2 show no surviving distinct bridge.",
+      "id": "F-R24-08-DELETION-ANTI-ALIAS",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

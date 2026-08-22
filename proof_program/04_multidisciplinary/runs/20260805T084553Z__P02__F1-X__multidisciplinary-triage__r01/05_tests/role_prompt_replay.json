@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "match": true,
+      "recorded_sha256": "db394bf667a2faaa39729fac9ec74d1d1606d592773763d7a3c340df0bd9e00f",
+      "recorded_size_bytes": 551037,
+      "replayed_sha256": "db394bf667a2faaa39729fac9ec74d1d1606d592773763d7a3c340df0bd9e00f",
+      "replayed_size_bytes": 551037,
+      "role": "scout-S01"
+    },
+    {
+      "match": true,
+      "recorded_sha256": "0f08371179c8dabe8f45a125db9ba6d68c1c6dde96fac421133c1b2a36ca5f51",
+      "recorded_size_bytes": 551130,
+      "replayed_sha256": "0f08371179c8dabe8f45a125db9ba6d68c1c6dde96fac421133c1b2a36ca5f51",
+      "replayed_size_bytes": 551130,
+      "role": "scout-S02"
+    },
+    {
+      "match": true,
+      "recorded_sha256": "d2fb31703571bba5ed38dcd5387c11e2db1b23650762dad9cda6b3d98d770dce",
+      "recorded_size_bytes": 551005,
+      "replayed_sha256": "d2fb31703571bba5ed38dcd5387c11e2db1b23650762dad9cda6b3d98d770dce",
+      "replayed_size_bytes": 551005,
+      "role": "scout-S03"
+    },
+    {
+      "match": true,
+      "recorded_sha256": "d39b38ad910f6f687d65765e30efc38468e0cefeb6bd537a9204bf6da42b3dd6",
+      "recorded_size_bytes": 550989,
+      "replayed_sha256": "d39b38ad910f6f687d65765e30efc38468e0cefeb6bd537a9204bf6da42b3dd6",
+      "replayed_size_bytes": 550989,
+      "role": "scout-S04"
+    },
+    {
+      "match": true,
+      "recorded_sha256": "130e7be0d72648a93f06e7707a150525164fa6f71542646a98ecc2a087569c35",
+      "recorded_size_bytes": 551150,
+      "replayed_sha256": "130e7be0d72648a93f06e7707a150525164fa6f71542646a98ecc2a087569c35",
+      "replayed_size_bytes": 551150,
+      "role": "scout-S05"
+    },
+    {
+      "match": true,
+      "recorded_sha256": "ee67c9aae78c6251eed20b48f254eb7c4bd479b06e027116823f30400cce77ba",
+      "recorded_size_bytes": 551149,
+      "replayed_sha256": "ee67c9aae78c6251eed20b48f254eb7c4bd479b06e027116823f30400cce77ba",
+      "replayed_size_bytes": 551149,
+      "role": "scout-S06"
+    },
+    {
+      "match": true,
+      "recorded_sha256": "ec9054f2cc67fdfc8447d90b4e31ff59754abde5680e2ff08a8fba8ee4345a72",
+      "recorded_size_bytes": 608608,
+      "replayed_sha256": "ec9054f2cc67fdfc8447d90b4e31ff59754abde5680e2ff08a8fba8ee4345a72",
+      "replayed_size_bytes": 608608,
+      "role": "synthesis"
+    },
+    {
+      "match": true,
+      "recorded_sha256": "e6426f98014c4d76e2c4a839ef46a78e02f334f36bef4e56aaca072f9f5c9df4",
+      "recorded_size_bytes": 636716,
+      "replayed_sha256": "e6426f98014c4d76e2c4a839ef46a78e02f334f36bef4e56aaca072f9f5c9df4",
+      "replayed_size_bytes": 636716,
+      "role": "audit-attempt01"
+    }
+  ],
+  "schema_version": "collatz-p2-role-prompt-replay/v1",
+  "status": "PASS"
+}

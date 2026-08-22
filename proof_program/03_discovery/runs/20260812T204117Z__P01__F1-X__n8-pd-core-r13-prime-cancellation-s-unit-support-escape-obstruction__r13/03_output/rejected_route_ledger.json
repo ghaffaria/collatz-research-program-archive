@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {
+      "id": "SUE-R13-A-LOCAL-CAUSAL-SUPPORT-CLOSURE",
+      "reason": "Pre-output support closure is not derived; post-hoc enlargement makes escape vacuous.",
+      "witness": "The 16k+11 family with k=ell-1 creates arbitrary ell in q_2 outside support of 6q_1c_1."
+    },
+    {
+      "id": "SUE-R13-B-GLOBAL-CYCLIC-C-TERM-S-UNIT-IDENTITY",
+      "reason": "Exact support confinement is tautological and no theorem forces a factor of the same retained terms outside S_C.",
+      "witness": "Rational cleared identities remain supported on their source coefficients and persist under rotation."
+    },
+    {
+      "id": "SUE-R13-C-DENOMINATOR-EXPONENTIAL-PRIMITIVE-DIVISOR",
+      "reason": "Primitive relative to earlier exponential terms is not outside current denominator/source support; gcd-one inputs lack an index.",
+      "witness": "All sampled primitive factors divide d and exact-return divisibility would put them into every relevant B_r support."
+    },
+    {
+      "id": "SUE-R13-D-ALL-ONES-PREFIX-PRIMITIVE-SUPPORT-GROWTH",
+      "reason": "Genuine new primes falsify prior support closure but do not contradict a valid prefix or reach an exact return.",
+      "witness": "q_j=2^(N-j)(3^j-2^j) displays successive primitive primes through arbitrary long prefixes."
+    },
+    {
+      "id": "SUE-R13-E-MINIMAL-VANISHING-SUBSUM-FINITENESS",
+      "reason": "The tested theorem concludes finiteness for fixed data, not outside-support escape, contradiction, or uniform descent.",
+      "witness": "S_C, coefficients, term count, and minimal-subsum partition vary with the source and period."
+    },
+    {
+      "id": "ALIAS-R13-SUPPORT-CHARACTER-PARITY",
+      "reason": "Dropped by anti-alias test: reducing prime labels/exponents modulo characters or parity returns r11/r12 machinery.",
+      "witness": "Removing support terminology leaves a sign/parity product."
+    },
+    {
+      "id": "ALIAS-R13-SUPPORT-INCIDENCE-CAPACITY",
+      "reason": "Dropped because unmatched primes, Hall deficiency, flows, or cut capacity are r03/r10 mechanisms.",
+      "witness": "Deleting prime values leaves the same neighborhood/capacity predicate."
+    },
+    {
+      "id": "ALIAS-R13-VALUATION-RANK-DETERMINANT-CHARGE",
+      "reason": "Dropped because exponent matrices, determinant valuations, and summed valuations are r02/r04/r08 aliases.",
+      "witness": "No new support-escape theorem remains after removing rank/charge terminology."
+    },
+    {
+      "id": "ALIAS-R13-POSTHOC-COMPLETE-SUPPORT",
+      "reason": "Dropped because defining S_source as every prime in the fully factored source makes the required escaped prime unformulable.",
+      "witness": "The 47 full union support captures all 24 displayed primes, while pre-output supports admit new factors."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

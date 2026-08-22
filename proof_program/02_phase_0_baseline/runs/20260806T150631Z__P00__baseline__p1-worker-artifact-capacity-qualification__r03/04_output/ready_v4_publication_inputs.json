@@ -1,0 +1,13 @@
+{
+  "activation_path": "00_governance/prompts/P1_F1X_VALUATION_CHECKPOINT_TOTALITY_TRIAGE_R02_LAUNCH_PROMPT_READY_V4_FA.activation.json",
+  "common_input_manifest_sha256": "f0a292a64cfc7dc47cc91bb3f9f3cd51413a3c1b697afec20e6a158d90795d1d",
+  "decision_0004_sha256": "95f559d759446cb17a928c5f55601e99888f16851a7532b47f5cbbb135ec4446",
+  "isolation_manifest_sha256": "c8113c2a4508f7c2286ac1232ff4a57b7bda5aa40f7612389af75a6f0c68fc9c",
+  "manifest_binding": "deferred to frozen run manifest and external postfreeze replay",
+  "p0_successor_manifest_sha256": "80a883862954f37a6ca3675c778ddbdae65353ca7dbdaf9c9dda2e92adb2cfca",
+  "p1_launch_started": false,
+  "qualification_verdict": "P0_P1_WORKER_ARTIFACT_CAPACITY_NO_GO",
+  "ready_prompt_path": "00_governance/prompts/P1_F1X_VALUATION_CHECKPOINT_TOTALITY_TRIAGE_R02_LAUNCH_PROMPT_READY_V4_FA.md",
+  "schema_version": "collatz-ready-v4-publication-inputs/v1",
+  "target_card_sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0"
+}

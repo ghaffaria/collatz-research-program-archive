@@ -1,0 +1,13 @@
+{
+  "canonical_source_policy": "read_only",
+  "frozen_release_id": "20260821T164127Z__PUB__collatz-scientific-legacy__r01",
+  "frozen_source_manifest_sha256": "3232cb9ec003b4d1ad79743ca4fe10ee9e0fba2bbe54db35073da5deb7f7c0be",
+  "frozen_manifest_declared_files": 38,
+  "frozen_manifest_declared_bytes": 13919194,
+  "public_export_id": "20260822T000000Z__github_publication__r01",
+  "public_export_relation": "fresh_sanitized_and_repaired_export_not_byte_identical",
+  "hermes_action": "none",
+  "arxiv_submission": "not_performed",
+  "root_claim": "open",
+  "proof_candidate": "none"
+}

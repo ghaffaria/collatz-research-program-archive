@@ -1,0 +1,65 @@
+{
+  "schema_version": "sentinel-obstruction-ledger/v1",
+  "entries": [
+    {
+      "id": "OBSX-PIIS-R01-01",
+      "status": "TRIGGERED",
+      "detail": "Unbounded delay replay: for every J, n=2^N-1 with N>=max(4,J+1) has a_i=1, A_j=j, m_j=3^j*2^(N-j)-1>1, and 3^j*2^A_j=6^j<=10^j through j<=J. This kills uniform checkpoint indices and globally bounded-block/bounded-memory mechanisms but does not kill an unbounded fixed-start separator."
+    },
+    {
+      "id": "OBSX-PIIS-R01-02",
+      "status": "TRIGGERED",
+      "detail": "Fixed versus varying starts: the all-ones length-j exact cylinder has modulus M_j=2^(j+1) and least residue r_j=M_j-1. The compatible cylinders are realized by varying starts but r_j never stabilizes; their Z_2 limit is -1, not one positive integer trajectory."
+    },
+    {
+      "id": "OBSX-PIIS-R01-03",
+      "status": "TRIGGERED",
+      "detail": "Positive-image obstruction: compactness in Z_2 includes nonpositive and noninteger diagonal states. A nested exact cylinder chain is in the positive-integer image only if its least nonnegative residues eventually stabilize; omitting that criterion admits the all-ones limit and other junk states."
+    },
+    {
+      "id": "OBSX-PIIS-R01-04",
+      "status": "TRIGGERED",
+      "detail": "Lift completeness replay: 7 and 23 are both 7 mod 16 but have prefixes (1,1,2,3) and (1,1,5), with exact cylinder residues stabilizing at 7 and 23 through different carry histories. A minimum representative or deterministic residue successor loses lift identity."
+    },
+    {
+      "id": "OBSX-PIIS-R01-05",
+      "status": "TRIGGERED",
+      "detail": "Translation round-trip obstruction: congruence only modulo 2^A_j records divisibility but not that the quotient m_j is odd. Exact valuation timing requires 3^j n+B_j congruent to 2^A_j modulo 2^(A_j+1). Regression round trips on words (1), (1,1), (1,2), (1,1,3), (2), and (3,1,2), each over 20 lifts, matched the prescribed valuations."
+    },
+    {
+      "id": "OBSX-PIIS-R01-06",
+      "status": "TRIGGERED",
+      "detail": "Non-circularity obstruction: asserting that every checkpoint-subcritical exact word has a 2-adic value outside the positive integers is exactly the missing totality statement after translation. R01 survives only because its bounded-excess exclusion has a separate divisibility derivation and leaves the unbounded-excess branch open."
+    },
+    {
+      "id": "OBSX-PIIS-R01-07",
+      "status": "NOT_TRIGGERED",
+      "detail": "Target-connection audit: R01 explicitly separates exact-cylinder correctness, positive-image stabilization, bounded-excess elimination, the open rate/image exclusion, inherited checkpoint-to-odd descent, and odd-to-raw simulation. The abstract periodic word (1,1,3)^infinity has E_(3t)=2t but stays subcritical because each block multiplies the checkpoint ratio by 864/1000; its Z_2 value is 19/5. Thus no silent unboundedness-to-checkpoint edge is present."
+    },
+    {
+      "id": "OBSX-PIIS-R01-08",
+      "status": "TRIGGERED",
+      "detail": "Exceptional-set and memory obstruction: finite-state, bounded-correction, probability, density, and genericity routes can leave a scoped positive integer exceptional. R01 retains the unbounded modulus M_j, exact residue r_j, fixed-start stabilization, affine offset, and E_j; it makes no ensemble-to-universal promotion."
+    },
+    {
+      "id": "OBSX-PIIS-R01-09",
+      "status": "TRIGGERED",
+      "detail": "Inherited renewal witnesses remain active: 7 -> 11 -> 17 -> 13 and raw 27 -> 82 -> 41 -> 124 -> 62 -> 31 defeat first-renewal descent/activation. R01 does not use renewal forcing."
+    },
+    {
+      "id": "OBSX-PIIS-R01-10",
+      "status": "TRIGGERED",
+      "detail": "Concrete height-bound falsifier: for n=27 (bit length h=5), the first terminal/checkpoint event occurs at odd-only index 41, so the proposed J(h)=h^2 horizon fails at 41>25."
+    },
+    {
+      "id": "OBS-PIIS-R01-11",
+      "status": "NOT-PROMOTION-EVIDENCE",
+      "detail": "Exact discovery scan of 375000 scoped starts n<=2000000 observed maximum first terminal/checkpoint index 207 at n=1723519. This bounded observation supplies no finite reduction or universal bound."
+    },
+    {
+      "id": "OBS-PIIS-R01-12",
+      "status": "NOT-PROMOTION-EVIDENCE",
+      "detail": "Enumeration of checkpoint-subcritical periodic valuation words of period at most 10 with entries 1..4 found 5483 tested words, 2856 positive rational 2-adic values, and no positive integer value. This is exploration only; it neither exhausts periods nor covers nonperiodic words."
+    }
+  ]
+}

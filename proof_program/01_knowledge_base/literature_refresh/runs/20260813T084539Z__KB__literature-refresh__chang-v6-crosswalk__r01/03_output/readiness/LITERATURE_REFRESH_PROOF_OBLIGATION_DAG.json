@@ -1,0 +1,52 @@
+{
+  "schema_version": "collatz-literature-readiness-dag/v1",
+  "snapshot_at_utc": "2026-08-13T10:00:00Z",
+  "literature_cutoff_utc": "2026-08-13T08:45:39Z",
+  "root": "R-RAW-COLLATZ",
+  "edge_semantics": {
+    "R-RAW-COLLATZ": {
+      "OR": ["ROUTE-F-FIRST-DESCENT", "ROUTE-E-COUNTEREXAMPLE-MODES"]
+    },
+    "ROUTE-F-FIRST-DESCENT": {
+      "AND": ["F0-MAP-EQUIVALENCE", "F1-FIRST-DESCENT", "F2-STRONG-INDUCTION"]
+    },
+    "ROUTE-E-COUNTEREXAMPLE-MODES": {
+      "AND": ["E0-DICHOTOMY", "E1-NO-NONTRIVIAL-CYCLES", "E2-NO-UNBOUNDED-APERIODIC"]
+    }
+  },
+  "decisive_open_cut": [
+    "OBL-MODEL-TO-FIXED-POSITIVE-POINTWISE-LIFT",
+    "OBL-PERIODIC-UNIFORM-CYCLE-EXCLUSION",
+    "OBL-APERIODIC-POSITIVE-IMAGE-EXCLUSION"
+  ],
+  "nodes": [
+    {"node_id":"R-RAW-COLLATZ","statement":"For every positive integer n, some raw Collatz iterate equals 1.","state":"open","route_status":"live","evidence":"no proof candidate","verdict":"open"},
+    {"node_id":"F0-MAP-EQUIVALENCE","statement":"Raw and selected shortcut/odd-only formulations have an exact terminal-preserving equivalence.","state":"open","route_status":"conditional","evidence":"map alignment not closed at current route scope","verdict":"open"},
+    {"node_id":"F1-FIRST-DESCENT","statement":"Every positive n>1 has a later shortcut iterate below n.","state":"open","route_status":"live","evidence":"no universal bridge","verdict":"open"},
+    {"node_id":"F2-STRONG-INDUCTION","statement":"F1 plus F0 implies termination by strong induction.","state":"conditional","route_status":"conditional","evidence":"standard conditional bridge","verdict":"conditional-result"},
+    {"node_id":"E0-DICHOTOMY","statement":"A positive nonterminating orbit is eventually periodic or unbounded aperiodic.","state":"conditional","route_status":"conditional","evidence":"bounded integer orbit repeats","verdict":"valid-local-result"},
+    {"node_id":"E1-NO-NONTRIVIAL-CYCLES","statement":"No nontrivial positive Collatz cycle exists.","state":"open","route_status":"live","evidence":"finite cycle bounds do not close all cycles","verdict":"open"},
+    {"node_id":"E2-NO-UNBOUNDED-APERIODIC","statement":"No positive Collatz orbit is unbounded and aperiodic.","state":"open","route_status":"live","evidence":"five tested representations yielded zero survivor","verdict":"open"},
+    {"node_id":"LIT-FRESHNESS","statement":"Current external sources are frozen at the stated cutoff and major-pivot triggers are enforced.","state":"proved","route_status":"live","evidence":"literature packet and policy","verdict":"valid-local-result"},
+    {"node_id":"EXT-PROVENANCE","statement":"Each imported source and claim has separate identity, status, scope and audit record.","state":"proved","route_status":"live","evidence":"source/claim/publication/reproducibility ledgers","verdict":"valid-local-result"},
+    {"node_id":"OBL-DISTRIBUTIONAL-TO-POINTWISE","statement":"A distributional, density or ensemble theorem implies the required statement for each fixed positive orbit.","state":"open","route_status":"strategy-blocked","evidence":"no uniform exceptional-set elimination","verdict":"incomplete"},
+    {"node_id":"OBL-FIXED-POSITIVE-VS-Z2","statement":"Compatible finite or Z2 inverse-limit data lift to one fixed positive integer with preserved orbit semantics.","state":"open","route_status":"strategy-blocked","evidence":"Mersenne and Z2/domain obstructions","verdict":"incomplete"},
+    {"node_id":"CHANG-WMH","statement":"WMH as literally quantified holds orbitwise and supplies the required universal implication.","state":"refuted","route_status":"refuted","evidence":"n0=1 gives empirical delta_1","verdict":"refuted"},
+    {"node_id":"CHANG-TAIL-CONTROL","statement":"Orbitwise tail control converts the finite/cylinder laws into fixed-orbit convergence.","state":"open","route_status":"conditional","evidence":"required bridge absent","verdict":"incomplete"},
+    {"node_id":"CHANG-CIC","statement":"Every orbit enters residue class 5 mod 8 and this is equivalent to Collatz termination.","state":"refuted","route_status":"refuted","evidence":"entry/contraction does not imply descent; orbit 27 witness","verdict":"refuted"},
+    {"node_id":"CHANG-CINFINITY-N","statement":"C-infinity intersect positive integers equals {1} with the claimed dichotomy.","state":"open","route_status":"conditional","evidence":"cycle branch and unbounded-versus-limit gaps","verdict":"incomplete"},
+    {"node_id":"CHANG-FIBER57-ANTI-CONCENTRATION","statement":"Fiber-57 core absorption and anti-concentration hold at claimed scope.","state":"refuted","route_status":"refuted","evidence":"r=2,s=59,L=12,n0=52985 counterexample","verdict":"refuted"},
+    {"node_id":"CHANG-SPECTRAL-CYLINDER","statement":"Cylinder-averaged spectral contraction controls every fixed positive orbit.","state":"open","route_status":"duplicate","evidence":"same ensemble-to-orbit cut as r20","verdict":"incomplete"},
+    {"node_id":"OBL-APERIODIC-POSITIVE-IMAGE-EXCLUSION","statement":"Exclude all fixed positive integer images of unbounded aperiodic symbolic candidates.","state":"open","route_status":"strategy-blocked","evidence":"drained n8-r01 zero-survivor package","verdict":"incomplete"},
+    {"node_id":"OBL-PERIODIC-UNIFORM-CYCLE-EXCLUSION","statement":"Exclude all periods and all positive lifts uniformly.","state":"open","route_status":"strategy-blocked","evidence":"r01-r24 zero-survivor families","verdict":"incomplete"},
+    {"node_id":"CHANG-CYCLE-DISCRETE-LOG","statement":"The discrete-log/Laurent chain excludes the stated cycle candidates for all L>=3.","state":"open","route_status":"not-yet-audited","evidence":"finite D>2^F replay through L=10000; global specialization incomplete","verdict":"incomplete"},
+    {"node_id":"COLLATZ-LAB-LEAN-NOGO","statement":"The imported natural-number residue/growth obstruction is machine checked.","state":"machine-checked","route_status":"live","evidence":"Lean cross-version replay; exact 4.24 pin unavailable","verdict":"machine-checked-stated-theorem"},
+    {"node_id":"BARINA-FINITE-2POW71","statement":"All starts n<2^71 were checked in the published finite computation.","state":"claimed","route_status":"live","evidence":"peer-reviewed finite claim; full local replay unavailable","verdict":"valid-local-result"},
+    {"node_id":"OBL-MODEL-TO-FIXED-POSITIVE-POINTWISE-LIFT","statement":"Every admissible model witness relevant to a universal conclusion maps to one fixed positive integer orbit with coverage, transition and terminal semantics.","state":"open","route_status":"live","evidence":"earliest common failure across routes and Chang","verdict":"incomplete"},
+    {"node_id":"INDEPENDENT-AUDIT","statement":"Statement, arithmetic/model bridge and code/reproducibility were audited in separate sealed contexts.","state":"proved","route_status":"live","evidence":"three sealed audit reports","verdict":"valid-local-result"},
+    {"node_id":"FORMALIZATION-REPLAY","statement":"Every material formal/computational dependency has exact-pin independent replay.","state":"open","route_status":"conditional","evidence":"Lean 4.24 and full Barina replay unavailable","verdict":"incomplete"},
+    {"node_id":"ROUTE-R08","statement":"Historical r08 governing artifact is admissible evidence.","state":"refuted","route_status":"retired","evidence":"governing hash mismatch","verdict":"refuted"},
+    {"node_id":"ROUTE-R23","statement":"Historical r23 author claim is admissible evidence.","state":"refuted","route_status":"retired","evidence":"author error; superseded by r23v2","verdict":"refuted"},
+    {"node_id":"ROUTE-R23V2","statement":"Corrected rotation-code route closes its target node.","state":"refuted","route_status":"strategy-blocked","evidence":"zero survivor at corrected scope","verdict":"incomplete"}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "id": "AG-R17-A-LEGENDRE-FREY-CURVE-FROM-PERIOD-SLACK",
+      "reason": "Rejected because its exact invariants compress the source to p,A,d and omit root, word, actual primes, decoder, minimal local data, and target implication.",
+      "witness": "Identical curve for rational words (1,2,2) and (1,1,3)."
+    },
+    {
+      "id": "AG-R17-B-RESIDUAL-REPRESENTATION-WITH-DETERMINISTIC-ELL",
+      "reason": "Rejected because irreducibility/image exceptions, conductor/local types, exact theorem provenance, and incompatible classifications are absent.",
+      "witness": "Inherited curve collision plus open reducible/CM/small-image branches."
+    },
+    {
+      "id": "AG-R17-C-FIXED-WORD-CYCLE-VARIETY-LOW-DIMENSIONAL-QUOTIENT",
+      "reason": "Rejected because the bounded quotient loses decisive source data and the full construction is a growing linear normal-form alias with no second constraint.",
+      "witness": "pi_b retains only X_0,d,B_0 while actual-prime and ordered-word data disappear."
+    },
+    {
+      "id": "ALIAS-R17-GENERIC-MODULARITY-LEVEL-LOWERING",
+      "reason": "Dropped because theorem names were not attached to an explicit applicable statement or complete hypothesis map.",
+      "witness": "provenance_status=NOT_IMPORTED and no S1/S2 incompatibility."
+    },
+    {
+      "id": "ALIAS-R17-HIGH-DIMENSIONAL-FALTINGS-RHETORIC",
+      "reason": "Dropped because no fixed curve/abelian variety or information-retaining bounded-dimensional quotient was specified with theorem hypotheses.",
+      "witness": "Cycle presentation grows with p; low-dimensional quotient loses source data."
+    },
+    {
+      "id": "ALIAS-R17-CONJECTURAL-FREY-MAZUR-FONTAINE-MAZUR",
+      "reason": "Dropped because unproved conjectures cannot close either rigidity or target nodes.",
+      "witness": "Deleting conjectural classification leaves no incompatibility."
+    },
+    {
+      "id": "ALIAS-R17-POST-HOC-RESIDUAL-PRIME-OR-MODULAR-FORM",
+      "reason": "Dropped as circular because favorable image or target data would select the object/theorem after the source outcome.",
+      "witness": "Deterministic ell policy exposes rather than repairs uncontrolled image branches."
+    },
+    {
+      "id": "ALIAS-R17-DETERMINANT-RANK-NORMAL-FORM",
+      "reason": "Dropped because deleting variety terminology leaves only the previously known linear recurrence determinant d and divisibility conditions.",
+      "witness": "V_b has unique rational point B_r/d for d nonzero and no new rigidity theorem."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

@@ -1,0 +1,58 @@
+{
+  "inherited_contracts": {
+    "01_contract/artifact_bounded_execution_contract.md": {
+      "byte_identical": true,
+      "r03_sha256": "ebc32bad52faec87b965139e355df133705ae956c7db96ce6face543185f0c28",
+      "r04_sha256": "ebc32bad52faec87b965139e355df133705ae956c7db96ce6face543185f0c28"
+    },
+    "01_contract/artifact_budget.json": {
+      "byte_identical": true,
+      "r03_sha256": "7c9d1c3687b6783e9ef91762f276341d00124ead8e70e8db395b646a397c35e5",
+      "r04_sha256": "7c9d1c3687b6783e9ef91762f276341d00124ead8e70e8db395b646a397c35e5"
+    },
+    "01_contract/checkpoint_schema.json": {
+      "byte_identical": true,
+      "r03_sha256": "bdb5e5837fadbb54bd0f50f61b30b3635e9b47df9b04f8041bafa63e4ad0c691",
+      "r04_sha256": "bdb5e5837fadbb54bd0f50f61b30b3635e9b47df9b04f8041bafa63e4ad0c691"
+    },
+    "01_contract/limitations_and_nonclaims.md": {
+      "byte_identical": true,
+      "r03_sha256": "7c797cf68c5ffca5df4754289bd4cad8d1f802325484196d6df366706c11c75e",
+      "r04_sha256": "7c797cf68c5ffca5df4754289bd4cad8d1f802325484196d6df366706c11c75e"
+    },
+    "01_contract/mandatory_file_contract.json": {
+      "byte_identical": true,
+      "r03_sha256": "21de5ae69fb182f3d38c0021712707c2f1b780026d921307f6ad71561f366c47",
+      "r04_sha256": "21de5ae69fb182f3d38c0021712707c2f1b780026d921307f6ad71561f366c47"
+    },
+    "01_contract/p1_product_schema.json": {
+      "byte_identical": true,
+      "r03_sha256": "2bd8f59ef788e484fe7e14f06d5b086028ace27876e182ccf448a92d64d10bc5",
+      "r04_sha256": "2bd8f59ef788e484fe7e14f06d5b086028ace27876e182ccf448a92d64d10bc5"
+    },
+    "01_contract/postfreeze_replay_contract.json": {
+      "byte_identical": true,
+      "r03_sha256": "64bed97603105d8681f2ca53317f3e3911aeca1ddc0cdab7a0a3e6831762b738",
+      "r04_sha256": "64bed97603105d8681f2ca53317f3e3911aeca1ddc0cdab7a0a3e6831762b738"
+    },
+    "02_source/validate_p1_artifact_package.py": {
+      "byte_identical": true,
+      "r03_sha256": "744de3631667de69ba004f3fed3bc327e510837318ae4e827cf48b0fddf9d357",
+      "r04_sha256": "744de3631667de69ba004f3fed3bc327e510837318ae4e827cf48b0fddf9d357"
+    },
+    "03_fixtures/expected_outcomes.json": {
+      "byte_identical": true,
+      "r03_sha256": "ff8f0c390ef72071f8e3b0206cb447cdca1b1f12e6e8e1f5ed3eb9073e0ccd17",
+      "r04_sha256": "ff8f0c390ef72071f8e3b0206cb447cdca1b1f12e6e8e1f5ed3eb9073e0ccd17"
+    }
+  },
+  "neutral_fixture_claim_scan": "PASS",
+  "only_builder_runner_and_repair_delta_are_new": true,
+  "r03_builder_sha256": "95cd5b79888003889ecb446680ee3254fc036773ef114070f63b0231f03f9723",
+  "r03_runner_sha256": "0fd73aaa8a0c5b277482d90d86c515973d59fa35bf9b84b4ae6ee09847ce75c9",
+  "r04_builder_sha256": "1fd4ee64671b06299f4ca15fafe5819b90b58bddb4a825ccde889ac787fa649e",
+  "r04_runner_sha256": "56cf867d22d222b7b138b575507ac1e5cd0a532bf15e067fd4cb07d615dc5873",
+  "repair_delta_path": "01_contract/repair_delta.md",
+  "repair_delta_sha256": "b966a6fdd304ea46f979996ebc7e71c8a330226b7d007521c2f2cf37425c5bf9",
+  "schema_version": "collatz-p0-r04-repair-delta-identity/v1"
+}

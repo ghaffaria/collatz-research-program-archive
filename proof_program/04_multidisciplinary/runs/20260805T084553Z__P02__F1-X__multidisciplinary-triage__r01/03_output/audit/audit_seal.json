@@ -1,0 +1,157 @@
+{
+  "P3_started": false,
+  "artifacts": [
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/02_source/audit_response.json",
+      "sha256": "0f5372a8bfcdfd95ab3cdb38265103f237055684fdc6f04056578c3131ea106b",
+      "size_bytes": 17422
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/05_tests/audit_validation.json",
+      "sha256": "5090ebd1b87a10a7fcad49dbf17bc4c24e44e7e9652cd1dcf73431603ef65831",
+      "size_bytes": 1241
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/05_tests/role_prompt_replay_attempt02.json",
+      "sha256": "9c93c2e66b29ee95e3a671061cf6f81c80b45361a05f044268047dec30584371",
+      "size_bytes": 2664
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/audit_attempt01_report.md",
+      "sha256": "85e1e083898e1d69a2cc38500a870d05f91b5a2192ba7cac4859f4e19d57edf6",
+      "size_bytes": 3138
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/audit_verdict.json",
+      "sha256": "2b0322b0aa1e6bcf1e7396d40989ec7aa2340b05fbed8eb177b21337455cb414",
+      "size_bytes": 277
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/corrected_scope_ledger.md",
+      "sha256": "d539d6045e4837cfe61b664b99a8d63732271ff99033acf46bebefe2419d5c0e",
+      "size_bytes": 1306
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/findings.json",
+      "sha256": "77cfd4a2befcc3696ad073d12222e9b0aa24878ebc1cc4129680e3f15571e682",
+      "size_bytes": 7125
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/independent_audit_report.md",
+      "sha256": "33daaf15ac051664f70389eb6e0673740bb76b2ac05983dde59cdb209e30cbd3",
+      "size_bytes": 2892
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/memo_by_memo_audit.json",
+      "sha256": "e28bcd2cf8571462540257b997b60bb151b069576398e39d5503c2692cda6a7f",
+      "size_bytes": 2913
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/p3_eligibility.md",
+      "sha256": "45230fd0a6e5e75d12baffd8b28119b5052c3d6ea116772ceb4f7dcefd1ed69c",
+      "size_bytes": 799
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/audit/synthesis_audit.md",
+      "sha256": "00cca02dd7f7c56841baddbc36b5dfb5bb9856cbec9c22b68fc1aca166f0d38c",
+      "size_bytes": 1385
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/06_logs/audit/events.jsonl",
+      "sha256": "c8d796c1b9a066d9ed1287126bb3094c33a420a7f96d11a445ccdcd7e0c5d7c8",
+      "size_bytes": 18163
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/06_logs/audit/events_attempt01.jsonl",
+      "sha256": "93bea5a7e02b78790abd4b2375b788fd83c2323e4c32d3214811ece080966922",
+      "size_bytes": 18882
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/06_logs/audit/execution.json",
+      "sha256": "1350420b6e37ebc6ed66cc6909dc99cc027dcac5c99c7666f364162264f5fa74",
+      "size_bytes": 543
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/06_logs/audit/execution_attempt01.json",
+      "sha256": "1f9391c372584567ce558709f0387f1f45a580e609b8994ad3673dfc92ee0333",
+      "size_bytes": 497
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/06_logs/audit/prompt_preflight.json",
+      "sha256": "829650d129cdca003bcec1b8761ce8b023494597cbab759028439045e1022c81",
+      "size_bytes": 604
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/06_logs/audit/prompt_preflight_attempt01.json",
+      "sha256": "d847d0db4828878d2fafe5412de27a8d681d294ecc09a2b740bc01c6af1253a1",
+      "size_bytes": 551
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/06_logs/audit/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/06_logs/audit/stderr_attempt01.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    }
+  ],
+  "blocking_findings": [],
+  "execution": {
+    "attempt": 2,
+    "completed_external_action_items": 0,
+    "model": "gpt-5.6-sol",
+    "monetary_cost": "not-observable-from-agent-harness",
+    "prompt_replay_match": true,
+    "prompt_sha256": "9c4866ac993de17af98662468c0947371ea8648b649b93790ccb7388f1d67663",
+    "prompt_size_bytes": 817885,
+    "reasoning_effort": "xhigh",
+    "thread_id": "019fd155-28dd-7941-95a1-b92565cc2319",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 223131,
+      "output_tokens": 10669,
+      "reasoning_output_tokens": 6861
+    }
+  },
+  "final_verdict": "PASS_WITH_LIMITATIONS",
+  "gate_recommendation": "P2_GATE_PASS_SEALED_AUDITED",
+  "inputs": {
+    "common_manifest_sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1",
+    "memo_seal": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/memo_seals.json",
+      "sha256": "810de7bb8bf8c9a8d43eb515874c7034a7cfe24f707e224e5fdee4c81b79d8d4",
+      "size_bytes": 6855
+    },
+    "scout_packet_index": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/index.json",
+      "sha256": "daaa78f6c9cc9ba7630ac2e45115104a0105e3073fc52349fd08b23be4087fbe",
+      "size_bytes": 2846
+    },
+    "synthesis_successor_packet": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis_successor/synthesis_packet_v2.json",
+      "sha256": "7b4951c6fd7b0703a354af40f4d5ff4f069831548d35782725915439edd38a09",
+      "size_bytes": 12602
+    },
+    "synthesis_successor_sidecar": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/synthesis_successor/synthesis_packet_v2.sha256",
+      "sha256": "021ee143c7fd6a08d49727017eef8688aeba07bac0ed7ebc413ee7678cb0d03b",
+      "size_bytes": 91
+    }
+  },
+  "preserved_prior_attempt": {
+    "gate_recommendation": "P2_GATE_FAIL",
+    "response": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/02_source/audit_response_attempt01.json",
+      "sha256": "b63d15efa55968d971b08fb1e4b81cf1f8e5d48d35138fb0d204222efce74105",
+      "size_bytes": 18132
+    },
+    "verdict": "FAIL"
+  },
+  "root_release_gate": "FAIL",
+  "root_theorem": "open",
+  "schema_version": "collatz-p2-independent-audit-seal/v1",
+  "sealed_at_utc": "2026-08-05T09:56:53Z"
+}

@@ -1,0 +1,371 @@
+{
+  "assessed_at_utc": "2026-08-06T20:57:24Z",
+  "assessment_limits": [
+    "No discovery or N8 search performed",
+    "No P7 reaudit or claim repair performed",
+    "No certificate verification because no certificate exists",
+    "No formalization, external review, or literature search",
+    "Historical r01 advisory readiness mapping was not imported as a pass",
+    "Identity replay establishes provenance only"
+  ],
+  "assurance_axes": {
+    "community_status": "unassessed; no acceptance evidence",
+    "logical_audit": "one independent audit with no gap found at six exact local scopes; N8 and root chain unaudited/open",
+    "machine_assurance": "no certificate, solver proof, or formalization; bounded exact regressions only",
+    "peer_review": "absent/unassessed",
+    "publication_maturity": "frozen readiness package only; no root manuscript or proof candidate",
+    "reproducibility": "P7 fixed package and finite outputs replayed; no complete proof-candidate replay",
+    "theorem_strength": "valid local symbolic results; no universal target-reaching theorem"
+  },
+  "authority": "portfolio readiness, DAG, decisive-open-cut, and release-gate assessment only; no root release authority",
+  "decisive_open_cut": {
+    "action": "Return N8 to obstruction-first discovery; do not search or prove it in this readiness role.",
+    "evidence_present": false,
+    "node_id": "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "obligation_id": "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "state": "open",
+    "statement": "No scoped fixed positive odd integer has an infinite nonterminal exact itinerary with E_j unbounded and 3^j*2^(j+E_j)<=10^j for every j.",
+    "why_earliest_on_active_route": "N7 closes only the bounded-E bad-image branch. N8 is the first unresolved mathematical exclusion on the selected PIIS bad-image split; without it checkpoint totality cannot follow. N4 and target bridges remain downstream/open and are separately listed in the bottleneck frontier."
+  },
+  "external_root_release_gate_reached": false,
+  "fixed_boundary": {
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "hostile_scope_tests": {
+    "(1,1,3)^infinity": "unbounded E with subcritical abstract rate and 2-adic value 19/5; no fixed-positive realization inferred",
+    "(4,2)": "requires k<j finite terminal mask; scope test only",
+    "(4,2,2,...)": "requires all-stage nonterminality; scope test only",
+    "2^N-1": "varying starts do not give one fixed infinite start; scope test only",
+    "all residue lifts": "every 16q+r remains distinct and downstream coverage remains open",
+    "all-ones": "no fixed positive stabilization; scope test only",
+    "endpoint 1": "allowed at finite endpoint j; no later valuation inferred"
+  },
+  "literature_cutoff": "Frozen local portfolio only through current controller snapshot; no network or new literature search.",
+  "maturity_scale": {
+    "claim_scoped_usage": {
+      "conditional-theorem": [
+        "ROUTE-F",
+        "F2-STRONG-INDUCTION"
+      ],
+      "empirical-result": [],
+      "independently-reproduced-review-ready": [
+        "INDEPENDENT-CLEAN-REPLAY"
+      ],
+      "machine-checked-statement-and-tcb-audited": [
+        "FORMALIZATION-AND-TCB-AUDIT"
+      ],
+      "observation-or-analogy": [],
+      "peer-reviewed-and-community-accepted": [
+        "PEER-REVIEW",
+        "COMMUNITY-ACCEPTANCE"
+      ],
+      "precise-conjecture": [
+        "R-RAW-COLLATZ",
+        "F0-MAP-EQUIVALENCE",
+        "F1-FIRST-DESCENT",
+        "F1X-SCOPED-DESCENT",
+        "N1-CHECKPOINT-TOTALITY",
+        "N4-SCOPED-DOMAIN-COVERAGE",
+        "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+        "F1X-TO-F1-COVERAGE",
+        "ROUTE-E",
+        "E1-NO-NONTRIVIAL-CYCLE",
+        "E2-NO-UNBOUNDED-NONPERIODIC",
+        "ROUTE-D",
+        "REFUTED-PURE-CONGRUENCE-TERMINAL-PREFIX",
+        "REFUTED-STABILIZATION-ALONE"
+      ],
+      "proof-candidate-no-known-gap-in-initial-audit": [],
+      "proof-candidate-open-obligations": [
+        "N2-CHECKPOINT-TO-ODD-DESCENT",
+        "N3-ODD-TO-RAW-SIMULATION",
+        "E0-FAILURE-MODE-EXHAUSTION",
+        "INDEPENDENT-ROOT-AUDIT",
+        "MANUSCRIPT-RELEASE-PACKAGE",
+        "ROOT-RELEASE-GATE",
+        "STRATEGY-BLOCKED-BOUNDED-FINITE-STATE"
+      ],
+      "reproducible-finite-computation": [
+        "FINITE-REGRESSION-EVIDENCE",
+        "CERTIFICATE-REPLAY"
+      ],
+      "valid-local-lemma": [
+        "R02-C1-TOTALIZED-EXACT-CYLINDER",
+        "R02-C2-TERMINAL-FINITE-CYLINDER",
+        "R02-C3-DIAGONAL-STABILIZATION",
+        "R02-C4-INFINITE-TERMINALIZED-IMAGE",
+        "ALL-STAGE-NONTERMINAL-MASK",
+        "N5A-Z2-DIAGONAL-MEMBERSHIP",
+        "N5B-INFINITE-TERMINALIZED-IMAGE",
+        "N5A-N5B-TRANSLATION",
+        "N6-UNBOUNDED-STATE-INVARIANT",
+        "N7-BOUNDED-EXCESS-EXCLUSION"
+      ]
+    },
+    "labels_in_order": [
+      "observation-or-analogy",
+      "precise-conjecture",
+      "empirical-result",
+      "reproducible-finite-computation",
+      "valid-local-lemma",
+      "conditional-theorem",
+      "proof-candidate-open-obligations",
+      "proof-candidate-no-known-gap-in-initial-audit",
+      "machine-checked-statement-and-tcb-audited",
+      "independently-reproduced-review-ready",
+      "peer-reviewed-and-community-accepted"
+    ],
+    "portfolio_maximum_not_used_as_root_distance": true,
+    "root_label": "precise-conjecture",
+    "strongest_local_label": "valid-local-lemma"
+  },
+  "minimal_next_actions": [
+    {
+      "action": "obstruction-first discovery or falsification of the fixed N8 statement, retaining fixed-positive realizability, all-stage nonterminality, and every scoped lift",
+      "owner_after_controller_classification": "collatzmind",
+      "priority": 1,
+      "target_node": "N8-SUBCRITICAL-UNBOUNDED-IMAGE"
+    },
+    {
+      "action": "freeze and audit a universal all-lifts coverage theorem; no representative collapse",
+      "owner_after_N8_progress": "discovery then auditor",
+      "priority": 2,
+      "target_node": "N4-SCOPED-DOMAIN-COVERAGE"
+    },
+    {
+      "action": "exact inequality and raw-step simulation audits",
+      "owner_after_machine-ready freeze": "auditor or compiler/verifier as evidence type dictates",
+      "priority": 3,
+      "target_node": "N2/N3"
+    }
+  ],
+  "package_outcome": "READINESS_OPEN_CUT_PIIS_R02_N8",
+  "proof_obligation_dag": {
+    "dependency_deletion": {
+      "delete_N2_or_N3": "checkpoint-to-raw target implication is not established",
+      "delete_N4": "all residue lifts are not covered; N1/F1-X do not follow",
+      "delete_N5A_N5B_from_N6_to_N7": "N6=>N7 remains valid and minimal",
+      "delete_N8_from_N7_N8_N4_to_N1": "unbounded-but-subcritical branch survives; N1 does not follow"
+    },
+    "edges": [
+      {
+        "from": [
+          "ROUTE-F",
+          "ROUTE-E",
+          "ROUTE-D"
+        ],
+        "semantics": "OR",
+        "to": "R-RAW-COLLATZ"
+      },
+      {
+        "from": [
+          "F0-MAP-EQUIVALENCE",
+          "F1-FIRST-DESCENT",
+          "F2-STRONG-INDUCTION"
+        ],
+        "semantics": "AND",
+        "to": "ROUTE-F"
+      },
+      {
+        "from": [
+          "F1X-SCOPED-DESCENT",
+          "F1X-TO-F1-COVERAGE"
+        ],
+        "semantics": "AND coverage/reduction",
+        "to": "F1-FIRST-DESCENT"
+      },
+      {
+        "from": [
+          "N1-CHECKPOINT-TOTALITY",
+          "N2-CHECKPOINT-TO-ODD-DESCENT",
+          "N3-ODD-TO-RAW-SIMULATION",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "semantics": "AND implication",
+        "to": "F1X-SCOPED-DESCENT"
+      },
+      {
+        "from": [
+          "N7-BOUNDED-EXCESS-EXCLUSION",
+          "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+          "N4-SCOPED-DOMAIN-COVERAGE"
+        ],
+        "semantics": "AND implication",
+        "to": "N1-CHECKPOINT-TOTALITY"
+      },
+      {
+        "from": [
+          "N6-UNBOUNDED-STATE-INVARIANT"
+        ],
+        "semantics": "direct implication on fixed positive odd starts; minimal edge",
+        "to": "N7-BOUNDED-EXCESS-EXCLUSION"
+      },
+      {
+        "from": [
+          "N5A-Z2-DIAGONAL-MEMBERSHIP",
+          "ALL-STAGE-NONTERMINAL-MASK",
+          "R02-C1-TOTALIZED-EXACT-CYLINDER"
+        ],
+        "semantics": "equivalence; independent translation branch",
+        "to": "N5B-INFINITE-TERMINALIZED-IMAGE"
+      },
+      {
+        "from": [
+          "E0-FAILURE-MODE-EXHAUSTION",
+          "E1-NO-NONTRIVIAL-CYCLE",
+          "E2-NO-UNBOUNDED-NONPERIODIC"
+        ],
+        "semantics": "AND",
+        "to": "ROUTE-E"
+      },
+      {
+        "from": [
+          "R-RAW-COLLATZ",
+          "INDEPENDENT-ROOT-AUDIT",
+          "INDEPENDENT-CLEAN-REPLAY",
+          "MANUSCRIPT-RELEASE-PACKAGE",
+          "PEER-REVIEW"
+        ],
+        "semantics": "AND release gate",
+        "to": "ROOT-RELEASE-GATE"
+      }
+    ],
+    "machine_attachment_chain": [
+      "artifact schema/frozen instance: no certificate artifact present",
+      "domain coverage: N4 open",
+      "transition/encoding soundness: C1/C2 local AUDIT_PASS",
+      "inequality soundness: exact identity preserved locally; N2 implication unaudited",
+      "exact certificate replay: not applicable to symbolic packet",
+      "terminal/well-founded bridge: C4 local only; F2/F0 not fixed-audited here",
+      "lifting: N8 and N4 open",
+      "final implication: F1-X, F1, R open"
+    ],
+    "root_edge": "OR"
+  },
+  "release_gate": [
+    {
+      "evidence": "frozen target and map",
+      "gate": "exact root statement and conventions",
+      "verdict": "PASS"
+    },
+    {
+      "evidence": "F/E/D routes exposed; not logically closed",
+      "gate": "explicit complete route",
+      "verdict": "PASS_AS_DAG_ONLY"
+    },
+    {
+      "evidence": "N8, N4, N2, N3, F1-X, F1, R open",
+      "gate": "no unresolved fatal/major core issue",
+      "verdict": "FAIL"
+    },
+    {
+      "evidence": "certificate_present=false; no verifier pass inferred",
+      "gate": "machine certificate replay",
+      "verdict": "NOT_APPLICABLE_CURRENT_SYMBOLIC_PACKET"
+    },
+    {
+      "evidence": "no formalization",
+      "gate": "statement/formalization/TCB audit",
+      "verdict": "FAIL"
+    },
+    {
+      "evidence": "six local predicates audited; root chain not audited",
+      "gate": "independent mathematical audit",
+      "verdict": "PASS_LOCAL_ONLY_FAIL_ROOT"
+    },
+    {
+      "evidence": "P7 package replay; no proof package",
+      "gate": "independent clean replay",
+      "verdict": "PASS_LOCAL_IDENTITY_ONLY_FAIL_ROOT"
+    },
+    {
+      "evidence": "readiness report is not proof manuscript",
+      "gate": "frozen manuscript and artifact release package",
+      "verdict": "FAIL"
+    },
+    {
+      "evidence": "open cut and boundaries explicit",
+      "gate": "limitations and unresolved issues disclosed",
+      "verdict": "PASS"
+    },
+    {
+      "evidence": "none imported",
+      "gate": "external peer review",
+      "verdict": "UNKNOWN_NO_EVIDENCE"
+    },
+    {
+      "evidence": "none imported",
+      "gate": "specialist-community acceptance",
+      "verdict": "UNKNOWN_NO_EVIDENCE"
+    },
+    {
+      "evidence": "proof_candidate=none; R open",
+      "gate": "root release",
+      "verdict": "FAIL"
+    }
+  ],
+  "root_release_gate": "FAIL",
+  "root_status": "OPEN",
+  "routes": {
+    "conditional": [
+      "ROUTE-F conditional on F0,F1,F2",
+      "N1-to-F1X conditional on N1,N2,N3,N4"
+    ],
+    "live": [
+      {
+        "bottleneck_frontier": [
+          "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+          "N4-SCOPED-DOMAIN-COVERAGE",
+          "N2-CHECKPOINT-TO-ODD-DESCENT",
+          "N3-ODD-TO-RAW-SIMULATION",
+          "F1X-TO-F1-COVERAGE",
+          "F0-MAP-EQUIVALENCE"
+        ],
+        "earliest_selected_cut": "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+        "route": "F first descent / active PIIS branch",
+        "state": "open",
+        "strongest_survivor": "N7 bounded-excess exclusion at fixed positive odd starts"
+      },
+      {
+        "decisive_open_cut": [
+          "E1-NO-NONTRIVIAL-CYCLE",
+          "E2-NO-UNBOUNDED-NONPERIODIC"
+        ],
+        "route": "E failure modes",
+        "state": "open",
+        "strongest_survivor": "route decomposition only"
+      }
+    ],
+    "no_candidate": [
+      "ROUTE-D"
+    ],
+    "refuted": [
+      "REFUTED-PURE-CONGRUENCE-TERMINAL-PREFIX",
+      "REFUTED-STABILIZATION-ALONE"
+    ],
+    "strategy_blocked": [
+      "STRATEGY-BLOCKED-BOUNDED-FINITE-STATE"
+    ]
+  },
+  "run_id": "20260806T205724Z__P08__F1-X__piis-r02-narrow-audit-readiness__r02",
+  "schema_version": "collatz-p8-piis-r02-readiness-snapshot/v2",
+  "source_cutoff_utc": "2026-08-06T20:30:36Z",
+  "strongest_currently_supported_result": "At frozen positive-word, compatible-chain, and fixed-positive-odd scopes, R02-C1 through R02-C4, minimal N6=>N7, and N5A/N5B translation are AUDIT_PASS. In particular N7 excludes bounded-E infinite nonterminal exact itineraries for every fixed positive odd start. This is a valid local result only.",
+  "target": {
+    "equivalence_status": "required F0 bridge; not independently audited in the fixed P7 packet",
+    "raw_map": "C(n)=n/2 if n is even; C(n)=3n+1 if n is odd",
+    "root": "forall n in Z_{>0}, exists k>=0 such that C^k(n)=1",
+    "terminalized_odd_only": "S(m)=(3m+1)/2^{v2(3m+1)} for odd m>1, stopped at first state 1"
+  },
+  "task_id": "t_31af29fd"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "collatz-p7-audit-findings/v1",
+  "run_id": "20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01",
+  "package_outcome": "AUDIT_PARTIAL_PASS_EXACT_FAILURES",
+  "calibrated_verdict": "incomplete",
+  "strongest_result_class": "valid-local-result",
+  "counts": {
+    "P0": 0,
+    "P1": 2,
+    "P2": 1,
+    "P3": 0
+  },
+  "findings": [
+    {
+      "id": "F-P7-PIIS-001",
+      "severity": "P1",
+      "location": "research_product.md:44-63 / C1",
+      "claim": "pure congruence class equals terminalized exact-prefix set",
+      "failure": "terminal shadows are not excluded",
+      "counterexample": "word (4,2), r=5 mod 128: n=133 realizes the two-step prefix; n=5 is congruent but terminates after one step",
+      "impact": "C1 set equivalence fails as frozen",
+      "repair": "exclude m_k=1 for k<j or totalize explicitly",
+      "repair_class": "scope-reduction"
+    },
+    {
+      "id": "F-P7-PIIS-002",
+      "severity": "P1",
+      "location": "research_product.md:61-64 / C2",
+      "claim": "residue stabilization iff infinite terminalized exact-itinerary image",
+      "failure": "stabilization proves diagonal integer membership, not all-stage nonterminality",
+      "counterexample": "chain (4,2,2,...) has r_j=5 but n=5 terminates at m_1=1",
+      "impact": "C2 reverse implication fails as frozen",
+      "repair": "add nonterminality at every stage or weaken to totalized itinerary",
+      "repair_class": "new-bridge-required"
+    },
+    {
+      "id": "F-P7-PIIS-003",
+      "severity": "P2",
+      "location": "research_product.md:177-197 / N5,N6=>N7",
+      "claim": "N5 and N6 are the dependencies of fixed positive-integer N7",
+      "failure": "N6 alone suffices and the audited start domain is positive odd",
+      "counterexample_test": "dependency deletion leaves the N6=>N7 proof intact",
+      "impact": "edge valid but ledger/domain inflated",
+      "repair": "record N6=>N7 on positive odd starts; reserve corrected N5 for abstract-chain translation",
+      "repair_class": "scope-reduction"
+    }
+  ],
+  "claim_statuses": {
+    "C1/BL-PIIS-R01-01": "AUDIT_SCOPE_CORRECTION",
+    "C2/BL-PIIS-R01-02": "AUDIT_SCOPE_CORRECTION",
+    "C3/LEM-PIIS-R01-03": "AUDIT_PASS",
+    "C4/BL-PIIS-R01-04": "AUDIT_PASS",
+    "N5_AND_N6_IMPLIES_N7": "AUDIT_SCOPE_CORRECTION"
+  },
+  "strongest_surviving_result": "Affine identities, terminal-aware exact cylinders, pure Z_2 stabilization, C3 terminality-or-unbounded-E, C4 checkpoint-rate identity, and direct N6=>N7 on fixed positive odd starts survive. No target-reaching edge closes.",
+  "open_cut": "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE / N8 remains open and unaudited by implication.",
+  "next_route": "controller should return exact C1/C2 terminal failures to a new author/discovery revision; no readiness pass",
+  "fixed_boundary": {
+    "p3_admissible": false,
+    "p3_started": false,
+    "integration_started": false,
+    "N8": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  }
+}

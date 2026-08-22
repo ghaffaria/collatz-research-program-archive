@@ -1,0 +1,44 @@
+[
+  {
+    "lens_id": "number-theory-discrete-dynamics",
+    "memo_id": "P2-S01-v1",
+    "preserved_separately": true,
+    "proposal_scope": "رد نسخه‌دار سازوکار نزول در نخستین بازگشت فرد، با تعریف دقیق `R₁(n)` و زیرخانوادهٔ نمادین `2^N-1` برای `N` فرد؛ این نتیجه فقط `M-RUN1` را رد می‌کند.",
+    "status": "REF"
+  },
+  {
+    "lens_id": "dynamical-systems-lyapunov-termination",
+    "memo_id": "P2-S02-v1",
+    "preserved_separately": true,
+    "proposal_scope": "تعهد همگانی برای تمامیت checkpoint تطبیقیِ مازاد valuation با شرط `3^j2^{A_j}>10^j` و بسط دقیق هر checkpoint از نگاشت فردبه‌فرد به شاخص خام.",
+    "status": "OBL"
+  },
+  {
+    "lens_id": "two-adic-modular-analysis",
+    "memo_id": "P2-S03-v1",
+    "preserved_separately": true,
+    "proposal_scope": "رد هر کران خام یکنواخت first descent و هر پوشش متناهی استوانه‌ای با عمق مشترک، همراه با توضیح نقش نقطهٔ حدی نامجاز `-1` در `Z_2`.",
+    "status": "REF"
+  },
+  {
+    "lens_id": "graph-theory-inverse-trees",
+    "memo_id": "P2-S04-v1",
+    "preserved_separately": true,
+    "proposal_scope": "رد معماری گراف متناهیِ لنگردار با رتبهٔ محدود و یال‌های دارای طول خام سراسراً کراندار؛ فراوانی درخت معکوس نیز از عضویت نقطه‌ای شروع تفکیک می‌شود.",
+    "status": "REF"
+  },
+  {
+    "lens_id": "probability-drift-large-deviations",
+    "memo_id": "P2-S05-v1",
+    "preserved_separately": true,
+    "proposal_scope": "رد استنتاج همگانی صرفاً از tail bound، چگالی یا احتمال، و پیشنهاد آزمون نمادین فرار خانوادهٔ all-odd بدون تعمیم آن به همهٔ liftهای کلاس ۱۵.",
+    "status": "REF"
+  },
+  {
+    "lens_id": "formal-methods-obligation-design",
+    "memo_id": "P2-S06-v1",
+    "preserved_separately": true,
+    "proposal_scope": "طراحی تعهد صوری `BOUNDED-HORIZON-NOGO` با predicate پذیرش، انواع جدا، fixture و mutation؛ نتیجه فقط schemaهای دارای افق خام ثابت را محدود می‌کند.",
+    "status": "OBL"
+  }
+]

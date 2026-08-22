@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "3c78432850fd9067e6b6736c2bf699d2758e187e576b96636a6fe6d1780ce32d",
+      "size_bytes": 628
+    },
+    {
+      "path": "00_input/visibility_ledger.json",
+      "sha256": "5af32d4a841c5760af5a1c6da849806118dced4aa9af88fde63496b3ee6d09c9",
+      "size_bytes": 22520
+    },
+    {
+      "path": "01_contract/role_control.md",
+      "sha256": "44c8945beac75cb6c51f8e13e7dcf6c8e61b41050ab43456df88757e7cba5b10",
+      "size_bytes": 1836
+    },
+    {
+      "path": "01_contract/target_card_identity.json",
+      "sha256": "5d424573fe2e5b0c778d75731ca8708e2d93fcac468839d0cc4386b1d5837340",
+      "size_bytes": 280
+    },
+    {
+      "path": "03_output/research_product.json",
+      "sha256": "aede22f3938ce7c78f7794c6103dab0163bd3ee03146857b3ef24926e2662b9d",
+      "size_bytes": 17518
+    },
+    {
+      "path": "03_output/research_product.md",
+      "sha256": "d1b0e6192c47d8f4c8310fe7fc4650065439b20ca459248813fd3586bd29404a",
+      "size_bytes": 5587
+    },
+    {
+      "path": "03_output/obstruction_ledger.json",
+      "sha256": "310381b4cb0bdfa743519183c470693a1a6bdb9d700f9238fed33cd9a7150101",
+      "size_bytes": 3038
+    },
+    {
+      "path": "03_output/rejected_route_ledger.json",
+      "sha256": "606d1f55f6c3311f858845842818db0e7d659825d1ebad8cd814f896debda767",
+      "size_bytes": 2148
+    },
+    {
+      "path": "09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    }
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest and is excluded from the manifest ledger"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "created after freeze and binds manifest plus sidecar"
+    }
+  ],
+  "fixture_id": "20260812T141833Z__P01__F1-X__n8-pd-core-r06-distinguished-local-prime-gap-order__r06",
+  "schema_version": "collatz-p1-fixture-manifest/v1"
+}

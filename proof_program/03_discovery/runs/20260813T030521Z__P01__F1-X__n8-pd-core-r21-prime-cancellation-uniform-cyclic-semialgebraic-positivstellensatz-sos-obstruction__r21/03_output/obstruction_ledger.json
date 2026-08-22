@@ -1,0 +1,95 @@
+{
+  "entries": [
+    {
+      "detail": "The exact rooted rational point (23,37,29)/5 satisfies b=(1,2,2) recurrence and strict-root inequalities, so a source-containing real relaxation cannot be infeasible.",
+      "id": "OBSX-R21-REAL-RELAXATION-CONTAINS-122",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Writing x=2y+1 over real y enforces only an affine real form; the 122 witness gives real y and remains feasible.",
+      "id": "OBSX-R21-REAL-SLACK-NOT-INTEGRALITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For each word t=2^b can be computed exactly, but no single fixed polynomial equality in unbounded exponent variables was supplied; variable-length coefficient compilation needs its own uniform contract.",
+      "id": "OBSX-R21-EXPONENT-IS-INSTANCE-COEFFICIENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Weighted summation of recurrence equalities collapses to d x0=B. Without additional structure, the polynomial wrapper is an affine telescope/earlier-route alias.",
+      "id": "OBSX-R21-CYCLIC-ELIMINATION-TELESCOPE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 122 lattice system yields the exact narrow cut 5m=23, but a uniform constructor requires all eligible words' divisibility and branch exclusions and no easier theorem was found.",
+      "id": "OBSX-R21-FIXED-WORD-DIVISIBILITY-ONLY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The rational feasible point provides exact rational rank-one PSD moments and localizers at every finite order, blocking SOS infeasibility of the real relaxation.",
+      "id": "OBSX-R21-RANK-ONE-MOMENT-FEASIBILITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No imported Archimedean/compactness/flat-extension/finite-convergence theorem supplies one finite order uniform in unbounded p, height and branch complexity.",
+      "id": "OBSX-R21-NO-UNIFORM-FINITE-CONVERGENCE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rotations of 113 have one strict-minimum root; a cyclic invariant quotient or averaged Gram object loses original_minimum_tag unless root data are retained separately.",
+      "id": "OBSX-R21-ROOT-AVERAGING-LOSS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "16k+11 and 2^N-1 force unbounded coefficients, variable count and unknown future, defeating fixed degree/order/support/proof-length/resource claims.",
+      "id": "OBSX-R21-UNBOUNDED-COEFFICIENT-AND-PROOF-SIZE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Starts 7 and 23 share valuation prefix (1,1) but diverge, so local encodings lose future semantics; full history destroys a fixed local certificate space.",
+      "id": "OBSX-R21-PREFIX-COLLISION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 34-step 47 trace ends at 23 and cannot enter a cyclic feasibility/certificate instance.",
+      "id": "OBSX-R21-NONCLOSURE-MUST-PRECEDE-CERTIFICATE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Actual-prime support is finite per source but unbounded across sources; fixed selected support and anonymous colors are unsound.",
+      "id": "OBSX-R21-PRIME-SUPPORT-UNBOUNDED",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "In card D, deleting prime-event equations leaves the same decisive recurrence/divisibility identity; no nonreplaceable actual-prime term reaches the target.",
+      "id": "OBSX-R21-PRIME-DATA-DECORATIVE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No exact external theorem statement with complete hypotheses and effective uniform bounds was imported; theorem names and solver statuses cannot support admission.",
+      "id": "OBSX-R21-THEOREM-PROVENANCE-ABSENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No all-p finite certificate grammar with rational parsing, normalization, Gram/rule replay, malformed-input rejection and bounded per-instance execution was produced.",
+      "id": "OBSX-R21-NO-EXACT-CHECKER-GRAMMAR",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Certificate degree, Gram rank, modular residue and solver objective were not decoded to a smaller prompt-typed positive-integer target under a standard well-founded measure.",
+      "id": "OBSX-R21-NO-TARGET-DESCENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Terminal, proper-power, all-ones, zero/same-sign/undefined prime, repeated/single-prime, C2, boundary, denominator and small-period branches are not jointly covered by any card.",
+      "id": "OBSX-R21-BRANCH-COVERAGE-INCOMPLETE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No card combines exact branch-complete compiler, noncircular uniform certificate, exact checker and same-domain target implication.",
+      "id": "OBSX-R21-NO-JOINT-BRIDGE",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

@@ -1,0 +1,111 @@
+{
+  "TCB": [
+    "frozen input bytes and SHA-256",
+    "two-snapshot lineage typing",
+    "fixed independent auditor statements at exact scope",
+    "Python standard-library JSON/hash/mode replay"
+  ],
+  "branch": "F1-X",
+  "certificate_present": false,
+  "certificate_verifier_required": false,
+  "decisive_open_cut": {
+    "bottleneck_frontier": [
+      "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+      "OBL-N8-R01-APERIODIC-IMAGE",
+      "N4-SCOPED-DOMAIN-COVERAGE",
+      "N2-CHECKPOINT-TO-ODD-DESCENT",
+      "N3-ODD-TO-RAW-SIMULATION",
+      "F1X-TO-F1-COVERAGE",
+      "F0-MAP-EQUIVALENCE"
+    ],
+    "conditional_edge": "A2/BL-N8-R01-02 AND OBL-N8-R01-PERIODIC-DIVISIBILITY AND OBL-N8-R01-APERIODIC-IMAGE => N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "cut_semantics": "AND",
+    "edge_status": "AUDIT_PASS as conditional implication only; both branch exclusions remain open",
+    "evidence_present": false,
+    "exact_next_owner_question": "Can every exact positive returning tuple emitted by A2 be excluded for arbitrary unbounded period p, while retaining positivity, odd integrality x>1, copied exact valuations/nonterminality, and 3^p*2^A<=10^p, without assuming a period bound or a reverse decoder?",
+    "nodes": [
+      "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+      "OBL-N8-R01-APERIODIC-IMAGE"
+    ],
+    "not_performed": [
+      "prove either branch obligation",
+      "assume either branch obligation",
+      "refute either branch obligation",
+      "search either branch obligation or N8"
+    ],
+    "package_outcome": "READINESS_OPEN_CUT_N8_R01_BRANCH_EXCLUSIONS",
+    "route_return": "Return this fixed readiness open cut to collatzproof for governed discovery rerouting; do not dispatch discovery from readiness.",
+    "run_id": "20260806T234159Z__P08__F1-X__n8-r01-narrow-split-audit-readiness__r01",
+    "schema_version": "collatz-p8-n8-r01-decisive-open-cut/v1",
+    "selected_bounded_next_question_node": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "state": "open",
+    "strongest_surviving_result_without_cut": "N7 remains the strongest target-adjacent valid local result; A1-A3 and the conditional edge refine N8 without proving either branch exclusion or N8.",
+    "task_id": "t_72991bed",
+    "why_earliest_on_active_route": "A1, forward A2, and typed A3 are valid local results. The fixed evidence proves neither universal branch exclusion. Both are required before the audited conditional edge can close N8, and N8 is required before N1 and the active F route can advance."
+  },
+  "exact_downstream_question": "Classify READINESS_OPEN_CUT_N8_R01_BRANCH_EXCLUSIONS. Preserve all fixed local passes and open target nodes. Then route exactly this bounded discovery question without dispatching from readiness: Can every exact positive returning tuple emitted by A2 be excluded for arbitrary unbounded period p, while retaining positivity, odd integrality x>1, copied exact valuations/nonterminality, and 3^p*2^A<=10^p, without assuming a period bound or a reverse decoder?",
+  "exact_next_owner_question_count": 1,
+  "external_review_present": false,
+  "fixed_boundary": {
+    "F0": "open",
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "formalization_present": false,
+  "hard_stop": false,
+  "next_owner": "collatzproof",
+  "next_owner_skill": "collatz-autonomous-proof-loop",
+  "next_phase": "controller classification; READINESS_OPEN_CUT returns one bounded decisive-cut question to governed discovery",
+  "non_TCB": [
+    "bounded regressions as universal proof",
+    "package identity as mathematics",
+    "agent agreement",
+    "verifier non-applicability as evidence",
+    "prior readiness judgment as a new audit"
+  ],
+  "open_bridges": [
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "N2-CHECKPOINT-TO-ODD-DESCENT",
+    "N3-ODD-TO-RAW-SIMULATION",
+    "F1-X",
+    "F1",
+    "F0",
+    "R"
+  ],
+  "package_outcome": "READINESS_OPEN_CUT_N8_R01_BRANCH_EXCLUSIONS",
+  "parent_run_ids": [
+    "20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01",
+    "20260806T205724Z__P08__F1-X__piis-r02-narrow-audit-readiness__r02"
+  ],
+  "phase": "P8",
+  "proof_candidate": "none",
+  "rejected_or_blocked_routes": [
+    "pure congruence without terminal mask",
+    "stabilization without all-stage nonterminality",
+    "finite/minimum-representative lifting",
+    "bounded finite-state plus bounded correction plus globally bounded block"
+  ],
+  "root_release_authority": false,
+  "root_release_gate": "FAIL",
+  "run_id": "20260806T234159Z__P08__F1-X__n8-r01-narrow-split-audit-readiness__r01",
+  "schema_version": "collatz-p8-n8-r01-readiness-handoff/v1",
+  "semantic_lineage": "P08/F1-X/n8-r01-narrow-split-audit-readiness/r01",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "The prior fixed portfolio preserves N7 as a valid local bounded-excess exclusion for every fixed positive odd start. The new fixed P7 audit additionally establishes A1 exact budget recoding, the forward A2 eventually-periodic compiler, the typed A3 exhaustive split, and the conditional branch-exclusions-to-N8 edge at their exact local scopes. Neither branch exclusion nor N8 is established.",
+  "task_id": "t_72991bed",
+  "verifier_report_status": "not_applicable_symbolic_packet_no_certificate"
+}

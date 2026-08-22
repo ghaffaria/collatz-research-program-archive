@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "sha256": "c7b32a738eb887a96999b954b0a00d56cc0a4203eac7ae6a3936e5b6feba6130",
+      "size_bytes": 972
+    },
+    {
+      "path": "00_input/visibility_ledger.json",
+      "sha256": "09188bd2148caa49ff6a01074e71374df44c3f29a372eddf4697733fc151f5bc",
+      "size_bytes": 7890
+    },
+    {
+      "path": "01_contract/role_control.md",
+      "sha256": "cded57d0dbd7ce72a2e0693c28000806b00677a84e1ab9aae2d4ad2b7b2c32fb",
+      "size_bytes": 2419
+    },
+    {
+      "path": "01_contract/target_card_identity.json",
+      "sha256": "673ef5fa1451590cbb9f9bb14c66660056f6191381b2831c8180ac6c0c1a7c4d",
+      "size_bytes": 297
+    },
+    {
+      "path": "03_output/research_product.json",
+      "sha256": "2f55b7702be5ad17592fda507acf36ad5d8b385a22245e3a07ae9e18819d5e31",
+      "size_bytes": 22901
+    },
+    {
+      "path": "03_output/research_product.md",
+      "sha256": "1e974fa6994f6fb622bad0cec709c9e169aaba530bb5d68f8fc06fd2107e32c6",
+      "size_bytes": 10136
+    },
+    {
+      "path": "03_output/obstruction_ledger.json",
+      "sha256": "108feaff40d8f4996b532245ffe81d61e2bdcf9c6bf4855c73f847f038bebba2",
+      "size_bytes": 3129
+    },
+    {
+      "path": "03_output/rejected_route_ledger.json",
+      "sha256": "07211a6bf87fb9672965cb6f69e070a4f5720721a057bc92866f5ccff468e87e",
+      "size_bytes": 2866
+    },
+    {
+      "path": "09_handoff/checkpoint_ledger.json",
+      "sha256": "a6dcb3101849db1edd7a9af33cf07b3f9cc16583a177419a75949dcaf64b701d",
+      "size_bytes": 1052
+    }
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "binds manifest and is excluded from the manifest ledger"
+    },
+    {
+      "path": "09_handoff/postfreeze_replay.json",
+      "reason": "created after freeze and binds manifest plus sidecar"
+    }
+  ],
+  "fixture_id": "20260812T204117Z__P01__F1-X__n8-pd-core-r13-prime-cancellation-s-unit-support-escape-obstruction__r13",
+  "schema_version": "collatz-p1-fixture-manifest/v1"
+}

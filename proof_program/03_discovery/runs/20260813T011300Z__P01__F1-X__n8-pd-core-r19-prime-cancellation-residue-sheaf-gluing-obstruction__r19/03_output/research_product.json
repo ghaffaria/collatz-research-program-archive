@@ -1,0 +1,225 @@
+{
+  "assumptions": [
+    "Prompt-locked exact odd-only cyclic-return semantics, q/c equations, cancellation signs/zeros/units/kappa, d/B numerators, original-minimum tag, terminal/proper-power/rotation/C2 typing, and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r18 package is the immediate mathematical handoff; r01-r18 claims remain at exact scopes and statuses.",
+    "Residue reductions, affine composition and diagnostic calculations use exact integer/rational arithmetic only; no deep sheaf, descent, local-global or admissible-image theorem is assumed.",
+    "Rational words, prefixes and bounded traces are diagnostics and are not assumed prompt-typed nonterminal integer cycles.",
+    "All r19 calculations and route decisions are discovery-side observations, candidate lemmas, obstructions, or author-side REF labels pending independent review."
+  ],
+  "bridge_deficits": [
+    "A full exact source canonically gives compatible local reductions and arc restrictions, so a nonzero obstruction cannot arise from those data alone.",
+    "Additional local structures that might fail descent are either not source-forced, lose actual-prime/root/integrality information, or define failure by the desired rejection.",
+    "Cocycles computed from globally supplied local trivializations are coboundaries; nonidentity affine holonomy still permits the exact fixed-point section required by closure.",
+    "A global profinite or residue section does not imply a positive standard integer; adding an Archimedean component reintroduces the original global source without yielding leverage.",
+    "No external sheaf/descent/local-global/admissible-image theorem is imported with exact statement, provenance and complete uniform hypothesis map.",
+    "No all-source contradiction and no strictly smaller prompt-typed standard target under an explicit well-founded measure is decoded."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R19-01-SOURCE-REDUCTIONS-GLOBAL-SECTION: for every prompt-typed exact source, componentwise reduction at every modulus commutes with refinement, so the resulting residue family is a compatible global section of SH-R19-A. Candidate-complete author-side by direct reduction; this is an obstruction to the proposed nonzero gluing mechanism, not target closure.",
+    "LEM-C-UFR-R19-02-GLOBALLY-DERIVED-COCYCLE-IS-COBOUNDARY: when local trivializations h_i are compiled as restrictions of one exact source, transition functions g_ij=h_j h_i^(-1) obey the cocycle law and equal the coboundary of (h_i), so their Cech class vanishes. Candidate-complete author-side for SH-R19-B; alternative quotients need separate soundness.",
+    "LEM-C-UFR-R19-03-PROFINITE-POSITIVE-IMAGE-BOUNDARY: the compatible family (-1 mod n)_n is a global residue/profinite section but is not the reduction family of a positive standard integer. Candidate-complete elementary witness that finite compatibility alone does not supply the required positive-integral decoder.",
+    "LEM-C-UFR-R19-04-FIXED-POINT-DOES-NOT-TRIVIALIZE-HOLONOMY: exact cyclic closure gives W(x_0)=x_0 for W(z)=(3^p z+B_0)/2^A, while d>0 implies 3^p != 2^A and hence W is nonidentity. Candidate-complete author-side distinction between a fixed-point section and principal-torsor triviality.",
+    "BR-UFR-R19-05-GLUING-OBSTRUCTION-TO-UNIFORM-REJECTION remains open: OBL-UFR-R19-01 AND OBL-UFR-R19-02 AND OBL-UFR-R19-03 reach the program cut only with one total information-preserving compiler, a noncircular same-class nonzero/vanishing incompatibility, and an exact positive-standard target implication or strict descent. No r19 card closes these premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R19-PRIME-CANCELLATION-RESIDUE-SHEAF-GLUING-OBSTRUCTION": "author-side REF for four exact r19 compilers; hypothesis class not universally refuted",
+    "LEM-C-UFR-R19-01/02/03/04": "candidate-complete author-side narrow structural scopes; no target closure",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-UFR-R19-01/02/03": "open at required compiler/obstruction/admissible-image-target scopes"
+  },
+  "excluded_scope": [
+    "Any site, cover, coefficient object, obstruction, local section, theorem, contradiction, admissible image, target or measure selected after observing desired rejection, full-core membership or solver output.",
+    "Generic sheafification, inverse-limit nonemptiness, compactness, local solvability or cohomology labels promoted to universal integer rejection without exact same-class obstruction and lift.",
+    "Reciprocity/character, S-unit/support, WQO/Noetherianity, nonstandard compactness, additive charge, finite-state/finite-quotient, target-language, affine-product or other r01-r18 aliases as decisive mechanisms.",
+    "Unproved conjectures or theorem names with provenance_status=NOT_IMPORTED used to close a node.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation and root release."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-COMPATIBLE-LOCAL-NONINTEGER",
+      "predicate": "For b=(1,2,2), d=5 and rooted rational states (23,37,29)/5, every denominator-coprime residue reduction is compatible and cyclic arc data glue, although no positive integer source exists. Any finite-local global-section criterion that promotes this rational pseudocycle to an integer fails; denominator primes, root/tag and actual-prime typing must be retained. The family also shows that compatibility is not the desired admissible-image theorem.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-ROOT-TAG-COCYCLE-CHOICE",
+      "predicate": "For b=(1,1,3), d=5 and rooted states (19,31,49)/5, the same (p,A,d) supports different ordered local data. Cyclic rerooting changes the marked source and prime labels. A cover/cocycle that forgets the original-minimum tag or chooses a favorable root is unsound; complete root-labelled restrictions make the exact source data glue instead of producing a nonzero class.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-NOCLOSURE-UNSTABLE-LOCAL-DATA",
+      "predicate": "The prefix m=16k+11, q=(0,8k+6,2k+2), c=(16k+12,-16k-10) has unbounded coefficients and future-dependent prime support but no closure. Prefix-local sections cannot enter the exact-cycle site or determine one global obstruction class; choosing a site, cover, coefficient object or future section after completion is post-hoc.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-NONCYCLE-LOCAL-SOLVABILITY",
+      "predicate": "The exact 34-step odd-only trace from 47 ends at 23, not 47. It must be rejected before gluing. Compatible local recurrence data on proper arcs or finitely many moduli do not repair nonclosure and cannot be counted as an exact cyclic global section or family rejection.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-MODULUS-SUPPORT-COVER-STRESS",
+      "predicate": "Starts 2^N-1 have N-1 valuation-one steps before a larger valuation. Period depth, useful modulus powers, support, cover complexity and local witness time are unbounded. This defeats fixed covers/moduli, bounded stalks, finite exception tables, assumed stabilization and independently chosen witness sections at each modulus.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-SEPARATION-FUTURE-REFINEMENT",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1) but next valuations 2 and 5. Prefix germs collide while complete germs separate only after future refinement. A separated local coding either loses actual-prime/future behavior or restores the full source with no new gluing advantage; finite agreement cannot force one target behavior.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ZERO-C2-RAMIFIED-NONSEPARATED-PROFINITE",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones, rotations, zero/same-sign/undefined cancellation, repeated/single primes, prime renamings, C2 empty/nonempty, empty/degenerate covers, denominator/ramified/excluded primes, nonseparated or noneffective descent, and profinite nonpositive/nonstandard points all require explicit branches. Every r19 card fails at least one branch or glues tautologically when fully typed.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-DELETION-PROVENANCE-UNBOUNDEDNESS-AND-ANTI-ALIAS",
+      "predicate": "Deleting the site/restrictions, source compiler, actual-prime identity, original-minimum tag, obstruction object, Archimedean/integral lift, each external theorem, target bridge/measure, or exception handling disables the claimed implication. No external theorem is imported and no unproved conjecture is allowed. A reduces to residue inverse limits, B to a coboundary or earlier prime labels, C to replay of source integrality/order, and D to affine fixed-point data.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only SH-R19-A/B/C/D at their exact definitions, not every sheaf, stack, descent, local-global or cohomological mechanism.",
+    "The global-section, coboundary, profinite-image and holonomy observations are exact author-side structural findings and close no target node.",
+    "No external theorem was imported with exact provenance or independently audited; theorem names provide no inference.",
+    "Rational 122/113, 47, 7/23, 16k+11 and 2^N-1 are anti-generalization/bounded/prefix diagnostics, not nontrivial integer cycles.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R or the Collatz conjecture is established or refuted.",
+    "No claim that compatible residues, a sheaf, Cech cocycle, torsor, cohomology class, affine holonomy or a profinite point yields a contradiction.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, agent agreement, Lean or solver output is independent mathematical verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R19-01 remains open for one total deterministic site/fiber/restriction/source compiler retaining recurrence, positivity, integrality, closure, root and every actual-prime event over arbitrary unbounded period without reducing to a raw inverse system.",
+    "OBL-UFR-R19-02 remains open for an explicit independently sourced obstruction object, invariance, and forced nonzero/vanishing or effectivity incompatibility on every branch, rather than automatic source gluing or a coboundary.",
+    "OBL-UFR-R19-03 remains open for a positive-standard-integer admissible-image theorem and an exact all-source contradiction or strictly smaller prompt-typed standard target with full replay and well-founded measure.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, N8, N1, N4, F1-X, F1, F0 and R remain open.",
+    "Any r20 sibling is for controller classification and must be genuinely nonduplicate; this discovery package supplies no route authority."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R19-01-EXACT-SOURCE-TO-RESIDUE-SHEAF-SECTION-COMPILER",
+          "OBL-UFR-R19-02-NONTRIVIAL-GLUING-OR-DESCENT-OBSTRUCTION",
+          "OBL-UFR-R19-03-ARCHIMEDEAN-INTEGRAL-ADMISSIBLE-IMAGE-AND-TARGET-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r18 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package replay ACCEPT"
+      },
+      {
+        "id": "LEM-C-UFR-R19-01",
+        "status": "candidate-complete author-side automatic global-section lemma; route obstruction"
+      },
+      {
+        "id": "LEM-C-UFR-R19-02",
+        "status": "candidate-complete author-side coboundary lemma; route obstruction"
+      },
+      {
+        "id": "LEM-C-UFR-R19-03",
+        "status": "candidate-complete author-side positive-standard image counterwitness"
+      },
+      {
+        "id": "LEM-C-UFR-R19-04",
+        "status": "candidate-complete author-side fixed-point/holonomy distinction"
+      },
+      {
+        "id": "OBL-UFR-R19-01-EXACT-SOURCE-TO-RESIDUE-SHEAF-SECTION-COMPILER",
+        "status": "open; A/C/D compile but yield automatic global sections, B has coefficient/uniformity and exception deficits"
+      },
+      {
+        "id": "OBL-UFR-R19-02-NONTRIVIAL-GLUING-OR-DESCENT-OBSTRUCTION",
+        "status": "open; author-side REF for A/B/C/D at required noncircular incompatibility scope"
+      },
+      {
+        "id": "OBL-UFR-R19-03-ARCHIMEDEAN-INTEGRAL-ADMISSIBLE-IMAGE-AND-TARGET-LIFT",
+        "status": "open; profinite compatibility insufficient and no strict target descent"
+      },
+      {
+        "id": "BR-UFR-R19-05",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "DEF-C. Let C have objects positive moduli n and arrows n->N when n divides N. A presheaf restriction from level N to n is componentwise reduction modulo n. Covers {n_i->N} are fixed source-independently by lcm(n_i)=N, with overlap compatibility modulo gcd(n_i,n_j). A section at N is a fully typed tuple (p,b mod lambda(N), x,q,c mod N, closure equations, marked root, and all actual-prime labels with explicit denominator/zero/same-sign branches); restriction reduces arithmetic entries while preserving labels and records undefined branches rather than dropping them. An exact source deterministically supplies s_N for every N and reduction gives s_N|n=s_n; identity/composition are literal reduction identities. Thus its complete local family is already a global compatible section. For ordinary residue coordinates, compatible finite data glue by the same congruence equations used to define the cover; there is no source-derived nonzero obstruction. The inverse-limit global sections also contain points not in the positive-standard diagonal: (-1 mod n)_n is compatible but is not a positive integer. Adding an Archimedean positive-integer component excludes that witness only by inserting the missing global admissible-image predicate and makes the section a replay of the original source. Actual-prime labels either remain rigid decorations or require source-dependent supports/covers; deleting them leaves the same inverse system. Rational (1,2,2) yields compatible reductions away from 5 without an integer source, and 2^N-1 forbids a fixed modulus depth. No external sheafification, compactness or admissible-image theorem is imported. First failed survivor predicate: NONTRIVIAL_SOURCE_DERIVED_GLUING_OBSTRUCTION; exact sources glue tautologically. Independent failures: positive-standard admissible image, non-alias advantage, unbounded uniformity and target bridge. Author-side REF for this exact compiler.",
+      "id": "SH-R19-A-EXACT-RESIDUE-RECURRENCE-PRESHEAF",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Fix before seeing a source the cover indexed by prime-place and adjacent-time charts U_(ell,r) on the product of the odd-prime place set with the cyclic time graph. On each valid chart place the exact sign, valuation, normalized-unit and cancellation-depth tuple in a declared local groupoid; zero, same-sign, repeated, single-prime, denominator, ramified, excluded and terminal charts are separately typed. If h_i denotes a local trivialization compiled from the globally defined source data, define transition functions g_ij=h_j h_i^(-1) on overlaps in the corresponding product coefficient group, with coefficient factors fixed by the actual primes retained. The cocycle identity g_ij g_jk=g_ik is immediate, and g_ij is the Cech coboundary of the 0-cochain (h_i). Hence the class vanishes whenever the local trivializations really are restrictions of one exact source. Quotienting units, retaining only signs/kappa, or varying coefficient groups can produce apparent monodromy, but then exact prime identity or recurrence information is lost and no invariant nonzero class is forced on zero/same-sign/repeated-prime branches. Defining a torsor to have no global point exactly when the cycle is rejected is circular. Character/reciprocity pairings after deleting the cover are r12 aliases. Root changes alter charts unless the marked minimum is retained; retaining it again supplies a global label. No sourced arithmetic-duality, local-global, Cech-to-derived or nonvanishing theorem is imported. First failed survivor predicate: FORCED_NONZERO_CLASS_ON_THE_SAME_SOURCE_DERIVED_COCYCLE; the explicit class is a coboundary. Independent failures: fixed uniform coefficient object, all exceptions, Archimedean lift and target implication. Author-side REF.",
+      "id": "SH-R19-B-ACTUAL-PRIME-CANCELLATION-TORSOR-COCYCLE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Form a mixed comparison category with finite objects n, one Archimedean interval/order object infinity, and joint objects (n,I); arrows refine moduli and intervals. A section records congruence classes together with exact integer representatives in I, positivity, recurrence, closure, marked minimum and all actual-prime events. Restriction reduces residues and enlarges/forgets intervals according to explicit inclusion maps. The source compiler sends x_r to (x_r mod n, x_r in [1,H]) for every H at least max x_r, so compatibility and effectivity are tautological for an exact source. Finite residues alone do not determine boundedness or positivity; adding the infinity component distinguishes (-1 mod n)_n and nonstandard profinite points, but the global effective section then contains the original positive integers and supplies no contradiction. Intersecting nested intervals can recover a unique integer only under an independently supplied bounded/cofinal interval hypothesis; arbitrary unbounded source height supplies no uniform bound. A proposed smaller target requires a new standard well-founded measure and strict decrease; neither follows from gluing. Product formula, height, S-unit and compactness language is excluded unless a genuinely new interaction is proved; no such theorem is imported. The 16k+11 and 2^N-1 families destroy fixed interval/modulus/cover bounds. First failed survivor predicate: COMPUTED_NONTRIVIAL_DESCENT_OBSTRUCTION_OR_STRICTLY_SMALLER_STANDARD_TARGET. This card merely re-encodes the exact source plus the open Archimedean bridge and provides no theorem advantage over r14/r16. Author-side REF.",
+      "id": "SH-R19-C-MIXED-RESIDUE-ARCHIMEDEAN-POSITIVITY-DESCENT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Cover the cyclic time graph by source-independent overlapping proper arcs U_r, put exact recurrence states and actual-prime labels on each arc, and use affine transition maps z -> (3z+1)/2^(b_r) on overlaps. Preserve one marked root chart for original_minimum_tag=0; restrictions are arc restriction plus composition of exact affine maps. An exact cyclic source restricts to compatible arc sections and therefore supplies a global fixed-point section. The ordered holonomy is W(z)=(3^p z+B_0)/2^A, with W(x_0)=x_0 and 2^A-3^p=d>0. Since 3^p differs from 2^A, W is generally not the identity even though the section closes at its fixed point. Thus treating nonidentity holonomy as a torsor obstruction confuses triviality of a principal affine bundle with existence of a fixed-point section. Rational (1,2,2) gives nonidentity W with fixed point 23/5, making the semantic mismatch explicit; an in-scope exact source would have the same fixed-point/nonidentity pattern. Forgetting the root identifies rotations and loses the minimum tag; retaining it glues from the source. Adding prime labels does not change affine holonomy; making them decisive returns to B. Defining failure of W to fix x_0 as the obstruction is circular because closure assumes W(x_0)=x_0. No descent theorem yields a smaller rooted cycle. First failed survivor predicate: OBSTRUCTION_SEMANTICS_REFLECT_SOURCE_SECTION_EXISTENCE. Independent failures: nonzero/vanishing incompatibility, actual-prime decisiveness, and target descent. Author-side REF.",
+      "id": "SH-R19-D-ROOT-LABELLED-CYCLIC-ARC-AFFINE-HOLONOMY",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for identity/package replay and r19 classification. Preserve r01-r19, the global-section, coboundary, profinite-admissible-image and fixed-point/holonomy candidate lemmas, every obstruction and every open target node. The classifier must choose and freeze any genuinely different r20 sibling; discovery does not authorize one here. Do not pause, do not route to compiler, and do not infer a universal no-go for sheaf/descent methods.",
+    "valid": true
+  }
+}

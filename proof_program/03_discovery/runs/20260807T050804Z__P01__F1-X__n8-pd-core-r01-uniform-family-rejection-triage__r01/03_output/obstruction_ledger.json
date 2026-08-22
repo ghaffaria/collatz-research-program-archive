@@ -1,0 +1,75 @@
+{
+  "entries": [
+    {
+      "detail": "Exact Fraction replay gives E_70(3)<2<=E_71(3); since 1<rho_p<2 and E_p(3) increases with p, envelope-only rejection fails for every p>=71.",
+      "id": "ENVELOPE-TAIL",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "(p,m)=(71,3) passes the envelope, but 3->5->1 with valuations 1,4 and cannot return at p=71.",
+      "id": "PROJECTION-NONDECODER",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Fixed p<=14 scan: 1,573,199 words, zero divisible hits after filters. Fresh p<=200 replay: 11,974 starts, zero returns. Neither has a finite-to-infinite theorem.",
+      "id": "BOUNDED-SCANS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Prompt-family S_p is empty through p<=200 exactly at 2,4,6,7,9,12,14,19,24,26,31,36,48,53; each period is directly excluded and no maximum is formed.",
+      "id": "EMPTY-THRESHOLD",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "(2) has A=2,B=d=1; (1,1,3) rotations have B=19,31,49 with d=5; all-ones p=5 has d=-B=-211. Bare divisibility, unchanged rotation, and sign-loss routes fail.",
+      "id": "TERMINAL-RATIONAL-NEGATIVE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "(2,2) has A=4,B=d=7 and quotient 1, descending to terminal (2); proper-power descent does not reject primitive candidates.",
+      "id": "PROPER-POWER-PRIMITIVITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For every N, 2^N-1 has N-1 valuation-one steps with states 3^j 2^(N-j)-1; exact replay through N=256 matched. No bounded-run closure.",
+      "id": "UNBOUNDED-RUN",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "7->11->17->13->5->1 has valuations 1,1,2,3,4; 23->35->53->5->1 has 1,1,5,4. Equal initial runs do not determine the next valley.",
+      "id": "RUN-DROP-DIVERGENCE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Modulo d projections can express d|B but lose sign, B>d, minimum order, and lift semantics; d varies with unbounded (A,p).",
+      "id": "VARIABLE-MODULUS-ORDER",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Uniform rejection, canonical emptiness, both N8 branch exclusions, N8, N4, N2, N3, N1, F1-X, F1, F0, R, formalization, external review, and release remain distinct and open.",
+      "id": "TARGET-BOUNDARY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Exact replay produced M_200^(3mod4)=12623, fixed all-odd C2 threshold 12625, 11,948 strict/terminal failures before p and 26 no-return-at-p failures; zero returns. Bounded only.",
+      "id": "OBS-UFR-R01-P200-EXACT-REPLAY",
+      "status": "OBS_BOUNDED"
+    },
+    {
+      "detail": "Both carry cases occur: delta=1 at (p,q)=(2,2) and delta=0 at (2,5). Therefore the exact rho recurrence has no one-sign multiplicative monotonicity by itself.",
+      "id": "OBS-UFR-R01-CROSS-PERIOD-CARRY",
+      "status": "OBS_EXACT_IDENTITY"
+    },
+    {
+      "detail": "Delta_j=B_j-(2^A_j-3^j)m=2^A_j(m_j-m); requiring Delta_j>0 for j<p and Delta_p=0 is exactly the minimum/return source condition, not a new invariant.",
+      "id": "OBSX-UFR-R01-SLACK-RESTATEMENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No tested representation uniformly rejects the arbitrary-unbounded-period candidate family. This is not an independently audited refutation of the node.",
+      "id": "OBS-UFR-R01-OPEN",
+      "status": "OPEN"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

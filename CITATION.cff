@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this sanitized research archive, please cite it using the metadata below."
+type: dataset
+title: "Collatz Research Program: Sanitized Public Archive"
+authors:
+  - family-names: Ghaffari
+    given-names: Alireza
+    affiliation: Independent Researcher
+    email: aghaffaria@gmail.com
+version: 0.1.0
+date-released: 2026-08-22
+repository-code: "https://github.com/ghaffaria/collatz-research-program-archive"
+url: "https://github.com/ghaffaria/collatz-research-program-archive"
+license: CC-BY-4.0
+abstract: >-
+  Sanitized archive of a closed Collatz research program containing scoped
+  local results, method-class obstructions, reproducible finite computations,
+  rejected routes, audit records, and provenance. It contains no proof
+  candidate and does not resolve the Collatz conjecture.
+keywords:
+  - Collatz conjecture
+  - research archive
+  - reproducible research
+  - proof audit
+  - computational mathematics

@@ -1,0 +1,1006 @@
+{
+  "canonical_run_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01",
+  "common_input_manifest_sha256": "87c0354d2cbe8d6ef4b313da300c0caba3caed1d7a959762d8634f3a1247aec1",
+  "created_at_utc": "2026-08-05T08:45:53Z",
+  "entries": [
+    {
+      "path": "00_input/auditor_skill_validation.json",
+      "scope": "validated frozen inputs and provenance",
+      "sha256": "df4e3dd923c9e1d4339bb17a12ea200e58433734cbcbd50f00547d7ae192e6c0",
+      "size_bytes": 16721
+    },
+    {
+      "path": "00_input/consumed_inputs.sha256",
+      "scope": "validated frozen inputs and provenance",
+      "sha256": "0ccd59163efa2248a37ded3c7b3345e440fe796afb82c83f92a185da9ab57d72",
+      "size_bytes": 7917
+    },
+    {
+      "path": "00_input/frozen_input_inventory.json",
+      "scope": "validated frozen inputs and provenance",
+      "sha256": "dae1e14e5ad20a8cb6ad5d2bd15d46f688d6a2b57105231e358a337562eee037",
+      "size_bytes": 17101
+    },
+    {
+      "path": "00_input/input_validation.json",
+      "scope": "validated frozen inputs and provenance",
+      "sha256": "49601af49ad93227616c7cadbbf1a38b83980827da4e4c18d2c10e2b214afa53",
+      "size_bytes": 16729
+    },
+    {
+      "path": "01_contract/auditor_output_schema.json",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "17d92a14c23735530b11c6acf1c0a4e93ab2312712a0aabea2a3a3d234ab3e16",
+      "size_bytes": 4371
+    },
+    {
+      "path": "01_contract/auditor_role_prompt.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "c5086345a02c8b98f80ee4c34d40c5c91072c50a37241cd10ad2154c96c2f6a1",
+      "size_bytes": 1665
+    },
+    {
+      "path": "01_contract/auditor_role_prompt_attempt02.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "60237c21b5ac06a9a20b9d6d1ebad676c5070951ede9d4617b24d900480268c7",
+      "size_bytes": 2357
+    },
+    {
+      "path": "01_contract/context_visibility_policy.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "35a5179208b2aa379f0b161e25fedf756162af89e265b41efd30a3b0ed3e027a",
+      "size_bytes": 1789
+    },
+    {
+      "path": "01_contract/multidisciplinary_contract.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "90d01a5cc9d45eab018133e342dee7e4d13cc93d11351cece51d8c847070f104",
+      "size_bytes": 3692
+    },
+    {
+      "path": "01_contract/panel_selection_rationale.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "35ce1e80edbb440a661efb2d6842d531ddf23abecfcb4ce2d9a0d3860c6fb7e9",
+      "size_bytes": 1530
+    },
+    {
+      "path": "01_contract/scout_cards/S01.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "fb01d87b5702fda47737520e098eab09aadf88d4223695e4a34794c0abfbc4bd",
+      "size_bytes": 1058
+    },
+    {
+      "path": "01_contract/scout_cards/S02.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "f9be481495bb98b1e2be3c0618188ded5c17ed2598dda8427f9c01335aaa7893",
+      "size_bytes": 1125
+    },
+    {
+      "path": "01_contract/scout_cards/S03.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "8fe6dba7e6baadb4931a077885dec132b20b7a2e20f7f16a10766c47fbbea4e2",
+      "size_bytes": 1040
+    },
+    {
+      "path": "01_contract/scout_cards/S04.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "da37497452e859d7751f1dac8fb2a12a0e61dff970d8febb22d01ca0566b3518",
+      "size_bytes": 1020
+    },
+    {
+      "path": "01_contract/scout_cards/S05.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "789d43390b4a058ac4ed44a13a724d9ebc32cddbf42ca600ba921173621454bd",
+      "size_bytes": 1163
+    },
+    {
+      "path": "01_contract/scout_cards/S06.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "b30ae2e58841b23d1e70e66ff14de8a69c585ddf041b72ebe3a1a309faa48c67",
+      "size_bytes": 1162
+    },
+    {
+      "path": "01_contract/scout_contracts.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "df58094be08f45d25e75bfebc53abe72251af94e5454b51b6eaa17a1e78c5d0e",
+      "size_bytes": 2887
+    },
+    {
+      "path": "01_contract/scout_identities.json",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "60e890dddb8d5d56b7b287e2595a096de866fceb9e14f059b1926324bda64f5c",
+      "size_bytes": 6705
+    },
+    {
+      "path": "01_contract/scout_role_prompt.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "f67d6f1d1b34e02b6f8694b8f97ed09231726651f98e1e96f23f6587c664f62b",
+      "size_bytes": 1774
+    },
+    {
+      "path": "01_contract/scout_schemas/S01.json",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "c389fd6ed29c52d0eed7d847178d56e4da8a37f3c8c09f071d8cc80bdcc4cedf",
+      "size_bytes": 4153
+    },
+    {
+      "path": "01_contract/scout_schemas/S02.json",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "1fe68bd5a29543748dd89f3a2f9044676152eb7e3bbf9c10da1423ef3b7d571a",
+      "size_bytes": 4179
+    },
+    {
+      "path": "01_contract/scout_schemas/S03.json",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "9cd1686223578b7faf0010429f6dff4b7209392250041de05b78bb3a897d1996",
+      "size_bytes": 4139
+    },
+    {
+      "path": "01_contract/scout_schemas/S04.json",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "55ec40780f7340d34bdc633a196dc48d146a2fb14bccea84bd8c7a7eac24e97e",
+      "size_bytes": 4143
+    },
+    {
+      "path": "01_contract/scout_schemas/S05.json",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "ea3c1f0c5f3d896ddb03a81c48d854bcf316ff160bd5cecfce17b00d93ea8b3f",
+      "size_bytes": 4161
+    },
+    {
+      "path": "01_contract/scout_schemas/S06.json",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "7ecefc58cbc911e1175c911d94ae8cb0d839b329fc48acf4bf503ec31a9d450a",
+      "size_bytes": 4161
+    },
+    {
+      "path": "01_contract/synthesis_output_schema.json",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "abd34c8af1b4f10e5e4820a778461074ba61efd0b7c69e94dae833dc10b303a8",
+      "size_bytes": 3091
+    },
+    {
+      "path": "01_contract/synthesis_role_prompt.md",
+      "scope": "phase contract, prompt, schema, and visibility controls",
+      "sha256": "cc91292731e32f9f07c95cc679b2e8a2160d5fd70b37a7bcdf7862c5fa89f325",
+      "size_bytes": 1570
+    },
+    {
+      "path": "02_source/audit_response.json",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "0f5372a8bfcdfd95ab3cdb38265103f237055684fdc6f04056578c3131ea106b",
+      "size_bytes": 17422
+    },
+    {
+      "path": "02_source/audit_response_attempt01.json",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "b63d15efa55968d971b08fb1e4b81cf1f8e5d48d35138fb0d204222efce74105",
+      "size_bytes": 18132
+    },
+    {
+      "path": "02_source/build_audit_prompt.sh",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "12592491416b27ec01dd9bd30594e7029a1398391e9e8a84218641b6307628b0",
+      "size_bytes": 3837
+    },
+    {
+      "path": "02_source/build_audit_prompt_attempt01.sh",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "d19d23a0b0726ab07f6b18220e53677d22a8cde4fcff26688d46a181c50c1777",
+      "size_bytes": 2439
+    },
+    {
+      "path": "02_source/build_p2_handoff.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "1884adaa0c12f377566105bb18d393dbd060929f7848f95cb73954ff1b64c35a",
+      "size_bytes": 4244
+    },
+    {
+      "path": "02_source/build_p2_input_inventory.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "be01b0a0e1b893f8c06101699b2fbfa78b721e2db26f03f4d4bd8774d18b6d26",
+      "size_bytes": 1558
+    },
+    {
+      "path": "02_source/build_p3_input_proposal.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "875f4accb7f1bd076e732c981dc1976926d5842cc181a0605a7a345cd9643786",
+      "size_bytes": 2784
+    },
+    {
+      "path": "02_source/build_process_envelopes.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "6d976a6ff1d7196d4a953848357fc8f9bb06aaac71832695493322feb78ff621",
+      "size_bytes": 9946
+    },
+    {
+      "path": "02_source/build_scout_prompt.sh",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "ece0bfe80f220a9fcbae498ac8f348fa766343f1b4f871dca2c67cda1cd3fe5b",
+      "size_bytes": 1536
+    },
+    {
+      "path": "02_source/build_synthesis_prompt.sh",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "b27b3d058e8ad1d7439c6eb41abd0fb3af9219dbee5e876ec520abe000e1874a",
+      "size_bytes": 2044
+    },
+    {
+      "path": "02_source/generate_scout_contracts.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "b7fd311ccd0952a0b2cbbd0e45f55d2dba67499eba856293513676888181aed7",
+      "size_bytes": 6455
+    },
+    {
+      "path": "02_source/materialize_audit.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "7c5433149a132d42ba64c56f863f845356caa32b8cbe732678a55d6cf471c4f0",
+      "size_bytes": 1569
+    },
+    {
+      "path": "02_source/materialize_scout_memos.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "75067a23a63ec855174c5a46bc7715d6643a69ffdd76aa54714d05a48d21d1b1",
+      "size_bytes": 1370
+    },
+    {
+      "path": "02_source/materialize_synthesis.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "967471840f4c37018174b2314ea48899e30535fe135851b5ea37784e88e4cbf8",
+      "size_bytes": 1421
+    },
+    {
+      "path": "02_source/raw_scout_responses/S01.json",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "de08ea5259a2557b052bc2a9be1455986a4c7cbc4cfda6804f9209e86c956e9e",
+      "size_bytes": 12806
+    },
+    {
+      "path": "02_source/raw_scout_responses/S02.json",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "af82e7d8b0c77c6cd923c8530f33f7a362b52366e180e80da8f3ca125e9eccf6",
+      "size_bytes": 13277
+    },
+    {
+      "path": "02_source/raw_scout_responses/S03.json",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "4ce671f9cc8f6d5ec6b429bbe0ae6109b5f41c9c4b888518e47b1da4fc785489",
+      "size_bytes": 14030
+    },
+    {
+      "path": "02_source/raw_scout_responses/S04.json",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "8c3af34d14199789a69c771644c9729d69ca793327460546bb2da1f5ef2ae4bd",
+      "size_bytes": 14868
+    },
+    {
+      "path": "02_source/raw_scout_responses/S05.json",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "e29f8d0b70fbc3506c78f154c2706587c984c8fe2caacd7647bfdfb2afca3f32",
+      "size_bytes": 15117
+    },
+    {
+      "path": "02_source/raw_scout_responses/S06.json",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "20dd8680bc544c0b0c81bd4c2b5113e0718f4799422b330020a4fe943613580c",
+      "size_bytes": 15192
+    },
+    {
+      "path": "02_source/run_isolated_audit.sh",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "e05c674cd1a0dcf847d4402a25bd59766bf7cab377d55c288ec1f551087d48b3",
+      "size_bytes": 6508
+    },
+    {
+      "path": "02_source/run_isolated_audit_attempt01.sh",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "be81cc90852e75a43a1cb6a734878380a2a4d989370098fb2bef8689e484c955",
+      "size_bytes": 6427
+    },
+    {
+      "path": "02_source/run_isolated_scout.sh",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "5c705cfd57e1b35b4774ed7c1eed7c09a91e8ae3f4bf951cdb470e40f72c8c19",
+      "size_bytes": 7748
+    },
+    {
+      "path": "02_source/run_isolated_synthesis.sh",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "34a0b39afa8f9924900285c8f29b3b6bcaf8d5bcfc8e9fd2a8e77ed417e8245c",
+      "size_bytes": 6494
+    },
+    {
+      "path": "02_source/run_scout_batch.sh",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "613316c034c387bc5b3b637f8d173395ef865e11ae113841abe7b2c44e2aa746",
+      "size_bytes": 803
+    },
+    {
+      "path": "02_source/seal_audit.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "ace99e834381d7de3207a5ea37516a100fc577a7b86d5240f49ff8e00fb8e6ef",
+      "size_bytes": 3115
+    },
+    {
+      "path": "02_source/seal_scout_memos.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "f5988189e6155e7b20e1f5231aeae4b1ef1feb3a6215fa9ea63166980dfcb8fa",
+      "size_bytes": 4540
+    },
+    {
+      "path": "02_source/seal_synthesis.py",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "81e22ccd434921a34e9c451d436a0b22d1a64e7a2ede0859bd5d83d2b31bd71d",
+      "size_bytes": 1285
+    },
+    {
+      "path": "02_source/synthesis_response.json",
+      "scope": "controller source and immutable raw role response",
+      "sha256": "305f4b3a1e05e3b25c769a8610d9f6d4004469ad703e85cba8df8f6e5cfd681a",
+      "size_bytes": 18896
+    },
+    {
+      "path": "03_output/audit/audit_attempt01_report.md",
+      "scope": "canonical phase findings",
+      "sha256": "85e1e083898e1d69a2cc38500a870d05f91b5a2192ba7cac4859f4e19d57edf6",
+      "size_bytes": 3138
+    },
+    {
+      "path": "03_output/audit/audit_seal.json",
+      "scope": "canonical phase findings",
+      "sha256": "ec2010ed83c6eecb0f9a7fc8d749e23c95bba063288cda1755915d30a4db26b1",
+      "size_bytes": 10208
+    },
+    {
+      "path": "03_output/audit/audit_seal.sha256",
+      "scope": "canonical phase findings",
+      "sha256": "ec773571e37b3061e72a923099f938a35c21f1d96ef7638aef0f2eb72c7fb8a5",
+      "size_bytes": 82
+    },
+    {
+      "path": "03_output/audit/audit_verdict.json",
+      "scope": "canonical phase findings",
+      "sha256": "2b0322b0aa1e6bcf1e7396d40989ec7aa2340b05fbed8eb177b21337455cb414",
+      "size_bytes": 277
+    },
+    {
+      "path": "03_output/audit/corrected_scope_ledger.md",
+      "scope": "canonical phase findings",
+      "sha256": "d539d6045e4837cfe61b664b99a8d63732271ff99033acf46bebefe2419d5c0e",
+      "size_bytes": 1306
+    },
+    {
+      "path": "03_output/audit/findings.json",
+      "scope": "canonical phase findings",
+      "sha256": "77cfd4a2befcc3696ad073d12222e9b0aa24878ebc1cc4129680e3f15571e682",
+      "size_bytes": 7125
+    },
+    {
+      "path": "03_output/audit/independent_audit_report.md",
+      "scope": "canonical phase findings",
+      "sha256": "33daaf15ac051664f70389eb6e0673740bb76b2ac05983dde59cdb209e30cbd3",
+      "size_bytes": 2892
+    },
+    {
+      "path": "03_output/audit/memo_by_memo_audit.json",
+      "scope": "canonical phase findings",
+      "sha256": "e28bcd2cf8571462540257b997b60bb151b069576398e39d5503c2692cda6a7f",
+      "size_bytes": 2913
+    },
+    {
+      "path": "03_output/audit/p3_eligibility.md",
+      "scope": "canonical phase findings",
+      "sha256": "45230fd0a6e5e75d12baffd8b28119b5052c3d6ea116772ceb4f7dcefd1ed69c",
+      "size_bytes": 799
+    },
+    {
+      "path": "03_output/audit/synthesis_audit.md",
+      "scope": "canonical phase findings",
+      "sha256": "00cca02dd7f7c56841baddbc36b5dfb5bb9856cbec9c22b68fc1aca166f0d38c",
+      "size_bytes": 1385
+    },
+    {
+      "path": "03_output/context_visibility_ledger.json",
+      "scope": "canonical phase findings",
+      "sha256": "21f16483c0eb9fa3269df0ad27be57b0635ee25eba3197af8d07227247cceb9c",
+      "size_bytes": 6031
+    },
+    {
+      "path": "03_output/memo_hashes.sha256",
+      "scope": "canonical phase findings",
+      "sha256": "a50c55e7fb57db33c871bd0c4f0a053c0adae07044085163bbf7c7fad3838f60",
+      "size_bytes": 534
+    },
+    {
+      "path": "03_output/memo_seals.json",
+      "scope": "canonical phase findings",
+      "sha256": "810de7bb8bf8c9a8d43eb515874c7034a7cfe24f707e224e5fdee4c81b79d8d4",
+      "size_bytes": 6855
+    },
+    {
+      "path": "03_output/memos/S01.md",
+      "scope": "canonical phase findings",
+      "sha256": "25bf9e90514955aa701005c75312724157f8c8449152f867256de94d60d10f92",
+      "size_bytes": 7405
+    },
+    {
+      "path": "03_output/memos/S02.md",
+      "scope": "canonical phase findings",
+      "sha256": "78aea4e7436ef7a702cef5c1aa3b0755163056339fc5ef8381a821c0f3f28238",
+      "size_bytes": 7470
+    },
+    {
+      "path": "03_output/memos/S03.md",
+      "scope": "canonical phase findings",
+      "sha256": "efcb2f3b975dca682b5769d95f6c1400821f4ba298aca29854c9e5cf0af06b28",
+      "size_bytes": 8592
+    },
+    {
+      "path": "03_output/memos/S04.md",
+      "scope": "canonical phase findings",
+      "sha256": "a9d4a919294e253fc145420008206c1a1256e218e55d5f15193cdf899e5b1d1a",
+      "size_bytes": 9143
+    },
+    {
+      "path": "03_output/memos/S05.md",
+      "scope": "canonical phase findings",
+      "sha256": "46e630f09d66cde78f0ad8cf70bfac167d9a2914b0e8168a28c42ecb15d413c8",
+      "size_bytes": 8465
+    },
+    {
+      "path": "03_output/memos/S06.md",
+      "scope": "canonical phase findings",
+      "sha256": "a78db828e65f3d0d83588b6dbe814023734f2583044d1c1a7d082de83f1d2336",
+      "size_bytes": 8861
+    },
+    {
+      "path": "03_output/scout_packets/S01.json",
+      "scope": "canonical phase findings",
+      "sha256": "60e0c1be8a50d9abfc2a9b70ef4be9838608af2af3fbdb0a576e84748070aad4",
+      "size_bytes": 24269
+    },
+    {
+      "path": "03_output/scout_packets/S02.json",
+      "scope": "canonical phase findings",
+      "sha256": "60cde90177b4954d540a13f774f8a234785275d7382f489803548bc9b6f4199a",
+      "size_bytes": 24445
+    },
+    {
+      "path": "03_output/scout_packets/S03.json",
+      "scope": "canonical phase findings",
+      "sha256": "2df6eea5fc376cf9c607f9410c4275aed843be25b2542e513c9c2b8c0da15afc",
+      "size_bytes": 24344
+    },
+    {
+      "path": "03_output/scout_packets/S04.json",
+      "scope": "canonical phase findings",
+      "sha256": "b4fed2d3a1994eeb945a31cb8cae30fd445768bd014c818511330ea560cc4b7e",
+      "size_bytes": 24471
+    },
+    {
+      "path": "03_output/scout_packets/S05.json",
+      "scope": "canonical phase findings",
+      "sha256": "18d7fcb7ea55ee7dd34a92a0c70321d7aae52e56f89e3d68b3ade5f784f8bc49",
+      "size_bytes": 25314
+    },
+    {
+      "path": "03_output/scout_packets/S06.json",
+      "scope": "canonical phase findings",
+      "sha256": "f3097afdf57f1d723f66aecbdb1b2ab197237eb509acd3d4637fd37e9b033a60",
+      "size_bytes": 25144
+    },
+    {
+      "path": "03_output/scout_packets/index.json",
+      "scope": "canonical phase findings",
+      "sha256": "daaa78f6c9cc9ba7630ac2e45115104a0105e3073fc52349fd08b23be4087fbe",
+      "size_bytes": 2846
+    },
+    {
+      "path": "03_output/synthesis/agreements.md",
+      "scope": "canonical phase findings",
+      "sha256": "adecd8d44e8aad5f3e20166f7907004b49c10ee4b368ceffd5fda2a13873b9eb",
+      "size_bytes": 1065
+    },
+    {
+      "path": "03_output/synthesis/blocked_rejected_ideas.md",
+      "scope": "canonical phase findings",
+      "sha256": "b99e1bfe1c5c23baf1d4a8f5c512f5efe2f20c6bee7f1070c2ff8bb66df14386",
+      "size_bytes": 813
+    },
+    {
+      "path": "03_output/synthesis/bridge_deficits.md",
+      "scope": "canonical phase findings",
+      "sha256": "444a3080dd6d843270f6e8e77f6c1f27b4f5a1b9b85939ae9befa9fe48a54244",
+      "size_bytes": 1268
+    },
+    {
+      "path": "03_output/synthesis/claim_preservation_check.md",
+      "scope": "canonical phase findings",
+      "sha256": "5a923e95b7762f8854ad94c5ce6b8a917c0b7f37ab2a664b7bf353619ead81fa",
+      "size_bytes": 933
+    },
+    {
+      "path": "03_output/synthesis/conflicts.md",
+      "scope": "canonical phase findings",
+      "sha256": "ec7326d8afde099666ca39b8e0f2f294b211d8fb5274b0b60b95d064b96080ac",
+      "size_bytes": 1248
+    },
+    {
+      "path": "03_output/synthesis/dissent_matrix.md",
+      "scope": "canonical phase findings",
+      "sha256": "ee491050cc108b93d7f8f3faa6b78f56854ce51b3667abe49aee1a594941a63e",
+      "size_bytes": 1700
+    },
+    {
+      "path": "03_output/synthesis/distinct_definitions.md",
+      "scope": "canonical phase findings",
+      "sha256": "72a6e3918ff1136037dab5dba60a8faed56a3ffb31f448df651f547d4f34f33b",
+      "size_bytes": 887
+    },
+    {
+      "path": "03_output/synthesis/integration_possibility.md",
+      "scope": "canonical phase findings",
+      "sha256": "14fdf37daae13fc41dff27962e272388d2efe5a755b888402acfa8df4c4decef",
+      "size_bytes": 965
+    },
+    {
+      "path": "03_output/synthesis/memo_inventory.json",
+      "scope": "canonical phase findings",
+      "sha256": "b391d5242a13b14baaff3793134c5576567e75e346b49ec877a0308c1f6a9321",
+      "size_bytes": 2398
+    },
+    {
+      "path": "03_output/synthesis/negative_results.md",
+      "scope": "canonical phase findings",
+      "sha256": "3b51751a893b4cca4974e309bc6c2321c5337d39f6bbe2fc3a1e07eea14f4a7b",
+      "size_bytes": 1476
+    },
+    {
+      "path": "03_output/synthesis/non_collapsing_synthesis.md",
+      "scope": "canonical phase findings",
+      "sha256": "7c30483b696f5993596dd3b0653acc504dedeeeabe228db6be1fbcecfe9fe91d",
+      "size_bytes": 3433
+    },
+    {
+      "path": "03_output/synthesis/p3_input_proposal.md",
+      "scope": "canonical phase findings",
+      "sha256": "f9492a105db3081dfc112c3b1129370a2a6f00c638664d0ccf7933757002cb78",
+      "size_bytes": 829
+    },
+    {
+      "path": "03_output/synthesis/priority_comparison.md",
+      "scope": "canonical phase findings",
+      "sha256": "cc995c3f322cbb7e0b330d88185eb11be6e81dcd91ae1684eb0b0141ce723fb6",
+      "size_bytes": 1295
+    },
+    {
+      "path": "03_output/synthesis/synthesis_seal.json",
+      "scope": "canonical phase findings",
+      "sha256": "f1bbabc7d99cd34ad56d57ea71a3ee7742c99f16a7fe3e68a99b672b2f91c042",
+      "size_bytes": 5300
+    },
+    {
+      "path": "03_output/synthesis_successor/synthesis_packet_v2.json",
+      "scope": "canonical phase findings",
+      "sha256": "7b4951c6fd7b0703a354af40f4d5ff4f069831548d35782725915439edd38a09",
+      "size_bytes": 12602
+    },
+    {
+      "path": "03_output/synthesis_successor/synthesis_packet_v2.sha256",
+      "scope": "canonical phase findings",
+      "sha256": "021ee143c7fd6a08d49727017eef8688aeba07bac0ed7ebc413ee7678cb0d03b",
+      "size_bytes": 91
+    },
+    {
+      "path": "04_certificate/README.md",
+      "scope": "certificate-boundary declaration",
+      "sha256": "d6909c96f85220cd28744bfab9a7308d7a3b7d8280429eb6b9a568456a725ac5",
+      "size_bytes": 270
+    },
+    {
+      "path": "05_tests/audit_validation.json",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "5090ebd1b87a10a7fcad49dbf17bc4c24e44e7e9652cd1dcf73431603ef65831",
+      "size_bytes": 1241
+    },
+    {
+      "path": "05_tests/build_run_manifest.py",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "beef095f04258e09c5847317fe565323749af5878b318583efb3f7349a5424ff",
+      "size_bytes": 3748
+    },
+    {
+      "path": "05_tests/falsifier_replay_results.json",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "3bdebd531583b1de02acc18ed29dbf068f3bf7fcbb995858ace4adf48eeeeb8b",
+      "size_bytes": 1064
+    },
+    {
+      "path": "05_tests/premanifest_validation.json",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "d1f15b17d2ff0013cb7afeafbe3ad55f4c2ebe7de55824711ca129396d54cce1",
+      "size_bytes": 406
+    },
+    {
+      "path": "05_tests/probe_environment.sh",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "56e60413e05033d8f3be976408f4d4bdaffd4d6c118c79fdd9e9fccce1adfb86",
+      "size_bytes": 1735
+    },
+    {
+      "path": "05_tests/replay_role_prompts.py",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "063544a6fc60743dd0763096937a37591131f79170612de6835ae1225e8d6ed6",
+      "size_bytes": 3549
+    },
+    {
+      "path": "05_tests/role_prompt_replay.json",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "8258a6e9e8d79669e3f1fe6eae195fa954fc13d7b8125e9928be8d17ec2f060e",
+      "size_bytes": 2664
+    },
+    {
+      "path": "05_tests/role_prompt_replay_attempt02.json",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "9c93c2e66b29ee95e3a671061cf6f81c80b45361a05f044268047dec30584371",
+      "size_bytes": 2664
+    },
+    {
+      "path": "05_tests/scout_validation.json",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "8f8a4739b8c0a4efc99fd80adbc34baca094428d7d749d6abab149cd4cad2cd2",
+      "size_bytes": 3335
+    },
+    {
+      "path": "05_tests/synthesis_validation.json",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "30cf187599505ba5a77b6ff6a46fcc2bd7643d6f3c0aa3283568055101e8fe9a",
+      "size_bytes": 313
+    },
+    {
+      "path": "05_tests/test_p2_falsifiers.py",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "4c29a8eefa4de07258998f22184da06c0b909f734813de80b9abef0ce9855322",
+      "size_bytes": 2249
+    },
+    {
+      "path": "05_tests/validate_audits.py",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "f3967311a6fb6af6e154fa42e25285b2ec12dfb49ac53eb65424152363e0fb05",
+      "size_bytes": 6128
+    },
+    {
+      "path": "05_tests/validate_common_inputs.py",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "5e6c6d438debb5027846303dd1bd0e2a94d28c76b5a15d1082acd1f44761fa75",
+      "size_bytes": 5401
+    },
+    {
+      "path": "05_tests/validate_frozen_manifest.py",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "f29dc536bd66ec3cf00224d0c09383353122d60b916cf4d81aaf2d2b3b3bb75d",
+      "size_bytes": 2112
+    },
+    {
+      "path": "05_tests/validate_p2_premanifest.py",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "a2380c41401764c4d12e5fc952cf300e2f579f95101b60a8f65cc3b36d7912b7",
+      "size_bytes": 4156
+    },
+    {
+      "path": "05_tests/validate_scout_outputs.py",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "535bb45651161a2840b34404a92c675900d9ea316e210c8df5f2d4e3b3f81e09",
+      "size_bytes": 6496
+    },
+    {
+      "path": "05_tests/validate_synthesis.py",
+      "scope": "validators, exact diagnostic replays, and results",
+      "sha256": "5b40a5d9b567d397ae92e50814e35d8da6fdd3ca62509ed0160d793f6c70d58a",
+      "size_bytes": 5169
+    },
+    {
+      "path": "06_logs/audit/events.jsonl",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "c8d796c1b9a066d9ed1287126bb3094c33a420a7f96d11a445ccdcd7e0c5d7c8",
+      "size_bytes": 18163
+    },
+    {
+      "path": "06_logs/audit/events_attempt01.jsonl",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "93bea5a7e02b78790abd4b2375b788fd83c2323e4c32d3214811ece080966922",
+      "size_bytes": 18882
+    },
+    {
+      "path": "06_logs/audit/execution.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "1350420b6e37ebc6ed66cc6909dc99cc027dcac5c99c7666f364162264f5fa74",
+      "size_bytes": 543
+    },
+    {
+      "path": "06_logs/audit/execution_attempt01.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "1f9391c372584567ce558709f0387f1f45a580e609b8994ad3673dfc92ee0333",
+      "size_bytes": 497
+    },
+    {
+      "path": "06_logs/audit/prompt_preflight.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "829650d129cdca003bcec1b8761ce8b023494597cbab759028439045e1022c81",
+      "size_bytes": 604
+    },
+    {
+      "path": "06_logs/audit/prompt_preflight_attempt01.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "d847d0db4828878d2fafe5412de27a8d681d294ecc09a2b740bc01c6af1253a1",
+      "size_bytes": 551
+    },
+    {
+      "path": "06_logs/audit/stderr.log",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "06_logs/audit/stderr_attempt01.log",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "06_logs/commands.md",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "ccf67b869de4fe13486e4163e2987e4ac6df5055e750776b2e63b0a6ce722924",
+      "size_bytes": 4779
+    },
+    {
+      "path": "06_logs/failures.md",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "d860ad215299730e7deb08bdd585e1ad2e557d4f726198a37dd558abfc812b1f",
+      "size_bytes": 2324
+    },
+    {
+      "path": "06_logs/scouts/S01/events.jsonl",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "f5a17823398155532c10642c4388d2a9a095902167408cd66a0cdd6b09d8e277",
+      "size_bytes": 13332
+    },
+    {
+      "path": "06_logs/scouts/S01/execution.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "b76f8f81c8c997d00dfd456b59b191adec03e6e68a741de49946e54ad01598e7",
+      "size_bytes": 492
+    },
+    {
+      "path": "06_logs/scouts/S01/prompt_preflight.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "34b7dd33832e367d8d31405a0d9126eb53dc6a1debae7beb810b799e107baee9",
+      "size_bytes": 712
+    },
+    {
+      "path": "06_logs/scouts/S01/stderr.log",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "06_logs/scouts/S02/events.jsonl",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "7bad4837efcac9966ef75c54fbd91721cc90523279a96805ac7cd6a53068d1e5",
+      "size_bytes": 13797
+    },
+    {
+      "path": "06_logs/scouts/S02/execution.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "e28e981327d9f9d8e12e22b1c964f53a05151358bed9d1eb8a64e7efc372dc7c",
+      "size_bytes": 492
+    },
+    {
+      "path": "06_logs/scouts/S02/prompt_preflight.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "2dbaae4c2e0abcbe028857814bd320dcd9e892b4e0262fae08bd48b4ce184796",
+      "size_bytes": 712
+    },
+    {
+      "path": "06_logs/scouts/S02/stderr.log",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "06_logs/scouts/S03/events.jsonl",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "2add9ee3615dd581feeec483e44f04c084bd6a6d3ed3e606d8d858cc3d46ee1a",
+      "size_bytes": 14544
+    },
+    {
+      "path": "06_logs/scouts/S03/execution.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "56e79f1a23d74c0de1147955b42b5cd6ad17d2298d4c4451041155a669373448",
+      "size_bytes": 492
+    },
+    {
+      "path": "06_logs/scouts/S03/prompt_preflight.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "ea91745c1b710399dfdb8a896b3a52c1149c6634e30295b886e54c6fddb77f2b",
+      "size_bytes": 712
+    },
+    {
+      "path": "06_logs/scouts/S03/stderr.log",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "06_logs/scouts/S04/events.jsonl",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "d2787a2604783c2ed79b09bcf7f1eeef3f63c1df0a3113a9ab711a6ee96072ee",
+      "size_bytes": 15386
+    },
+    {
+      "path": "06_logs/scouts/S04/execution.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "4c940e91572bb6843d501d804105eda9f8befc863a7dd26f5d13e41f29d5c90d",
+      "size_bytes": 492
+    },
+    {
+      "path": "06_logs/scouts/S04/prompt_preflight.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "30a335e3ffefa8324be573cdb9fbdd12079b3f3c268781cc0f258e6110da422b",
+      "size_bytes": 712
+    },
+    {
+      "path": "06_logs/scouts/S04/stderr.log",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "06_logs/scouts/S05/events.jsonl",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "3eda59c46bcd487d362026e87fe34ae9165d3a33dcd55e08833f633e1dd53960",
+      "size_bytes": 15637
+    },
+    {
+      "path": "06_logs/scouts/S05/execution.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "669228eb8fbc8649f797eda282e148fd03246301066e4aec472cf412efd5f321",
+      "size_bytes": 492
+    },
+    {
+      "path": "06_logs/scouts/S05/prompt_preflight.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "618327d21032c7b2a469f18c0adcac3af0a2edf3e353b5df710d3c0a6da1dd5e",
+      "size_bytes": 712
+    },
+    {
+      "path": "06_logs/scouts/S05/stderr.log",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "06_logs/scouts/S06/events.jsonl",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "2d7de5cf023e6a663256310f7449c3f4895b95f481e5c25e88a573ad54967114",
+      "size_bytes": 15718
+    },
+    {
+      "path": "06_logs/scouts/S06/execution.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "ccca9eb00c2c1a955d52676f53abbb0ee8a5b571a49b4694d87fbe46505074f6",
+      "size_bytes": 492
+    },
+    {
+      "path": "06_logs/scouts/S06/prompt_preflight.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "403bf4faa5163d963440a8062376fe424cd22b8eb0856419a5cb12611c8fbe8b",
+      "size_bytes": 712
+    },
+    {
+      "path": "06_logs/scouts/S06/stderr.log",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "06_logs/synthesis/events.jsonl",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "0847430ac4384a117ce4996f6ba833afbc4907d3015c8fd368504f4c11c4804b",
+      "size_bytes": 19499
+    },
+    {
+      "path": "06_logs/synthesis/execution.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "ee652c6d6401ff391b4cbf8ffc0b3dedbdb6d5cfff493ce4d82f33f0c4974226",
+      "size_bytes": 477
+    },
+    {
+      "path": "06_logs/synthesis/prompt_preflight.json",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "4495f5b14e3b6d5319dcd3e899205b49814bd706cc1422844f093be876524934",
+      "size_bytes": 527
+    },
+    {
+      "path": "06_logs/synthesis/stderr.log",
+      "scope": "commands, retries, execution events, and failures",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "07_environment/environment_probe.json",
+      "scope": "environment and isolation probes",
+      "sha256": "0885bc7841ae7c14b824e47852152102ff5bff021fe5493e89f538c4d5bba612",
+      "size_bytes": 1265
+    },
+    {
+      "path": "07_environment/isolation_attestation.md",
+      "scope": "environment and isolation probes",
+      "sha256": "cc140e30a8a65c3fd879b9fb12fe6c34943ff44d4555ced17960753fc0200f10",
+      "size_bytes": 1284
+    },
+    {
+      "path": "09_handoff/handoff.json",
+      "scope": "downstream handoff and open obligations",
+      "sha256": "c5a39c7a4279c20cae06b76b3ee6e1d00bb32373a458957faf54d7bfa8d4485b",
+      "size_bytes": 21634
+    },
+    {
+      "path": "09_handoff/open_obligations.md",
+      "scope": "downstream handoff and open obligations",
+      "sha256": "6011cfdf261152ecc745b35af925771eaea307d87781ac2172f158407531cbed",
+      "size_bytes": 1622
+    },
+    {
+      "path": "09_handoff/p3_input_proposal.json",
+      "scope": "downstream handoff and open obligations",
+      "sha256": "7a418f4dfe0432c613433a042d01915f89a54ab494780952822aeee03e524752",
+      "size_bytes": 7984
+    }
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "08_manifest/manifest.json",
+      "reason": "self-excluded to avoid circular identity; bound by detached sidecar"
+    },
+    {
+      "path": "08_manifest/manifest.sha256",
+      "reason": "sidecar excluded because it binds manifest.json and is created last"
+    }
+  ],
+  "file_count": 159,
+  "finalized_at_utc": "2026-08-05T10:00:07Z",
+  "forbidden_content_attestation": {
+    "P3_started": false,
+    "integration_started": false,
+    "node_closure_claimed": false,
+    "root_solution_claimed": false
+  },
+  "gate_verdict": "P2_GATE_PASS_SEALED_AUDITED",
+  "hash_algorithm": "SHA-256",
+  "layout_directories": [
+    "00_input",
+    "01_contract",
+    "02_source",
+    "03_output",
+    "04_certificate",
+    "05_tests",
+    "06_logs",
+    "07_environment",
+    "08_manifest",
+    "09_handoff"
+  ],
+  "mathematical_claim": "no mathematical node closed; mechanism-scoped observations and refutations only",
+  "parent_manifest_sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f",
+  "parent_run_ids": [
+    "20260805T074729Z__P00__baseline__g7-handoff-repair__r02"
+  ],
+  "path_basis": "relative to canonical_run_path",
+  "phase": "P2 Multidisciplinary",
+  "root_release_gate": "FAIL",
+  "root_theorem": "open",
+  "run_id": "20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01",
+  "schema_version": "collatz-phase-run-manifest/v1",
+  "status_at_manifest_time": "VALIDATED_READY_TO_FREEZE",
+  "total_size_bytes": 866856
+}

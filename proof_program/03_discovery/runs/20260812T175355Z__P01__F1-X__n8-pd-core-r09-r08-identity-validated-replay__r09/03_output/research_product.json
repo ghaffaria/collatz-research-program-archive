@@ -1,0 +1,228 @@
+{
+  "assumptions": [
+    "Raw C terminal semantics, odd-only recurrence, A/B/d definitions, canonical source predicates, and distinguished original-minimum tag are prompt-locked.",
+    "Exact integer-return branch is conditioned on odd positive cyclic states satisfying 2^(b_r)x_(r+1)=3x_r+1 with internal x_r>x_0; prompt candidates are not assumed integral or returning.",
+    "The freshly validator-accepted r07 package is the sole mathematical predecessor; r01-r07 claims remain fixed at their exact statuses and scopes.",
+    "Historical r08 bytes are read only as failed technical provenance and contribute no mathematical premise, candidate, result, or wording to this replay.",
+    "All r09 derivations and computations are author-side observations, candidate lemmas, obstructions, or REF decisions pending any independent review."
+  ],
+  "bridge_deficits": [
+    "Exact local cancellation provenance explains odd-prime creation but does not force repeated primes, two cross-position incidences, a conserved quantity, or an unavoidable cut for every arbitrary-period exact card.",
+    "Cutting cyclic time at tag_0 or choosing a spanning forest guarantees acyclicity syntactically; no contradiction follows when the omitted wrap/dependency edge is restored.",
+    "Integer-prime essentiality is absent for dependency shapes that persist after denominator clearing of rational (1,2,2).",
+    "No deletion-sensitive pair of nonlocal incidences was derived; selected incidences are reconstructible, replaceable, or absent in short/sparse branches.",
+    "No event deletion, graph pruning, common-prime quotient, or internal event ranking decodes a strictly smaller valid Collatz target card while preserving recurrence, integrality, positivity, original-minimum semantics, primitive/proper-power typing, C2, and unbounded p."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R09-01-EXACT-LOCAL-CANCELLATION-PROVENANCE: for nonzero s=3q_r+c_r and odd ell, h=min(v_ell(3q_r),v_ell(c_r)), U=3q_r/ell^h, V=c_r/ell^h, kappa=v_ell(U+V), and v_ell(q_(r+1))=h+kappa because ell does not divide 2^(b_r); if the two input valuations differ then kappa=0. Candidate-complete author-side local algebra only.",
+    "LEM-C-UFR-R09-02-TAG-CUT-CHRONOLOGICAL-ACYCLICITY: after cutting cyclic positions at tag_0 and retaining only dependencies with strictly increasing cut index, the resulting finite graph is acyclic. Candidate-complete author-side graph fact; it is acyclic by construction, not an unavoidable dependency-cut theorem.",
+    "LEM-C-UFR-R09-03-RATIONAL-DENOMINATOR-CLEARING-NONSPECIFICITY: the rational (1,2,2) return clears to the three integer gap equations (0,28,14),(14,-18,6),(6,-18,0), so dependency shapes derived only from affine equality, signed valuations, and unit-residue cancellation survive without target integrality. Candidate-complete author-side anti-generalization.",
+    "BR-UFR-R09-04-CANCELLATION-FOREST-TO-UNIFORM-REJECTION remains open: exact object correctness AND a deletion-sensitive global acyclicity/unavoidable-cut lemma with two essential nonlocal incidences AND a target-preserving well-founded lift would imply the target node, but no r09 representation supplies the latter two premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R08-DISTINGUISHED-PRIME-CANCELLATION-DEPENDENCY-FOREST": "author-side REF for five exact r09 representations; hypothesis class not universally refuted",
+    "LEM-C-UFR-R09-01/02/03": "candidate-complete author-side at exact narrow scopes; no target closure",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches": "open",
+    "OBL-UFR-R08-01": "open advantageous version; only exact local/lossless correctness obtained",
+    "OBL-UFR-R08-02": "open universally; author-side REF for CDF-R09-A/B/C/D/E",
+    "OBL-UFR-R08-03": "open universally; author-side REF for CDF-R09-A/B/C/D/E"
+  },
+  "excluded_scope": [
+    "Any use of the failed historical r08 mathematical output as evidence, import, copy, promotion source, or conclusion.",
+    "Any period cap, fixed prime set/modulus/window, bounded correction, target/future-return/full-core/minimum oracle, unpinned theorem, solver/Lean status, certificate, or independent verdict.",
+    "P2/P3 integration, compilation, verification, independent audit execution, readiness, formalization, external review, global state/registry mutation, and root release.",
+    "Promotion of rational words, symbolic prefixes, the bounded 47 diagnostic, package validation, hashes, exact experiments, or author judgment to a universal target conclusion."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-INTEGER-PRIME-DELETION",
+      "predicate": "For b=(1,2,2), d=5, x=(23/5,37/5,29/5), q=(0,14/5,6/5,0). Clearing denominator gives exact integer gap equations (Q,C,Qnext)=(0,28,14),(14,-18,6),(6,-18,0), preserving local and nonlocal residue-dependency shapes. Thus merely requiring integer q/c or declaring the rational domain unavailable does not make integer-prime data essential. CDF-B/C fail this deletion; this is an anti-generalization, not a target counterexample.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-ORIGINAL-MINIMUM-TAG-DELETION",
+      "predicate": "Rotations of b=(1,1,3) have rooted q lists (0,12/5,6,0), (0,18/5,-12/5,0), and (0,-6,-18/5,0). Tag_0 is necessary to state rooted positivity, but chronological cuts, residue compatibility, repeated-prime relations, and spanning-forest acyclicity can be rerooted. CDF-A/C/D therefore use the tag as orientation or an imported minimum fact rather than an essential global mechanism.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-LOCALITY-AND-SPARSE-ODD-PRIMES",
+      "predicate": "For m=16k+11, q=(0,8k+6,2k+2) and c=(16k+12,-16k-10) through the two-step prefix. At k=0 q_2=2, so no odd-prime lineage or repeated-prime parent is forced. The family shows that local cancellation/event data can be sparse and cannot force two nonlocal incidences; it is a prefix obstruction, not a return witness.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-CANCELLATION-CREATION-DIAGNOSTIC",
+      "predicate": "The exact 34-step prefix from 47 contains many positive odd-prime cancellation events, including fresh created primes 5,19,37,11,7,31,29,199,17,59,43,131,397,167,101,53,193,139. This defeats bounded-prime and repeated-prime pigeonhole mechanisms: abundance does not imply recurrence or a forced cut. The prefix supplies exact falsification data only and is not a full core or universal certificate.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-NO-FIXED-DEPENDENCY-ALPHABET",
+      "predicate": "For m=2^N-1 the first N-1 odd-only valuations are one, so event/state size and potential fresh-prime lineage are unbounded. Fixed windows, fixed prime alphabets, fixed moduli, bounded corrections, or globally bounded dependency depth cannot support arbitrary finite unbounded p. All five cards remain p-dependent but none derives a uniform two-incidence cut or target rank.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-LOSSY-DECODER",
+      "predicate": "Starts 7 and 23 share initial valuations (1,1) and then diverge (next valuations 2 and 5). Any dependency object based only on initial valuation/cancellation type, support, or bounded residue context collides incompatible lifts. Exact residual units and states repair decoding only by approaching the lossless-source dilemma.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TYPED-TERMINAL-PROPER-POWER-ALL-ONES-C2",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones words, rotations, q_0=q_p=0, zero sums, and C2 empty/nonempty branches require separate types. Short/terminal/proper-power cases may lack two distinct nonlocal event positions. Adding null/boundary edges makes the global predicate formal rather than necessary and does not decode a new valid target card.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FIVE-DELETION-SUITE",
+      "predicate": "DELETE-CANCELLATION leaves CDF-A/D priority/time structures or the full q source; DELETE-INTEGER survives denominator clearing for CDF-B/C; DELETE-TAG reroots A/B/C and imports minimum into D; DELETE-I1 and DELETE-I2 separately leave every local event and are replaceable/arbitrary in A/C/D/E. No card demonstrates all five essentiality predicates, a genuine global cut, and target-preserving lift.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only five exact r09 dependency-forest mechanisms; it does not refute all cancellation-provenance objects, the r08 hypothesis class, or the target node.",
+    "The exact local provenance identity, imposed-time acyclicity, and rational clearing identity are candidate-complete author-side narrow claims, not a global cut theorem.",
+    "The 16k+11 family and (34,47) are prefix/local obstructions rather than full-core counterexamples; rational words are anti-generalizations rather than integer witnesses.",
+    "No finite machine-ready obligation with a separate uniform reduction theorem was produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, Lean/solver behavior, or author judgment is independent verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R08-01 remains open for a finite p-dependent object that is total, exactly decoded, and strictly advantageous rather than a local ledger or lossless source relabeling.",
+    "OBL-UFR-R08-02 remains open: derive a tag-essential global predicate with at least two separately essential nonlocal incidences forced on every in-scope exact card.",
+    "OBL-UFR-R08-03 remains open: decode the predicate output as a strictly smaller valid target card under an explicit well-founded measure or a fully typed terminal exception.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, and every downstream node remain open.",
+    "HYP-UFR-R10-PRIME-CANCELLATION-CUT-CAPACITY-DEFICIT is a proposed sibling only: test an inequality on event-cut capacities before orienting a forest, and require integer/tag essentiality plus a proper target lift."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R08-01-CANCELLATION-PROVENANCE-OBJECT-CORRECTNESS",
+          "OBL-UFR-R08-02-TAG-ROOTED-ACYCLICITY-OR-UNAVOIDABLE-DEPENDENCY-CUT",
+          "OBL-UFR-R08-03-TARGET-PRESERVING-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both branch exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r07 mathematical handoff",
+        "status": "imported fixed at exact scope; validator identity replay only"
+      },
+      {
+        "id": "Historical r08 package",
+        "status": "invalid technical provenance; no mathematical import"
+      },
+      {
+        "id": "LEM-C-UFR-R09-01/02/03",
+        "status": "candidate-complete author-side narrow local/graph/anti-generalization claims"
+      },
+      {
+        "id": "OBL-UFR-R08-01-CANCELLATION-PROVENANCE-OBJECT-CORRECTNESS",
+        "status": "open advantageous version; lossless/local constructions only"
+      },
+      {
+        "id": "OBL-UFR-R08-02-TAG-ROOTED-ACYCLICITY-OR-UNAVOIDABLE-DEPENDENCY-CUT",
+        "status": "open universally; author-side REF for five r09 definitions"
+      },
+      {
+        "id": "OBL-UFR-R08-03-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+        "status": "open universally; author-side REF for five r09 definitions"
+      },
+      {
+        "id": "BR-UFR-R09-04-CANCELLATION-FOREST-TO-UNIFORM-REJECTION",
+        "status": "candidate AND bridge only; three premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "Source: every actual exact integer return with all x,q,c,b, signs, typed zeros, local equations, positions, tag_0, and for each odd prime ell the exact (a,g,h,U,V,kappa) event data. Codomain: Q/C/event/prime tokens and lineage arrows from an output ell-token at r to the next cyclic position where ell occurs in an input term; two designated wrap-separated arrows I1,I2 are required. The decoder is finite and total only when all residual units and source values are retained. Cutting cyclic time at tag_0 makes the forward-position subgraph acyclic by definition, but restoring a deleted wrap arrow can create a directed cycle without contradicting the affine return. DELETE-TAG merely moves the cut; DELETE-I1 or DELETE-I2 need not alter any local event, decoder, or candidate cut. The 47 prefix exhibits many events but is not a return; no law forces two nonlocal arrows on every exact card, especially short/sparse branches. First failures: NONLOCAL_INCIDENCE_UNAVOIDABILITY_OPEN, ACYCLICITY_BY_IMPOSED_TIME_CUT, TAG_DECORATIVE, NO_TARGET_LIFT. Object semantics DEF-C/partial LEM-C; global and connection routes author-side REF; non-TCB.",
+      "id": "CDF-R09-A-CHRONOLOGICAL-PRIME-TOKEN-LINEAGE-DAG",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source typing is unchanged. Each positive-kappa event is parented by the previous event with the same odd prime and compatible signed normalized residues; unmatched events attach to a typed boundary. A root-to-boundary bottleneck is proposed from repeated primes at distinct positions, with I1 and I2 chosen from two repeated-prime chains. Exact signed provenance determines the finite relation, but no local affine law forces any prime to repeat twice, any two distinct chains, or a boundary bottleneck. In the 47 prefix many kappa-created primes (19,37,31,29,199,397,193,139) first appear at distinct positions; unbounded p does not bound the prime alphabet, so pigeonhole is unavailable. Rational denominator clearing preserves the same dependency shape. Deleting the tag changes only chosen roots; deleting one designated chain leaves the other and all source equations. First failures: REPEATED_PRIME_PREMISE_UNFORCED, TWO_NONLOCAL_INCIDENCES_UNFORCED, INTEGER_PRIME_DELETION_NOT_ESSENTIAL, NO_TARGET_CONNECTION. DEF-C/REF; non-TCB.",
+      "id": "CDF-R09-B-REPEATED-PRIME-PROVENANCE-ARBORESCENCE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For every nonzero local sum and odd ell, retain h,U,V,kappa and a signed residue class of (U,V) modulo ell^(kappa+1); hyperedges connect distinct positions whose normalized cancellation residues are compatible, with two named cross-position hyperedges I1,I2. This strictly enriches static incidence and locally explains positive kappa. Yet compatibility is an equality among already retained local units, not a conservation law; the hypergraph can contain cycles compatible with exact recurrence, and choosing a spanning hyperforest discards edges algorithmically rather than deriving a contradiction. Clearing denominator five for rational (1,2,2) yields integer Q/C equations (0,28,14), (14,-18,6), (6,-18,0), so unit-residue event structure survives deletion of target integrality. DELETE-I1/I2 only changes a chosen spanning forest, and DELETE-TAG does not alter compatibility. First failures: GLOBAL_PREDICATE_REDUCES_TO_LOCAL_RESIDUES, RATIONAL_CLEARING_SURVIVES, NONLOCAL_EDGES_DECORATIVE, NO_WELL_FOUNDED_LIFT. Exact local provenance LEM-C; global route REF; non-TCB.",
+      "id": "CDF-R09-C-SIGNED-UNIT-RESIDUE-COMPATIBILITY-HYPERFOREST",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Use the lossless event source and rank vertices lexicographically by (|q_r|, -kappa, cyclic distance from tag_0, prime); connect each event to a lower-ranked compatible event, seeking a tag-rooted forest and two essential descent incidences. The codomain order is finite per card, so selected edges are acyclic. But an event need not have a compatible lower-ranked target; adding a boundary sink makes totality tautological. The rank is an order on event records inside one assumed return, not a well-founded measure on valid target cards. Rotations of (1,1,3) change q signs/positivity while the unrooted residue object persists; tag_0 merely supplies the already assumed original-minimum orientation. Deleting either chosen incidence can be repaired by another priority edge, while deleting all cancellation provenance still leaves |q|. First failures: FOREST_ACYCLIC_BY_CONSTRUCTION, PARENT_EXISTENCE_UNFORCED, CANCELLATION_DELETION_SURVIVES, TARGET_MEASURE_TYPE_MISMATCH. DEF-C/REF; non-TCB.",
+      "id": "CDF-R09-D-TAGGED-MINIMUM-GAP-PRIORITY-FOREST",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Retain every source integer, local equation, prime factorization, signed unit residue, zero/terminal type, cyclic position, tag_0, and event dependency; add two nonlocal records pointing from chosen cancellation events to later positions. Proposed reduction deletes the interval between a repeated dependency pair and decodes the remaining graph as a smaller card under (p,x_0,sum|q_r|). The object is correct only because it is a lossless relabeling. The two pointers are reconstructible from source data and individually deletable. Pruning does not preserve closure, 2^(b_r)y_(r+1)=3y_r+1, integrality, positivity, original-minimum scope, or primitive/proper-power typing; repairing closure requires solving the target problem or consulting a return oracle. First failures: STRICT_THEOREM_ADVANTAGE_FALSE, BOTH_NONLOCAL_INCIDENCES_DECORATIVE, PRUNED_CARD_TRANSITION_UNSOUND, TARGET_ORACLE_REQUIRED. Decoder LEM-C; extractor and connection REF; non-TCB.",
+      "id": "CDF-R09-E-LOSSLESS-EVENT-DAG-PRUNED-TARGET-EXTRACTOR",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary NO_GO_MATHEMATICAL to collatzproof for classification. Preserve r01-r09 and route a versioned sibling that changes the mechanism: HYP-UFR-R10-PRIME-CANCELLATION-CUT-CAPACITY-DEFICIT, testing an exact capacity/deficiency inequality on cancellation-event cuts before any forest orientation, with separate integer-essentiality and target-lift obligations. Do not pause and do not route to compiler.",
+    "valid": true
+  }
+}

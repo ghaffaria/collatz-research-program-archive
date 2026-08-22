@@ -1,0 +1,3 @@
+## Calibrated conclusion
+
+The cycle yields no survivor. Its substantive information is obstruction localization: fixed-depth modular mechanisms fail on `2^N-1`; inverse counting lacks pointwise force; binary-subsequence monotonicity fails exactly; and the first explicit unbounded rank candidate handles long odd runs but suffers an exact renewal jump on `27->31`. The last observation identifies a narrower possible return question—cumulative renewal-debt control—but no candidate inequality is presently available. Consequently no candidate lemma or bridge is forwarded, and all inherited universal nodes retain their open state.

@@ -1,0 +1,119 @@
+{
+  "N8": "open",
+  "added_node_ids": [
+    "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+    "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+    "LEM-PD-CORE-R01-03-INITIAL-ONE-RUN-CONGRUENCE",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+  ],
+  "aperiodic_branch": "open",
+  "canonical_core_emptiness": "open",
+  "checked_at_utc": "2026-08-07T04:16:21Z",
+  "credential_scan": "PASS_NO_CREDENTIAL_FIELDS_OR_TOKEN_PATTERNS",
+  "directories_0555": true,
+  "expected_final_file_set": [
+    "00_input/input_identity_replay.json",
+    "01_contract/readiness_contract.md",
+    "03_output/decisive_open_cut.json",
+    "03_output/node_ledger.json",
+    "03_output/readiness_report.md",
+    "03_output/readiness_snapshot.json",
+    "05_tests/validation.json",
+    "06_logs/commands.md",
+    "07_environment/environment.json",
+    "08_manifest/manifest.json",
+    "08_manifest/manifest.sha256",
+    "09_handoff/handoff.json",
+    "09_handoff/postfreeze_replay.json"
+  ],
+  "expected_final_regular_file_count": 13,
+  "external_root_release_gate_reached": false,
+  "files_0444": true,
+  "final_total_size_bytes": 264846,
+  "fixed_boundary_replayed": true,
+  "fresh_prior_edge_prefix_canonical_sha256": "c437354fa640b302f6546a45666fc29500e44bca42a220d055b3da5cf227248f",
+  "fresh_prior_prefix_canonical_sha256": "ca916d70782b472b97034ee06ebf7c07f843f11fafa36cfe05513d6d953d6163",
+  "global_state_and_registries_unchanged": true,
+  "manifest_entries_replayed": [
+    {
+      "path": "00_input/input_identity_replay.json",
+      "status": "PASS"
+    },
+    {
+      "path": "01_contract/readiness_contract.md",
+      "status": "PASS"
+    },
+    {
+      "path": "03_output/decisive_open_cut.json",
+      "status": "PASS"
+    },
+    {
+      "path": "03_output/node_ledger.json",
+      "status": "PASS"
+    },
+    {
+      "path": "03_output/readiness_report.md",
+      "status": "PASS"
+    },
+    {
+      "path": "03_output/readiness_snapshot.json",
+      "status": "PASS"
+    },
+    {
+      "path": "05_tests/validation.json",
+      "status": "PASS"
+    },
+    {
+      "path": "06_logs/commands.md",
+      "status": "PASS"
+    },
+    {
+      "path": "07_environment/environment.json",
+      "status": "PASS"
+    },
+    {
+      "path": "09_handoff/handoff.json",
+      "status": "PASS"
+    }
+  ],
+  "manifest_entry_count": 10,
+  "manifest_sha256": "788afdb7fa9b95c05cbacdfc8edc5f5ce971f3393a4d45db3714526edefc72a0",
+  "manifest_sidecar_sha256": "e94e58f0ee92eb55388948032cdeca6cf6a107a2e76d52e02cf6c8c6e07a4ecc",
+  "mathematical_nonclaim": "This replay proves package identity, containment, and declared-state consistency only; it does not prove the open cut or any Collatz theorem.",
+  "maximum_canonical_run_bytes": 67108864,
+  "new_edge_count": 1,
+  "no_hardlinks": true,
+  "no_path_escapes": true,
+  "no_symlinks": true,
+  "no_undeclared_files": true,
+  "node_count": 54,
+  "opaque_binary_count": 0,
+  "package_outcome": "READINESS_OPEN_CUT_PD_CORE_R01_UNIFORM_FAMILY_REJECTION",
+  "periodic_branch": "open",
+  "prior_11_edges_preserved_exact": true,
+  "prior_50_nodes_preserved_exact": true,
+  "prior_edges_canonical_sha256": "c437354fa640b302f6546a45666fc29500e44bca42a220d055b3da5cf227248f",
+  "prior_nodes_canonical_sha256": "ca916d70782b472b97034ee06ebf7c07f843f11fafa36cfe05513d6d953d6163",
+  "proof_candidate": "none",
+  "result": "PASS",
+  "root": "open",
+  "root_release_gate": "FAIL",
+  "run_id": "20260807T041620Z__P08__F1-X__n8-pd-core-r01-envelope-audit-readiness__r01",
+  "schema_version": "collatz-p8-pd-core-r01-envelope-postfreeze-replay/v1",
+  "sidecar_binds_manifest": true,
+  "task_id": "t_02c13756",
+  "transition_request": {
+    "contract_validation": "PASS",
+    "next_assignee": "collatzproof",
+    "next_skill": [
+      "collatz-autonomous-proof-loop"
+    ],
+    "path": "00_governance/automation/runtime/requests/p8-f1x-n8-pd-core-r01-uniform-family-open-cut-t_02c13756.json",
+    "readback": "PASS",
+    "request_count_for_task": 1,
+    "schema_validation": "PASS_EXACT_FROZEN_SCHEMA_V1_PREDICATE_REPLAY",
+    "sha256": "966d3cf0140b01f23b3f47dd4c3805973db0504a414dcd6bd8d9a168eeaa8ce2"
+  },
+  "uniform_family_rejection": "open",
+  "unique_node_count": 54
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "collatz-obstruction-pointer/v1",
+  "pointer_id": "OBS-P1-F1X-N8-R01",
+  "status": "active-obstruction-set-with-one-unaudited-symbolic-survivor",
+  "scope": "P1 F1-X N8 subcritical-unbounded-image triage r01. The eight hostile entries reject the listed varying-start, ambient-image, terminal-scope, rate, all-j-loss, lift-collapse, circular carry, and hidden-target mechanisms. They do not refute the periodic/aperiodic split, either open branch obligation, N8, or any target-reaching theorem.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260806T212732Z__P01__F1-X__n8-subcritical-unbounded-image-triage__r01/03_output/obstruction_ledger.json",
+    "size_bytes": 2136,
+    "sha256": "b7b4c7c0591c6e2e437d650f5f056732e189bedefa2186136cf4f59567fbf7b6"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260806T212732Z__P01__F1-X__n8-subcritical-unbounded-image-triage__r01/08_manifest/manifest.json",
+    "sha256": "1d5e316a4ad96338e811f696bf02a04ae35ef105411c11bc5251338ff8dee95e"
+  },
+  "entry_ids": [
+    "FIXED-VS-VARYING",
+    "POSITIVE-IMAGE",
+    "TERMINAL-SCOPE",
+    "UNBOUNDED-NOT-RATE",
+    "ALL-J-INEQUALITY",
+    "LIFT-COMPLETENESS",
+    "NON-CIRCULARITY-AND-ROUNDTRIP",
+    "TARGET-BOUNDARY"
+  ],
+  "survivor_id": "R01-PERIODIC-APERIODIC-TAIL-SPLIT",
+  "survivor_status": "HYP/LEM-C discovery-only; independent symbolic audit absent",
+  "open_branch_obligations": [
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE"
+  ],
+  "decisive_open_cut": "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+  "root_state": {
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open"
+  },
+  "recorded_at_utc": "2026-08-06T21:57:38Z"
+}

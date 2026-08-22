@@ -1,0 +1,274 @@
+{
+  "claims": [
+    {
+      "adversarial_tests": [
+        "TERMINAL-CORE",
+        "RATIONAL-ROTATIONS",
+        "NEGATIVE-DENOMINATOR",
+        "PROPER-POWER-PRIMITIVITY",
+        "PROJECTION-NONDECODER"
+      ],
+      "assumptions": [
+        "all six full core predicates",
+        "fixed imported arithmetic reconstruction/product identity",
+        "fixed imported primitive distinctness and unique minimum"
+      ],
+      "claimed_implication_to_collatz": "none; necessary condition for an already assumed canonical core",
+      "dependencies": [
+        "integer minimal exponent a_p",
+        "d>0",
+        "sorted distinct positive odd states",
+        "monotonicity of 1+1/(3x)",
+        "positive product order"
+      ],
+      "domain": "full canonical-core words only; arbitrary finite unbounded p>=2; exact positive integers and rationals",
+      "evidence_type": "independent symbolic exact-rational derivation; bounded arithmetic is falsification only",
+      "exact_statement_audited": "Every full positive primitive minimum-normalized canonical core at arbitrary finite unbounded p>=2 satisfies rho_p <= 2^A/3^p = product_i(1+1/(3m_i)) <= E_p(m).",
+      "first_exact_failed_predicate": null,
+      "id": "C1/LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+      "map": "exact odd-only valuations induced by the fixed raw map; state 1 terminal and excluded",
+      "quantifiers": "for every core, every state index i<p, and every sorted rank 0<=r<p",
+      "severity": null,
+      "source": {
+        "authoritative_quote": "rho_p <= 2^A/3^p = product_i(1+1/(3m_i)) <= product_r(1+1/(3(m+2r))) = E_p(m).",
+        "location": "research_product.md lines 70-104 and 106-122",
+        "path": "03_discovery/runs/20260807T023055Z__P01__F1-X__n8-pd-r01-canonical-core-empty-triage__r01/03_output/research_product.md",
+        "sha256": "5dc7803b3d79eaa47ee3b85392aecd708a8400f4d10fa7a9fde676dbc414f28b"
+      },
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "Valid rational necessary envelope for every full core at the exact imported cycle scope.",
+      "symbolic_derivation": "d>0 makes A an admissible exponent, so a_p<=A. Imported product identity gives equality. Primitive distinct odd states sort with s_r>=m+2r; the positive factor decreases, so termwise comparison and multiplication give the envelope.",
+      "translation_losses_and_lift_data": [
+        "none in the augmented full-core object",
+        "sorting loses order only in the optional necessary projection",
+        "no projection decoder and no existence claim"
+      ]
+    },
+    {
+      "adversarial_tests": [
+        "EMPTY-MP-SET",
+        "UNBOUNDED-P",
+        "ENVELOPE-TAIL",
+        "P-EQUALS-ONE",
+        "TARGET-BOUNDARY"
+      ],
+      "assumptions": [
+        "C1",
+        "fixed p",
+        "positive odd minimum",
+        "imported b_0=1 at the minimum"
+      ],
+      "claimed_implication_to_collatz": "none; finite candidates per fixed p only",
+      "dependencies": [
+        "finite product monotonicity and limit",
+        "1<rho_p<2",
+        "well-ordering of finite nonempty integer sets",
+        "exact rational comparison",
+        "first exact transition"
+      ],
+      "domain": "one separately fixed arbitrary finite p>=2; odd candidate minima m>=3",
+      "evidence_type": "independent symbolic analysis with exact-rational bounded regression",
+      "exact_statement_audited": "For each separately fixed p>=2, E_p strictly decreases to 1 on odd m>=3 and rho_p>1; if S_p is empty the period is excluded, otherwise M_p=max S_p exists and is exactly computable, and every core minimum obeys 3<=m<=M_p and m=3 mod 4.",
+      "first_exact_failed_predicate": null,
+      "id": "C2/LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+      "map": "same exact odd-only core dynamics",
+      "quantifiers": "for every fixed p, case split on S_p; for every core at that p",
+      "severity": null,
+      "source": {
+        "authoritative_quote": "M_p exists when the set is nonempty; otherwise that period is excluded by the envelope alone... Every fixed p therefore has only finitely many candidate minima.",
+        "location": "research_product.md lines 94-104 and 112-122",
+        "path": "03_discovery/runs/20260807T023055Z__P01__F1-X__n8-pd-r01-canonical-core-empty-triage__r01/03_output/research_product.md",
+        "sha256": "5dc7803b3d79eaa47ee3b85392aecd708a8400f4d10fa7a9fde676dbc414f28b"
+      },
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "Valid exactly computable finite minimum bound for each fixed p, including an empty-set exclusion branch.",
+      "symbolic_derivation": "Each positive factor strictly decreases and tends to 1, so E_p does likewise. rho_p>1. Empty S_p contradicts C1; nonempty S_p is finite and has max M_p. Exact scanning terminates by the limit. b_0=1 and odd m_1 imply m=3 mod 4.",
+      "translation_losses_and_lift_data": [
+        "per-fixed-p reduction only",
+        "no period bound",
+        "no finite union across all p",
+        "M_p is not formed in the empty branch"
+      ]
+    },
+    {
+      "adversarial_tests": [
+        "2^N-1 for 2<=N<=128",
+        "starts 7 and 23",
+        "PREFIX-RECORD-AUTOMATIC"
+      ],
+      "assumptions": [
+        "first ell exact valuations are one",
+        "each represented m_j is odd"
+      ],
+      "claimed_implication_to_collatz": "none; auxiliary per-period pruning only",
+      "dependencies": [
+        "induction on j",
+        "oddness of 3^ell",
+        "oddness of m_ell"
+      ],
+      "domain": "exact positive odd core trajectory; ell>=0 within one finite word",
+      "evidence_type": "independent symbolic recurrence proof with bounded falsification",
+      "exact_statement_audited": "If b_0=...=b_(ell-1)=1, then m=-1 mod 2^(ell+1).",
+      "first_exact_failed_predicate": null,
+      "id": "C3/LEM-PD-CORE-R01-03-INITIAL-ONE-RUN-CONGRUENCE",
+      "map": "m_(j+1)=(3m_j+1)/2 along the stated prefix",
+      "quantifiers": "for every ell and every core whose first ell valuations equal one",
+      "severity": null,
+      "source": {
+        "authoritative_quote": "if the first ell valuations equal one then m=-1 mod 2^(ell+1); this may prune each finite start set.",
+        "location": "research_product.md lines 106-122 and 151-160",
+        "path": "03_discovery/runs/20260807T023055Z__P01__F1-X__n8-pd-r01-canonical-core-empty-triage__r01/03_output/research_product.md",
+        "sha256": "5dc7803b3d79eaa47ee3b85392aecd708a8400f4d10fa7a9fde676dbc414f28b"
+      },
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "Valid initial-run congruence only.",
+      "symbolic_derivation": "Induction gives m_j+1=3^j(m+1)/2^j. Since m_ell+1 is even, 2^(ell+1) divides 3^ell(m+1); the odd factor 3^ell may be cancelled modulo powers of two.",
+      "translation_losses_and_lift_data": [
+        "no bound on ell",
+        "no prediction after the initial run",
+        "no descent or well-founded order"
+      ]
+    },
+    {
+      "adversarial_tests": [
+        "EMPTY-MP-SET",
+        "UNBOUNDED-P",
+        "PROJECTION-NONDECODER",
+        "TARGET-BOUNDARY"
+      ],
+      "assumptions": [
+        "C1 AUDIT_PASS",
+        "C2 AUDIT_PASS",
+        "uniform-family rejection OPEN"
+      ],
+      "claimed_implication_to_collatz": "none; canonical-core emptiness and every downstream node remain open",
+      "dependencies": [
+        "lossless full-core augmentation",
+        "determinism",
+        "full candidate predicate coverage",
+        "AND semantics"
+      ],
+      "domain": "all arbitrary finite unbounded p>=2 and all full core words/candidate minima",
+      "evidence_type": "independent implication and quantifier audit",
+      "exact_statement_audited": "C1 AND C2 AND OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION [open] imply OBL-PD-R01-CANONICAL-CORE-EMPTY [open], with C2's empty/nonempty branch semantics.",
+      "first_exact_failed_predicate": null,
+      "id": "EDGE/PD-CORE-R01-UNIFORM-REJECTION-TO-CANONICAL-EMPTY",
+      "map": "exact deterministic odd-only valuation word from m; terminal arrival is failure of full-core predicates",
+      "quantifiers": "for every p: empty S_p is excluded directly; otherwise every odd m=3 mod 4 with m<=M_p is covered by the open uniform premise",
+      "severity": null,
+      "source": {
+        "authoritative_quote": "For every p>=2, every odd m=3 mod 4 with m<=M_p fails... Together with LEM-R01-01/02 this would imply core emptiness. It remains open.",
+        "location": "research_product.md lines 116-122 and 184-198",
+        "path": "03_discovery/runs/20260807T023055Z__P01__F1-X__n8-pd-r01-canonical-core-empty-triage__r01/03_output/research_product.md",
+        "sha256": "5dc7803b3d79eaa47ee3b85392aecd708a8400f4d10fa7a9fde676dbc414f28b"
+      },
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "Valid conditional AND edge only; the decisive open uniform premise and conclusion remain open.",
+      "symbolic_derivation": "A core forces nonempty S_p, m<=M_p, and m=3 mod 4. Its deterministic word is the assumed core word, contradicting the open rejection premise. Empty S_p periods are already excluded by C1 and do not require M_p.",
+      "translation_losses_and_lift_data": [
+        "none within the lossless augmentation",
+        "open premise remains universal over all p",
+        "no p<=200 substitution",
+        "no downstream promotion"
+      ]
+    }
+  ],
+  "dag": {
+    "edges": [
+      {
+        "empty_set_semantics": "empty S_p excludes p via C1/C2; M_p used only for nonempty S_p",
+        "from": [
+          "LEM-PD-CORE-R01-01",
+          "LEM-PD-CORE-R01-02",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "status": "AUDIT_PASS as conditional AND implication; uniform premise and conclusion open",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "BL-PD-R01-01",
+          "BL-PD-R01-02",
+          "BL-PD-R01-03",
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+        ],
+        "status": "imported conditional edge only; emptiness open",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "A2/BL-N8-R01-02",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "status": "imported conditional edge; both exclusions open",
+        "to": "N8-SUBCRITICAL-UNBOUNDED-IMAGE"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "BL-PD-R01-01..04",
+        "status": "imported fixed AUDIT_PASS at exact local scope"
+      },
+      {
+        "id": "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+        "status": "AUDIT_PASS; valid local necessary envelope"
+      },
+      {
+        "id": "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+        "status": "AUDIT_PASS; valid per-fixed-p finite reduction"
+      },
+      {
+        "id": "LEM-PD-CORE-R01-03-INITIAL-ONE-RUN-CONGRUENCE",
+        "status": "AUDIT_PASS; auxiliary only"
+      },
+      {
+        "id": "CERT-C-PD-CORE-R01-P200-START-SCAN",
+        "status": "bounded author-side; outside certification"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open sibling"
+      },
+      {
+        "id": "N8/N4/N1/N2/N3/F1-X/F1/F0/R",
+        "status": "open downstream"
+      }
+    ]
+  },
+  "fixed_open_nodes": [
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N8",
+    "N4",
+    "N1",
+    "N2",
+    "N3",
+    "F1-X",
+    "F1",
+    "F0",
+    "R"
+  ],
+  "map_lock": {
+    "odd_only": "m_(i+1)=(3m_i+1)/2^v2(3m_i+1) on imported nonterminal odd cycle states",
+    "raw": "C(n)=n/2 if even; C(n)=3n+1 if odd",
+    "terminal": "state 1 is terminal and excluded from every canonical core"
+  },
+  "package_outcome": "AUDIT_PASS_NARROW_PD_CORE_R01_ENVELOPE_LEMMAS",
+  "run_id": "20260807T031557Z__P07__F1-X__n8-pd-core-r01-envelope-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-pd-core-r01-envelope-claim-ledger/v1"
+}

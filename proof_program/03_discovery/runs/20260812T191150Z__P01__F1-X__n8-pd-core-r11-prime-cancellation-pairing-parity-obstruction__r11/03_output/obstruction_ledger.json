@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "detail": "Every finite involution with two-cycle-invariant Z/2 weights has total parity equal to its fixed-point weight sum. Pairing does not create an independent odd source term.",
+      "id": "OBSX-R11-FIXED-POINT-PARITY-REDUCTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "ell^j | U+V is an exact within-addition relation; it does not pair cancellation digits at distinct positions or force two nonlocal incidences.",
+      "id": "OBSX-R11-LOCAL-COMPLEMENT-NOT-NONLOCAL-PAIR",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Neutral boundary weights break pair cancellation against nonneutral source digits; copied weights change the shared functional to trivial doubled evenness.",
+      "id": "OBSX-R11-BOUNDARY-AUGMENTATION-DILEMMA",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 47 prefix has 15 primes occurring at one fresh event, forcing fixed/boundary handling without implying contradiction.",
+      "id": "OBSX-R11-FRESH-PRIME-SINGLETONS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rational (1,2,2) and (1,1,3) rotations change exact cancellation-digit cardinality while preserving denominator-cleared local shapes.",
+      "id": "OBSX-R11-RATIONAL-ROTATION-PARITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Tag-rooted reflection/reversal orders reroot under cyclic rotation; tag_0 does not itself force invariant weights, fixed neutrality, or source oddness.",
+      "id": "OBSX-R11-TAG-REROOTING",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Sparse/empty terminal and symbolic-prefix branches provide no exact law forcing two separately essential cross-position pair incidences.",
+      "id": "OBSX-R11-TWO-NONLOCAL-INCIENCES-UNFORCED",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Pairing creation digits to later uses requires resolving competing neighborhoods and unmatched tokens; its decisive obstruction is Hall/capacity deficiency.",
+      "id": "OBSX-R11-CREATION-USE-CAPACITY-ALIAS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 7/23 collision defeats bounded event-label pairings; exact source retention repairs decoding without theorem advantage.",
+      "id": "OBSX-R11-LOSSLESS-OR-COLLISION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Arbitrarily long valuation-one prefixes defeat fixed pairing resources, bounded corrections, and fixed incidence depth.",
+      "id": "OBSX-R11-UNBOUNDED-2N1",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Deleting or pairing cancellation digits does not preserve affine constant-one recurrence, integrality, positivity, minimum, terminal/proper-power/rotation/C2 typing, or produce a smaller valid target card.",
+      "id": "OBSX-R11-NO-TARGET-SIMULATION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Every card fails at least one of cancellation, integer, tag, I1, I2, pairing interaction, parity weight, functional identity, source oddness, or target-lift predicates.",
+      "id": "OBSX-R11-SEVEN-DELETIONS",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

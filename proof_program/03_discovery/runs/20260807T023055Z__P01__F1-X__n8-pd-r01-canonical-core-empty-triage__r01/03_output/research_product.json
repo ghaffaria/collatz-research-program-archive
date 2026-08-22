@@ -1,0 +1,259 @@
+{
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "falsifiers": [
+    {
+      "id": "TERMINAL-CORE",
+      "predicate": "w=(2) has A=2, B=1, d=1 and B=d; bare divisibility/return or a terminal state cannot be promoted to a canonical core.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "RATIONAL-ROTATIONS",
+      "predicate": "w=(1,1,3) has A=5, B=19, d=5, x=19/5; rotations have B=19,31,49 and incompatible prefix signs, defeating positivity-only, real-only, and unchanged-B rotation routes.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "NEGATIVE-DENOMINATOR",
+      "predicate": "Every all-ones word has d=-B<0 and x=-1 despite d|B; local or zero-sum compatibility without positivity is insufficient.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "PROPER-POWER-PRIMITIVITY",
+      "predicate": "w=(2,2) descends to (2); primitive restriction is used only through imported audited P3 descent/lift data, while every unbridged primitive route is rejected.",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "id": "P-EQUALS-ONE",
+      "predicate": "The p=1 source boundary is empty but supplies neither induction nor a period bound for arbitrary p>=2.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-P",
+      "predicate": "The p<=14 word scan, p<=200 envelope-reduced start scan, or any finite horizon is non-universal; the survivor retains p as an arbitrary unbounded parameter and exposes the missing uniform closure.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "MINIMUM-AND-LIFTS",
+      "predicate": "Unique minimum and b_0=1 enter only after imported primitive distinctness; starts 7 and 23 and the 2^N-1 family preserve explicit long-prefix/lift obstructions.",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "id": "TARGET-BOUNDARY",
+      "predicate": "Canonical-core emptiness, periodic exclusion, aperiodic sibling, N8, N4, N2, N3, checkpoint totality, F1-X, F1, F0, R, formalization, external review, and release remain distinct and open.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "representations": [
+    {
+      "id": "R01-PER-PERIOD-DISTINCT-STATE-ENVELOPE",
+      "description": "Augment each full canonical core with its reconstructed minimum m, sorted distinct odd states, exact reciprocal product, the decreasing rational envelope E_p(m), exact least exponent a_p, and finite per-period bound M_p. It retains the full word/predicates and arbitrary unbounded p while adding an exact one-way necessary inequality and per-fixed-p finite-start reduction.",
+      "status": "SURVIVOR"
+    },
+    {
+      "id": "R02-MINIMUM-EXCURSION-CARRY",
+      "description": "Translate states to h_j=m_j-m with h_0=h_p=0, h_j>0 and 2^{b_j}h_{j+1}-3h_j=(3-2^{b_j})m+1. Exact but invertible; after deriving m congruent 3 mod 4 it leaves the no-positive-excursion statement definitionally equivalent to the core.",
+      "status": "REJECTED"
+    },
+    {
+      "id": "R03-PREFIX-FIXED-POINT-RECORD",
+      "description": "For q_j=2^{A_j}-3^j, rewrite minimum inequalities as B_j>m q_j and, when q_j>0, m<B_j/q_j. All-one growth prefixes have q_j<0, so the constraints are automatic there; no new global record theorem is supplied.",
+      "status": "REJECTED"
+    },
+    {
+      "id": "R04-VARIABLE-MODULUS-ZERO-SUM-WALK",
+      "description": "Modulo |d| use r_i=2^{A_i}3^{-i}; closure gives r_p=1 and d|B iff sum_{i<p}r_i=0. Terminal all-two and negative all-one words satisfy the zero-sum relation, while positivity and minimum order are lost; the varying modulus defeats finite closure.",
+      "status": "REJECTED"
+    },
+    {
+      "id": "R05-RUN-DROP-NECKLACE",
+      "description": "Compress maximal b=1 runs and following drops; a run of length ell forces m congruent -1 mod 2^{ell+1}. Starts 7 and 23 share an initial two-run but have different next drops, and 2^N-1 permits unbounded runs; no well-founded run reduction or bounded-memory theorem exists.",
+      "status": "REJECTED"
+    }
+  ],
+  "survivors": [
+    "R01-PER-PERIOD-DISTINCT-STATE-ENVELOPE"
+  ],
+  "zero_survivor_branch": {
+    "valid": true,
+    "next_action": "If fresh independent review rejects either envelope derivation or its per-period finite-bound connection, preserve all five routes and exact computations, set survivor count to zero in a new revision, and route a sibling unbounded-period discovery tournament; never edit frozen r01."
+  },
+  "bridge_lemmas": [
+    "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE (LEM-C candidate-complete): every canonical core with minimum m satisfies rho_p<=2^A/3^p<=E_p(m).",
+    "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND (LEM-C candidate-complete): for every fixed p, E_p(m) decreases to 1 while rho_p>1, so a finite exact M_p bounds m and m is 3 modulo 4.",
+    "LEM-PD-CORE-R01-03-INITIAL-ONE-RUN-CONGRUENCE (LEM-C candidate-complete auxiliary): ell initial valuation-one steps force m=-1 modulo 2^{ell+1}."
+  ],
+  "bridge_deficits": [
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION: reject every deterministic candidate start for every arbitrary unbounded p without enumerating infinitely many per-period finite sets or importing a period cap.",
+    "The envelope alone cannot exclude any p>=71 because E_p(3)>=2 from p=71 onward while rho_p<2; a genuinely new ordered/divisibility mechanism is required.",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY, both N8 branch exclusions, N8, and every target-reaching node remain open."
+  ],
+  "proof_obligation_dag": {
+    "nodes": [
+      {
+        "id": "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+        "status": "imported AUDIT_PASS at exact selected-periodic scope"
+      },
+      {
+        "id": "BL-PD-R01-02-BUDGET-REDUNDANCY",
+        "status": "imported AUDIT_PASS; derived and nonexclusionary"
+      },
+      {
+        "id": "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+        "status": "imported AUDIT_PASS with finite power/rotation lifts"
+      },
+      {
+        "id": "BL-PD-R01-04-CANONICAL-EQUIVALENCE",
+        "status": "imported AUDIT_PASS existence equivalence only"
+      },
+      {
+        "id": "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+        "status": "LEM-C candidate-complete author-side; independent audit absent"
+      },
+      {
+        "id": "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+        "status": "LEM-C candidate-complete author-side; independent audit absent"
+      },
+      {
+        "id": "LEM-PD-CORE-R01-03-INITIAL-ONE-RUN-CONGRUENCE",
+        "status": "LEM-C candidate-complete author-side auxiliary"
+      },
+      {
+        "id": "CERT-C-PD-CORE-R01-P200-START-SCAN",
+        "status": "CERT-C author-side exact bounded computation; no checker artifact or independent replay"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive connection deficit over arbitrary unbounded p"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open discovery target"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open conditional target"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open sibling"
+      },
+      {
+        "id": "N8/N4/N1/N2/N3/F1-X/F1/F0/R",
+        "status": "open downstream; no promotion"
+      }
+    ],
+    "edges": [
+      {
+        "from": [
+          "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE",
+          "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "semantics": "AND candidate implication; exact full-core augmentation retains arbitrary p; bounded scans do not discharge the uniform premise"
+      },
+      {
+        "from": [
+          "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+          "BL-PD-R01-02-BUDGET-REDUNDANCY",
+          "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+        ],
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "semantics": "AND imported AUDIT_PASS conditional edge only; emptiness remains open"
+      },
+      {
+        "from": [
+          "A2/BL-N8-R01-02",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "to": "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+        "semantics": "AND imported conditional edge; both branch exclusions open"
+      },
+      {
+        "from": [
+          "N7",
+          "N8",
+          "N4"
+        ],
+        "to": "N1",
+        "semantics": "AND conditional downstream edge only"
+      },
+      {
+        "from": [
+          "N1",
+          "N2",
+          "N3",
+          "N4"
+        ],
+        "to": "F1-X",
+        "semantics": "AND open/unaudited downstream edge"
+      },
+      {
+        "from": [
+          "F1-X",
+          "F1X-TO-F1",
+          "F0",
+          "F2"
+        ],
+        "to": "R",
+        "semantics": "open downstream route; no status change"
+      }
+    ]
+  },
+  "claim_statuses": {
+    "P1/BL-PD-R01-01": "imported AUDIT_PASS exact local scope",
+    "P2/BL-PD-R01-02": "imported AUDIT_PASS nonexclusionary",
+    "P3/BL-PD-R01-03": "imported AUDIT_PASS exact lift scope",
+    "P4/BL-PD-R01-04": "imported AUDIT_PASS existence equivalence only",
+    "R01-PER-PERIOD-DISTINCT-STATE-ENVELOPE": "DEF-C/LEM-C discovery survivor",
+    "LEM-PD-CORE-R01-01-DISTINCT-STATE-ENVELOPE": "LEM-C candidate-complete author-side",
+    "LEM-PD-CORE-R01-02-PER-PERIOD-FINITE-MINIMUM-BOUND": "LEM-C candidate-complete author-side",
+    "LEM-PD-CORE-R01-03-INITIAL-ONE-RUN-CONGRUENCE": "LEM-C candidate-complete author-side",
+    "CERT-C-PD-CORE-R01-P200-START-SCAN": "CERT-C bounded author-side exact computation; no independent replay",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "OBL open",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY": "OBL open",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY": "open",
+    "OBL-N8-R01-APERIODIC-IMAGE": "open sibling",
+    "N8": "open",
+    "F1-X": "open",
+    "F1": "open",
+    "F0": "open",
+    "R": "open"
+  },
+  "assumptions": [
+    "The exact ordered recurrence, raw map, terminal convention, and canonical predicates are those of the frozen launch prompt.",
+    "The fixed P7 AUDIT_PASS results P1-P4 are imported only at their exact scopes, especially primitive distinctness and exact reconstruction.",
+    "Every novel envelope/run statement uses exact integer or rational algebra and remains candidate material pending independent audit.",
+    "All computations are bounded exploration/falsification and supply no universal theorem."
+  ],
+  "excluded_scope": [
+    "Any finite period cap, finite-to-infinite lifting theorem, no-cycle theorem, external Diophantine estimate, or universal deterministic-start rejection not explicitly derived here.",
+    "The periodic exclusion, aperiodic sibling, N8, N4, N2, N3, N1, F1-X, F1, F0, R, formalization, external review, and root release.",
+    "P2 scouting, P3 integration, P4 obligation freezing, P5 compilation, P6 verification, P7 audit execution, P8 readiness, solver/Lean pipelines, and global state or registry writes."
+  ],
+  "open_obligations": [
+    "Fresh independent symbolic audit of LEM-PD-CORE-R01-01 through -03 and exact statement/quantifier alignment.",
+    "A machine artifact and independent replay would be required before CERT-C-PD-CORE-R01-P200-START-SCAN could support even its bounded p<=200 claim.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION for arbitrary unbounded p.",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY and every downstream open node."
+  ],
+  "limitations": [
+    "The survivor gives only a computable finite reduction for each fixed p; there are infinitely many p and no uniform closure.",
+    "The envelope discards state order after retaining the source core and becomes progressively too permissive as p grows; E_p(3)>=2 for p>=71.",
+    "The p<=14 word scan and p<=200 start scan have no universal force and are not independently replayable package certificates.",
+    "The universal connection obligation may retain the full canonical-core difficulty until an additional ordered/divisibility mechanism is found."
+  ],
+  "nonclaims": [
+    "No claim that canonical-core emptiness, either N8 branch exclusion, N8, checkpoint totality, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that exact bounded computation, package validation, hash agreement, author confidence, or agent agreement is mathematical verification.",
+    "No claim of a period bound, finite global reduction, machine certificate, formalization, independent audit verdict for new lemmas, readiness, external review, or release."
+  ],
+  "root_state": {
+    "F1-X": "open",
+    "F1": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  }
+}

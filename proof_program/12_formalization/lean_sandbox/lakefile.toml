@@ -1,0 +1,9 @@
+name = "collatz_autonomy_sandbox"
+version = "0.1.0"
+defaultTargets = ["CollatzAutonomy"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "CollatzAutonomy"

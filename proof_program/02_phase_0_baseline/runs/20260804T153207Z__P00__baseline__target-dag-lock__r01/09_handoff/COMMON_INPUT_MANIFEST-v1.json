@@ -1,0 +1,148 @@
+{
+  "schema_version": "collatz-common-input/v1",
+  "manifest_id": "COLLATZ-P1P2-COMMON-INPUT-v1",
+  "source_run_id": "20260804T153207Z__P00__baseline__target-dag-lock__r01",
+  "status": "sealed-by-parent-run-manifest-after-finalization",
+  "source_cutoff": "2026-08-03",
+  "common_brief": {
+    "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/09_handoff/COMMON_BRIEF-v1.md",
+    "size_bytes": 7922,
+    "sha256": "72a3fbee146845a3e1f853cbc26647a6f6d581c3d9e99f1ccb27f8d97b8422b0",
+    "scope": "identical shared brief for P1 and P2"
+  },
+  "baseline_packet": [
+    {
+      "artifact_id": "P0-CONTRACT",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/01_contract/phase_0_contract.md",
+      "size_bytes": 5385,
+      "sha256": "ca8ea6e7058a618812c7cd6eed71048e637376bfd3d8b56fd50c8479071070aa",
+      "scope": "Phase-0 boundaries and gate semantics"
+    },
+    {
+      "artifact_id": "CLAIM-POLICY",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/01_contract/claim_and_status_policy.md",
+      "size_bytes": 4412,
+      "sha256": "121d5aa01d72c29f022421e7684ba6eaaef7951c23edb82891999e9df8788ed6",
+      "scope": "status vocabulary, frozen verdict import, promotion rules"
+    },
+    {
+      "artifact_id": "ROLE-BUDGET-PLAN",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/01_contract/role_independence_and_budget_plan.md",
+      "size_bytes": 4035,
+      "sha256": "512bdf2449219eb87af273a8636b2da6db6a136763453fe9c506d8c2126b44ce",
+      "scope": "role firewall, budgets, observability policy"
+    },
+    {
+      "artifact_id": "ASSESSMENT",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/assessment_snapshot.md",
+      "size_bytes": 4604,
+      "sha256": "b7a298118761c25ac8a4fb013d4fe58ad0bff2d3a3e304a41f44fb82d8fcb2c1",
+      "scope": "baseline state and provenance limits"
+    },
+    {
+      "artifact_id": "TARGET-NEGATION",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/target_and_negation_card.md",
+      "size_bytes": 2307,
+      "sha256": "fc3787b5c222a47ce0eba666d514fd6c1efd2192ffc924daa9dae0f7f870ed91",
+      "scope": "locked root target, terminal convention, negation, F1"
+    },
+    {
+      "artifact_id": "MAP-CONVENTIONS",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/map_and_iteration_conventions.md",
+      "size_bytes": 3075,
+      "sha256": "33a31f634bf6ccd345bdf290b5684aa2adb4df4e159c88245245b894024270ac",
+      "scope": "raw, shortcut, odd-only, finite-model alignment rules"
+    },
+    {
+      "artifact_id": "BASELINE-DAG",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/baseline_proof_obligation_dag.md",
+      "size_bytes": 2862,
+      "sha256": "6345609f4757d22c608dc00589c6416cf100ab407ad352398b622dc1eb3f9b38",
+      "scope": "root routes and decisive open cuts"
+    },
+    {
+      "artifact_id": "NODE-LEDGER",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/node_ledger.csv",
+      "size_bytes": 4469,
+      "sha256": "e465557a08424375ab21d7aecdecd2eb31f413b15e7c684a0d3ce09dae656f2a",
+      "scope": "node statements, origins, dependencies, gaps"
+    },
+    {
+      "artifact_id": "ROUTE-ARCHIVE",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/blocked_and_rejected_route_ledger.md",
+      "size_bytes": 3797,
+      "sha256": "05c98b8a96edc0435a197a982e696d5f905ed524f56b10c02c6ca3a11b104b3a",
+      "scope": "refuted, blocked, and bridge-deficient routes"
+    },
+    {
+      "artifact_id": "ADVERSARIAL-SUITE",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/collatz_adversarial_suite.md",
+      "size_bytes": 4118,
+      "sha256": "2e019fab6e2c3dc61f62379f152f0e4c91e8e8c3ec8d0c66ce0076ee8524748d",
+      "scope": "mandatory claim-scoped adversarial checks"
+    },
+    {
+      "artifact_id": "CYCLE-DECISION",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/03_output/cycle_objective_decision.md",
+      "size_bytes": 3682,
+      "sha256": "2079f9c7663a2bf513bc5a80d187a66c08c1cb5023562bec379f21cedb19c0e0",
+      "scope": "information-value comparison and bounded recommendation"
+    },
+    {
+      "artifact_id": "OPEN-OBLIGATIONS",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/09_handoff/open_obligations.md",
+      "size_bytes": 2388,
+      "sha256": "eaf9a3a17d9d6225970fffcb4f825537f9042ac52a140fe087a4a9fa85016833",
+      "scope": "mathematical, bridge, evidence, and program obligations"
+    },
+    {
+      "artifact_id": "P1-P2-PLAN",
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/09_handoff/phase_1_and_2_execution_plan.md",
+      "size_bytes": 2943,
+      "sha256": "7a3707ebb2b245fad092e3123e150b9ad37f14fb564509c4c244edb6c5be95cf",
+      "scope": "prepared execution sequence; not authorization"
+    }
+  ],
+  "authoritative_external_inputs": [
+    {"artifact_id":"REPORT-01","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/01_project_history_and_findings.md","size_bytes":43813,"sha256":"70bd7d25500576748a916ad34d35d24a7ef27e4a6e6b5f31dd018fceca0eeaaf","scope":"internal history and audited failures"},
+    {"artifact_id":"REPORT-02","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/02_global_history_of_collatz_proof_attempts.md","size_bytes":80441,"sha256":"2b176b1f70c5729d0fdb2a643732fa59fa45f8367a60a0224510863cf7b372aa","scope":"global synthesis through 2026-08-03; URL-level provenance"},
+    {"artifact_id":"REPORT-03","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/03_cross_disciplinary_methods_and_codex_skills.md","size_bytes":25009,"sha256":"2e293ea226875cc65997618c48f460777dff936c8ca14faabeabd6c9257b3b7c","scope":"discipline and skill design"},
+    {"artifact_id":"REPORT-04","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/04_ultimate_collatz_proof_standard_and_readiness.md","size_bytes":79946,"sha256":"8d8df3b9e0e2dfdc2c1da91cc8ceaafc7bf050fb4ca1f2fa14e5f7bef2fd4a56","scope":"proof standard and earlier readiness; later forward reports control L13 assurance"},
+    {"artifact_id":"REPORT-05","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/05_the_mind_of_a_mathematician_skill_and_evaluation.md","size_bytes":59090,"sha256":"3acddb796e91bb27fba3aa188c1ea858ab7f11bbd5a13736ff64f9fdc7f39e49","scope":"discovery-skill evaluation and limitations"},
+    {"artifact_id":"REPORT-06","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/06_compile_proof_obligation_skill_and_evaluation.md","size_bytes":50340,"sha256":"c093b1ebd22c2fefc044adf8f2e09f21e2d019eac68ddf664cf12b04167204b8","scope":"compiler evaluation and forward lifecycle"},
+    {"artifact_id":"L13-VERIFIER","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/compile_proof_obligation_evaluation/forward_collatz/verifier/report.md","size_bytes":11530,"sha256":"97fe3111b60ff2e09cbf06b8d49a49d310fd613d6be72b4c9c8e56f16c65f417","scope":"frozen local certificate verdict"},
+    {"artifact_id":"L13-AUDITOR","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/compile_proof_obligation_evaluation/forward_collatz/auditor/report.md","size_bytes":12639,"sha256":"d5ed815642220a7fb4227ab5bd12a45410ffcd375a467f4e2ca0e48cf204a749","scope":"frozen local semantic audit"},
+    {"artifact_id":"L13-READINESS","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/compile_proof_obligation_evaluation/forward_collatz/readiness/report.md","size_bytes":26572,"sha256":"d4d2ce4e4fec9ab8c2dbcc922b347e7f7a83849d9a3edab93b045ba3b04ace35","scope":"frozen DAG and root FAIL"},
+    {"artifact_id":"COMPILER-V3-VERIFIER","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/compile_proof_obligation_evaluation/retest/verifier/verifier_report.md","size_bytes":11451,"sha256":"d66c8e590319a876c7569e92a120c971469ca063a19ac0ae7b962a6b496f98de","scope":"frozen retest ledger finding"},
+    {"artifact_id":"COMPILER-V3-AUDITOR","absolute_path":"[LOCAL_PROJECT_ROOT]/research_restart_2026-08-03/compile_proof_obligation_evaluation/retest/auditor/auditor_report.md","size_bytes":17899,"sha256":"4890964dce4dbbbb3f6f9fe9b52ca66aea73213657cad94b38cf13888704d695","scope":"frozen reproducibility-failure/FAIL"}
+  ],
+  "skill_tree_identities": [
+    {"skill":"the-mind-of-a-mathematician","source_path":"[LOCAL_PROJECT_ROOT]/codex_skills/the-mind-of-a-mathematician","installed_path":"[LOCAL_USER_HOME]/.codex/skills/the-mind-of-a-mathematician","files":6,"size_bytes_each_copy":67921,"skill_md_sha256":"4692188d0f89de7f00c0778c8c87d1f29554446bdf89c2782ddf10a6984907b2","tree_sha256":"f936b75d12dc811ce86c4ac460901ca0067a61eca567ff8da73fda47c4c6973c","diff":"byte-identical"},
+    {"skill":"collatz-multidisciplinary","source_path":"[LOCAL_PROJECT_ROOT]/codex_skills/collatz-multidisciplinary","installed_path":"[LOCAL_USER_HOME]/.codex/skills/collatz-multidisciplinary","files":5,"size_bytes_each_copy":15089,"skill_md_sha256":"516ed34726bda1a6449c1bb155c92b5d67d7de366b16d537082750655df0516f","tree_sha256":"591e67406fa57d5b98c11e54b77129c46c52ab1478dc30f70eee59587b6c980f","diff":"byte-identical"},
+    {"skill":"collatz-interdisciplinary","source_path":"[LOCAL_PROJECT_ROOT]/codex_skills/collatz-interdisciplinary","installed_path":"[LOCAL_USER_HOME]/.codex/skills/collatz-interdisciplinary","files":3,"size_bytes_each_copy":16110,"skill_md_sha256":"1233f3fd3393c5a1cf7e6965d088abd652b26c8f2ea1f64296e615a661c6342d","tree_sha256":"7c131ca943e3c8fd8e262a3eed050d616372a05dfa16254e966e2044e942f9e3","diff":"byte-identical"},
+    {"skill":"compile-proof-obligation","source_path":"[LOCAL_PROJECT_ROOT]/codex_skills/compile-proof-obligation","installed_path":"[LOCAL_USER_HOME]/.codex/skills/compile-proof-obligation","files":11,"size_bytes_each_copy":91936,"skill_md_sha256":"6202d04c30d068592a767f7663d8f97976b9077378d2b8e4dc777a4f364539ce","tree_sha256":"0f376d5b583da9f16909c2ea1c2a6a75774e11ffe83ca3fe08a0da7b73647625","diff":"byte-identical"},
+    {"skill":"collatz-certificate-verifier","source_path":"[LOCAL_PROJECT_ROOT]/codex_skills/collatz-certificate-verifier","installed_path":"[LOCAL_USER_HOME]/.codex/skills/collatz-certificate-verifier","files":3,"size_bytes_each_copy":11681,"skill_md_sha256":"812b27bd64a967afdd6fbb9114fc7cc1408eb0839879390b627ccb69f66e5776","tree_sha256":"ac91bddb6003993b1ca72810be5fdc88ae94ccf40fd3076d2e7b89f1c367cdbf","diff":"byte-identical"},
+    {"skill":"collatz-proof-auditor","source_path":"[LOCAL_PROJECT_ROOT]/codex_skills/collatz-proof-auditor","installed_path":"[LOCAL_USER_HOME]/.codex/skills/collatz-proof-auditor","files":4,"size_bytes_each_copy":13355,"skill_md_sha256":"2cfb88ec33b96cde196c2a921b600ebb1a64464a6acce047fe6290cf53f5ed58","tree_sha256":"728e0970f2f5ef6cf9350c56bd695c0b093455afd14189f87dc99c977ff4ccbe","diff":"byte-identical"},
+    {"skill":"collatz-proof-readiness-assessor","source_path":"[LOCAL_PROJECT_ROOT]/codex_skills/collatz-proof-readiness-assessor","installed_path":"[LOCAL_USER_HOME]/.codex/skills/collatz-proof-readiness-assessor","files":3,"size_bytes_each_copy":17240,"skill_md_sha256":"25525885c97bdeb5d6743b82588890fa2fe975d93f4bb73d7b7811b7075e44e5","tree_sha256":"1ae0be30e6ffae77feb0b53e28c2f2f400888a083e18ea8fc326b330fd7224bb","diff":"byte-identical"}
+  ],
+  "visibility_policy": {
+    "p1": "common packet and pinned raw inputs only; no P2 before both seals",
+    "p2_scout": "common packet, pinned raw inputs, and one later-frozen discipline card only; no P1, peers, synthesis, or desired verdict",
+    "p2_synthesis": "fixed common packet and all sealed memo bytes only",
+    "p2_auditor": "fixed common packet, memo bytes, and synthesis read-only; no editing or integration"
+  },
+  "leakage_policy": "fresh contexts; explicit permitted-path ledger; reject unlisted inherited outputs; record common-manifest hash in every packet; shared model/training corpus disclosed",
+  "acceptance_policy": "P1 and P2 produce sealed exploratory packets only; no proof, verification, audit, machine-check, readiness, or root-closure verdict; bytes immutable after seal",
+  "extensions_allowed_without_changing_common_manifest": [
+    "one hash-pinned P2 discipline card per scout, selected and frozen before dispatch",
+    "run-local prompt wrapper that reproduces the locked prompt verbatim and records its hash"
+  ],
+  "extensions_forbidden": [
+    "P1 or P2 peer outputs before seal",
+    "unhashed live literature",
+    "desired verdict",
+    "mutable latest pointers",
+    "specialist memo revision after seal"
+  ],
+  "execution_state": "not-executed-in-phase-0"
+}

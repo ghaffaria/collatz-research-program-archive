@@ -1,0 +1,231 @@
+{
+  "assumptions": [
+    "Prompt-locked exact odd-only cyclic-return semantics, q/c affine equations, cancellation signs/zeros/units/kappa, d/B numerators, tag_0, terminal/proper-power/rotation/C2 typing, and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r15 package is the immediate mathematical handoff; r01-r15 claims remain at exact scopes and statuses.",
+    "Ultraproduct cards explicitly assume a nonprincipal ultrafilter on an infinite index set; any choice/ultrafilter theorem and Los/compactness/saturation theorem used is TCB/imported-only, with no exact source or independent audit supplied here.",
+    "Prompt candidates and prefixes are not assumed integer returns. A nonstandard source law is conditional on an actual unbounded family of exact returns unless a candidate explicitly proves finite satisfiability from typed partial structures.",
+    "All r16 calculations and route decisions are discovery-side observations, candidate lemmas, obstructions, or author-side REF labels pending independent review."
+  ],
+  "bridge_deficits": [
+    "A fixed finite relational source language can transfer internal source formulas, but internal period, states, minima, primes, and targets need not be standard.",
+    "Compactness of long local prefixes does not supply cyclic closure, integrality, original minimum, future cancellation events, or a target decoder.",
+    "Full arithmetic factors preserve internal arithmetic but violate the finite-source-structure contract and still do not define standardness or a standard-part map.",
+    "No source-derived fixed first-order inconsistency, rigidity sentence, or internal descent was obtained from the transferred recurrence and cancellation data.",
+    "No standard-reflection theorem returns a standard finite contradiction or smaller valid Collatz target while replaying recurrence, closure, tag, actual primes, and exceptions.",
+    "No explicit standard well-founded target measure is defined and proved to decrease; hyperfinite/internal descent is insufficient."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R16-01-FIXED-RELATIONAL-SOURCE-DIAGRAM: for each given in-scope exact return, the finite relational L_source diagram with finite code domains, explicit default/junk elements, recurrence/closure/tag/event relations, I1, I2, and encode/decode graphs is total and decodes that exact source. Candidate-complete author-side definitional scope only; it does not establish an unbounded source family or model-theoretic obstruction.",
+    "LEM-C-UFR-R16-02-FORMULA-BY-FORMULA-INTERNAL-TRANSFER-BOUNDARY: assuming a nonprincipal ultrafilter and the stated Los theorem, every fixed first-order recurrence, closure, tag, encoded integrality/positivity, prime-event, and exception formula transfers to the ultraproduct. External standard finiteness, standardness, standard part, satisfaction, well-foundedness, and actual-standard-prime identity do not. Candidate conditional transfer map; exact theorem provenance and independent audit absent.",
+    "LEM-C-UFR-R16-03-INTERNAL-MINIMUM-NOT-STANDARD-REFLECTION: with finite factors A_i={i,...,2i}, the ultraproduct has the internal least element [i], but it equals no standard numeral because {i:i=n} is never ultrafilter-large. Hence an internal original-minimum tag or internally least state does not by itself recover a standard minimum. Candidate-complete author-side countermodel to the naive reflection rule.",
+    "LEM-C-UFR-R16-04-SENTENCE-LEVEL-LOS-REFLECTION-LIMIT: a fixed first-order sentence holding in an ultraproduct holds in ultrafilter-many factors, but the construction supplies no source-derived obstruction sentence and no target code absent from factor structures. Varying periods/witnesses do not become one standard uniform witness. Candidate logical limitation, not a target result.",
+    "BR-UFR-R16-05-NONSTANDARD-MODEL-TO-UNIFORM-REJECTION remains open: OBL-UFR-R16-01 AND OBL-UFR-R16-02 AND OBL-UFR-R16-03 would reach the program cut only if a fixed source theory yields a genuine internal obstruction and a separately established standard target-preserving reflection/descent. No r16 card closes those premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R16-PRIME-CANCELLATION-NONSTANDARD-ULTRAPRODUCT-COMPACTNESS-STANDARD-REFLECTION-OBSTRUCTION": "author-side REF for four exact r16 representations; hypothesis class not universally refuted",
+    "LEM-C-UFR-R16-01/03": "candidate-complete author-side definitional/countermodel scopes; no target closure",
+    "LEM-C-UFR-R16-02/04": "candidate conditional transfer/limitation scopes; theorem provenance and independent audit absent",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches": "open",
+    "OBL-UFR-R16-01/02/03": "open at required finite-language/obstruction/standard-reflection scopes"
+  },
+  "excluded_scope": [
+    "Any language, factor family, ultrafilter, model, obstruction, reflection map, target, or measure selected after observing desired return, full-core membership, standardness, desired contradiction, or solver output.",
+    "External standardness, standard part, unrestricted satisfaction, well-foundedness, or actual-standard-prime predicates treated as first-order; any unproved prefix-to-cycle or internal-to-standard inference.",
+    "Fixed period, fixed prime set, bounded formula depth/resource, finite exception table, hidden finite-state truncation, or compactness theory whose finite fragments omit target semantics.",
+    "WQO/Noetherian/minimal-bad-sequence, height/product-formula/linear-form, S-unit/support/primitive-divisor, character/reciprocity, involution/parity, matching/capacity, rank/determinant/forest, additive-charge, finite-state, target-language, or proof-architecture aliases.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation, and root release."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-DENOMINATOR-INTEGER-REFLECTION",
+      "predicate": "Exact Q replay of (1,2,2) and rotations has d=5 and rooted states 23/5,37/5,29/5. A finite coded language that admits these as integer-sort values to gain finite satisfiability leaks denominators and falsely reflects a rational pseudocycle; a correctly typed Int structure rejects them and therefore cannot use them as source factors. Rotation changes root/tag and active prime/unit codes. The diagnostic separates rational internal models from integer targets; it is not a Collatz witness.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-FIRST-ORDER-TAG-AND-STANDARD-MINIMUM",
+      "predicate": "Exact Q replay of (1,1,3) rotations has d=5 and roots 19/5,31/5,49/5. tag0 and the formula forall r!=0 x(r)>x(0) can transfer internally, but cyclic rerooting changes which coordinate is tagged and no transfer makes x(0) a standard integer. Deleting tag_0 loses target typing; retaining it yields only an internal rooted minimum, not standard reflection.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-GROWING-PRIME-CODES-AND-FUTURE-CLOSURE",
+      "predicate": "For m=16k+11, q=(0,8k+6,2k+2), c=(16k+12,-16k-10), k=ell-1 yields varying actual-prime events. A fixed coded language may represent factorwise primality/event relations, but its ultraproduct prime can be [ell_i], not a standard prime; finitely many named relations do not encode all future events or closure. Prefix diagrams satisfy bounded fragments while extension to a cycle remains absent.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-PSEUDOFINITE-CYCLE-JUNK",
+      "predicate": "The exact 34-step odd-only trace from 47 has the prompt-listed valuation word and ends at 23, not 47. Treating its endpoint as cyclic in a finite factor violates closure; omitting closure makes a path model that compactness can extend to pseudofinite junk. This bounded typed diagnostic rejects false factor and transfer contracts but supplies no uniform rejection.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-INTERNAL-VERSUS-STANDARD-FINITENESS",
+      "predicate": "For m=2^N-1 along the valuation-one prefix, q_j=2^(N-j)(3^j-2^j). Ultraproducts of these prefixes produce nonstandard lengths and magnitudes with no standard endpoint, period, or minimum value. Overspill moves toward a nonstandard witness; it does not give a standard return or descent. Any bounded language/resource truncation fails.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-BOUNDED-ELEMENTARY-PREFIX-NONREFLECTION",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1), with q=(0,4,10),c=(8,8) and q=(0,12,30),c=(24,24), but next valuations are 2 and 5. Every bounded prefix theory common to them fails to choose extension or closure. Complete exact coding distinguishes them only after the next event, eliminating the claimed finite-fragment compactness advantage and still supplying no standard target.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ZERO-NONSTANDARD-ENDPOINT-C2",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones, rotations, q/c zero boundaries, repeated/single-prime labels, prime renamings, closure, C2 empty/nonempty, and nonstandard endpoints require explicit EventType and partial-value/default semantics. Untyped valuations/units make finite structures non-total; a nonstandard terminal index is not a standard hitting time.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-DELETION-LANGUAGE-TRANSFER-REFLECTION-MEASURE-ANTI-ALIAS-SUITE",
+      "predicate": "Deleting actual-prime identity, tag_0, I1, or I2 destroys source/target semantics. Masquerading external standardness, finiteness, satisfaction, standard part, or well-foundedness as first-order is ill-typed. Deleting ultrafilter/finite-satisfiability hypotheses or the formula transfer map removes the model claim. Retaining the internal model but deleting standard reflection leaves uniform rejection open; retaining a standard witness but deleting exact recurrence/closure/minimum replay or a strict standard well-founded measure leaves descent open. Exception deletion makes the encoder partial. All r01-r15 aliases, post-hoc languages, and hidden bounded resources were rejected.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only NS-R16-A/B/C/D, not every ultraproduct, compactness, saturation, nonstandard-analysis, model-theoretic, or uniform-family mechanism.",
+    "The finite relational encoder and formula-transfer table are candidate author-side artifacts; exact model-theory theorem provenance and independent audit are absent.",
+    "The internal-minimum countermodel refutes a naive reflection rule, not every possible reflection theorem with stronger hypotheses.",
+    "Rational cycles are anti-generalizations; the 47, 7/23, 16k+11, and 2^N-1 traces are bounded/prefix diagnostics and not nontrivial integer-return counterexamples.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that compactness, Los transfer, saturation, overspill, an internal cycle/minimum, or a nonstandard model yields a standard witness, descent, or termination.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, agent agreement, Lean, or solver output is independent mathematical verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R16-01 remains open for a fixed exact first-order language and total finite model/encode/decode semantics over every in-scope arbitrary finite unbounded period with all prime and exception data.",
+    "OBL-UFR-R16-02 remains open for applicable sourced transfer plus a genuine source-derived internal contradiction, rigidity, or descent that survives pseudofinite junk, nonstandard order, and denominator/integrality leakage.",
+    "OBL-UFR-R16-03 remains open for a theorem reflecting the exact obstruction to a standard finite contradiction or smaller valid target under an explicit standard well-founded measure.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, N8, N1, N4, F1-X, F1, F0, and R remain open.",
+    "HYP-UFR-R17-PRIME-CANCELLATION-FREY-TYPE-GALOIS-REPRESENTATION-RIGIDITY-OBSTRUCTION is only a proposed sibling for controller classification; analogy supplies no evidence or route authority."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R16-01-FIRST-ORDER-SOURCE-LANGUAGE-AND-FINITE-MODEL-CORRECTNESS",
+          "OBL-UFR-R16-02-ULTRAPRODUCT-COMPACTNESS-TRANSFER-AND-NONSTANDARD-OBSTRUCTION",
+          "OBL-UFR-R16-03-STANDARD-REFLECTION-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r15 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package identity replay passed"
+      },
+      {
+        "id": "LEM-C-UFR-R16-01",
+        "status": "candidate-complete author-side finite relational encoder/decoder for one exact source"
+      },
+      {
+        "id": "LEM-C-UFR-R16-02",
+        "status": "candidate conditional formula transfer boundary; external theorem source/audit absent"
+      },
+      {
+        "id": "LEM-C-UFR-R16-03/04",
+        "status": "candidate standard-reflection countermodel and sentence-level limitation"
+      },
+      {
+        "id": "OBL-UFR-R16-01-FIRST-ORDER-SOURCE-LANGUAGE-AND-FINITE-MODEL-CORRECTNESS",
+        "status": "open at arbitrary-unbounded-family and all-symbol totality scope"
+      },
+      {
+        "id": "OBL-UFR-R16-02-ULTRAPRODUCT-COMPACTNESS-TRANSFER-AND-NONSTANDARD-OBSTRUCTION",
+        "status": "open; transfer map candidate exists but no source-derived internal obstruction"
+      },
+      {
+        "id": "OBL-UFR-R16-03-STANDARD-REFLECTION-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+        "status": "open; author-side REF for all four r16 reflection mechanisms"
+      },
+      {
+        "id": "BR-UFR-R16-05-NONSTANDARD-MODEL-TO-UNIFORM-REJECTION",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "DEF-C. Use the fixed L_source declared in role_control. For each exact standard return, S(p,b,m) has a finite Pos cycle and finite code domains containing exactly the represented states, exponents, active actual primes, valuation/unit/sign events, target and exception codes, plus explicit junk/default elements making every declared function total; arithmetic is retained by finite graph relations rather than a falsely closed finite ring. encode and decode replay x,b,q,c, every recurrence, closure, tag_0, I1, I2, and all cancellation events. On an index set I with a nonprincipal ultrafilter U (existence assumed; choice/ultrafilter theorem in TCB), form product S_i/U. Candidate transfer theorem, stated but not externally sourced here: for every fixed L_source formula phi and tuple [a_i], the ultraproduct satisfies phi([a_i]) iff {i:S_i satisfies phi(a_i)} is in U. Thus recurrence, cyclic closure, tag_0, internal positivity/integrality tags, exception typing, and each fixed event relation transfer formula-by-formula. External standard finiteness, standard period, standard integer/primes, standard minimum, standard part, and well-foundedness do not transfer. The model has an internally finite/nonstandard rooted cycle if factor periods are unbounded, but no new inconsistency, rigidity, or descent is derived. A fixed first-order sentence obstruction would reflect to U-many factors by the same theorem, but no such source-derived sentence was found; existential witnesses and periods may vary, and a target code inside a factor is not supplied by the one-cycle generated structure. First failed predicate: SOURCE_DERIVED_NONSTANDARD_OBSTRUCTION_AND_STANDARD_TARGET_REFLECTION. Deleting actual-prime identity, tag_0, I1, I2, transfer mapping, standard reflection, target replay/measure, or exceptions destroys claimed downstream semantics; retaining all of them still yields only a well-typed internal model. Author-side REF as this exact survivor candidate.",
+      "id": "NS-R16-A-FIXED-RELATIONAL-SOURCE-ULTRAPRODUCT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. In the same fixed coded relational language, take T_prefix to contain p>n for each standard numeral n, local odd-only recurrence and code equations at each named bounded position, exact event typing on those positions, and intended closure/tag/minimum sentences. Compactness candidate statement, named/classical with no exact imported source here: if every finite subset of a first-order theory has a model, the whole theory has a model. Long 2^N-1 prefixes realize arbitrarily deep local fragments, and the 16k+11 and 7/23 prefixes realize exact bounded arithmetic diagrams. They do not realize cyclic closure, return to m, endpoint/minimum recovery, or unknown future prime events. Removing those sentences gives finite satisfiability but produces pseudofinite path junk rather than a cycle; retaining them requires arbitrarily large exact cycles, precisely the conditional source family, and then the mechanism collapses to A without an obstruction. An infinite signature of named coordinates/primes does not fix this: compactness checks finite fragments and supplies no uniform total decode or standard endpoint. First failed predicate: FINITE_SATISFIABILITY_OF_THE_FULL_CYCLE_AND_TARGET_THEORY_WITHOUT_PREFIX_TO_RETURN_ORACLE. I1 is closure/ordered recurrence and I2 is shared m/c coupling; each fails when future coordinates are absent. Author-side REF.",
+      "id": "NS-R16-B-COMPACTNESS-OF-LONG-PREFIX-DIAGRAMS",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Expand each factor by full standard integer arithmetic, a primality predicate, exponentiation-by-two graph, valuation/unit relations, and a distinguished finite rooted exact cycle, then take a nonprincipal ultraproduct. This differs from A by making arithmetic total rather than finite-diagram relational. Formula transfer can retain internal primality, integrality, recurrence, actual factorwise prime events, I1, I2, and exceptions. However each factor is now infinite, so it is not the prompt-required finite structure S(p,b,m); replacing full Z by a finite quotient or truncated code reintroduces denominator/overflow/junk and loses exact ordered arithmetic. Even with infinite factors allowed as an exploratory relaxation, internal prime or integer elements represented by unbounded sequences are nonstandard, and no first-order predicate says actual standard prime/integer. A standard-part or reflection map is external and cannot be inserted without assuming the missing bridge. First failed predicate: FINITE_SOURCE_MODEL_CORRECTNESS_AND_STANDARD_ARITHMETIC_REFLECTION_CANNOT_BOTH_BE MET. Prime constants for every standard prime in an infinite signature either repeat/default in finite factors or abandon finiteness; finite fragments do not provide a total global decoder. Author-side REF.",
+      "id": "NS-R16-C-EXPANDED-ARITHMETIC-PRIME-AWARE-ULTRAPRODUCT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Assuming exact cycles at unbounded standard periods, add a period element P and the type {P>n:n is a standard numeral}; compactness or sufficient saturation realizes a rooted internal cycle of nonstandard period satisfying the transferred recurrence, closure, tag_0, I1, I2, actual factorwise cancellation predicates, and exceptions. Overspill direction can turn standard unboundedness of an internal property into one nonstandard witness; it does not return a standard period. Underspill would require an internal set containing every infinite value or another exact hypothesis not obtained from one obstruction at P. The internal minimum [m_i] can be nonstandard: finite ordered sets A_i={i,...,2i} have internal least element [i] but no standard member. Likewise hyperfinite descent or an internally smaller target need not yield a standard valid target, and standard N well-foundedness is external. First failed predicate: APPLICABLE_UNDERSPILL_OR_ELEMENTARY_REFLECTION_TO_A_STANDARD_VALID_SMALLER_TARGET. Adding that reflection or the desired decreasing measure as an axiom is circular. Author-side REF.",
+      "id": "NS-R16-D-SATURATION-OVERSPILL-UNDERSPILL-TYPE-CONSTRUCTION",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for identity/package replay and r16 classification. Preserve r01-r16, the finite relational source-diagram and transfer-boundary candidates, every pseudofinite/nonstandard/reflection obstruction, and all open target nodes. Proposed genuinely different sibling for controller classification: HYP-UFR-R17-PRIME-CANCELLATION-FREY-TYPE-GALOIS-REPRESENTATION-RIGIDITY-OBSTRUCTION, testing an explicit hypothetical-cycle-to-rigid-arithmetic-object compiler with exact local/global invariants and two independently sourced incompatible classifications. It is not another compactness, WQO, height, support, reciprocity-symbol, parity, capacity, rank, determinant, forest, charge, finite-state, target-language, or proof-architecture relabeling; analogy alone is inadmissible. Do not pause and do not route to compiler.",
+    "valid": true
+  }
+}

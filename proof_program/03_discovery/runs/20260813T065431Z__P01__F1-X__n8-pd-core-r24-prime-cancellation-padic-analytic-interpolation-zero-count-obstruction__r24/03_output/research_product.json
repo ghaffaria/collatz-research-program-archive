@@ -1,0 +1,220 @@
+{
+  "assumptions": [
+    "The only conditional source is the exact prompt-typed nonterminal odd-positive-integer cyclic return; no existence or absence claim is promoted.",
+    "Finite rational diagnostics and candidate branch arguments are author-side discovery evidence, not independent verification.",
+    "Fixed ell=3 choices test the cards and are not asserted to be source-essential.",
+    "No external p-adic theorem is treated as imported merely by name."
+  ],
+  "bridge_deficits": [
+    "No source-native analytic compiler both retains complete source semantics and avoids post-data interpolation or variable-v2 discontinuity.",
+    "No exact p-adic zero theorem was imported with environment provenance, disk, boundary, multiplicity and equality hypotheses.",
+    "No arbitrary-source strict lower-versus-upper zero margin is uniform in period, height, valuations, support and branches.",
+    "The only fully vanishing residual found is identically zero by recurrence, so a nonzero finite bound cannot apply.",
+    "No same-function conflict decodes to source rejection or standard well-founded descent."
+  ],
+  "bridge_lemmas": [
+    "OBS-R24-01-EXACT-FINITE-INTERPOLATION-CERTIFICATES: bounded author-side exact coefficient and branch replay only.",
+    "LEM-C-R24-02-VARIABLE-V2-NONCONTINUITY: candidate fixed-disk universal extension obstruction; requires independent symbolic audit before reuse.",
+    "OBS-R24-03-RECURRENCE-RESIDUAL-ZERO-POLYNOMIAL: exact identity exposes failure of nonzero zero-count hypothesis.",
+    "BR-UFR-R24-04-PADIC-CONFLICT-TO-FAMILY-REJECTION: candidate schema requiring OBL-UFR-R24-01/02/03 jointly; no card instantiates it."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R24-PRIME-CANCELLATION-PADIC-ANALYTIC-INTERPOLATION-ZERO-COUNT-OBSTRUCTION": "author-side REF for exactly the three frozen cards; no universal p-adic no-go",
+    "PADIC-R24-A": "author-side REF for this canonical finite interpolation card",
+    "PADIC-R24-B": "author-side REF for this recurrence residual germ card",
+    "PADIC-R24-C": "author-side REF for this universal fixed-disk odd-map extension card",
+    "audit_route_authorized": "false",
+    "compiler_route_authorized": "false",
+    "integration_started": "false",
+    "machine_ready_obligation": "false",
+    "p3_admissible": "false",
+    "p3_started": "false",
+    "theorem_provenance": "NOT_IMPORTED for Strassmann, Newton polygon root count, Weierstrass preparation, Mahler/Amice infinite interpolation and rigid analytic zero theorems"
+  },
+  "excluded_scope": [
+    "Classification, P2/P3 integration, compilation, certificate verification, audit, readiness, formalization, state mutation, successor-card creation and root release.",
+    "Universal no-go claims for p-adic analysis or untested source-native analytic representations.",
+    "Promotion of rational pseudocycles, the 47 trace or nonclosed prefixes to integer closed sources.",
+    "Any zero-count conclusion from a displayed coefficient list without an imported theorem and hypothesis map."
+  ],
+  "falsifiers": [
+    {
+      "id": "F-R24-01-RATIONAL-122-ROTATIONS",
+      "predicate": "Exact rational states (23,37,29)/5 and all three rotations replay recurrence but fail integer-source admission. Canonical q interpolation gives two forced nodes and candidate dominant indices 3,2,3, hence no strict conflict; sidecar integrality remains external.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R24-02-RATIONAL-113-ROOT-CUTS",
+      "predicate": "Exact rotations of (1,1,3), states (19,31,49)/5, give two forced return nodes and candidate dominant indices 2,3,3. Root/cut changes coefficients; no rotation-uniform strict margin and no integer-source promotion.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R24-03-16K11-HEIGHT-SUPPORT",
+      "predicate": "For k=0,...,12, exact q=(0,8k+6,2k+2) interpolation has degree 2 but its largest minimum v3 index alternates between 1 and 2 as coefficients 15k+11 and -(7k+5) vary. Heights and prime support change; fixed ell=3 is not cancellation-essential and no source-forced zero count grows.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R24-04-47-NONCLOSURE",
+      "predicate": "Exact odd-only replay from 47 reaches 23 after 34 steps, not 47. It is rejected before closed-source admission and only stresses local-return interpolation claims.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R24-05-CORRECTED-2NMINUS1-COMPLEXITY",
+      "predicate": "For N=2,...,12, exact first-N valuations are N-1 ones then 1+v2(3^N-1); the prefix is nonclosed. Canonical q interpolant degree is N and candidate dominant index values 1,3,4,4,6,6,7,9,9,10,12 show unbounded analytic complexity rather than a uniform strict zero bound.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R24-06-7-23-LOCAL-ALIAS",
+      "predicate": "Starts 7 and 23 share valuations (1,1) and diverge at 2 versus 5. Coarse local analytic observables alias the common prefix; retaining complete typed events restores distinction only through the sidecar, without a same-function zero conflict.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R24-07-EXCEPTION-BRANCH-SUITE",
+      "predicate": "Terminal (2), proper power (2,2), all-ones, zero-summand, same/opposite-sign, terminal-zero, undefined valuation/unit, empty/single/repeated/renamed prime, boundary, multiple-zero, small-characteristic, small-period and malformed branches were typed. Residual germs include the zero polynomial and dominant index undefined; no exception-complete strict bound exists.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R24-08-DELETION-ANTI-ALIAS",
+      "predicate": "Deleting analytic structure reduces A to finite differences and B to a recurrence identity; deleting zero bounds removes every conflict; replacing source-native compilation by interpolation creates A; deleting root/target loses correctness; deleting actual-prime typing does not affect found mechanisms. Comparisons against r01-r23v2 show no surviving distinct bridge.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Exact computations cover bounded falsifiers and algebraic families but do not supply a finite reduction for arbitrary closed sources.",
+    "The noncontinuity candidate targets a universal odd-map extension, not every possible source-specific p-adic object.",
+    "The zero-polynomial obstruction rejects a residual choice but no broader analytic family.",
+    "Qualified package acceptance checks artifact predicates, not mathematical correctness."
+  ],
+  "nonclaims": [
+    "No Collatz theorem, cycle absence, canonical-core emptiness or root implication is established or refuted.",
+    "No p-adic root-count theorem is imported, audited or established by this package.",
+    "No compiler, verifier, auditor or readiness route is authorized.",
+    "Zero survivors concerns only PADIC-R24-A/B/C."
+  ],
+  "open_obligations": [
+    "OBL-UFR-R24-01-TOTAL-SOURCE-TO-PADIC-ANALYTIC-COMPILER",
+    "OBL-UFR-R24-02-UNIFORM-SOURCE-FORCED-ZEROS-VERSUS-ZERO-BOUND",
+    "OBL-UFR-R24-03-PADIC-CONFLICT-TO-EXACT-TARGET-IMPLICATION",
+    "OBL-UFR-R23-01/02/03; OBL-UFR-R22-01/02/03; OBL-UFR-R21-01/02/03; OBL-UFR-R20-01/02/03; OBL-UFR-R19-01/02/03",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION; OBL-PD-R01-CANONICAL-CORE-EMPTY; OBL-N8-R01-PERIODIC-DIVISIBILITY; OBL-N8-R01-APERIODIC-IMAGE; N8; N1-CHECKPOINT-TOTALITY; N4-SCOPED-DOMAIN-COVERAGE; F1-X; F1; F0; R"
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBS-R24-01-EXACT-FINITE-INTERPOLATION-CERTIFICATES",
+          "LEM-C-R24-02-VARIABLE-V2-NONCONTINUITY"
+        ],
+        "semantics": "author-side finite evidence and obstruction only",
+        "to": "r24 representation tournament"
+      },
+      {
+        "from": [
+          "OBL-UFR-R24-01-TOTAL-SOURCE-TO-PADIC-ANALYTIC-COMPILER",
+          "OBL-UFR-R24-02-UNIFORM-SOURCE-FORCED-ZEROS-VERSUS-ZERO-BOUND",
+          "OBL-UFR-R24-03-PADIC-CONFLICT-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "semantics": "candidate AND implication; all inputs open",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "program implications remain open",
+        "to": "OBL-PD-R01/N8/F1-X/F1/F0/R"
+      }
+    ],
+    "nodes": [
+      {
+        "dependencies": [],
+        "id": "OBS-R24-01-EXACT-FINITE-INTERPOLATION-CERTIFICATES",
+        "proposition": "Exact author-side rational coefficient, denominator, v3, node and replay predicates were computed for frozen finite diagnostics; no imported zero theorem verdict.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "LEM-C-R24-02-VARIABLE-V2-NONCONTINUITY",
+        "proposition": "Candidate lemma: the odd-only map has incompatible b=1 and b=2 3-adic branch limits at a common center, obstructing a universal fixed-disk continuous extension. Independent audit absent.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R24-01-TOTAL-SOURCE-TO-PADIC-ANALYTIC-COMPILER",
+        "proposition": "Construct total source-native fixed-policy analytic object with branch semantics and decoder.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R24-01-TOTAL-SOURCE-TO-PADIC-ANALYTIC-COMPILER"
+        ],
+        "id": "OBL-UFR-R24-02-UNIFORM-SOURCE-FORCED-ZEROS-VERSUS-ZERO-BOUND",
+        "proposition": "Establish uniform same-function strict source-zero versus independent exact zero-bound conflict.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R24-01-TOTAL-SOURCE-TO-PADIC-ANALYTIC-COMPILER",
+          "OBL-UFR-R24-02-UNIFORM-SOURCE-FORCED-ZEROS-VERSUS-ZERO-BOUND"
+        ],
+        "id": "OBL-UFR-R24-03-PADIC-CONFLICT-TO-EXACT-TARGET-IMPLICATION",
+        "proposition": "Decode conflict to all-source rejection or standard strict descent.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R19/R20/R21/R22/R23",
+        "proposition": "Every preserved sibling-route obligation remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R24-01-TOTAL-SOURCE-TO-PADIC-ANALYTIC-COMPILER",
+          "OBL-UFR-R24-02-UNIFORM-SOURCE-FORCED-ZEROS-VERSUS-ZERO-BOUND",
+          "OBL-UFR-R24-03-PADIC-CONFLICT-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "proposition": "Reject every prompt-typed source or produce a smaller valid target.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "id": "OBL-PD-R01/N8/F1-X/F1/F0/R",
+        "proposition": "Canonical-core, both N8 branches and all downstream root nodes remain open.",
+        "status": "open"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "REJECTED. Source domain/compiler: for each rooted finite q_0,...,q_p use fixed ell=3, disk Z_3, nodes 0,...,p, Mahler coefficients Delta^j q_0 and the exact power-basis interpolant, with b,x0, recurrence, integrality, minimum and typed-prime sidecar. Finite polynomials converge and exact node replay decodes q; scalar function forgets the sidecar. This interpolant is selected from the observed finite sequence rather than a separately source-native analytic law. Exact rational 122 rotations have power coefficient v3 lists [null,1,0,0], [null,1,0,1], [null,1,0,0] and largest minimum indices 3,2,3 against two forced return nodes; 113 gives indices 2,3,3 against two nodes. No strict smaller bound occurs. For m=2^N-1, N=2,...,12, interpolant degree grows to N and displayed dominant indices reach 12. Strassmann/Mahler theorem provenance is NOT_IMPORTED, so indices are coefficient predicates, not accepted root bounds. First failures: source-native compiler and OBL-UFR-R24-02. Deletions of analytic structure leave finite differences; deleting sidecar loses decoder; actual-prime typing is inessential.",
+      "id": "PADIC-R24-A-ROOTED-FINITE-MAHLER-Q-INTERPOLANT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. Compiler: retain every actual odd prime in sorted order and every typed branch, and define R(z)=sum_r(3q_r+c_r-2^(b_r)q_(r+1))z^r over Q_ell on Z_ell. The full sidecar decodes the source; R alone loses all data. Exact 122/113 and terminal/proper-power/all-ones stress rows give R identically zero because each coefficient is exactly the defining recurrence residual. Thus the source-forced predicate is identity-by-definition, while every finite-zero theorem needs a nonzero function or yields no finite degree. Newton/Weierstrass provenance is NOT_IMPORTED. Prime support changes but does not repair the zero polynomial. First failed predicate: independent finite zero bound on the same nonzero function (OBL-UFR-R24-02). Deleting analytic and prime typing leaves the recurrence identity, triggering both anti-alias tests.",
+      "id": "PADIC-R24-B-ACTUAL-PRIME-RECURRENCE-RESIDUAL-GERM",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. Proposed native object would extend S(n)=(3n+1)/2^v2(3n+1) from positive odd integers to a fixed 3-adic disk and form a return residual. Exact CRT certificates show two positive-odd sequences n_k congruent 1 mod 3^k, one with branch b=1 and one b=2; they approach 1 in Q_3 while S(n_k) approaches 2 and 1 respectively. The same construction around an odd integer in any nonempty Z_3 disk is an author-side candidate continuity obstruction. Hence no continuous, therefore no analytic, universal fixed-disk extension agrees with all positive odd source points. This rejects the universal compiler card; it does not show hypothetical closed-cycle states are disk-dense. Per-source interpolation falls back to A with growing degree. First failure: OBL-UFR-R24-01 analytic-domain guard. Exact zero-count, target lift and theorem provenance remain absent. Deleting analytic structure leaves branch CRT arithmetic, not an r24 contradiction.",
+      "id": "PADIC-R24-C-FIXED-DISK-ODD-RETURN-MAP-RESIDUAL",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Route the frozen r24 package to collatzproof for narrow NO_GO_MATHEMATICAL classification and selection of one genuinely different sibling route. Ordinary zero survivors are not a pause; compiler, verifier, auditor, readiness, integration, state mutation and root release are unauthorized.",
+    "valid": true
+  }
+}

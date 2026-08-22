@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "detail": "For every N>=2, 2^N-1 gives a compatible all-one prefix of length N-1, but N varies; no one fixed infinite positive start follows.",
+      "id": "FIXED-VS-VARYING",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The all-ones compatible inverse limit is -1 in Z_2 with no fixed positive stabilization, so ambient compatibility or compactness cannot supply positive image.",
+      "id": "POSITIVE-IMAGE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Word (4,2) has A=6,B=19,M=128,r=5; start 5 terminates at the first step while 133 realizes the two-step word. Chain (4,2,2,...) keeps r_j=5 but remains only totalized after terminality.",
+      "id": "TERMINAL-SCOPE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The abstract period (1,1,3) has A=5,B=19,E_(3t)=2t, block ratio 108/125, and 2-adic rational 19/5; unbounded E alone does not force checkpoint activation.",
+      "id": "UNBOUNDED-NOT-RATE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rotation (3,1,1) has the same subcritical block ratio 108/125 but prefix ratios 12/5 and 36/25 before 108/125, so block average cannot replace every-j subcriticality.",
+      "id": "ALL-J-INEQUALITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Starts 7 and 23 share residue 7 modulo 16 but exact prefixes are (1,1,2,3) and (1,1,5); every lift remains distinct and no representative reduction is sound.",
+      "id": "LIFT-COMPLETENESS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Exact cylinder carries admit a local recurrence, but eventual carry zero is exactly fixed-positive stabilization; asserting budget-forced nonquiescence without a new mechanism merely renames N8.",
+      "id": "NON-CIRCULARITY-AND-ROUNDTRIP",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The surviving split leaves both branch exclusions, N8, N4, N2, N3, F1-X-to-F1, F0, F1, and R explicit and open; any hidden edge across this boundary is rejected.",
+      "id": "TARGET-BOUNDARY",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

@@ -1,0 +1,60 @@
+{
+  "entries": [
+    {
+      "detail": "Chronological orientation after cutting at tag_0 is acyclic by position order; restoring wrap dependencies need not contradict exact return. This is syntax, not an unavoidable-cut theorem.",
+      "id": "OBSX-R09-ACYCLICITY-BY-TAG-CUT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Short/sparse typed branches and m=16k+11 provide no law forcing two distinct cross-position prime-cancellation records. Null or chosen edges are decorative.",
+      "id": "OBSX-R09-TWO-NONLOCAL-INCIDENCES-UNFORCED",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 47 prefix creates many distinct odd primes through cancellation; arbitrary unbounded p supplies no bounded prime alphabet, so repeated-prime pigeonhole/arborescence premises are unforced.",
+      "id": "OBSX-R09-FRESH-PRIME-ALPHABET",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rational (1,2,2) clears to integer gap equations (0,28,14),(14,-18,6),(6,-18,0), preserving affine and residue-dependency shapes without target integrality.",
+      "id": "OBSX-R09-RATIONAL-CLEARING",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rotations of (1,1,3) change rooted positivity/signs but reroot chronological, compatibility, and repeated-prime objects. Tag_0 is not essential unless minimum truth is simply imported.",
+      "id": "OBSX-R09-TAG-REROOTING",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Exact signed units and residual states repair provenance decoding but reconstruct local source arithmetic. Removing them loses lifts; retaining them yields no strict target advantage.",
+      "id": "OBSX-R09-LOSSLESS-OR-ADVANTAGE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Deleting an event interval or graph component fails closure, affine constant one, integrality, positivity, original-minimum, and primitive/proper-power typing; graph size is not target-card descent.",
+      "id": "OBSX-R09-PRUNING-NONSIMULATION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "m=2^N-1 supplies arbitrarily long valuation-one prefixes, defeating fixed dependency depth/window/modulus/prime sets and globally bounded corrections.",
+      "id": "OBSX-R09-UNBOUNDED-2N1",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Starts 7 and 23 share valuations (1,1) then diverge, so bounded symbolic/event-prefix quotients do not lift uniquely.",
+      "id": "OBSX-R09-7-23-COLLISION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Every card fails at least one of cancellation essentiality, integer-prime essentiality, tag essentiality, separate I1 essentiality, separate I2 essentiality, or target connection.",
+      "id": "OBSX-R09-FIVE-DELETIONS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Terminal, proper-power, all-ones, rotation, zero-boundary, and C2 branches cannot be hidden; some cannot support the demanded two distinct nonlocal event positions.",
+      "id": "OBSX-R09-TYPED-SHORT-BRANCHES",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

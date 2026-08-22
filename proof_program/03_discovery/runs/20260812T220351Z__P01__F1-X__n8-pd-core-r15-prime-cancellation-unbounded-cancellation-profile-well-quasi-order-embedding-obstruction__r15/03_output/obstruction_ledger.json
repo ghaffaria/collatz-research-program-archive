@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "detail": "Actual-prime singleton labels from the 16k+11 ambient prefix family are an antichain under equality/divisibility.",
+      "id": "OBSX-R15-EXACT-PRIME-ALPHABET-ANTICHAIN",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Numerical label comparison makes 7 prefix data embed in 23 while their next valuations and continuations diverge.",
+      "id": "OBSX-R15-NUMERIC-ORDER-NONREFLECTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Deleting L>1 events yields coefficient 3^L and constant C_block, never a single legal 3x+1 odd-only edge.",
+      "id": "OBSX-R15-AFFINE-BLOCK-NONCONTRACTION",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "A rooted block tree omits the final-to-root closure edge; retaining it exits the tree theorem category.",
+      "id": "OBSX-R15-CYCLIC-CLOSURE-NONTREE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Finite-support actual-prime vectors have unbounded dimension; e_ell is an antichain under fixed-prime coordinatewise order.",
+      "id": "OBSX-R15-UNBOUNDED-DIMENSION-DICKSON",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Successor-preserving injections of simple rooted cycles cover a full cycle, so different ambient cycle lengths do not embed.",
+      "id": "OBSX-R15-ROOTED-CYCLE-RIGIDITY",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "A comparable pair is increasing data, not a strict decrease in any target-preserving well-founded measure.",
+      "id": "OBSX-R15-WQO-COMPARABILITY-NOT-DESCENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Failure of uniform rejection has not been shown to create a pairwise-incomparable bad sequence rather than an arbitrary sequence.",
+      "id": "OBSX-R15-BAD-SEQUENCE-CONSTRUCTION-DEFICIT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The 2^N-1 family forbids bounded profile length, alphabet, interaction span, or finite exceptions.",
+      "id": "OBSX-R15-LONG-PREFIX-UNBOUNDED-RESOURCE",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Rational rotations preserve abstract shape while changing root/minimum typing and exact labels.",
+      "id": "OBSX-R15-ROTATION-TAG-LOSS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Zero q/c events and terminal/proper-power/C2 types make untyped valuation/unit profiles partial.",
+      "id": "OBSX-R15-ZERO-TERMINAL-EXCEPTIONS",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "No embedding/minimality operation replays integrality, positivity, cyclic return, original minimum, and exceptions into a smaller target.",
+      "id": "OBSX-R15-NO-TARGET-REDUCTION",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

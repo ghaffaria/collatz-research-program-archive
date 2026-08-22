@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "detail": "At ell=3, m=19 and odd-only edge r=5 has x=5, b=4, q=-14, c=-246, q_next=-18. The inputs 3q and c both have valuation one but their sum has valuation two: equal minima require an unbounded residue-depth cancellation certificate; exponent-only ancestry is not total.",
+      "id": "OBSX-R08-EQUALITY-CASE-UPLIFT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Whenever v_ell(3q_r)=v_ell(c_r), neither summand is a distinguished parent of an uplift without retaining unit residues to the exact cancellation depth. Choosing one parent is arbitrary; retaining both produces a DAG/hyperedge, not the demanded forest.",
+      "id": "OBSX-R08-FOREST-NONCANONICAL-PARENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "A total decoder that retains q_r,c_r, signs, exact residual units, positions, edges, and tag_0 reconstructs the source affine data. Removing residual units admits incompatible uplifts and loses total lift; no strict theorem advantage remains.",
+      "id": "OBSX-R08-LOSSLESS-OR-ADVANTAGE-DILEMMA",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "The exact 34-edge prefix from 47 contains q prime 19 at r=3 followed by q_next prime 37, and later power-of-two q=128. Prime-labelled components may be born, die, split, or merge across one affine addition; no prime-flow ancestry is conserved.",
+      "id": "OBSX-R08-PRIME-CREATION-DESTRUCTION-47",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For m=16k+11, q=(0,8k+6,2k+2) and c=(16k+12,-16k-10); at k=0 q_2=2 has no odd-prime vertex. Thus a local forest may have an empty prime layer and cannot force a universal rooted prime cut.",
+      "id": "OBSX-R08-PARAMETRIC-16K11",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Denominator-cleared (1,2,2) retains ordered affine addition and a cancellation-dependency graph after choosing primes of cleared numerators. Therefore dependency provenance itself survives deleting integer-state divisibility; merely restricting the domain does no theorem work.",
+      "id": "OBSX-R08-RATIONAL-122",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Cyclic rotations retain the unrooted ordered cancellation graph. Attaching tag_0 as a root label or orienting the display from it changes no ancestry predicate; minimum inequalities are external source order unless a new tag-sensitive cut is established.",
+      "id": "OBSX-R08-ROTATION-113",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "For m=2^N-1 the first N-1 valuations are one; exact cancellation witnesses, primes, and forest depth have no uniform fixed window, modulus, prime set, or bounded correction.",
+      "id": "OBSX-R08-UNBOUNDED-2N-1",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Starts 7 and 23 share initial valuations (1,1) and then diverge. A finite dependency prefix without exact residuals has incompatible continuation lifts.",
+      "id": "OBSX-R08-LIFT-COLLISION-7-23",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "q_0=q_p=0 require boundary symbols, not finite valuations or ordinary prime vertices. Terminal (2), proper-power (2,2)->(2), all-ones, rotations, and C2 empty/nonempty branches remain disjoint.",
+      "id": "OBSX-R08-TYPED-BOUNDARIES",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Pruning a prime component or contracting a cancellation edge changes neither x_0 nor the Collatz affine constant to a decoded smaller valid target card. Graph-theoretic depth/size is not a target-preserving well-founded measure.",
+      "id": "OBSX-R08-TARGET-LIFT-ABSENT",
+      "status": "TRIGGERED"
+    },
+    {
+      "detail": "Every candidate fails at least one of dependency-provenance essentiality, integer-prime essentiality, tag essentiality, or the separately required target connection; hence no survivor is authorized.",
+      "id": "OBSX-R08-THREE-DELETIONS",
+      "status": "TRIGGERED"
+    }
+  ],
+  "schema_version": "sentinel-obstruction-ledger/v1"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "collatz-rejected-route-pointer/v1",
+  "pointer_id": "REJECT-P1-F1X-N8-PD-CORE-UFR-R01",
+  "status": "rejected-mechanism-set",
+  "scope": "The listed uniform-family r01 mechanisms are rejected as current live routes at their exact first failed predicates. Exact elementary identities remain reusable only at author-side candidate scope; the universal node and every downstream node remain open.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260807T050804Z__P01__F1-X__n8-pd-core-r01-uniform-family-rejection-triage__r01/03_output/rejected_route_ledger.json",
+    "size_bytes": 3958,
+    "sha256": "84d2edc88b89b86a0f2ccd6fb6ecc6e72a113a37289a4e9d54213b9ad40b1e51"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260807T050804Z__P01__F1-X__n8-pd-core-r01-uniform-family-rejection-triage__r01/08_manifest/manifest.json",
+    "sha256": "1cacea7c8861c0ad3cb2ffefa4ee8ca5e9595e87243d6a7a17de63cf54f96610"
+  },
+  "entry_ids": [
+    "RR-UFR-R01-CROSS-PERIOD-THRESHOLD-INDUCTION",
+    "RR-UFR-R01-FIRST-SURPLUS-SLACK-RESTATEMENT",
+    "RR-UFR-R01-VARIABLE-MODULUS-CARRY",
+    "RR-UFR-R01-PRIMITIVE-NECKLACE-INDUCTION",
+    "RR-UFR-R01-UNBOUNDED-MEMORY-RANK",
+    "RR-UFR-R01-LINEAR-FORM-GAP",
+    "RR-UFR-R01-BARE-DIVISIBILITY",
+    "RR-UFR-R01-FIXED-CYCLOTOMIC-OR-MODULUS",
+    "RR-UFR-R01-UNPROVED-PRIMITIVE-REDUCTION",
+    "RR-UFR-R01-UNCHANGED-B-ROTATION",
+    "RR-UFR-R01-BOUNDED-PERIOD",
+    "RR-UFR-R01-PROBABILISTIC-OR-AVERAGE-DRIFT",
+    "RR-UFR-R01-BOUNDED-FINITE-STATE-CORRECTION-BLOCK",
+    "RR-UFR-R01-ENVELOPE-AS-UNIVERSAL-SIEVE"
+  ],
+  "prohibited_revival_without_new_exact_hypothesis": [
+    "cross-period threshold induction without a full-predicate decoder",
+    "ordered slack whose positivity and zero conditions merely restate strict prefixes and return",
+    "variable-modulus carry without Archimedean sign/order lifting",
+    "primitive-necklace descent without a quantified step for primitive words",
+    "unbounded-memory execution without a total well-founded rank",
+    "linear-form gap without a frozen theorem and pointwise bridge",
+    "bare divisibility or fixed-modulus promotion",
+    "bounded-period, probabilistic, average-drift, compactness, or finite-state promotion",
+    "envelope membership as a universal full-core decoder"
+  ],
+  "recorded_at_utc": "2026-08-07T06:13:15Z"
+}

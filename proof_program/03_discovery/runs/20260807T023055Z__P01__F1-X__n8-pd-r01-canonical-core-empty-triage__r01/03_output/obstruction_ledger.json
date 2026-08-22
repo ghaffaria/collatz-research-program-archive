@@ -1,0 +1,70 @@
+{
+  "schema_version": "sentinel-obstruction-ledger/v1",
+  "entries": [
+    {
+      "id": "TERMINAL-CORE",
+      "status": "TRIGGERED",
+      "detail": "(2) gives A=2,B=1,d=1,B=d,x=1; terminal divisibility is not a canonical core."
+    },
+    {
+      "id": "RATIONAL-ROTATIONS",
+      "status": "TRIGGERED",
+      "detail": "(1,1,3) gives x=19/5; rotations transform B to 19,31,49 and prefix difference signs vary."
+    },
+    {
+      "id": "NEGATIVE-DENOMINATOR",
+      "status": "TRIGGERED",
+      "detail": "All-ones gives d=-B<0,x=-1 while d|B and the variable-modulus zero-sum identity hold."
+    },
+    {
+      "id": "PROPER-POWER-PRIMITIVITY",
+      "status": "NOT_TRIGGERED_FOR_R01",
+      "detail": "R01 imports exact audited P3 descent/lifts; (2,2)->(2) still triggers rejection of every unbridged primitive restriction."
+    },
+    {
+      "id": "P-EQUALS-ONE",
+      "status": "TRIGGERED",
+      "detail": "The empty p=1 boundary supplies no induction or period bound for p>=2."
+    },
+    {
+      "id": "UNBOUNDED-P",
+      "status": "TRIGGERED",
+      "detail": "p<=14 and p<=200 exact scans are bounded only. R01 keeps arbitrary p and leaves uniform-family rejection open."
+    },
+    {
+      "id": "MINIMUM-AND-LIFTS",
+      "status": "NOT_TRIGGERED_FOR_R01",
+      "detail": "R01 uses minimum only after imported primitive distinctness and retains the full word; 7,23 and 2^N-1 remain hostile lift/prefix fixtures."
+    },
+    {
+      "id": "TARGET-BOUNDARY",
+      "status": "TRIGGERED",
+      "detail": "Core emptiness, both N8 branches, N8, all F-route nodes, R, formalization, external review, and release remain open."
+    },
+    {
+      "id": "OBSX-PD-CORE-R01-ENVELOPE-TAIL",
+      "status": "TRIGGERED",
+      "detail": "Exact rational products give E_70(3)<2<=E_71(3). Since 1<rho_p<2, envelope-only period exclusion is impossible for every p>=71."
+    },
+    {
+      "id": "OBSX-PD-CORE-R01-PREFIX-RECORD-AUTOMATIC",
+      "status": "TRIGGERED",
+      "detail": "Along a b=1 prefix, 2^A_j-3^j<0, so the prefix fixed-point record inequality is automatic; arbitrarily long 2^N-1 prefixes defeat bounded local closure."
+    },
+    {
+      "id": "OBS-PD-CORE-R01-P14-WORD-SCAN",
+      "status": "OBS_BOUNDED",
+      "detail": "1,573,199 first-normalized budget-compatible words at 2<=p<=14; zero d|B after d>0 and primitivity filters. No universal force."
+    },
+    {
+      "id": "CERT-C-PD-CORE-R01-P200-START-SCAN",
+      "status": "CERT-C_BOUNDED_UNREPLAYED",
+      "detail": "11,974 exact envelope-reduced starts at 2<=p<=200; zero core candidates. No included checker or independent replay; no force beyond the horizon."
+    },
+    {
+      "id": "OBS-PD-CORE-R01-OPEN",
+      "status": "OPEN",
+      "detail": "The survivor does not reject the infinitely many per-period finite families; canonical-core emptiness remains open at arbitrary unbounded p."
+    }
+  ]
+}

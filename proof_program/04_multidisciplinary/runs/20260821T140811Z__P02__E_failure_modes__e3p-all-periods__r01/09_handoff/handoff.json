@@ -1,0 +1,12 @@
+{
+  "run_id":"20260821T140811Z__P02__E_failure_modes__e3p-all-periods__r01",
+  "phase":"P2",
+  "brief_id":"CB-E3P-ALL-P-v2-20260821T140811Z",
+  "specialist_count":4,
+  "status":"SEALED_NO_POSITIVE_ALL_P_SURVIVOR",
+  "strongest_supported_scope":"scoped fixed-depth, least-lift and factorwise method obstructions; conditional growing minimum bounds",
+  "open_bridges":["ordered closure-survivor-deficit","all-period cycle exclusion"],
+  "next_phase":"P3 no-genuine-integration-bypass and P7 scope audit",
+  "proof_flags":{"proof_candidate":"none","root_claim_changed":false}
+}
+

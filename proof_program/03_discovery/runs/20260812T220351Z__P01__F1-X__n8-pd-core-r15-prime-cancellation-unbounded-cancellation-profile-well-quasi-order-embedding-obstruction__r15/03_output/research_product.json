@@ -1,0 +1,231 @@
+{
+  "assumptions": [
+    "Prompt-locked exact odd-only cyclic-return semantics, q/c affine equations, cancellation signs/zeros/units/kappa, d/B numerators, tag_0, terminal/proper-power/rotation/C2 typing, and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r14 package is the immediate mathematical handoff; r01-r14 claims remain at exact scopes and statuses.",
+    "Prompt candidates and diagnostic prefixes are not assumed integer returns; universal mechanisms are tested conditionally on an in-scope exact return, and prefix antichains attack only ambient theorem hypotheses or weaker source encoders.",
+    "Higman-, Kruskal-, and Dickson-style statements are fully stated only at the candidate level needed to expose hypotheses; no exact external source or independent audit is imported by this run.",
+    "All r15 calculations and route decisions are discovery-side observations, candidate lemmas, obstructions, or author-side REF labels pending independent review."
+  ],
+  "bridge_deficits": [
+    "Exact prime and integer labels needed for source reflection are not equipped with a proved WQO; equality/divisibility exposes ambient antichains, while numerical order or renaming loses arithmetic semantics.",
+    "Higman/Kruskal/minor-style embeddings delete or contract positions, but exact affine composition changes coefficient 3 to 3^L and constant 1 to C_block.",
+    "The rooted cyclic closure and original-minimum tag are not preserved by unrooted words, trees, multisets, or cyclic rerooting; preserving every successor makes the cycle embedding too rigid.",
+    "Fixed-dimensional Dickson reasoning does not cover unbounded actual-prime support, period, profile width/depth, integer magnitude, or dependency span.",
+    "Failure of uniform rejection has not been shown to generate a bad sequence rather than an arbitrary increasing/comparable sequence of profiles.",
+    "No comparable pair or minimal profile decodes to an internal contradiction or strictly smaller exact Collatz target under a proved well-founded measure."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R15-01-SOURCE-FAITHFUL-CANCELLATION-EVENT-PROFILE: the complete rooted event word/cycle recording m,b,q,c,delta, every finite-support signed prime valuation/unit/kappa map, tag_0, closure, and exception types is total and reversibly decodes each in-scope exact return. Candidate-complete author-side definitional/algebraic scope only; it does not supply a WQO.",
+    "LEM-C-UFR-R15-02-AFFINE-BLOCK-NONCONTRACTION: composing L consecutive odd-only equations gives 2^S x_(r+L)=3^L x_r+C_block with C_block=sum_(j=0)^(L-1) 3^(L-1-j)2^(sum_(i<j)b_(r+i)). For L>1 and x_r>0 this cannot simultaneously be a single legal edge 2^S x_(r+L)=3x_r+1 because (3^L-3)x_r+(C_block-1)>0. Candidate-complete author-side exact algebra; independent audit absent.",
+    "LEM-C-UFR-R15-03-EXACT-PRIME-LABEL-AMBIENT-ANTICHAIN: in the source-generated prefix event alphabet, k=ell-1 in the 16k+11 family yields distinct ell-labeled cancellation/output events. Equality or divisibility comparison of singleton actual-prime labels has an infinite antichain. This blocks the direct Higman/Kruskal/Dickson hypothesis map for the ambient alphabet; it does not establish an antichain of in-scope exact returns.",
+    "LEM-C-UFR-R15-04-WQO-COMPARABILITY-NON-DESCENT-BARRIER: a WQO conclusion supplies i<j with P_i preceq P_j, not a strict decrease of a target-preserving well-founded measure. Failure of uniform rejection must separately generate the required bad sequence, and a comparable pair must separately decode to a smaller valid cycle; neither follows from the WQO definition. Candidate logical obstruction, no target closure.",
+    "BR-UFR-R15-05-WQO-PROFILE-TO-UNIFORM-REJECTION remains open: OBL-UFR-R15-01 AND OBL-UFR-R15-02 AND OBL-UFR-R15-03 would reach the program cut only if one exact source-reflecting order simultaneously excludes label/shape antichains, receives a target-failure bad sequence, and yields strict valid-target reduction. No r15 card closes those premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R15-PRIME-CANCELLATION-UNBOUNDED-CANCELLATION-PROFILE-WELL-QUASI-ORDER-EMBEDDING-OBSTRUCTION": "author-side REF for four exact r15 representations; hypothesis class not universally refuted",
+    "LEM-C-UFR-R15-01/02": "candidate-complete author-side definitional/algebraic scopes; no target closure",
+    "LEM-C-UFR-R15-03/04": "candidate obstruction scopes; independent audit absent",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches": "open",
+    "OBL-UFR-R15-01/02/03": "open at required total/WQO/target-reduction scopes"
+  },
+  "excluded_scope": [
+    "Any profile, order, embedding, bad sequence, minimality rule, or reduction selected after observing desired return, target rejection, full-core membership, minimum truth beyond tag_0, desired comparability, or solver output.",
+    "Any fixed period, fixed prime set, bounded label magnitude, bounded profile width/depth, finite exception table, hidden finite-state truncation, or theorem label without exact hypotheses and source map.",
+    "Height/product-formula/linear-form, S-unit/support/primitive-divisor, character/reciprocity, involution/parity, matching/capacity, rank/determinant/forest, additive-charge, or target-language aliases.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation, and root release.",
+    "Promotion of bounded diagnostics, rational anti-generalizations, exact arithmetic, hashes, package validation, or agent agreement to a universal conclusion."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-PROFILE-LABEL-REFLECTION",
+      "predicate": "Exact Q replay of (1,2,2) and its rotations has d=5 and rooted states 23/5,37/5,29/5. The three rooted q/c words are (0,14/5,6/5; 28/5,-18/5,-18/5), (0,-8/5,-14/5; -32/5,-32/5,42/5), and (0,-6/5,8/5; -24/5,34/5,-24/5). Denominator clearing, prime relabeling, or cyclic rerooting changes exact labels/tag while the abstract three-cycle shape remains. Thus shape embedding cannot reflect integer-prime arithmetic or the original-minimum target. These are rational anti-generalizations, not target witnesses.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-ROOT-TAG-CYCLE-EMBEDDING",
+      "predicate": "Exact Q replay of (1,1,3) rotations has d=5 and roots 19/5,31/5,49/5. The unrooted labeled cycle is the same under rotation, while tag_0 and which inequalities could express original minimum change. An unrooted/tree-isomorphism quotient loses target typing; a root-preserving exact cycle embedding becomes too rigid to obtain a smaller cycle. Tag deletion therefore invalidates, rather than simplifies, the target connection.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-EXACT-PRIME-LABEL-ANTICHAIN",
+      "predicate": "For m=16k+11, q=(0,8k+6,2k+2), c=(16k+12,-16k-10), the exact second equation is 4q_2=3q_1+c_1. Taking k=ell-1 for each odd prime ell>3 gives q_2=2ell and an ell-labeled output valuation event with kappa_ell=1. Under equality or divisibility comparison, the singleton prime labels form an infinite antichain in the ambient source-generated event alphabet. Numerical order or anonymous renaming compares them but does not reflect the identity of v_ell, normalized units, or the decoder. Prefixes are not returns; they reject the ambient-alphabet hypothesis map, not Collatz.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-WIDTH-DEPTH-SUBSTRUCTURE-DIAGNOSTIC",
+      "predicate": "The exact 34-step odd-only trace from 47 has valuation word (1,1,1,2,2,1,2,1,1,2,1,1,1,2,3,1,1,2,1,2,1,1,1,1,1,3,1,1,1,4,2,2,4,3) and ends at 23, not 47. Its many distinct q/c prime events make profile width, labels, and cancellation depth grow. Higman/tree/multiset embeddings can find abstract subobjects, but deleting any intervening source step changes the composed coefficient from 3 to 3^L and the constant from 1 to C_block. This is a bounded non-universal diagnostic only.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-PERIOD-ALPHABET-INTERACTION-STRESS",
+      "predicate": "For m=2^N-1 through its valuation-one prefix, q_j=2^(N-j)(3^j-2^j). Arbitrarily long valid prefixes force unbounded profile length, integer magnitude, prime support, and cross-position dependency span. Any fixed alphabet, period cap, bounded depth/width, finite exception table, or bounded interaction radius fails. Retaining full exact labels avoids collision but leaves the WQO base-order and reduction obligations unresolved. These prefixes are not cyclic returns.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-NUMERIC-ORDER-REFLECTION",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1). Their exact prefix data satisfy q=(0,4,10), c=(8,8) and q=(0,12,30), c=(24,24), so a componentwise numerical label order makes the first profile embed in the second. Yet next valuations are 2 and 5 and the continuations diverge. Numerical comparability preserves inequalities only, not substitution into exact affine equations, future extension, cyclic return, or a smaller target. Equality avoids this false reflection but restores the unbounded-label antichain.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ZERO-REPEATED-PRIME-C2",
+      "predicate": "Terminal (2) and proper power (2,2)->(2) have q=0/c=0 terminalized boundaries, making ordinary valuations and normalized units partial. All-ones prefixes, rotations, same-sign/zero-cancellation events, repeated or single primes, prime renamings, cycle closure, and C2 empty/nonempty branches require separate types. A profile theorem omitting these cases is not total; quotienting them by convention loses terminal/proper-power semantics.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-DELETION-ORDER-THEOREM-BAD-SEQUENCE-MEASURE-ANTI-ALIAS-SUITE",
+      "predicate": "Deleting cancellation provenance destroys the complete event decoder; deleting integer-prime data makes false anonymous embeddings; deleting tag_0 loses the minimum target; deleting either I1 (cyclic endpoint/ordered affine composition) or I2 (shared m and c_r cross-position coupling) destroys source reflection; deleting exact order/reflection leaves decoration; deleting the WQO theorem removes every infinite-sequence conclusion; deleting the bad-sequence construction leaves target failure unrelated to WQO; deleting target reduction/measure leaves comparability without descent; deleting exceptions invalidates totality. All r01-r14 aliases and hidden bounded resources were excluded. No card passes the entire suite.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only WQO-R15-A/B/C/D, not every WQO, better-quasi-order, Noetherian, minimal-bad-sequence, or uniform-family mechanism.",
+    "The prime-label antichain is established for the ambient source-generated prefix alphabet, not for the unknown subclass of nontrivial exact returns.",
+    "The affine-block noncontraction lemma defeats direct deletion/contraction as one legal odd-only edge; it does not rule out every more elaborate target-preserving transformation.",
+    "The 47, 7/23, 16k+11, and 2^N-1 traces are bounded or prefix diagnostics; rational words are anti-generalizations; none is an in-scope nontrivial exact-return counterexample.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that an ambient label antichain proves the exact-return profile subclass is not WQO, or that a WQO theorem alone gives termination/descent.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, agent agreement, Lean, or solver output is independent mathematical verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R15-01 remains open for a total source-faithful profile/order package at the full survivor scope, despite the candidate-complete identity decoder for one exact event profile.",
+    "OBL-UFR-R15-02 remains open for an exact applicable WQO theorem whose base labels, closures, prime/magnitude/shape/cycle/dependency antichains, and source-reflecting embedding hypotheses are all established.",
+    "OBL-UFR-R15-03 remains open for deriving the required bad sequence from target failure and converting comparability/minimality into an internal contradiction or a strictly smaller valid target under an explicit well-founded measure.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, N8, N1, N4, F1-X, F1, F0, and R remain open.",
+    "HYP-UFR-R16-PRIME-CANCELLATION-NONSTANDARD-ULTRAPRODUCT-COMPACTNESS-STANDARD-REFLECTION-OBSTRUCTION is only a proposed sibling for controller classification; it has no present evidence or route authority."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R15-01-SOURCE-GENERATED-UNBOUNDED-CANCELLATION-PROFILE-CORRECTNESS",
+          "OBL-UFR-R15-02-WELL-QUASI-ORDER-EMBEDDING-REFLECTION-AND-ANTICHAIN-EXCLUSION",
+          "OBL-UFR-R15-03-MINIMAL-BAD-SEQUENCE-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r14 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package identity replay passed"
+      },
+      {
+        "id": "LEM-C-UFR-R15-01-SOURCE-FAITHFUL-CANCELLATION-EVENT-PROFILE",
+        "status": "candidate-complete author-side definition/decoder; no WQO"
+      },
+      {
+        "id": "LEM-C-UFR-R15-02-AFFINE-BLOCK-NONCONTRACTION",
+        "status": "candidate-complete author-side algebraic obstruction; independent audit absent"
+      },
+      {
+        "id": "LEM-C-UFR-R15-03/04",
+        "status": "candidate antichain and comparability barriers; no target closure"
+      },
+      {
+        "id": "OBL-UFR-R15-01-SOURCE-GENERATED-UNBOUNDED-CANCELLATION-PROFILE-CORRECTNESS",
+        "status": "open universally; one complete identity profile defined, but all survivor predicates are not jointly met"
+      },
+      {
+        "id": "OBL-UFR-R15-02-WELL-QUASI-ORDER-EMBEDDING-REFLECTION-AND-ANTICHAIN-EXCLUSION",
+        "status": "open; author-side REF for four exact r15 orders as survivors"
+      },
+      {
+        "id": "OBL-UFR-R15-03-MINIMAL-BAD-SEQUENCE-TO-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+        "status": "open; no bad-sequence derivation, smaller valid cycle, or strict measure"
+      },
+      {
+        "id": "BR-UFR-R15-05-WQO-PROFILE-TO-UNIFORM-REJECTION",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "DEF-C. Profile_source is the rooted finite word (m,tag_0;E_0,...,E_(p-1);closure), where E_r records r,b_r,q_r,q_(r+1),c_r,delta_r, signs/zeros, and the finite odd-prime maps ell -> (a,g,h,U,V,kappa) computed from the exact integers; terminal/proper-power/rotation/C2 types are explicit. The decoder reads m,b,q,c and replays every equation, so encoding is total and reversible on each in-scope return. I1 is ordered cyclic composition including q_0=q_p=0; I2 is the shared-m coupling c_r=(3-2^b_r)m+1 across positions. Candidate order is Higman subsequence embedding with root fixed and component labels compared by a base order. Exact candidate theorem statement: if the event-label quasi-order is WQO, then every infinite word sequence has i<j and a strictly increasing index map sending each label of word i below the corresponding label of word j. Provenance is a named classical theorem only; no exact source or independent audit is imported. Equality/divisibility on actual primes has the ell-singleton antichain witnessed in the ambient prefix alphabet; equality on full integers likewise lacks a base-WQO map. Replacing equality by numerical order or prime renaming satisfies comparability only by discarding valuation identity, normalized units, and equation equality, as the 7/23 pair shows. Even if comparability were granted, subsequence deletion contracts L>1 steps, but exact composition is 2^S x_L=3^L x_0+C_block rather than a legal one-step equation 2^S x_L=3x_0+1. Failure of uniform rejection supplies profiles, not a proved bad sequence, and no period/length measure decreases to a valid cycle. First failed predicate: BASE_EVENT_ALPHABET_WQO_AND_SOURCE_REFLECTION_CANNOT_BOTH_BE_JUSTIFIED. All deletion and exception tests fail at the stated points. Author-side REF as this exact survivor candidate, not a universal WQO no-go.",
+      "id": "WQO-R15-A-EXACT-EVENT-WORD-HIGMAN-EMBEDDING",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Profile_shape is a rooted ordered interval tree whose leaves are the exact E_r events and whose internal node [i,j) records block length L, exponent sum S, exact affine constant C_[i,j), endpoint states, all boundary prime-cancellation maps, and child order; tag_0 roots the cyclic cut. I1 is the nested block-composition law; I2 is the closure edge from the last leaf to root together with shared m/minimum typing. Candidate order is root- and ancestor-preserving homeomorphic tree embedding with label comparison. Exact candidate theorem statement: finite rooted trees labeled by a WQO are WQO under homeomorphic embedding (Kruskal-style); provenance remains named/classical and unaudited here. The exact internal labels contain the same prime/integer equality antichain, so the base hypothesis is unproved. Relaxing labels loses exact constants and boundary arithmetic. Homeomorphic embedding may suppress degree-two nodes; suppressing a nontrivial block replaces 3^L,C_block by 3,1 and is not source reflection. Adding the cyclic closure as a required extra edge leaves the tree category; omitting it fails I2 and rotation/target semantics. A comparable embedded tree therefore supplies neither an internal contradiction nor a strictly smaller valid cycle. First failed predicate: APPLICABLE_LABELED_TREE_WQO_WITH_CYCLE_AND_AFFINE_REFLECTION. This mechanism is not a word alias because its promised theorem is nested-block containment, but its distinct theorem advantage is defeated structurally.",
+      "id": "WQO-R15-B-ROOTED-NESTED-CANCELLATION-BLOCK-TREE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Profile_source is an ordered sequence of position blocks, each block a finite-support function on actual odd primes with coordinates (a,g,h,kappa,sign,zero/unit residue data), together with m,b,q,c,tag_0 and two dependency tables: I1 links each output valuation at r to the exact input at r+1; I2 links all c_r to the same m and preserves cyclic order/closure. Candidate fixed-label order is coordinatewise comparison on every prime and position, followed by a multiset/sequence extension. Exact Dickson candidate statement: N^d with componentwise order is WQO for each fixed finite d; standard finite multiset/word closures require a WQO base. Provenance is named/classical only. Here dimension is unbounded in p and prime support. The finite-support vectors e_ell form an infinite antichain under fixed-prime coordinatewise order. Ordering supports by numerical prime or allowing an injection between supports destroys actual v_ell and normalized-unit equations. Multisets additionally forget position and cyclic adjacency unless the full order table is retained, returning to the word/cycle obstruction. Failure of uniform rejection does not bound dimension or produce a target-reducing comparable pair. First failed predicate: DICKSON_FIXED_DIMENSION_HYPOTHESIS_FAILS_ON_UNBOUNDED_ACTUAL_PRIME_SUPPORT. The 16k+11, 47, and 2^N-1 diagnostics expose the unbounded resources; no finite-state truncation is admitted.",
+      "id": "WQO-R15-C-PRIME-INDEXED-FINITE-SUPPORT-DICKSON-MULTISET",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C/obstruction-first reflection extreme. Profile_source is the complete rooted directed cycle of exact events. Define P preceq Q by an injective vertex map preserving tag_0, every cyclic successor edge, orientation, exact event labels, both nonlocal dependencies I1 (all affine successor equations and closure) and I2 (shared m/c coupling and original minimum), and every exception type. This order has the desired decoder/reflection by construction. But an injective successor-preserving map from one simple rooted directed cycle into another must cover a whole target cycle, so periods must agree and the map is a rooted cycle isomorphism. The ambient class of finite rooted cycle shapes contains the distinct-length antichain, and no line-by-line WQO theorem map was found for the narrower exact-return subclass without assuming target-level exclusions. Relaxing successor preservation to paths/minors restores comparisons only by affine block contraction, ruled out by 2^S x_L=3^L x_0+C_block. A minimal-bad-sequence argument is also logically reversed: failure of uniform rejection gives an infinite sequence only under an additional unbounded-countertarget premise and does not make it pairwise bad; a WQO comparable pair is increasing data, not strict descent. Choosing a reduction relation that already returns a smaller valid Collatz cycle would encode OBL-UFR-R15-03 in the definition. First failed predicate: SOURCE_FAITHFUL_CYCLE_ORDER_IS_NOT_SHOWN_WQO_AND_RELAXATIONS_LOSE_TARGET_REFLECTION. No explicit well-founded target-preserving measure decreases.",
+      "id": "WQO-R15-D-SOURCE-FAITHFUL-ROOTED-CYCLE-MINIMAL-BAD-SEQUENCE",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for identity/package replay and r15 classification. Preserve r01-r15, the exact source-profile and affine-block noncontraction candidate lemmas, every label/reflection/bad-sequence obstruction, and all open target nodes. Proposed genuinely different sibling for controller classification: HYP-UFR-R16-PRIME-CANCELLATION-NONSTANDARD-ULTRAPRODUCT-COMPACTNESS-STANDARD-REFLECTION-OBSTRUCTION, testing whether arbitrary unbounded-period exact returns yield a source-faithful nonstandard cycle whose first-order transfer and a separately proved standard-reflection/target-reduction law force contradiction. This is not another WQO, height, support, reciprocity, parity, capacity, rank, determinant, forest, charge, finite-state, or target-language relabeling. Do not pause and do not route to compiler.",
+    "valid": true
+  }
+}

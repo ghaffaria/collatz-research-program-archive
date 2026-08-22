@@ -1,0 +1,104 @@
+{
+  "TCB": [
+    "frozen source bytes and SHA-256",
+    "P8 two-snapshot identity replay contract v2",
+    "independent P7 symbolic audit statements at exact scope",
+    "Python standard-library JSON/hash/mode replay"
+  ],
+  "assumptions": [
+    "fixed P7 auditor scope and bytes",
+    "raw target and terminalized convention as recorded",
+    "no target promotion beyond audited statements"
+  ],
+  "branch": "F1-X",
+  "certificate_present": false,
+  "certificate_verifier_required": false,
+  "decisive_open_cut": {
+    "action": "Return N8 to obstruction-first discovery; do not search or prove it in this readiness role.",
+    "bottleneck_frontier": [
+      "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+      "N4-SCOPED-DOMAIN-COVERAGE",
+      "N2-CHECKPOINT-TO-ODD-DESCENT",
+      "N3-ODD-TO-RAW-SIMULATION",
+      "F1X-TO-F1-COVERAGE",
+      "F0-MAP-EQUIVALENCE"
+    ],
+    "evidence_present": false,
+    "node_id": "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "not_performed": [
+      "prove N8",
+      "assume N8",
+      "refute N8",
+      "search N8"
+    ],
+    "obligation_id": "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "route_return": "READINESS_OPEN_CUT sends N8 to controller, which should route fresh obstruction-first discovery.",
+    "run_id": "20260806T205724Z__P08__F1-X__piis-r02-narrow-audit-readiness__r02",
+    "schema_version": "collatz-p8-piis-r02-decisive-open-cut/v2",
+    "state": "open",
+    "statement": "No scoped fixed positive odd integer has an infinite nonterminal exact itinerary with E_j unbounded and 3^j*2^(j+E_j)<=10^j for every j.",
+    "strongest_surviving_result_without_cut": "N7 excludes bounded-E infinite nonterminal exact itineraries for every fixed positive odd start; C1-C4 and N5A/N5B provide exact local semantics/translation only.",
+    "task_id": "t_31af29fd",
+    "why_earliest_on_active_route": "N7 closes only the bounded-E bad-image branch. N8 is the first unresolved mathematical exclusion on the selected PIIS bad-image split; without it checkpoint totality cannot follow. N4 and target bridges remain downstream/open and are separately listed in the bottleneck frontier."
+  },
+  "exact_downstream_question": "Classify READINESS_OPEN_CUT_PIIS_R02_N8. Preserve the fixed six local P7 audit passes and all open target nodes, then route exactly N8 / OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE to fresh obstruction-first discovery with one fixed positive odd start, all-stage nonterminality, exact subcritical inequality, and every 16q+r lift retained; do not alter P7 scopes or release the root theorem.",
+  "external_review_present": false,
+  "fixed_boundary": {
+    "F1": "open",
+    "F1-X": "open",
+    "N1-CHECKPOINT-TOTALITY": "open",
+    "N4-SCOPED-DOMAIN-COVERAGE": "open",
+    "N8": "open",
+    "R": "open",
+    "integration_started": false,
+    "p3_admissible": false,
+    "p3_started": false,
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "formalization_present": false,
+  "hard_stop": false,
+  "narrow_claim": "Fresh portfolio readiness assessment of the fixed P7 six-local-predicate audit pass under repaired two-snapshot provenance replay.",
+  "next_owner": "collatzproof",
+  "next_owner_skill": "collatz-autonomous-proof-loop",
+  "next_phase": "controller classification; READINESS_OPEN_CUT should return exact N8 to fresh discovery",
+  "non_TCB": [
+    "r01 advisory readiness mapping",
+    "bounded regressions as universal proof",
+    "package identity as mathematical correctness",
+    "agent agreement",
+    "verifier non-applicability as evidence"
+  ],
+  "open_bridges": [
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "N2-CHECKPOINT-TO-ODD-DESCENT",
+    "N3-ODD-TO-RAW-SIMULATION",
+    "F1-X",
+    "F1",
+    "F0",
+    "R"
+  ],
+  "package_outcome": "READINESS_OPEN_CUT_PIIS_R02_N8",
+  "parent_run_ids": [
+    "20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01",
+    "20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01"
+  ],
+  "phase": "P8",
+  "proof_candidate": "none",
+  "rejected_or_blocked_routes": [
+    "pure congruence without terminal mask",
+    "stabilization without all-stage nonterminality",
+    "finite/minimum-representative lifting",
+    "bounded finite-state plus bounded correction plus globally bounded block"
+  ],
+  "root_release_authority": false,
+  "root_release_gate": "FAIL",
+  "run_id": "20260806T205724Z__P08__F1-X__piis-r02-narrow-audit-readiness__r02",
+  "schema_version": "collatz-p8-piis-r02-readiness-handoff/v2",
+  "semantic_lineage": "P08/F1-X/piis-r02-narrow-audit-readiness/r02",
+  "strongest_result_class": "valid-local-result",
+  "strongest_surviving_result": "At frozen positive-word, compatible-chain, and fixed-positive-odd scopes, R02-C1 through R02-C4, minimal N6=>N7, and N5A/N5B translation are AUDIT_PASS. In particular N7 excludes bounded-E infinite nonterminal exact itineraries for every fixed positive odd start. This is a valid local result only.",
+  "task_id": "t_31af29fd",
+  "verifier_report_status": "not_applicable_symbolic_packet_no_certificate"
+}

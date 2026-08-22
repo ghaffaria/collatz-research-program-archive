@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "id": "PADIC-R24-A-ROOTED-FINITE-MAHLER-Q-INTERPOLANT",
+      "reason": "REJECTED. Source domain/compiler: for each rooted finite q_0,...,q_p use fixed ell=3, disk Z_3, nodes 0,...,p, Mahler coefficients Delta^j q_0 and the exact power-basis interpolant, with b,x0, recurrence, integrality, minimum and typed-prime sidecar. Finite polynomials converge and exact node replay decodes q; scalar function forgets the sidecar. This interpolant is selected from the observed finite sequence rather than a separately source-native analytic law. Exact rational 122 rotations have power coefficient v3 lists [null,1,0,0], [null,1,0,1], [null,1,0,0] and largest minimum indices 3,2,3 against two forced return nodes; 113 gives indices 2,3,3 against two nodes. No strict smaller bound occurs. For m=2^N-1, N=2,...,12, interpolant degree grows to N and displayed dominant indices reach 12. Strassmann/Mahler theorem provenance is NOT_IMPORTED, so indices are coefficient predicates, not accepted root bounds.",
+      "witness": "Exact r24 diagnostics: rational rotations lack strict margin and 2^N-1 degree/dominant index grows."
+    },
+    {
+      "id": "PADIC-R24-B-ACTUAL-PRIME-RECURRENCE-RESIDUAL-GERM",
+      "reason": "REJECTED. Compiler: retain every actual odd prime in sorted order and every typed branch, and define R(z)=sum_r(3q_r+c_r-2^(b_r)q_(r+1))z^r over Q_ell on Z_ell. The full sidecar decodes the source; R alone loses all data. Exact 122/113 and terminal/proper-power/all-ones stress rows give R identically zero because each coefficient is exactly the defining recurrence residual. Thus the source-forced predicate is identity-by-definition, while every finite-zero theorem needs a nonzero function or yields no finite degree. Newton/Weierstrass provenance is NOT_IMPORTED. Prime support changes but does not repair the zero polynomial.",
+      "witness": "Every residual coefficient is exactly zero; nonzero zero-bound hypothesis unavailable."
+    },
+    {
+      "id": "PADIC-R24-C-FIXED-DISK-ODD-RETURN-MAP-RESIDUAL",
+      "reason": "REJECTED. Proposed native object would extend S(n)=(3n+1)/2^v2(3n+1) from positive odd integers to a fixed 3-adic disk and form a return residual. Exact CRT certificates show two positive-odd sequences n_k congruent 1 mod 3^k, one with branch b=1 and one b=2; they approach 1 in Q_3 while S(n_k) approaches 2 and 1 respectively. The same construction around an odd integer in any nonempty Z_3 disk is an author-side candidate continuity obstruction. Hence no continuous, therefore no analytic, universal fixed-disk extension agrees with all positive odd source points. This rejects the universal compiler card; it does not show hypothetical closed-cycle states are disk-dense. Per-source interpolation falls back to A with growing degree.",
+      "witness": "CRT b=1/b=2 sequences converge 3-adically to one center with distinct branch limits."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

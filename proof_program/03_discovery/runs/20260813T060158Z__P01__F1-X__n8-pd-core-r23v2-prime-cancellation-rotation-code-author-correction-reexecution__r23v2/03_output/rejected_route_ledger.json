@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "id": "CODE-R23V2-A-ROOTED-CYCLIC-RECORD-BOUNDARY-HAMMING-DISTRIBUTION",
+      "reason": "Rejected because complete raw distance is length-tag/alignment sensitive, while semantic projection loses exact decoding and corrected long prefixes have constant parsed distance/unbounded lists.",
+      "witness": "Fresh complete 122/113 matrices plus exact corrected N=2,...,12 pairwise-distance-4 rotation lists."
+    },
+    {
+      "id": "CODE-R23V2-B-SELF-SYNCHRONIZING-RECORD-CUT-LEVENSHTEIN",
+      "reason": "Rejected because every p-record stream has an adjacent cut pair at relative edit distance <=2/p, with no incompatible source lower bound or target decoder.",
+      "witness": "Delete and reinsert a shortest record; fresh 122/113 edit matrices satisfy the bound."
+    },
+    {
+      "id": "CODE-R23V2-C-ACTUAL-PRIME-EVENT-INCIDENCE-ERROR-PATTERN",
+      "reason": "Rejected because typed positive-kappa incidence is lossy and can share rotation geometry across distinct histories, while full typed events only serialize without a prime-essential metric theorem.",
+      "witness": "Fresh 7/23 typed events give the same one-positive-event distance matrix although full values and prime coordinates differ."
+    },
+    {
+      "id": "FAILED-PROVENANCE-R23V1-REUSE-OR-IN-PLACE-REPAIR",
+      "reason": "Rejected by governance and mathematics because frozen r23-v1 contains a false F-R23-05 predicate and must remain unchanged.",
+      "witness": "At N=2 the valuations are [1,4], already contradicting the all-N-ones sentence; r23v2 independently derives the corrected formula."
+    },
+    {
+      "id": "ALIAS-R23V2-GENERIC-PLOTKIN-JOHNSON-SPHERE-PACKING-LIST-BOUND",
+      "reason": "Dropped because no exact imported statement, same-code source map, explicit crossing constants or arbitrary-source hypothesis proof was supplied.",
+      "witness": "All fresh finite matrices are compatible with generic inequalities considered at discovery scope."
+    },
+    {
+      "id": "ALIAS-R23V2-ROOT-INDEX-CHECKSUM-SEPARATION",
+      "reason": "Dropped because roots, indices, repetition and checksums manufacture bounded syntax distance without recurrence content.",
+      "witness": "Unrooted valuation distance 2 becomes root/b distance 4 by one-hot root movement."
+    },
+    {
+      "id": "ALIAS-R23V2-APPENDED-SYNCHRONIZATION-OR-PRIVATE-PRIME-BLOCK",
+      "reason": "Dropped because appended or source-dependent redundancy guarantees syntax rather than deriving a source theorem.",
+      "witness": "Deletion leaves source bytes and recurrence unchanged while destroying the artificial distance."
+    },
+    {
+      "id": "ALIAS-R23V2-FIXED-LENGTH-RATE-DISTANCE",
+      "reason": "Dropped because period, integer lengths, prime support and record lengths are unbounded with no finite reduction.",
+      "witness": "16k+11 grows field lengths and corrected 2^N-1 grows list size."
+    },
+    {
+      "id": "ALIAS-R23V2-PREFIX-AUTOMATON-OR-CODE-STATISTIC-DESCENT",
+      "reason": "Dropped as finite-state syntax or an unsupported rank rather than an exact target implication.",
+      "witness": "No code statistic decodes to a smaller valid prompt-typed positive-integer cyclic target."
+    },
+    {
+      "id": "ALIAS-R23V2-DISTANCE-OF-NONCLOSED-TRACE",
+      "reason": "Dropped because 47->23 and 2^N-1 prefixes are rejected from the exact closed-source range.",
+      "witness": "Closure replay fails before code admission."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

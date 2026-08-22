@@ -1,0 +1,60 @@
+{
+  "packet_count": 6,
+  "packets": [
+    {
+      "memo_id": "P2-S01-v1",
+      "packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S01.json",
+        "sha256": "60e0c1be8a50d9abfc2a9b70ef4be9838608af2af3fbdb0a576e84748070aad4",
+        "size_bytes": 24269
+      },
+      "scout_id": "S01"
+    },
+    {
+      "memo_id": "P2-S02-v1",
+      "packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S02.json",
+        "sha256": "60cde90177b4954d540a13f774f8a234785275d7382f489803548bc9b6f4199a",
+        "size_bytes": 24445
+      },
+      "scout_id": "S02"
+    },
+    {
+      "memo_id": "P2-S03-v1",
+      "packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S03.json",
+        "sha256": "2df6eea5fc376cf9c607f9410c4275aed843be25b2542e513c9c2b8c0da15afc",
+        "size_bytes": 24344
+      },
+      "scout_id": "S03"
+    },
+    {
+      "memo_id": "P2-S04-v1",
+      "packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S04.json",
+        "sha256": "b4fed2d3a1994eeb945a31cb8cae30fd445768bd014c818511330ea560cc4b7e",
+        "size_bytes": 24471
+      },
+      "scout_id": "S04"
+    },
+    {
+      "memo_id": "P2-S05-v1",
+      "packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S05.json",
+        "sha256": "18d7fcb7ea55ee7dd34a92a0c70321d7aae52e56f89e3d68b3ade5f784f8bc49",
+        "size_bytes": 25314
+      },
+      "scout_id": "S05"
+    },
+    {
+      "memo_id": "P2-S06-v1",
+      "packet": {
+        "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/04_multidisciplinary/runs/20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01/03_output/scout_packets/S06.json",
+        "sha256": "f3097afdf57f1d723f66aecbdb1b2ab197237eb509acd3d4637fd37e9b033a60",
+        "size_bytes": 25144
+      },
+      "scout_id": "S06"
+    }
+  ],
+  "schema_version": "collatz-p2-specialist-packet-index/v1"
+}

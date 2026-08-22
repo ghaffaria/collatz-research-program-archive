@@ -1,0 +1,45 @@
+{
+  "bottleneck_frontier": [
+    "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "N2-CHECKPOINT-TO-ODD-DESCENT",
+    "N3-ODD-TO-RAW-SIMULATION",
+    "F1X-TO-F1-COVERAGE",
+    "F0-MAP-EQUIVALENCE"
+  ],
+  "conditional_edge": {
+    "from": [
+      "BL-PD-R01-01-ARITHMETIC-ROUNDTRIP",
+      "BL-PD-R01-02-BUDGET-REDUNDANCY",
+      "BL-PD-R01-03-PRIMITIVE-MINIMUM-NORMALIZATION",
+      "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+    ],
+    "semantics": "AND conditional implication; P4 records the audited bidirectional existence equivalence",
+    "status": "AUDIT_PASS as conditional implication only; canonical-core emptiness remains open",
+    "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+  },
+  "cut_semantics": "AND premise on the selected active periodic normalization path",
+  "downstream_branch_cut": [
+    "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+    "OBL-N8-R01-APERIODIC-IMAGE"
+  ],
+  "exact_next_owner_question": "Is the primitive minimum-normalized arithmetic core empty for every arbitrary finite unbounded period p>=2 under d=2^A-3^p>0, d|B, B>d, b_0=1, and every strict minimum-prefix inequality; or can one exact core witness be produced, without assuming a finite period bound or treating a bounded scan as universal evidence?",
+  "exact_next_owner_question_count": 1,
+  "node": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+  "not_performed": [
+    "prove, assume, refute, or search canonical-core emptiness",
+    "use a finite period scan as universal evidence",
+    "prove either N8 branch exclusion or N8"
+  ],
+  "package_outcome": "READINESS_OPEN_CUT_PD_R01_CANONICAL_CORE_EMPTY",
+  "route_return": "Return this fixed readiness open cut to collatzproof for governed discovery rerouting; do not dispatch discovery from readiness.",
+  "run_id": "20260807T014917Z__P08__F1-X__n8-r01-periodic-divisibility-normalization-audit-readiness__r01",
+  "schema_version": "collatz-p8-pd-r01-decisive-open-cut/v1",
+  "selected_bounded_next_question_node": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+  "state": "open",
+  "strongest_surviving_result_without_cut": "P1-P4 normalization/equivalence remains a valid local result; N7 remains the strongest target-adjacent local exclusion.",
+  "task_id": "t_5508f41b",
+  "why_earliest_on_selected_active_path": "P1-P4 are audited at narrow scope; P4 is equivalence, not emptiness. The fixed path cannot establish the periodic branch exclusion until universal canonical-core emptiness is supplied for arbitrary unbounded period."
+}

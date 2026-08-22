@@ -1,0 +1,16 @@
+{
+  "run_id":"20260821T144815Z__P09__E3P__adaptive-shallow-factorwise-kill-subclass__r01",
+  "phase":"P9",
+  "mission_disposition":"KILL-SUBCLASS",
+  "strongest_claim":"audited shallow adaptive independently factorized method-class no-go",
+  "E3P":"OPEN",
+  "E3A":"OPEN",
+  "root":"OPEN",
+  "proof_candidate":"none",
+  "root_claim_changed":false,
+  "local_release_gate":"PASS",
+  "E3P_release_gate":"FAIL",
+  "root_release_gate":"FAIL",
+  "next_owner":"P1/P4 theorem designer for one joint cycle predicate outside the killed subclass"
+}
+

@@ -1,0 +1,233 @@
+{
+  "acceptance_checks": [
+    {
+      "evidence": "40/40 identities matched",
+      "id": 1,
+      "predicate": "every input path, size, and SHA-256 matches before use",
+      "status": "PASS"
+    },
+    {
+      "evidence": "read-only exact-scope audit; C2 author-side empty branch retained",
+      "id": 2,
+      "predicate": "no claim silently strengthened or repaired beyond frozen author bytes",
+      "status": "PASS"
+    },
+    {
+      "evidence": "symbolic derivation in report and ledger",
+      "id": 3,
+      "predicate": "C1 audits every equality/inequality and sorted-state dependency separately",
+      "status": "PASS"
+    },
+    {
+      "evidence": "explicit branch proof and exact rational regression",
+      "id": 4,
+      "predicate": "C2 handles empty/nonempty sets, monotonicity, limit, exact computability, and m=3 mod 4",
+      "status": "PASS"
+    },
+    {
+      "evidence": "2^N-1 and starts 7/23 preserved",
+      "id": 5,
+      "predicate": "C3 is auxiliary only and no bounded-memory conclusion is inferred",
+      "status": "PASS"
+    },
+    {
+      "evidence": "typed case split and deterministic contradiction recorded",
+      "id": 6,
+      "predicate": "EDGE retains exact AND semantics and open uniform premise",
+      "status": "PASS"
+    },
+    {
+      "evidence": "fixed boundary and nonclaims",
+      "id": 7,
+      "predicate": "arbitrary unbounded p remains explicit and no finite scan is promoted",
+      "status": "PASS"
+    },
+    {
+      "evidence": "only envelope threshold arithmetic was replayed; deterministic scan excluded",
+      "id": 8,
+      "predicate": "p<=200 output is not called a certificate or independently verified",
+      "status": "PASS"
+    },
+    {
+      "evidence": "DAG and fixed boundary",
+      "id": 9,
+      "predicate": "canonical-core emptiness remains open",
+      "status": "PASS"
+    },
+    {
+      "evidence": "DAG and fixed boundary",
+      "id": 10,
+      "predicate": "both N8 exclusions, N8, and target-reaching theorems remain open",
+      "status": "PASS"
+    },
+    {
+      "evidence": "hostile assessment and no route revival",
+      "id": 11,
+      "predicate": "every obstruction and rejected mechanism remains active",
+      "status": "PASS"
+    },
+    {
+      "evidence": "report, findings, ledger, handoff",
+      "id": 12,
+      "predicate": "strongest result and every nonclaim are explicit",
+      "status": "PASS"
+    }
+  ],
+  "arithmetic": "Python arbitrary-precision int and fractions.Fraction; no floating arithmetic",
+  "bounded_computation_role": "falsification and exact arithmetic regression only; symbolic derivations support universal audit statuses",
+  "independent_exact_checks": {
+    "C3_run_histogram": {
+      "0": 24999,
+      "1": 12500,
+      "2": 6250,
+      "3": 3125,
+      "4": 1563,
+      "5": 781,
+      "6": 391,
+      "7": 195,
+      "8": 98,
+      "9": 49,
+      "10": 24,
+      "11": 12,
+      "12": 6,
+      "13": 3,
+      "14": 2,
+      "15": 1
+    },
+    "bounded_scope": {
+      "2^N-1": "2<=N<=128",
+      "C3_odd_starts": "3<=m<100000",
+      "arithmetic_source_hits": 0,
+      "full_core_hits": 0,
+      "rational_positive_nearmisses": 20952,
+      "rho_and_threshold_periods": "2<=p<=200",
+      "word_count": 335916,
+      "word_regression": "2<=p<=7, 1<=b_i<=6"
+    },
+    "checks": {
+      "2N_minus_1_C3_endpoint": 127,
+      "2N_minus_1_state_formula": 8255,
+      "2N_minus_1_strict_growth": 8128,
+      "2N_minus_1_v2_one": 8128,
+      "C3_closed_formula": 49994,
+      "C3_congruence_every_prefix": 49994,
+      "E_strict_decrease_scan": 23853,
+      "M200_value": 1,
+      "Mp_boundary_true": 185,
+      "Mp_next_false": 185,
+      "ap_minimality": 199,
+      "empty_period_list_p200": 1,
+      "envelope_tail_exact": 1,
+      "negative_all_ones": 1,
+      "p1_boundary_empty": 256,
+      "projection_nondecoder": 1,
+      "proper_power_terminal": 1,
+      "rational_rotations_B": 1,
+      "rho_strict_bounds": 199,
+      "start23_fixture": 1,
+      "start7_fixture": 1,
+      "tail_projection_passes_m3": 130,
+      "terminal_core_excluded": 1
+    },
+    "failure_count": 0,
+    "failures": [],
+    "fixtures": {
+      "(1, 1, 1, 1)": {
+        "A": 4,
+        "B": 65,
+        "d": -65,
+        "divides": true,
+        "x": "-1"
+      },
+      "(1, 1, 3)": {
+        "A": 5,
+        "B": 19,
+        "d": 5,
+        "divides": false,
+        "x": "19/5"
+      },
+      "(1, 3, 1)": {
+        "A": 5,
+        "B": 31,
+        "d": 5,
+        "divides": false,
+        "x": "31/5"
+      },
+      "(2, 2)": {
+        "A": 4,
+        "B": 7,
+        "d": 7,
+        "divides": true,
+        "x": "1"
+      },
+      "(2,)": {
+        "A": 2,
+        "B": 1,
+        "d": 1,
+        "divides": true,
+        "x": "1"
+      },
+      "(3, 1, 1)": {
+        "A": 5,
+        "B": 49,
+        "d": 5,
+        "divides": false,
+        "x": "49/5"
+      }
+    },
+    "projection_witness": {
+      "m": 3,
+      "orbit": [
+        3,
+        5,
+        1
+      ],
+      "p": 71,
+      "passes_envelope": true
+    },
+    "python": "3.10.18",
+    "result": "PASS",
+    "tail": {
+      "E70_den": "31086116840379557474833236085509030426712328237641240894419",
+      "E70_lt_2": true,
+      "E70_num": "62111887563040232543995883061913734319833640360320711000064",
+      "E71_den": "310138235454019305969847866992636605885106716603444007993157",
+      "E71_ge_2": true,
+      "E71_num": "621118875630402325439958830619137343198336403603207110000640"
+    },
+    "thresholds": {
+      "M_200": 12625,
+      "empty_periods_p200": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        12,
+        14,
+        19,
+        24,
+        26,
+        31,
+        36,
+        48,
+        53
+      ],
+      "total_3mod4_starts_p200": 11974
+    }
+  },
+  "mathematical_verdict_source": "03_output/audit_report.md and 03_output/claim_ledger.json",
+  "package_identity_note": "manifest and postfreeze replay are identity/completeness evidence only",
+  "preflight_summary": {
+    "active_same_lineage_request_count_before_scaffold": 0,
+    "all_identities_match": true,
+    "branch_registry_lines": 28,
+    "existing_r01_audit_run_count_before_scaffold": 0,
+    "identity_count": 40,
+    "live_registries_parse": true,
+    "phase_registry_lines": 37
+  },
+  "result": "PASS_FOR_REPORTED_NARROW_AUDIT",
+  "run_id": "20260807T031557Z__P07__F1-X__n8-pd-core-r01-envelope-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-pd-core-r01-envelope-validation/v1"
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "collatz-publication-claim-ledger/v1",
+  "cutoff": "2026-08-21",
+  "paper_status": "READY_FOR_HUMAN_REVIEW",
+  "publication_decision": "ARTICLE_REDUCED_TO_SURVIVING_NOVEL_RESULTS",
+  "locked_root_status": {
+    "R-RAW-COLLATZ-v1": "OPEN",
+    "F1-RAW-FIRST-DESCENT-v1": "OPEN",
+    "E3P-ALL-UNBOUNDED-PERIODS-v1": "OPEN",
+    "E3A-FIXED-POSITIVE-APERIODIC-ESCAPE-v1": "OPEN",
+    "proof_candidate": "none",
+    "root_claim_changed": false
+  },
+  "claims": [
+    {
+      "id": "PUB-C01",
+      "title": "Survival-sorted segment envelope",
+      "exact_scope": "A real S_ODD orbit segment based at m, with s distinct sources and L endpoint-complete future iterates all at least m",
+      "statement": "2^A_s <= product_i(3+1/y_i) <= Q_{m,L}(s) <= P_m(s)",
+      "mathematical_status": "VALID_LOCAL_RESULT",
+      "novelty": "APPARENTLY_NOVEL",
+      "novelty_confidence": "medium",
+      "paper_inclusion": "THEOREM",
+      "source_artifact": "00_governance/automation/workshops/runs/20260821T094740Z__W02__autonomous-successor-runtime__r03/03_output/AUDIT_REPORT_t_bed5d6aa.json",
+      "source_sha256": "2c00d81cd94c33583dd0b29219b9df1af7ed69ee92de8884262316b446a99da2",
+      "dependencies": ["exact cocycle", "distinct sources", "endpoint-complete survival", "monotonicity"],
+      "forbidden_implications": ["all-period cycle exclusion", "aperiodic convergence", "Collatz proof"]
+    },
+    {
+      "id": "PUB-C02",
+      "title": "Finite fixed-period survival candidate set",
+      "exact_scope": "One separately fixed odd period p",
+      "statement": "Every nonterminal minimum-period-p cycle minimum is in finite K_p, and K_p is contained in the Route-D candidates",
+      "mathematical_status": "VALID_LOCAL_FIXED_P",
+      "novelty": "APPARENTLY_NOVEL",
+      "novelty_confidence": "medium",
+      "paper_inclusion": "COROLLARY",
+      "source_artifact": "00_governance/automation/workshops/runs/20260821T094740Z__W02__autonomous-successor-runtime__r03/03_output/AUDIT_REPORT_t_bed5d6aa.json",
+      "source_sha256": "2c00d81cd94c33583dd0b29219b9df1af7ed69ee92de8884262316b446a99da2",
+      "dependencies": ["PUB-C01", "P_m(p) tends to 3^p as m tends to infinity"],
+      "forbidden_implications": ["uniform finite union over p", "all-period cycle exclusion"]
+    },
+    {
+      "id": "PUB-C03",
+      "title": "Exact strict example at (p,m)=(5,27)",
+      "exact_scope": "Finite exact arithmetic at p=L=5 and m=27",
+      "statement": "Q=377152/1485 < 2^8 < 130727680/509733=P_27(5)",
+      "mathematical_status": "VERIFIED_FINITE_COMPUTATION",
+      "novelty": "APPARENTLY_NOVEL",
+      "novelty_confidence": "medium-high",
+      "paper_inclusion": "EXAMPLE",
+      "source_artifact": "evidence/CLAIM_REGRESSION.json",
+      "upstream_replay": "00_governance/automation/workshops/runs/20260821T094740Z__W02__autonomous-successor-runtime__r03/03_output/AUDIT_REPLAY_t_bed5d6aa.json",
+      "upstream_sha256": "56dfefa930e831ff4be5adcb4d8b3756e15e7926dd195c8b6fb86c63acdfc84a",
+      "dependencies": ["exact S_ODD enumeration", "Fraction arithmetic"],
+      "forbidden_implications": ["27 is a cycle", "27 is a proven negative instance of every stronger method"]
+    },
+    {
+      "id": "PUB-C04",
+      "title": "Fixed-depth independent-factorwise non-exclusion",
+      "exact_scope": "Every fixed finite L, using independently sorted C_{m,L} factors",
+      "statement": "For m=2^(L+1)-1, 2^alpha_s < Q_{m,L}(s) for all sufficiently large s",
+      "mathematical_status": "VALID_SYMBOLIC_METHOD_OBSTRUCTION",
+      "novelty": "APPARENTLY_NOVEL",
+      "novelty_confidence": "medium",
+      "paper_inclusion": "THEOREM",
+      "source_artifact": "06_obligations/runs/20260821T143302Z__P04__E3P__adaptive-shallow-factorwise-nogo-v3__r01/03_output/OBLIGATION_PACKET.md",
+      "source_sha256": "c44ecd3d37a0f4439c40a79450dcfca4db53a9c9b8457b7ca404900c42154ce1",
+      "dependencies": ["explicit progression z_r", "harmonic divergence"],
+      "forbidden_implications": ["constructed m is not a cycle", "constructed m is not independently proved negative", "no general-method impossibility"]
+    },
+    {
+      "id": "PUB-C05",
+      "title": "Adaptive shallow independent-factorwise non-exclusion",
+      "exact_scope": "Finite D subset of depths up to L, independently sorted, with 2^(L+1) <= ln(p+1)/(4 ln 2)",
+      "statement": "m=2^(L+1)-1 belongs to every C_{m,d}, passes every Q_{m,d}(p), and passes the Route-D comparison",
+      "mathematical_status": "AUDIT_PASS_SYMBOLIC_METHOD_CLASS",
+      "novelty": "APPARENTLY_NOVEL",
+      "novelty_confidence": "medium-high",
+      "paper_inclusion": "THEOREM",
+      "source_artifact": "06_obligations/runs/20260821T143302Z__P04__E3P__adaptive-shallow-factorwise-nogo-v3__r01/03_output/OBLIGATION_PACKET.md",
+      "source_sha256": "c44ecd3d37a0f4439c40a79450dcfca4db53a9c9b8457b7ca404900c42154ce1",
+      "audit_artifact": "09_audits/runs/20260821T143302Z__P07__E3P__adaptive-shallow-factorwise-nogo-v3__r01/03_output/AUDIT_REPORT.md",
+      "dependencies": ["log(1+x)>=3x/4 on [0,1/3]", "harmonic lower bound", "independent sorting"],
+      "forbidden_implications": ["joint predicates", "exact closure", "unbounded-state rules", "Collatz proof"]
+    },
+    {
+      "id": "PUB-C06",
+      "title": "Necessary log-log depth scale for the exact subclass",
+      "exact_scope": "Only schedules in the independent-factorwise subclass of PUB-C05",
+      "statement": "Avoiding the explicit obstruction requires 2^L > ln(p+1)/(8 ln 2), hence L >= log_2 log p - O(1)",
+      "mathematical_status": "AUDIT_PASS_NECESSARY_NOT_SUFFICIENT",
+      "novelty": "APPARENTLY_NOVEL",
+      "novelty_confidence": "medium-high",
+      "paper_inclusion": "COROLLARY",
+      "source_artifact": "06_obligations/runs/20260821T143302Z__P04__E3P__adaptive-shallow-factorwise-nogo-v3__r01/03_output/OBLIGATION_PACKET.md",
+      "source_sha256": "c44ecd3d37a0f4439c40a79450dcfca4db53a9c9b8457b7ca404900c42154ce1",
+      "dependencies": ["PUB-C05", "contrapositive of the shallow-depth condition"],
+      "forbidden_implications": ["sufficiency at log-log depth", "lower bound for every Collatz method"]
+    }
+  ]
+}

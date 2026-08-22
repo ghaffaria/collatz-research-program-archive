@@ -1,0 +1,33 @@
+{
+  "schema_version": "collatz-rejected-route-pointer/v1",
+  "pointer_id": "REJECT-P1-F1X-PIIS-R02",
+  "status": "rejected-terminal-scope-formulation-set",
+  "scope": "The listed r02 formulations are rejected in their frozen pure or inflated forms. The revised two-layer totalized/terminalized candidates are not rejected, but remain unaudited author-side statements. N8 and all target theorems remain open.",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/rejected_route_ledger.json",
+    "size_bytes": 3181,
+    "sha256": "9c010b640fca7bf540cf7434fe229412e8185b105901f25401af34f03713a0ce"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/08_manifest/manifest.json",
+    "sha256": "ba60e356a45805824145bd2e1342a12017855fb098cde7c5e65d5477fa001197"
+  },
+  "entry_ids": [
+    "RR-PIIS-R02-01-PURE-CONGRUENCE-TERMINALIZED-PREFIX",
+    "RR-PIIS-R02-02-STABILIZATION-ALONE-INFINITE-TERMINALIZED-IMAGE",
+    "RR-PIIS-R02-03-INFLATED-N5-AND-N6-EDGE",
+    "RR-PIIS-R02-04-UNBOUNDED-E-TO-CHECKPOINT-RATE",
+    "RR-PIIS-R02-05-INHERITED-R01-KILLED-ROUTES"
+  ],
+  "prohibited_revival_without_new_hypothesis": [
+    "pure congruence class equals a terminalized prefix without excluding every earlier terminal state",
+    "least-residue stabilization alone implies an infinite terminalized itinerary",
+    "N5 is required for the fixed-start N6=>N7 consequence",
+    "N7 is broadened to even starts without a separately frozen preprocessing bridge",
+    "unbounded E implies checkpoint-rate activation",
+    "finite execution or validator acceptance closes a universal node",
+    "the r02 terminal-scope repair closes N8, checkpoint totality, F1-X, F1, or R",
+    "any inherited r01 killed route without a new repair hypothesis"
+  ],
+  "recorded_at_utc": "2026-08-06T19:06:55Z"
+}

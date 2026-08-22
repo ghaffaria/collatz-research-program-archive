@@ -1,0 +1,104 @@
+{
+  "schema_version": "collatz-p7-symbolic-validation/v1",
+  "run_id": "20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01",
+  "result": "PASS_FOR_REPORTED_PARTIAL_OUTCOME",
+  "identity_preflight": {
+    "checked": 24,
+    "all_size_and_sha256_match": true,
+    "duplicate_r01_audit_absent": true
+  },
+  "required_predicates": {
+    "all_claims_have_exact_statement": true,
+    "all_claims_have_sources_hashes_and_quotes": true,
+    "all_domains_and_quantifiers_recorded": true,
+    "terminal_convention_audited": true,
+    "C1_both_congruence_directions_audited": true,
+    "C2_both_directions_and_nesting_audited": true,
+    "C3_divisibility_and_exceptions_audited": true,
+    "C4_rate_separation_audited": true,
+    "all_scoped_lifts_retained": true,
+    "N8_and_target_implications_left_open": true,
+    "finite_or_agent_evidence_not_promoted": true,
+    "strongest_result_and_nonclaims_explicit": true
+  },
+  "exact_arithmetic_regressions": {
+    "engine": "Python 3.10.18 integers and fractions.Fraction",
+    "role": "falsification/regression only",
+    "C1_terminal_shadow": {
+      "word": [
+        4,
+        2
+      ],
+      "A_2": 6,
+      "B_2": 19,
+      "M_2": 128,
+      "r_2": 5,
+      "n_5_congruence_remainder": 64,
+      "n_133_congruence_remainder": 64,
+      "n_5_states_totalized": [
+        5,
+        1,
+        1
+      ],
+      "n_133_states": [
+        133,
+        25,
+        19
+      ]
+    },
+    "C2_terminal_shadow": {
+      "word": "(4,2,2,...)",
+      "r_j_samples": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "terminal_fixed_start": 5
+    },
+    "all_ones": {
+      "M_j_samples": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "r_j_samples": [
+        3,
+        7,
+        15,
+        31,
+        63,
+        127
+      ],
+      "formula": "r_j=2^(j+1)-1",
+      "limit": "-1 in Z_2"
+    },
+    "periodic_113": {
+      "three_step_ratio": "108/125",
+      "E_3t": "2t",
+      "two_adic_rational": "19/5",
+      "first_12_prefixes_subcritical": true
+    },
+    "assertions": "PASS"
+  },
+  "adversarial_scope": {
+    "two_power_N_minus_one": "arbitrarily long all-one prefixes acknowledged; no fixed-infinite or uniform-bound inference",
+    "finite_to_infinite_lifting": "no finite computation promoted",
+    "terminal_bridge": "C1/C2 failures exposed",
+    "well_founded_bridge": "C3 uses impossibility of unbounded powers of two dividing one fixed positive integer"
+  },
+  "formalization": {
+    "present": false,
+    "claim": "none"
+  },
+  "certificate": {
+    "present": false,
+    "verifier_required": false
+  },
+  "pre_manifest_content_validation": "PASS"
+}

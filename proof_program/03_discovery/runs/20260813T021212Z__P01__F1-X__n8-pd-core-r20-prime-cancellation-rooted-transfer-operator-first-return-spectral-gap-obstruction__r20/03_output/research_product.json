@@ -1,0 +1,232 @@
+{
+  "assumptions": [
+    "Prompt-locked exact odd-only cyclic-return semantics, q/c equations, actual-prime signs/zeros/units/kappa, d/B numerators, original-minimum tag, terminal/proper-power/rotation/C2 typing and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r19 package is the immediate mathematical handoff; r01-r19 claims remain at exact scopes and statuses.",
+    "Exact recurrence, rational diagnostic, preimage and norm calculations use exact integer/rational arithmetic only; no deep transfer-operator, renewal, trace or spectral theorem is assumed.",
+    "Rational words, prefixes and bounded traces are diagnostics and are not assumed prompt-typed nonterminal integer cycles.",
+    "All r20 calculations and route decisions are discovery-side observations, candidate lemmas, obstructions or author-side REF labels pending independent review."
+  ],
+  "bridge_deficits": [
+    "A total exact rooted source compiler can provide a positive unit return coefficient, but the same closed block forces norm/spectral-radius lower bound at least one; no source-independent strict estimate was obtained.",
+    "Weighted strict contraction is a hidden rank/descent unless its weights arise independently; around an exact closed path the weight ratios telescope to one.",
+    "The deterministic first-return coefficient is the unknown cycle indicator itself, so a strict coefficient bound is equivalent to the desired source exclusion absent a genuinely new theorem.",
+    "Natural counting l2 transfer operators are unbounded from infinite inverse multiplicity; lossless history unfolding restores boundedness but destroys the common diagonal/trace return coefficient.",
+    "Trace, determinant and zeta expressions lack proved boundedness, nuclearity/trace class, convergence, multiplicity and tail semantics on the exact countable domain.",
+    "Actual-prime weights do not simultaneously remain essential, noncancelling, unit-normalized on every source and strictly contractive without future-return normalization.",
+    "No external operator/renewal theorem is imported with exact provenance and complete uniform hypothesis map; no all-source target implication or strict smaller target is decoded."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R20-01-CLOSED-ORBIT-OPERATOR-LOWER-BOUND: if a bounded operator L on a normed space has a nonzero e with L^p e=e, then ||L^(kp)||>=1 for every k and no operator-norm or spectral-radius conclusion strictly below one can hold on that same invariant source range. Candidate-complete author-side from the norm inequality; it is a diagnostic obstruction, not a target proof.",
+    "LEM-C-UFR-R20-02-WEIGHTED-CYCLE-TELESCOPING: for a weighted deterministic shift whose edge norm ratios are w(s_(r+1))/w(s_r), the product around a closed p-path is one. Hence not every edge ratio is strictly below one; a uniform strict weighted contraction cannot coexist with the required unit closed coefficient. Candidate-complete author-side at this exact weighted-shift scope.",
+    "LEM-C-UFR-R20-03-DETERMINISTIC-FIRST-RETURN-BINARY-COEFFICIENT: for each fixed root m, deterministic first return gives K_n(m) in {0,1} with at most one n having value one; a primitive p-source gives F_m(z)=z^p and all-return series 1/(1-z^p). Thus |K_p(m)|<1 is exactly K_p(m)=0, while convergence of F_m supplies no exclusion. Candidate-complete author-side for the defined kernel.",
+    "LEM-C-UFR-R20-04-COUNTING-L2-PUSHFORWARD-UNBOUNDED: for m=5, x_a=(2^a*5-1)/3 over odd a>=3 are distinct positive odd preimages with T(x_a)=5. Therefore the unweighted counting-space push-forward sends normalized sums of N preimages to a vector of norm sqrt(N) and is unbounded. Candidate-complete author-side exact witness.",
+    "LEM-C-UFR-R20-05-PRIME-WEIGHT-TRILEMMA: within TO-R20-D, unit positive weights make prime data nonessential and preserve a unit closed block; strictly contractive weights also shrink the source coefficient; complex unit weights permit aggregate cancellation unless labels remain orthogonal, which again leaves a unit closed block. Candidate structural trilemma; exhaustive generality outside the frozen card remains open.",
+    "BR-UFR-R20-06-OPERATOR-GAP-TO-UNIFORM-REJECTION remains open: OBL-UFR-R20-01 AND OBL-UFR-R20-02 AND OBL-UFR-R20-03 reach the program cut only when one total exact rooted compiler, one independent strict same-coefficient estimate and one exception-complete target implication concern the identical operator/range. No r20 card closes these premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R20-PRIME-CANCELLATION-ROOTED-TRANSFER-OPERATOR-FIRST-RETURN-SPECTRAL-GAP-OBSTRUCTION": "author-side REF for four exact r20 compilers; hypothesis class not universally refuted",
+    "LEM-C-UFR-R20-01/02/03/04": "candidate-complete author-side narrow structural scopes; no target closure",
+    "LEM-C-UFR-R20-05": "candidate structural trilemma at frozen D-card scope; exhaustive extension open",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-UFR-R20-01/02/03": "open at required compiler/strict-gap/target-implication scopes"
+  },
+  "excluded_scope": [
+    "Any state space, killed set, weight, renewal block, coefficient, norm, radius, exception set, periodic class, target or measure selected from desired rejection, future return, full-core membership or solver output.",
+    "Finite matrices, bounded state graphs, fixed moduli/support/windows, numerical spectra, empirical pressure, average/mixing/almost-everywhere results or asymptotic decay promoted to arbitrary-period pointwise rejection without a uniform exact tail/lift theorem.",
+    "Formal determinants, zeta products, traces or spectral radii without boundedness, convergence, trace-class/nuclearity, multiplicity and noncancellation semantics.",
+    "Rank, additive charge, height, affine-product, finite-state, WQO, sheaf, reciprocity/character, S-unit/support, compactness or r01-r19 aliases as decisive mechanisms.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation and root release."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-CLOSED-COEFFICIENT-NONINTEGER",
+      "predicate": "For b=(1,2,2), the exact rational orbit (23,37,29)/5 is a primitive rooted closed path. Any operator built only from affine recurrence and root-return semantics assigns it the same unit coefficient unless the positive-integral/denominator domain is exact. A universal analytic estimate that falsely excludes this genuine rational closed orbit before typing fails; a domain that removes it must still give an independent integer gap.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-ROOT-RECOVERY-TRACE-MULTIPLICITY",
+      "predicate": "The rotations of b=(1,1,3) give rooted rational states (19,31,49)/5 with the same (p,A,d) but different ordered roots. Unrooted trace/zeta counting counts rotations or divides by p, while favorable rerooting loses original_minimum_tag. Root marking restores multiplicity one but does not create a strict estimate.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-FUTURE-RETURN-ORACLE-UNBOUNDED-WEIGHTS",
+      "predicate": "For m=16k+11 the exact two-step prefix has q=(0,8k+6,2k+2) and c=(16k+12,-16k-10), unbounded with unknown future and absent closure. A prefix operator is legal, but first-return membership, completed prime support, product normalization or a killed return class may not be used before return; any such state/weight is circular.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-NONCLOSURE-BEFORE-TRACE",
+      "predicate": "The exact 34-step odd-only trace from 47 ends at 23, not 47. It must contribute no periodic coefficient. Finite transition matrices, mixing estimates or near-return tables that identify the endpoint, truncate the tail or forget the marked root enter the wrong coefficient range.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-NONCOMPACT-TAIL-WEIGHT-STRESS",
+      "predicate": "For m=2^N-1, the first N-1 valuations are one and states follow 3^j*2^(N-j)-1 before a larger valuation. The family gives arbitrarily long growth prefixes, defeating fixed windows, bounded distortion/support, compact state blocks, finite exception tables, uniform truncation and any weight correction whose strictness depends on bounded prefix length.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-COMPLETE-CODING-ADVANTAGE-LOSS",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1) but have next valuations 2 and 5. Prefix states collide and cannot determine future return/prime data. Complete histories separate them but unfold the dynamics, removing finite-state mixing and trace compactness; selecting the correct future branch is an oracle.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ZERO-C2-PRIME-AND-TAIL-BRANCHES",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones, rotations, zero/same-sign/undefined cancellation, repeated/single primes, prime renaming, C2 empty/nonempty, small periods, exceptional states and noncompact tails require explicit typing. The four cards either keep these branches and lose strictness/trace structure, or gain an estimate only by omitting them.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-COMPILER-DOMAIN-NONCANCELLATION-GAP-THEOREM-TARGET-ANTI-ALIAS-DELETION",
+      "predicate": "Deleting the rooted source compiler, original-minimum tag, actual-prime data, positivity/noncancellation, function space/domain, strict estimate, each external theorem, exception/tail control or exact target bridge disables the proposed implication. All named external operator theorems are NOT_IMPORTED. Deleting operator language reveals a hidden rank/weighted descent, binary cycle indicator, counting-graph truncation, character weight or earlier mechanism.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only TO-R20-A/B/C/D at their exact definitions, not every transfer-operator, renewal, spectral, trace, determinant or thermodynamic mechanism.",
+    "The closed-orbit, weighted telescoping, binary renewal and counting-l2 observations are exact author-side structural findings and close no target node.",
+    "No external operator theorem was imported with exact provenance or independently audited; theorem names provide no inference.",
+    "Rational 122/113, 47, 7/23, 16k+11, preimages of 5 and 2^N-1 are anti-generalization/bounded/prefix diagnostics, not nontrivial integer cycles.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R or the Collatz conjecture is established or refuted.",
+    "No claim that a transfer operator, renewal series, spectral radius, trace, determinant, zeta function, Hardy weight or numerical spectrum yields a contradiction.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, agent agreement, Lean or solver output is independent mathematical verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R20-01 remains open for one total exact countable rooted source-to-operator compiler retaining recurrence, positivity, integrality, closure, original root, every actual-prime event, primitive/proper-power/terminal/rotation/C2 semantics and arbitrary unbounded period.",
+    "OBL-UFR-R20-02 remains open for one exact independently sourced strict norm/coefficient/renewal-radius/pressure/spectral-radius/trace estimate on the identical source coefficient and range, with complete domains, constants, convergence, exceptions, noncancellation and tail hypotheses.",
+    "OBL-UFR-R20-03 remains open for exact identification of compiler and estimate coefficients, removal of multiplicity/cancellation/domain loopholes, and an all-source contradiction or strictly smaller prompt-typed standard target under a well-founded measure.",
+    "OBL-UFR-R19-01/02/03 and OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, N8, N1, N4, F1-X, F1, F0 and R remain open.",
+    "Any r21 sibling is for controller classification and must be genuinely nonduplicate; this discovery package supplies no route authority."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R20-01-EXACT-SOURCE-TO-ROOTED-FIRST-RETURN-OPERATOR-COMPILER",
+          "OBL-UFR-R20-02-UNIFORM-NONCIRCULAR-OPERATOR-OR-RENEWAL-GAP",
+          "OBL-UFR-R20-03-OPERATOR-GAP-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r19 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package replay ACCEPT"
+      },
+      {
+        "id": "LEM-C-UFR-R20-01",
+        "status": "candidate-complete author-side closed-orbit lower-bound obstruction"
+      },
+      {
+        "id": "LEM-C-UFR-R20-02",
+        "status": "candidate-complete author-side weighted-cycle telescoping obstruction"
+      },
+      {
+        "id": "LEM-C-UFR-R20-03",
+        "status": "candidate-complete author-side deterministic renewal coefficient obstruction"
+      },
+      {
+        "id": "LEM-C-UFR-R20-04",
+        "status": "candidate-complete author-side unbounded counting-operator witness"
+      },
+      {
+        "id": "LEM-C-UFR-R20-05",
+        "status": "candidate structural trilemma at frozen D-card scope"
+      },
+      {
+        "id": "OBL-UFR-R20-01-EXACT-SOURCE-TO-ROOTED-FIRST-RETURN-OPERATOR-COMPILER",
+        "status": "open at total joint scope; A/B compile conditionally, C/D have domain and label tradeoffs"
+      },
+      {
+        "id": "OBL-UFR-R20-02-UNIFORM-NONCIRCULAR-OPERATOR-OR-RENEWAL-GAP",
+        "status": "open; author-side REF for A/B/C/D at required strict same-coefficient scope"
+      },
+      {
+        "id": "OBL-UFR-R20-03-OPERATOR-GAP-TO-EXACT-TARGET-IMPLICATION",
+        "status": "open; no same-range incompatibility or strict standard descent"
+      },
+      {
+        "id": "BR-UFR-R20-06",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "DEF-C. State space X_A is the countable set of exact rooted finite histories s=(m;x_0,...,x_n;b_0,...,b_(n-1);D_0,...,D_(n-1)) with x_0=m, every x_i odd positive, 2^(b_i)x_(i+1)=3x_i+1, all intermediate x_i>m, and D_i the complete actual-odd-prime sign/zero/valuation/normalized-unit/kappa record relative to m; separate flags type terminal 1, first drop below m, exact root return, proper power, rotation, C2 empty/nonempty and invalid/nonclosed input. On l1(X_A) with counting norm, L_A sends a basis history to its unique deterministic T-extension while the next state remains above m, sends terminal/drop/invalid branches to typed killed sinks, and resets an exact first return to the marked root basis e_m while retaining a separate immutable edge label. A prompt-typed primitive p-return compiles to L_A^p e_m=e_m and contributes positive diagonal coefficient 1; proper powers are assigned to their primitive first-return block. L_A is a positive partial shift with norm 1 whenever any nonkilled edge exists. More generally, for a positive weighted l1 norm ||e_s||=w(s), strict ||L_A||<1 requires w(successor)/w(s)<1 on every legal edge; multiplication around a p-cycle gives 1, so a source cycle prevents strict contraction. Choosing w from eventual return, full-core membership or desired decrease is a hidden target-defined rank; finite truncations have no uniform tail theorem. Actual-prime deletion leaves the same norm obstruction, so prime data are not decisive. No Perron-Frobenius, cone-contraction or quasi-compactness theorem is imported. First failed survivor predicate: INDEPENDENT_STRICT_SOURCE_INDEPENDENT_OPERATOR_ESTIMATE. Exact compiler and unit coefficient are available conditionally, but no noncircular <1 estimate, exception-complete target bridge or strict theorem advantage is supplied. Author-side REF for this exact card.",
+      "id": "TO-R20-A-POSITIVE-ROOTED-KILLED-PERRON-FROBENIUS",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. For each positive odd root m, let K_n(m) be the scalar 1 exactly when the deterministic orbit x_0=m has x_j>m for 1<=j<n, returns x_n=m, and the complete recurrence, integrality, primitive, original-root, actual-prime, terminal/proper-power/rotation/C2 contracts are satisfied; otherwise K_n(m)=0 with a typed first-failure code. This is a total mathematical definition, but computing a future K_n is not licensed as a one-step state weight. The first-return series F_m(z)=sum_(n>=1) K_n(m)z^n has at most one nonzero coefficient because deterministic first return is unique. A prompt-typed primitive p-source gives [z^p]F_m=1, same-sign and multiplicity one. The all-return renewal series is G_m(z)=1/(1-z^p) if that first return exists and G_m(z)=1 otherwise, formally and analytically on |z|<1; the first-return series z^p is entire even when the cycle exists. Thus a convergence radius for F_m cannot exclude the source, the radius of G_m is exactly 1 in the source case, and the desired exact estimate |[z^p]F_m|<1 is equivalent to K_p(m)=0, namely absence of that source, unless an independent theorem supplies it. Aggregate counts over roots lose pointwise coverage and may be infinite; asymptotic, pressure or mixing estimates leave exceptional roots. Actual-prime weights either leave K_n binary, reduce its required coefficient below one, or require normalization by the completed return. No renewal, Tauberian or coefficient theorem is imported. First failed survivor predicate: STRICT_COEFFICIENT_BOUND_STRICTLY_EASIER_THAN_TARGET. The analytic wrapper exactly repackages the unknown return indicator and yields no independent gap or smaller target. Author-side REF.",
+      "id": "TO-R20-B-FIRST-RETURN-RENEWAL-KERNEL-GENERATING-FUNCTION",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Let X_C contain rooted pairs (m,x) with positive odd x>=m, typed local recurrence edge data and flags for root, terminal, drop, proper power, rotation and C2; define the counting-space push-forward P_C e_(m,x)=e_(m,T(x)) when T(x)>=m, a killed sink below m, and the marked root e_(m,m) when T(x)=m. A prompt-typed p-source compiles to a closed path and contributes +1 to the diagonal coefficient of P_C^p at e_(m,m), with primitive multiplicity one after root marking. However P_C is unbounded on unweighted l2(X_C): for m=5 the infinitely many odd x_a=(2^a*5-1)/3 with odd a>=3 all satisfy T(x_a)=5, so normalized sums of N distinct preimage basis vectors have image norm sqrt(N). Keeping complete histories and prime labels orthogonal repairs boundedness by unfolding the graph, but then return states do not coincide and no diagonal trace coefficient remains unless the labels are erased/reset. On l-infinity the composition operator is bounded with norm one but is not supplied with a trace; on weighted l2, summability/boundedness weights either attenuate the cycle coefficient, encode a hidden rank/tail theorem, or still lack nuclearity. A formal sum tr(P_C^n), Fredholm determinant or zeta product is inadmissible without boundedness, trace class/nuclearity, coefficient convergence and complete multiplicity proofs. Signed/complex alternatives permit cancellation. Finite matrices are truncations without a uniform exact tail reduction. No trace-class, Fredholm, zeta or spectral theorem is imported. First failed survivor predicate: BOUNDED_TRACE_CLASS_OPERATOR_WITH_THE_UNIT_SOURCE_COEFFICIENT_AND_EXACT_TAIL_CONTROL. Author-side REF.",
+      "id": "TO-R20-C-NONCANCELLING-PERIODIC-TRACE-DYNAMICAL-DETERMINANT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Attach to every exact rooted transition its full actual-prime event vector D_r=(a_(ell,r),g_(ell,r),h_(ell,r),U_(ell,r),V_(ell,r),kappa_(ell,r)) over all actual odd primes, including zero, same-sign, terminal and undefined flags. On the Hilbert direct sum over rooted histories and prime-event words, define L_D e_s=omega(D_next)e_successor for a fixed source-independent positive or complex weight omega; the norm and domain require sup |omega|<infinity and complete unbounded-support handling. To retain a noncancelling unit contribution from every exact p-source, product_r omega(D_r) must be positive and at least one uniformly. If all omega=1, deleting actual-prime data changes nothing and the operator reduces to A/C with norm at least one on a closed path. If |omega|<1 supplies a gap, the source coefficient is also <1 and no longer conflicts with the estimate. Unit-modulus characters preserve magnitude but permit cancellation in aggregate traces and reduce after deletion to earlier reciprocity/character vocabulary; an orthogonal direct sum prevents cancellation but restores a unit-norm closed block and no spectral gap. Normalizing the product to one using the completed cycle, its support or its future cancellation depth is a future-return oracle. Prime renaming and repeated/single-prime/zero branches supply no invariant source-forced strict inequality, and 16k+11 plus 2^N-1 defeat bounded support. No Hardy-space, positive-definite, orthogonality or spectral-gap theorem is imported. First failed survivor predicate: ACTUAL_PRIME_ESSENTIAL_NONCANCELLING_UNIT_COEFFICIENT_WITH_INDEPENDENT_STRICT_GAP. Author-side REF.",
+      "id": "TO-R20-D-ACTUAL-PRIME-WEIGHTED-HARDY-HILBERT-TRANSFER",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for identity/package replay and r20 classification. Preserve r01-r20, the closed-orbit lower-bound, weighted telescoping, deterministic renewal coefficient, counting-l2 unboundedness and prime-weight trilemma candidate lemmas, every obstruction and every open target node. The classifier must choose and freeze any genuinely different r21 sibling; discovery does not authorize one here. Do not pause, do not route to compiler, and do not infer a universal no-go for operator or renewal methods.",
+    "valid": true
+  }
+}

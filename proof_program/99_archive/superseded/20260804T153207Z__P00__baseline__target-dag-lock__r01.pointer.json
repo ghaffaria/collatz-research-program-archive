@@ -1,0 +1,47 @@
+{
+  "artifacts": [
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+      "scope": "preserved schema-invalid common input envelope; failed G7 because required top-level run_id and shared_inputs are absent",
+      "sha256": "610d22f85b60288960ed5935272fbb908c1b2fb896715abd59e7b88d7566eb30",
+      "size_bytes": 15267
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260804T153207Z__P00__baseline__target-dag-lock__r01/08_manifest/manifest.json",
+      "scope": "preserved frozen source-run identity",
+      "sha256": "614316ea02c8eb5d29c830c0cf1e351f37f7074bfb0478337785f8138ba56581",
+      "size_bytes": 6708
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260804T153207Z__P00__baseline__target-dag-lock__r01.gate-attestation.json",
+      "scope": "preserved detached NO_GO decision for failed source run",
+      "sha256": "5533f95b9d40de180bbeecfabbb51a146ac46e4f7e822113e2def53b6df68d4f",
+      "size_bytes": 18871
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260804T153207Z__P00__baseline__target-dag-lock__r01.gate-attestation.sha256",
+      "scope": "preserved detached NO_GO attestation sidecar",
+      "sha256": "601564ee611289a139e9c8738f2e80cfaddc994331b36401eb375c01b8a633e2",
+      "size_bytes": 142
+    }
+  ],
+  "pointer_schema": "collatz-archive-pointer/v1",
+  "reason": "The source run remains immutable evidence but its common manifest envelope failed G7; the fresh r02 repair supersedes only launch authority, not mathematical content or historical bytes.",
+  "source_run_id": "20260804T153207Z__P00__baseline__target-dag-lock__r01",
+  "status": "superseded-failed-repair-source",
+  "superseded_by": [
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/08_manifest/manifest.json",
+      "scope": "fresh G7-only repair run identity",
+      "sha256": "e4fcfd4e7b0ef8a90a8aae151c718c220e3425b6f0f20f1dbed8cf961486b81f",
+      "size_bytes": 7579
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/baseline_handoff/20260805T074729Z__P00__baseline__g7-handoff-repair__r02.gate-attestation.json",
+      "scope": "fresh detached GO_DISCOVERY attestation",
+      "sha256": "fb161fe3252e38d68e84143a813d7a02222ceb4332537173af741c225eb9705d",
+      "size_bytes": 21356
+    }
+  ],
+  "superseding_run_id": "20260805T074729Z__P00__baseline__g7-handoff-repair__r02"
+}

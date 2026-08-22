@@ -1,0 +1,67 @@
+{
+  "fixtures": [
+    {
+      "fixture_directory": "positive_complete",
+      "observed_manifest_fixture_id": "positive_complete",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_missing_mandatory_file",
+      "observed_manifest_fixture_id": "negative_missing_mandatory_file",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_empty_required_section",
+      "observed_manifest_fixture_id": "negative_empty_required_section",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_wrong_falsifier_cardinality",
+      "observed_manifest_fixture_id": "negative_wrong_falsifier_cardinality",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_representation_below_min",
+      "observed_manifest_fixture_id": "negative_representation_below_min",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_representation_above_max",
+      "observed_manifest_fixture_id": "negative_representation_above_max",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_survivor_above_max",
+      "observed_manifest_fixture_id": "negative_survivor_above_max",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_oversize_file",
+      "observed_manifest_fixture_id": "negative_oversize_file",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_manifest_identity_mismatch",
+      "observed_manifest_fixture_id": "negative_manifest_identity_mismatch",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_symlink_or_nonregular",
+      "observed_manifest_fixture_id": "negative_symlink_or_nonregular",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_unfinished_checkpoint",
+      "observed_manifest_fixture_id": "negative_unfinished_checkpoint",
+      "result": "PASS"
+    },
+    {
+      "fixture_directory": "negative_postfreeze_replay_mismatch",
+      "observed_manifest_fixture_id": "negative_postfreeze_replay_mismatch",
+      "result": "PASS"
+    }
+  ],
+  "generated_before_validator_matrix": true,
+  "overall_result": "PASS",
+  "schema_version": "collatz-p0-r04-fixture-header-matrix/v1"
+}

@@ -1,0 +1,36 @@
+{
+  "bottleneck_frontier": [
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+    "N4-SCOPED-DOMAIN-COVERAGE"
+  ],
+  "earliest_decisive_open_cut": {
+    "evidence_present": false,
+    "exact_statement": "No scoped fixed positive odd integer has an infinite nonterminal exact itinerary with E_j unbounded and 3^j*2^(j+E_j)<=10^j for every j.",
+    "necessary_for": "PIIS route from N7 to N1 checkpoint totality",
+    "node_id": "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+    "obligation_id": "OBL-PIIS-R01-SUBCRITICAL-UNBOUNDED-IMAGE",
+    "state": "open",
+    "strongest_surviving_result_without_cut": "N7 excludes bounded-excess infinite nonterminal exact itineraries for every fixed positive odd start; C1-C4 and N5A/N5B provide only exact local semantics/translation.",
+    "why_decisive": "N7 removes only bounded E. Without N8 the unbounded-but-subcritical branch remains and checkpoint totality does not follow."
+  },
+  "mathematical_cut_status": "preserved from fixed portfolio; not newly closed or attacked",
+  "next_owner_question": "After the controller repairs the historical-versus-current identity replay contract, can discovery prove or falsify, for one fixed scoped positive odd n (including every lift 16q+r with r in {7,11,15}), that an infinite terminalized exact itinerary cannot have E_j unbounded while 3^j*2^(j+E_j)<=10^j for every j, without using finite horizons, minimum representatives, or abstract chains lacking fixed-positive realizability?",
+  "nonclaim": "The P8 assessor did not search for, prove, assume, or refute N8.",
+  "open_frontier": [
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "N2 implication audit",
+    "N3 simulation audit",
+    "F1-X",
+    "F1",
+    "R"
+  ],
+  "package_outcome": "READINESS_ABORTED_TECHNICAL",
+  "run_id": "20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01",
+  "schema_version": "collatz-p8-piis-r02-decisive-open-cut/v1",
+  "technical_gate": {
+    "effect": "return to controller for versioned governance repair before a fresh readiness transition",
+    "first_failed_predicate": "LIVE_P7_SOURCE_IDENTITY_MATCH[00_governance/state/program_state.json] failed: expected size_bytes=6985 sha256=8685db0c8b8b144e3b3f2be68ab5a9125fe1cb6b3f0c9aa7034e55c6b2656b6d; observed size_bytes=8676 sha256=a25dd82414eeaac529f65de93718adb5f5df41b2aceb6b010bc11c64ca362d3f",
+    "status": "FAIL"
+  }
+}

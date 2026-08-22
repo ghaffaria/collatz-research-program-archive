@@ -1,0 +1,25 @@
+{
+  "schema_version": "collatz-evidence-validity-graph-catalog/v1",
+  "projection_date": "2026-08-19",
+  "authority": "derived_read_only_projection",
+  "source_of_truth": false,
+  "proof_status_changed": false,
+  "root_status": "open",
+  "proof_candidate": "none",
+  "root_release_gate": "FAIL",
+  "validity_axes": ["identity", "reproducibility", "mathematical_scope", "proof_dag_implication", "publication_review"],
+  "edge_vocabulary": [
+    "asserts", "has_bytes", "hashed_as", "normalized_into", "supported_by",
+    "replayed_by", "audited_by", "classified_as", "crosswalked_to", "depends_on",
+    "trusts", "excludes_from_tcb", "does_not_imply", "conditionally_implies",
+    "blocks", "refutes", "preserves_scope", "supersedes", "references"
+  ],
+  "graphs": [
+    {"id":"G16","file":"graphs/16_claim_evidence_audit.md","kind":"claim_evidence_audit","evidence":["V03","V04","V05","V06","V07","V09","V11"]},
+    {"id":"G17","file":"graphs/17_artifact_provenance.md","kind":"artifact_provenance","evidence":["V01","V02","V04","V05","V06","V08","V09","V10"]},
+    {"id":"G18","file":"graphs/18_tcb_trust_boundary.md","kind":"tcb_trust_boundary","evidence":["V11","V12","V13"]},
+    {"id":"G19","file":"graphs/19_statement_alignment.md","kind":"statement_alignment","evidence":["V06","V10","V11","V12","V13"]},
+    {"id":"G20","file":"graphs/20_literature_to_obligation.md","kind":"literature_obligation_crosswalk","evidence":["V04","V07","V08","V09","V10"]}
+  ]
+}
+

@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "id": "REJ-SENTINEL",
+      "reason": "neutral fixture route",
+      "witness": "structural sentinel"
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

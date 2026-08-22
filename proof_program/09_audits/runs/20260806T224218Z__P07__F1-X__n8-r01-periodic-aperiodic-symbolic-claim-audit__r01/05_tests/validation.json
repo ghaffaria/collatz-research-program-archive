@@ -1,0 +1,312 @@
+{
+  "acceptance_checks": [
+    {
+      "evidence": "35/35 identities match",
+      "id": 1,
+      "predicate": "every input path, size, SHA-256 matches before use",
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "predicate": "no claim strengthened beyond frozen author bytes",
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "predicate": "A1 preserves every-j and exact integer boundary",
+      "status": "PASS"
+    },
+    {
+      "id": 4,
+      "predicate": "A2 separates identity, sign, divisibility, return, valuations, terminality, block inequality",
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "predicate": "no arbitrary tuple reverse decoder or bounded period assumption",
+      "status": "PASS"
+    },
+    {
+      "id": 6,
+      "predicate": "A3 uses correct AND/OR semantics; both exclusions open",
+      "status": "PASS"
+    },
+    {
+      "id": 7,
+      "predicate": "one fixed start and all-stage/every-j predicates explicit",
+      "status": "PASS"
+    },
+    {
+      "id": 8,
+      "predicate": "all 16q+r lifts retained; no representative collapse",
+      "status": "PASS"
+    },
+    {
+      "id": 9,
+      "predicate": "prior obstructions and rejected mechanisms remain active",
+      "status": "PASS"
+    },
+    {
+      "id": 10,
+      "predicate": "N8 and every target-reaching theorem remain open",
+      "status": "PASS"
+    },
+    {
+      "id": 11,
+      "predicate": "bounded scans not promoted",
+      "status": "PASS"
+    },
+    {
+      "id": 12,
+      "predicate": "strongest result and nonclaims explicit",
+      "status": "PASS"
+    }
+  ],
+  "independent_exact_checks": {
+    "A1": {
+      "U_first_16": [
+        0,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        6,
+        7,
+        8,
+        8,
+        9,
+        10,
+        11,
+        11
+      ],
+      "all_increment_differences_in": [
+        0,
+        1
+      ],
+      "equivalence_cases": 98065,
+      "j_range": [
+        1,
+        512
+      ],
+      "symbolic_floor_formula_required": true
+    },
+    "A2": {
+      "affine_evaluations": 292965,
+      "affine_words": 97655,
+      "period_scan": {
+        "exact_nonterminal_returns": 0,
+        "odd_integer_x_gt_1": 0,
+        "p_range": [
+          1,
+          12
+        ],
+        "positive_denominator": 159657,
+        "positive_integer_x": 0,
+        "subcritical_positive_compositions": 228379,
+        "universal_force": false
+      }
+    },
+    "arithmetic": "Python arbitrary-precision integers and fractions.Fraction; no float used",
+    "bounded_computation_role": "falsification and arithmetic regression only; universal statuses require symbolic derivations",
+    "checks": [
+      {
+        "evidence": {
+          "all_increment_differences_in": [
+            0,
+            1
+          ],
+          "equivalence_cases": 98065,
+          "j_range": [
+            1,
+            512
+          ]
+        },
+        "id": "A1-EXACT-BOUNDARY-AND-INCREMENTS",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "evaluations": 292965,
+          "words": 97655
+        },
+        "id": "A2-AFFINE-INDEXING",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "A": 5,
+          "B": 19,
+          "block_ratio": "108/125",
+          "word": [
+            1,
+            1,
+            3
+          ],
+          "x": "19/5"
+        },
+        "id": "HOSTILE-UNBOUNDED-NOT-RATE",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "A": 5,
+          "B": 49,
+          "prefix_ratios": [
+            "12/5",
+            "36/25",
+            "108/125"
+          ],
+          "word": [
+            3,
+            1,
+            1
+          ]
+        },
+        "id": "HOSTILE-ALL-J-INEQUALITY",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "A": 6,
+          "B": 19,
+          "word": [
+            4,
+            2
+          ]
+        },
+        "id": "HOSTILE-TERMINAL-SCOPE-BLOCK",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "start_133_states": [
+            133,
+            25,
+            19
+          ],
+          "start_133_valuations": [
+            4,
+            2
+          ],
+          "start_5_terminal_after_first": true,
+          "totalized_start_5_valuations": [
+            4,
+            2
+          ]
+        },
+        "id": "HOSTILE-TERMINAL-SCOPE",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "N_range": [
+            2,
+            128
+          ],
+          "cases": 127,
+          "each_start": "2^N-1",
+          "exact_valuation_prefix_length": "N-1"
+        },
+        "id": "HOSTILE-FIXED-VS-VARYING",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "inverse_limit": "-1 in Z_2, not a positive stabilized integer",
+          "j_range": [
+            1,
+            64
+          ],
+          "residue_formula": "r_j=2^(j+1)-1"
+        },
+        "id": "HOSTILE-POSITIVE-IMAGE",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "common_residue_mod_16": 7,
+          "endpoint_each": 5,
+          "start_23_prefix": [
+            1,
+            1,
+            5
+          ],
+          "start_7_prefix": [
+            1,
+            1,
+            2,
+            3
+          ]
+        },
+        "id": "HOSTILE-LIFT-COMPLETENESS",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "fixed_point_identity_words": 21844,
+          "guard": "exact valuations, positivity, integrality, x>1, and terminal mask remain separate predicates"
+        },
+        "id": "HOSTILE-NONCIRCULARITY-ROUNDTRIP",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "exact_nonterminal_returns": 0,
+          "odd_integer_x_gt_1": 0,
+          "p_range": [
+            1,
+            12
+          ],
+          "positive_denominator": 159657,
+          "positive_integer_x": 0,
+          "subcritical_positive_compositions": 228379,
+          "universal_force": false
+        },
+        "id": "BOUNDED-PERIOD-FALSIFICATION",
+        "pass": true
+      },
+      {
+        "evidence": {
+          "A": 2,
+          "B": 1,
+          "d": 1,
+          "excluded_only_by": "x>1/all-stage nonterminality",
+          "word": [
+            2
+          ],
+          "x": 1
+        },
+        "id": "TERMINAL-PERIOD-BOUNDARY",
+        "pass": true
+      }
+    ],
+    "hostile_case_ids": [
+      "HOSTILE-UNBOUNDED-NOT-RATE",
+      "HOSTILE-ALL-J-INEQUALITY",
+      "HOSTILE-TERMINAL-SCOPE-BLOCK",
+      "HOSTILE-TERMINAL-SCOPE",
+      "HOSTILE-FIXED-VS-VARYING",
+      "HOSTILE-POSITIVE-IMAGE",
+      "HOSTILE-LIFT-COMPLETENESS",
+      "HOSTILE-NONCIRCULARITY-ROUNDTRIP",
+      "TERMINAL-PERIOD-BOUNDARY"
+    ],
+    "result": "PASS",
+    "schema_version": "collatz-p7-n8-r01-independent-exact-checks/v1"
+  },
+  "mathematical_verdict_source": "symbolic derivations in 03_output/audit_report.md; computations are falsification only",
+  "package_identity_note": "manifest and postfreeze replay are produced after this content file and are not mathematical evidence",
+  "preflight_summary": {
+    "active_v2_launch_request_count": 1,
+    "all_identities_match": true,
+    "existing_r01_audit_run_count": 0,
+    "identity_count": 35,
+    "live_registries_parse": true
+  },
+  "result": "PASS_FOR_REPORTED_NARROW_AUDIT",
+  "run_id": "20260806T224218Z__P07__F1-X__n8-r01-periodic-aperiodic-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-n8-r01-validation/v1"
+}

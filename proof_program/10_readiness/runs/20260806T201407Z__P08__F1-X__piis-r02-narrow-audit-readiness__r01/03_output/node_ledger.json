@@ -1,0 +1,1298 @@
+{
+  "assessment_date": "2026-08-06",
+  "first_failed_technical_predicate": "LIVE_P7_SOURCE_IDENTITY_MATCH[00_governance/state/program_state.json] failed: expected size_bytes=6985 sha256=8685db0c8b8b144e3b3f2be68ab5a9125fe1cb6b3f0c9aa7034e55c6b2656b6d; observed size_bytes=8676 sha256=a25dd82414eeaac529f65de93718adb5f5df41b2aceb6b010bc11c64ca362d3f",
+  "maturity_policy": "A label applies to one fixed statement. The P7 auditor calibration is not converted into a program proof-candidate state.",
+  "nodes": [
+    {
+      "auditor_or_verifier_verdict": "LIVE_P7_SOURCE_IDENTITY_MATCH[00_governance/state/program_state.json] failed: expected size_bytes=6985 sha256=8685db0c8b8b144e3b3f2be68ab5a9125fe1cb6b3f0c9aa7034e55c6b2656b6d; observed size_bytes=8676 sha256=a25dd82414eeaac529f65de93718adb5f5df41b2aceb6b010bc11c64ca362d3f",
+      "blocker": "LIVE_P7_SOURCE_IDENTITY_MATCH[00_governance/state/program_state.json] failed: expected size_bytes=6985 sha256=8685db0c8b8b144e3b3f2be68ab5a9125fe1cb6b3f0c9aa7034e55c6b2656b6d; observed size_bytes=8676 sha256=a25dd82414eeaac529f65de93718adb5f5df41b2aceb6b010bc11c64ca362d3f",
+      "claim_type": "package identity predicate",
+      "domain_and_quantifiers": "Exactly the 32 entries of the frozen P7 input_identity_replay.json, live at P8 preflight.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "frozen package manifest",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/08_manifest/manifest.json",
+          "sha256": "037d7a5e8a55b31f99c8bba2d8f92a588383a34f6a90b6391bde0d4d947fc8ac",
+          "size_bytes": 2386
+        },
+        {
+          "evidence_type": "fixed launch contract",
+          "path": "00_governance/prompts/P8_F1X_PIIS_R02_NARROW_AUDIT_READINESS_ASSESSMENT_LAUNCH_PROMPT_FA.md",
+          "sha256": "62a35c653f638d281102550e219445bbf40b129ed5288680b9c63589f87149ba",
+          "size_bytes": 16601
+        }
+      ],
+      "exact_statement": "Every one of the 32 P7-listed source paths still has the recorded size and SHA-256 at P8 preflight.",
+      "excluded_scope": [
+        "Historical-record consistency alone is insufficient."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": false,
+      "maturity": {
+        "label": "reproducible-finite-computation",
+        "level": 4
+      },
+      "node_id": "TECH-P8-LIVE-P7-SOURCE-IDENTITY-v1",
+      "node_state": "refuted",
+      "open_dependencies": [],
+      "owner_or_source": "collatzreadiness",
+      "parents": [
+        "P8-PACKAGE-OUTCOME"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "The identity conjunction is false at P8 preflight; this is technical provenance evidence only.",
+      "upstream_dependencies": [],
+      "version_status": "TECH-P8-LIVE-P7-SOURCE-IDENTITY-v1"
+    },
+    {
+      "auditor_or_verifier_verdict": "fresh P8 replay PASS for package identity only",
+      "blocker": null,
+      "claim_type": "artifact identity claim",
+      "domain_and_quantifiers": "Fixed P7 r02 audit run only.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "frozen package manifest",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/08_manifest/manifest.json",
+          "sha256": "037d7a5e8a55b31f99c8bba2d8f92a588383a34f6a90b6391bde0d4d947fc8ac",
+          "size_bytes": 2386
+        }
+      ],
+      "exact_statement": "All 9 P7 manifest entries, manifest sidecar, exact 12-file set, 59,904-byte size, link policy, and frozen modes match.",
+      "excluded_scope": [
+        "No mathematical correctness implication."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": false,
+      "maturity": {
+        "label": "reproducible-finite-computation",
+        "level": 4
+      },
+      "node_id": "PKG-P7-R02-AUDIT-IDENTITY-v1",
+      "node_state": "independently-reproduced",
+      "open_dependencies": [],
+      "owner_or_source": "collatzreadiness",
+      "parents": [
+        "P8-PACKAGE-OUTCOME"
+      ],
+      "satisfied_dependencies": [
+        "9 manifest entries",
+        "sidecar",
+        "file set",
+        "modes"
+      ],
+      "strongest_permitted_implication": "The imported audit package bytes are exactly identified.",
+      "upstream_dependencies": [],
+      "version_status": "PKG-P7-R02-AUDIT-IDENTITY-v1"
+    },
+    {
+      "auditor_or_verifier_verdict": "not audited or proved by fixed P7 report",
+      "blocker": "No complete route is closed.",
+      "claim_type": "root theorem",
+      "domain_and_quantifiers": "All positive integers.",
+      "edge_semantics": "OR",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294
+        },
+        {
+          "evidence_type": "governed route definition",
+          "path": "00_governance/ROADMAP.md",
+          "sha256": "fb6b724dfd857a458e69e2019a9d0c4c306edb33430d93030f278ad0421627f7",
+          "size_bytes": 5312
+        }
+      ],
+      "exact_statement": "For every positive integer n, some k>=0 satisfies C^k(n)=1 for the raw map C.",
+      "excluded_scope": [
+        "Finite, local, density, and average-case conclusions."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "R-COLLATZ-RAW-v1",
+      "node_state": "open",
+      "open_dependencies": [
+        "ROUTE-F-FIRST-DESCENT",
+        "ROUTE-E-FAILURE-MODES",
+        "ROUTE-D-DIRECT"
+      ],
+      "owner_or_source": "program root",
+      "parents": [
+        "ROOT-OR"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Root remains open.",
+      "upstream_dependencies": [
+        "ROUTE-F-FIRST-DESCENT",
+        "ROUTE-E-FAILURE-MODES",
+        "ROUTE-D-DIRECT"
+      ],
+      "version_status": "R-COLLATZ-RAW-v1"
+    },
+    {
+      "auditor_or_verifier_verdict": "route definition only",
+      "blocker": "F1 is open; its PIIS architecture is blocked at N8.",
+      "claim_type": "conditional root route",
+      "domain_and_quantifiers": "All positive integers.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "governed route definition",
+          "path": "00_governance/ROADMAP.md",
+          "sha256": "fb6b724dfd857a458e69e2019a9d0c4c306edb33430d93030f278ad0421627f7",
+          "size_bytes": 5312
+        }
+      ],
+      "exact_statement": "Raw Collatz termination follows from shortcut/raw simulation, universal first descent, and strong induction.",
+      "excluded_scope": [
+        "Scoped F1-X alone."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "conditional-theorem",
+        "level": 6
+      },
+      "node_id": "ROUTE-F-FIRST-DESCENT-v1",
+      "node_state": "open",
+      "open_dependencies": [
+        "F0-MAP-EQUIVALENCE",
+        "F1-UNIVERSAL-FIRST-DESCENT",
+        "F2-STRONG-INDUCTION-BRIDGE"
+      ],
+      "owner_or_source": "readiness model / roadmap",
+      "parents": [
+        "R-COLLATZ-RAW-v1"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "A complete canonical route if all conjuncts are proved.",
+      "upstream_dependencies": [
+        "F0-MAP-EQUIVALENCE",
+        "F1-UNIVERSAL-FIRST-DESCENT",
+        "F2-STRONG-INDUCTION-BRIDGE"
+      ],
+      "version_status": "ROUTE-F-FIRST-DESCENT-v1"
+    },
+    {
+      "auditor_or_verifier_verdict": "missing fixed audit evidence",
+      "blocker": "No fixed independent audit imported.",
+      "claim_type": "map equivalence obligation",
+      "domain_and_quantifiers": "All positive integers, including powers of two and terminal state 1.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294
+        }
+      ],
+      "exact_statement": "The terminalized odd-only steps simulate raw C and reaching 1 is equivalent under the recorded conventions.",
+      "excluded_scope": [
+        "Local totalized cylinder algebra."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "F0-MAP-EQUIVALENCE",
+      "node_state": "open",
+      "open_dependencies": [
+        "independent exact proof/audit"
+      ],
+      "owner_or_source": "unassigned",
+      "parents": [
+        "ROUTE-F-FIRST-DESCENT-v1"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Needed only as a map bridge; not supplied here.",
+      "upstream_dependencies": [],
+      "version_status": "F0-MAP-EQUIVALENCE"
+    },
+    {
+      "auditor_or_verifier_verdict": "not established",
+      "blocker": "F1-X and the global reduction are open.",
+      "claim_type": "universal bridge",
+      "domain_and_quantifiers": "All positive integers n>1.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294
+        },
+        {
+          "evidence_type": "governed route definition",
+          "path": "00_governance/ROADMAP.md",
+          "sha256": "fb6b724dfd857a458e69e2019a9d0c4c306edb33430d93030f278ad0421627f7",
+          "size_bytes": 5312
+        }
+      ],
+      "exact_statement": "For every n>1 there is j>=1 with the selected shortcut/raw-equivalent iterate below n.",
+      "excluded_scope": [
+        "Only residues 7,11,15 modulo 16."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "F1-UNIVERSAL-FIRST-DESCENT",
+      "node_state": "open",
+      "open_dependencies": [
+        "F1X-SCOPED-FIRST-DESCENT",
+        "F1X-TO-F1-COVERAGE"
+      ],
+      "owner_or_source": "program",
+      "parents": [
+        "ROUTE-F-FIRST-DESCENT-v1"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Universal first descent remains open.",
+      "upstream_dependencies": [
+        "F1X-SCOPED-FIRST-DESCENT",
+        "F1X-TO-F1-COVERAGE"
+      ],
+      "version_status": "F1-UNIVERSAL-FIRST-DESCENT"
+    },
+    {
+      "auditor_or_verifier_verdict": "not assessed in P7",
+      "blocker": "Evidence obligation remains.",
+      "claim_type": "well-founded bridge",
+      "domain_and_quantifiers": "All positive integers under the map convention fixed by F0.",
+      "edge_semantics": "implication",
+      "evidence": [
+        {
+          "evidence_type": "governed route definition",
+          "path": "00_governance/ROADMAP.md",
+          "sha256": "fb6b724dfd857a458e69e2019a9d0c4c306edb33430d93030f278ad0421627f7",
+          "size_bytes": 5312
+        }
+      ],
+      "exact_statement": "Universal first descent implies eventual arrival at 1 by strong induction.",
+      "excluded_scope": [
+        "Does not establish F1."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "conditional-theorem",
+        "level": 6
+      },
+      "node_id": "F2-STRONG-INDUCTION-BRIDGE",
+      "node_state": "open",
+      "open_dependencies": [
+        "fixed proof/audit evidence in this snapshot"
+      ],
+      "owner_or_source": "program",
+      "parents": [
+        "ROUTE-F-FIRST-DESCENT-v1"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Canonical bridge is not imported as audited evidence in this fixed snapshot.",
+      "upstream_dependencies": [
+        "F1-UNIVERSAL-FIRST-DESCENT",
+        "F0-MAP-EQUIVALENCE"
+      ],
+      "version_status": "F2-STRONG-INDUCTION-BRIDGE"
+    },
+    {
+      "auditor_or_verifier_verdict": "not assessed",
+      "blocker": "Complementary-domain reduction is not fixed here.",
+      "claim_type": "domain lifting bridge",
+      "domain_and_quantifiers": "All positive integers n>1.",
+      "edge_semantics": "implication",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294
+        }
+      ],
+      "exact_statement": "Scoped descent for all lifts of residues 7,11,15 modulo 16, together with proved reductions for all complementary starts, implies F1.",
+      "excluded_scope": [
+        "Minimum representatives or bounded horizons."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "F1X-TO-F1-COVERAGE",
+      "node_state": "open",
+      "open_dependencies": [
+        "complementary residue reduction and audit"
+      ],
+      "owner_or_source": "program",
+      "parents": [
+        "F1-UNIVERSAL-FIRST-DESCENT"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "No global lifting is supplied by the fixed packet.",
+      "upstream_dependencies": [
+        "F1X-SCOPED-FIRST-DESCENT"
+      ],
+      "version_status": "F1X-TO-F1-COVERAGE"
+    },
+    {
+      "auditor_or_verifier_verdict": "fixed boundary says open",
+      "blocker": "N8 blocks N1; N4 and inherited bridges also remain open or unaudited.",
+      "claim_type": "scoped universal theorem",
+      "domain_and_quantifiers": "All lifts n=16q+r, q>=0, r in {7,11,15}.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294
+        },
+        {
+          "evidence_type": "author-side DAG and candidate architecture",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92",
+          "size_bytes": 21491
+        }
+      ],
+      "exact_statement": "For every n>1 with n mod 16 in {7,11,15}, some raw iterate C^k(n), k>=1, is below n.",
+      "excluded_scope": [
+        "Minimum residue representatives and finite horizons."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "F1X-SCOPED-FIRST-DESCENT",
+      "node_state": "open",
+      "open_dependencies": [
+        "N1-CHECKPOINT-TOTALITY",
+        "N2-CHECKPOINT-TO-ODD-DESCENT",
+        "N3-ODD-TO-RAW-SIMULATION",
+        "N4-SCOPED-DOMAIN-COVERAGE"
+      ],
+      "owner_or_source": "program / P1 architecture",
+      "parents": [
+        "F1-UNIVERSAL-FIRST-DESCENT",
+        "F1X-TO-F1-COVERAGE"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "The scoped target remains open.",
+      "upstream_dependencies": [
+        "N1-CHECKPOINT-TOTALITY",
+        "N2-CHECKPOINT-TO-ODD-DESCENT",
+        "N3-ODD-TO-RAW-SIMULATION",
+        "N4-SCOPED-DOMAIN-COVERAGE"
+      ],
+      "version_status": "F1X-SCOPED-FIRST-DESCENT"
+    },
+    {
+      "auditor_or_verifier_verdict": "open in fixed P7 boundary",
+      "blocker": "N8 is the earliest fixed PIIS cut; N4 is also open downstream.",
+      "claim_type": "universal checkpoint bridge",
+      "domain_and_quantifiers": "Every fixed n>1 in all lifts of residues 7,11,15 modulo 16.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294
+        },
+        {
+          "evidence_type": "author-side DAG and candidate architecture",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92",
+          "size_bytes": 21491
+        }
+      ],
+      "exact_statement": "For every scoped positive odd n, some j>=1 has m_j=1 or 3^j*2^A_j>10^j.",
+      "excluded_scope": [
+        "Uniform j bound; checkpoint equivalence to F1-X."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "N1-CHECKPOINT-TOTALITY",
+      "node_state": "open",
+      "open_dependencies": [
+        "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+        "N4-SCOPED-DOMAIN-COVERAGE"
+      ],
+      "owner_or_source": "discovery target",
+      "parents": [
+        "F1X-SCOPED-FIRST-DESCENT"
+      ],
+      "satisfied_dependencies": [
+        "N7-BOUNDED-EXCESS-EXCLUSION"
+      ],
+      "strongest_permitted_implication": "Checkpoint totality is not established.",
+      "upstream_dependencies": [
+        "N7-BOUNDED-EXCESS-EXCLUSION",
+        "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+        "N4-SCOPED-DOMAIN-COVERAGE"
+      ],
+      "version_status": "N1-CHECKPOINT-TOTALITY"
+    },
+    {
+      "auditor_or_verifier_verdict": "unaudited inherited candidate",
+      "blocker": "Independent implication audit missing.",
+      "claim_type": "local target bridge",
+      "domain_and_quantifiers": "Scoped fixed positive odd starts.",
+      "edge_semantics": "implication",
+      "evidence": [
+        {
+          "evidence_type": "author-side DAG and candidate architecture",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92",
+          "size_bytes": 21491
+        }
+      ],
+      "exact_statement": "A checkpoint event implies descent below the original odd start.",
+      "excluded_scope": [
+        "Checkpoint totality itself."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "N2-CHECKPOINT-TO-ODD-DESCENT",
+      "node_state": "claimed",
+      "open_dependencies": [
+        "fresh independent audit"
+      ],
+      "owner_or_source": "predecessor architecture",
+      "parents": [
+        "F1X-SCOPED-FIRST-DESCENT"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Inherited candidate only; no promotion in P7 r02.",
+      "upstream_dependencies": [],
+      "version_status": "N2-CHECKPOINT-TO-ODD-DESCENT"
+    },
+    {
+      "auditor_or_verifier_verdict": "unaudited inherited candidate",
+      "blocker": "Independent map/index audit missing.",
+      "claim_type": "map lifting bridge",
+      "domain_and_quantifiers": "Scoped fixed positive odd starts and exact raw iteration count.",
+      "edge_semantics": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "author-side DAG and candidate architecture",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92",
+          "size_bytes": 21491
+        }
+      ],
+      "exact_statement": "Odd-only descent at exact indices yields raw-map descent.",
+      "excluded_scope": [
+        "Even-start broadening without simulation."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "N3-ODD-TO-RAW-SIMULATION",
+      "node_state": "claimed",
+      "open_dependencies": [
+        "fresh independent audit"
+      ],
+      "owner_or_source": "predecessor architecture",
+      "parents": [
+        "F1X-SCOPED-FIRST-DESCENT"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Inherited candidate only; no promotion in P7 r02.",
+      "upstream_dependencies": [],
+      "version_status": "N3-ODD-TO-RAW-SIMULATION"
+    },
+    {
+      "auditor_or_verifier_verdict": "fixed P7 boundary says open",
+      "blocker": "No universal scoped coverage theorem is fixed.",
+      "claim_type": "domain coverage",
+      "domain_and_quantifiers": "All scoped lifts.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "frozen target card",
+          "path": "02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+          "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+          "size_bytes": 3294
+        },
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701
+        }
+      ],
+      "exact_statement": "The architecture covers every n=16q+r, q>=0, r in {7,11,15}, without collapse to representatives or bounded horizons.",
+      "excluded_scope": [
+        "Finite representatives, finite scans, varying-start prefixes."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "N4-SCOPED-DOMAIN-COVERAGE",
+      "node_state": "open",
+      "open_dependencies": [
+        "universal coverage proof"
+      ],
+      "owner_or_source": "discovery / obligation author",
+      "parents": [
+        "N1-CHECKPOINT-TOTALITY",
+        "F1X-SCOPED-FIRST-DESCENT"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "The local C1-C4 statements do not supply downstream lift coverage.",
+      "upstream_dependencies": [],
+      "version_status": "N4-SCOPED-DOMAIN-COVERAGE"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS; calibrated no-gap phrase restricted to this predicate",
+      "blocker": null,
+      "claim_type": "valid local lemma",
+      "domain_and_quantifiers": "Every j>=1, every a_i>=1, every n>0; totalized exact algebra.",
+      "edge_semantics": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133
+        }
+      ],
+      "exact_statement": "For every finite positive valuation word and positive integer n, the final congruence n==r_j mod M_j is equivalent to the positive-odd totalized recurrence with every prescribed exact valuation.",
+      "excluded_scope": [
+        "Terminal semantics and any target implication."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": false,
+      "maturity": {
+        "label": "valid-local-lemma",
+        "level": 5
+      },
+      "node_id": "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER",
+      "node_state": "proved",
+      "open_dependencies": [],
+      "owner_or_source": "independent P7 r02 auditor",
+      "parents": [
+        "R02-C2/BL-PIIS-R02-02-TERMINAL-AWARE-EXACT-CYLINDER",
+        "R02-C4/BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE",
+        "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Exactly the frozen local equivalence and no target-reaching implication.",
+      "upstream_dependencies": [],
+      "version_status": "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS; calibrated no-gap phrase restricted to this predicate",
+      "blocker": null,
+      "claim_type": "valid local lemma",
+      "domain_and_quantifiers": "Every finite positive word and positive odd start under stop-at-1 semantics.",
+      "edge_semantics": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133
+        }
+      ],
+      "exact_statement": "Genuine terminalized length-j prefixes equal the C1 class intersected with tilde m_k(n)!=1 exactly for 0<=k<j; endpoint at j may be 1.",
+      "excluded_scope": [
+        "Any valuation after endpoint 1."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": false,
+      "maturity": {
+        "label": "valid-local-lemma",
+        "level": 5
+      },
+      "node_id": "R02-C2/BL-PIIS-R02-02-TERMINAL-AWARE-EXACT-CYLINDER",
+      "node_state": "proved",
+      "open_dependencies": [],
+      "owner_or_source": "independent P7 r02 auditor",
+      "parents": [
+        "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION"
+      ],
+      "satisfied_dependencies": [
+        "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER"
+      ],
+      "strongest_permitted_implication": "Exactly the frozen local equivalence and no target-reaching implication.",
+      "upstream_dependencies": [
+        "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER"
+      ],
+      "version_status": "R02-C2/BL-PIIS-R02-02-TERMINAL-AWARE-EXACT-CYLINDER"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS; calibrated no-gap phrase restricted to this predicate",
+      "blocker": null,
+      "claim_type": "valid local lemma",
+      "domain_and_quantifiers": "Every compatible cofinal positive-word chain and every fixed positive integer n.",
+      "edge_semantics": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133
+        }
+      ],
+      "exact_statement": "A compatible cofinal cylinder chain defines x in Z_2; for fixed positive n, x is diagonal n iff least residues eventually equal n.",
+      "excluded_scope": [
+        "Terminality, orbit existence, and checkpoint conclusions."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": false,
+      "maturity": {
+        "label": "valid-local-lemma",
+        "level": 5
+      },
+      "node_id": "R02-C3/BL-PIIS-R02-03-DIAGONAL-STABILIZATION",
+      "node_state": "proved",
+      "open_dependencies": [],
+      "owner_or_source": "independent P7 r02 auditor",
+      "parents": [
+        "R02-C4/BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE",
+        "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION"
+      ],
+      "satisfied_dependencies": [
+        "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER"
+      ],
+      "strongest_permitted_implication": "Exactly the frozen local equivalence and no target-reaching implication.",
+      "upstream_dependencies": [
+        "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER"
+      ],
+      "version_status": "R02-C3/BL-PIIS-R02-03-DIAGONAL-STABILIZATION"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS; calibrated no-gap phrase restricted to this predicate",
+      "blocker": null,
+      "claim_type": "valid local lemma",
+      "domain_and_quantifiers": "Every compatible cofinal chain and one fixed positive odd n.",
+      "edge_semantics": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133
+        }
+      ],
+      "exact_statement": "For a compatible chain and fixed positive odd n, eventual r_j=n AND all-stage nonterminality iff n generates the infinite terminalized exact word.",
+      "excluded_scope": [
+        "Stabilization without the independent all-stage mask; N8."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": false,
+      "maturity": {
+        "label": "valid-local-lemma",
+        "level": 5
+      },
+      "node_id": "R02-C4/BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE",
+      "node_state": "proved",
+      "open_dependencies": [],
+      "owner_or_source": "independent P7 r02 auditor",
+      "parents": [
+        "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION"
+      ],
+      "satisfied_dependencies": [
+        "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER",
+        "R02-C3/BL-PIIS-R02-03-DIAGONAL-STABILIZATION"
+      ],
+      "strongest_permitted_implication": "Exactly the frozen local equivalence and no target-reaching implication.",
+      "upstream_dependencies": [
+        "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER",
+        "R02-C3/BL-PIIS-R02-03-DIAGONAL-STABILIZATION"
+      ],
+      "version_status": "R02-C4/BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "claim_type": "valid local translation lemma",
+      "domain_and_quantifiers": "Every compatible cofinal chain and one fixed positive odd n.",
+      "edge_semantics": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133
+        }
+      ],
+      "exact_statement": "For a compatible cofinal chain and fixed positive odd n, N5A diagonal membership AND all-stage nonterminality AND valid C1 semantics is equivalent to N5B infinite terminalized-word membership.",
+      "excluded_scope": [
+        "No fixed-positive realizability from compactness alone; no N8 rate."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": false,
+      "maturity": {
+        "label": "valid-local-lemma",
+        "level": 5
+      },
+      "node_id": "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION",
+      "node_state": "proved",
+      "open_dependencies": [],
+      "owner_or_source": "independent P7 r02 auditor",
+      "parents": [
+        "MODEL-TRANSLATION-LAYER"
+      ],
+      "satisfied_dependencies": [
+        "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER",
+        "R02-C3/BL-PIIS-R02-03-DIAGONAL-STABILIZATION",
+        "R02-C4/BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE"
+      ],
+      "strongest_permitted_implication": "Exact model-to-terminalized-word translation only.",
+      "upstream_dependencies": [
+        "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER",
+        "R02-C3/BL-PIIS-R02-03-DIAGONAL-STABILIZATION",
+        "R02-C4/BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE",
+        "ALL-STAGE-NONTERMINAL-MASK"
+      ],
+      "version_status": "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION"
+    },
+    {
+      "auditor_or_verifier_verdict": "imported AUDIT_PASS at fixed positive odd scope",
+      "blocker": null,
+      "claim_type": "valid local lemma",
+      "domain_and_quantifiers": "Every fixed positive odd start.",
+      "edge_semantics": "implication",
+      "evidence": [
+        {
+          "evidence_type": "imported independent P7 r01 audit",
+          "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "402158452bc39845f1a5f7e82a08d0d0cba14e29b246b4aa5a9af734e5f397c7",
+          "size_bytes": 11405
+        },
+        {
+          "evidence_type": "imported P7 r01 claim ledger",
+          "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "df2a273e6b8e1947db1eb188dfabd91d976467a6eda899998603512a1d2a5f22",
+          "size_bytes": 16070
+        }
+      ],
+      "exact_statement": "Every fixed positive odd start either reaches terminal state 1 or has E_j=A_j-j unbounded.",
+      "excluded_scope": [
+        "No rate conclusion from unbounded E; no even-start conclusion."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "valid-local-lemma",
+        "level": 5
+      },
+      "node_id": "N6-TERMINALITY-OR-UNBOUNDED-EXCESS",
+      "node_state": "proved",
+      "open_dependencies": [],
+      "owner_or_source": "independent P7 r01 auditor",
+      "parents": [
+        "N7-BOUNDED-EXCESS-EXCLUSION"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Provides the fixed-start disjunction only.",
+      "upstream_dependencies": [],
+      "version_status": "N6-TERMINALITY-OR-UNBOUNDED-EXCESS"
+    },
+    {
+      "auditor_or_verifier_verdict": "AUDIT_PASS",
+      "blocker": null,
+      "claim_type": "valid local implication",
+      "domain_and_quantifiers": "Universal over fixed positive odd starts.",
+      "edge_semantics": "implication",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133
+        }
+      ],
+      "exact_statement": "N6 implies N7 on fixed positive odd starts; N5 is not a dependency.",
+      "excluded_scope": [
+        "N5 dependency; even starts."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "valid-local-lemma",
+        "level": 5
+      },
+      "node_id": "N6_TO_N7_MINIMAL_FIXED_START_EDGE",
+      "node_state": "proved",
+      "open_dependencies": [],
+      "owner_or_source": "independent P7 r02 auditor",
+      "parents": [
+        "N7-BOUNDED-EXCESS-EXCLUSION"
+      ],
+      "satisfied_dependencies": [
+        "N6-TERMINALITY-OR-UNBOUNDED-EXCESS"
+      ],
+      "strongest_permitted_implication": "The minimal implication edge is valid only at recorded scope.",
+      "upstream_dependencies": [
+        "N6-TERMINALITY-OR-UNBOUNDED-EXCESS"
+      ],
+      "version_status": "N6_TO_N7_MINIMAL_FIXED_START_EDGE"
+    },
+    {
+      "auditor_or_verifier_verdict": "proved consequence through audited minimal edge",
+      "blocker": null,
+      "claim_type": "valid local consequence",
+      "domain_and_quantifiers": "Every fixed positive odd start.",
+      "edge_semantics": "implication",
+      "evidence": [
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701
+        },
+        {
+          "evidence_type": "independent audit claim ledger",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "8cae540043592ba1c161d9cd3e97706adc0a00ccc203f0efce9f1e21ff2c807b",
+          "size_bytes": 16133
+        }
+      ],
+      "exact_statement": "No fixed positive odd infinite nonterminal exact itinerary has bounded E_j.",
+      "excluded_scope": [
+        "Unbounded-E subcritical itineraries."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "valid-local-lemma",
+        "level": 5
+      },
+      "node_id": "N7-BOUNDED-EXCESS-EXCLUSION",
+      "node_state": "proved",
+      "open_dependencies": [],
+      "owner_or_source": "P7 r01+r02 fixed audits",
+      "parents": [
+        "N1-CHECKPOINT-TOTALITY"
+      ],
+      "satisfied_dependencies": [
+        "N6-TERMINALITY-OR-UNBOUNDED-EXCESS",
+        "N6_TO_N7_MINIMAL_FIXED_START_EDGE"
+      ],
+      "strongest_permitted_implication": "Excludes only the bounded-excess branch.",
+      "upstream_dependencies": [
+        "N6-TERMINALITY-OR-UNBOUNDED-EXCESS",
+        "N6_TO_N7_MINIMAL_FIXED_START_EDGE"
+      ],
+      "version_status": "N7-BOUNDED-EXCESS-EXCLUSION"
+    },
+    {
+      "auditor_or_verifier_verdict": "imported AUDIT_PASS as exact identity only",
+      "blocker": null,
+      "claim_type": "valid local identity",
+      "domain_and_quantifiers": "Exact algebraic identity at each finite j.",
+      "edge_semantics": "equivalence",
+      "evidence": [
+        {
+          "evidence_type": "imported independent P7 r01 audit",
+          "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "402158452bc39845f1a5f7e82a08d0d0cba14e29b246b4aa5a9af734e5f397c7",
+          "size_bytes": 11405
+        },
+        {
+          "evidence_type": "imported P7 r01 claim ledger",
+          "path": "09_audits/runs/20260806T175919Z__P07__F1-X__piis-r01-symbolic-claim-audit__r01/03_output/claim_ledger.json",
+          "sha256": "df2a273e6b8e1947db1eb188dfabd91d976467a6eda899998603512a1d2a5f22",
+          "size_bytes": 16070
+        }
+      ],
+      "exact_statement": "For each j, 3^j*2^A_j>10^j iff 2^E_j>(5/3)^j.",
+      "excluded_scope": [
+        "Any implication from E_j unbounded to the exponential threshold."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "valid-local-lemma",
+        "level": 5
+      },
+      "node_id": "R01-C4-CHECKPOINT-EXCESS-IDENTITY",
+      "node_state": "proved",
+      "open_dependencies": [],
+      "owner_or_source": "independent P7 r01 auditor",
+      "parents": [
+        "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Provides only an exact rewrite.",
+      "upstream_dependencies": [],
+      "version_status": "R01-C4-CHECKPOINT-EXCESS-IDENTITY"
+    },
+    {
+      "auditor_or_verifier_verdict": "not audited; explicitly open",
+      "blocker": "No fixed N8 argument is present.",
+      "claim_type": "decisive universal bridge",
+      "domain_and_quantifiers": "Every fixed positive odd n in all scoped lifts relevant to F1-X.",
+      "edge_semantics": "required",
+      "evidence": [
+        {
+          "evidence_type": "author-side DAG and candidate architecture",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92",
+          "size_bytes": 21491
+        },
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701
+        }
+      ],
+      "exact_statement": "No scoped fixed positive odd integer has an infinite nonterminal exact itinerary with E_j unbounded and 3^j*2^(j+E_j)<=10^j for every j.",
+      "excluded_scope": [
+        "Abstract chains without fixed-positive realizability; bounded E; finite prefixes."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+      "node_state": "open",
+      "open_dependencies": [
+        "new separator/rate theorem"
+      ],
+      "owner_or_source": "next discovery owner after governance repair",
+      "parents": [
+        "N1-CHECKPOINT-TOTALITY"
+      ],
+      "satisfied_dependencies": [
+        "N7-BOUNDED-EXCESS-EXCLUSION",
+        "R01-C4-CHECKPOINT-EXCESS-IDENTITY"
+      ],
+      "strongest_permitted_implication": "None; this exact universal exclusion remains open.",
+      "upstream_dependencies": [
+        "N7-BOUNDED-EXCESS-EXCLUSION",
+        "R01-C4-CHECKPOINT-EXCESS-IDENTITY"
+      ],
+      "version_status": "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION"
+    },
+    {
+      "auditor_or_verifier_verdict": "not imported",
+      "blocker": "No fixed audit evidence in this snapshot.",
+      "claim_type": "exhaustiveness bridge",
+      "domain_and_quantifiers": "All positive raw-map orbits.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "governed route definition",
+          "path": "00_governance/ROADMAP.md",
+          "sha256": "fb6b724dfd857a458e69e2019a9d0c4c306edb33430d93030f278ad0421627f7",
+          "size_bytes": 5312
+        }
+      ],
+      "exact_statement": "Every positive counterexample is eventually in a nontrivial cycle or has an unbounded nonperiodic orbit.",
+      "excluded_scope": [
+        "Cycle exclusion alone."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "E0-COUNTEREXAMPLE-DICHOTOMY",
+      "node_state": "open",
+      "open_dependencies": [
+        "fixed proof/audit evidence"
+      ],
+      "owner_or_source": "unassigned",
+      "parents": [
+        "ROUTE-E-FAILURE-MODES"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Unassessed canonical obligation.",
+      "upstream_dependencies": [],
+      "version_status": "E0-COUNTEREXAMPLE-DICHOTOMY"
+    },
+    {
+      "auditor_or_verifier_verdict": "open",
+      "blocker": "No universal proof imported.",
+      "claim_type": "universal exclusion",
+      "domain_and_quantifiers": "All positive integers.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "governed route definition",
+          "path": "00_governance/ROADMAP.md",
+          "sha256": "fb6b724dfd857a458e69e2019a9d0c4c306edb33430d93030f278ad0421627f7",
+          "size_bytes": 5312
+        }
+      ],
+      "exact_statement": "No nontrivial positive raw Collatz cycle exists.",
+      "excluded_scope": [
+        "Finite cycle bounds."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "E1-NO-NONTRIVIAL-CYCLES",
+      "node_state": "open",
+      "open_dependencies": [
+        "universal proof"
+      ],
+      "owner_or_source": "unassigned",
+      "parents": [
+        "ROUTE-E-FAILURE-MODES"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Open canonical obligation.",
+      "upstream_dependencies": [],
+      "version_status": "E1-NO-NONTRIVIAL-CYCLES"
+    },
+    {
+      "auditor_or_verifier_verdict": "open",
+      "blocker": "No universal proof imported.",
+      "claim_type": "universal exclusion",
+      "domain_and_quantifiers": "All positive integers.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "governed route definition",
+          "path": "00_governance/ROADMAP.md",
+          "sha256": "fb6b724dfd857a458e69e2019a9d0c4c306edb33430d93030f278ad0421627f7",
+          "size_bytes": 5312
+        }
+      ],
+      "exact_statement": "No unbounded nonperiodic positive raw Collatz orbit exists.",
+      "excluded_scope": [
+        "Cycle exclusion."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "E2-NO-UNBOUNDED-NONPERIODIC-ORBIT",
+      "node_state": "open",
+      "open_dependencies": [
+        "universal proof"
+      ],
+      "owner_or_source": "unassigned",
+      "parents": [
+        "ROUTE-E-FAILURE-MODES"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Open canonical obligation.",
+      "upstream_dependencies": [],
+      "version_status": "E2-NO-UNBOUNDED-NONPERIODIC-ORBIT"
+    },
+    {
+      "auditor_or_verifier_verdict": "no fixed evidence imported",
+      "blocker": "E1 and E2 remain decisive; E0 evidence is also absent here.",
+      "claim_type": "conditional root route",
+      "domain_and_quantifiers": "All positive raw-map orbits.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "governed route definition",
+          "path": "00_governance/ROADMAP.md",
+          "sha256": "fb6b724dfd857a458e69e2019a9d0c4c306edb33430d93030f278ad0421627f7",
+          "size_bytes": 5312
+        }
+      ],
+      "exact_statement": "E0 AND E1 AND E2 imply the root.",
+      "excluded_scope": [
+        "Cycle-only route."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "conditional-theorem",
+        "level": 6
+      },
+      "node_id": "ROUTE-E-FAILURE-MODES",
+      "node_state": "open",
+      "open_dependencies": [
+        "E0-COUNTEREXAMPLE-DICHOTOMY",
+        "E1-NO-NONTRIVIAL-CYCLES",
+        "E2-NO-UNBOUNDED-NONPERIODIC-ORBIT"
+      ],
+      "owner_or_source": "program",
+      "parents": [
+        "R-COLLATZ-RAW-v1"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Live but entirely unassessed by P7 r02.",
+      "upstream_dependencies": [
+        "E0-COUNTEREXAMPLE-DICHOTOMY",
+        "E1-NO-NONTRIVIAL-CYCLES",
+        "E2-NO-UNBOUNDED-NONPERIODIC-ORBIT"
+      ],
+      "version_status": "ROUTE-E-FAILURE-MODES"
+    },
+    {
+      "auditor_or_verifier_verdict": "not applicable: no candidate",
+      "blocker": "No direct candidate.",
+      "claim_type": "direct route placeholder",
+      "domain_and_quantifiers": "All positive integers.",
+      "edge_semantics": "OR",
+      "evidence": [
+        {
+          "evidence_type": "governed route definition",
+          "path": "00_governance/ROADMAP.md",
+          "sha256": "fb6b724dfd857a458e69e2019a9d0c4c306edb33430d93030f278ad0421627f7",
+          "size_bytes": 5312
+        }
+      ],
+      "exact_statement": "A candidate-specific direct proof of R with every semantic, lifting, and well-founded dependency exposed.",
+      "excluded_scope": [
+        "Exploratory analogy without root implication."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": true,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "ROUTE-D-DIRECT",
+      "node_state": "unscoped",
+      "open_dependencies": [
+        "a scoped direct candidate"
+      ],
+      "owner_or_source": "unassigned",
+      "parents": [
+        "R-COLLATZ-RAW-v1"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "No candidate exists in the fixed portfolio.",
+      "upstream_dependencies": [],
+      "version_status": "ROUTE-D-DIRECT"
+    },
+    {
+      "auditor_or_verifier_verdict": "FAIL by fixed boundary",
+      "blocker": "Root and multiple release obligations remain open.",
+      "claim_type": "release gate",
+      "domain_and_quantifiers": "Exact root theorem and all material artifacts.",
+      "edge_semantics": "AND",
+      "evidence": [
+        {
+          "evidence_type": "fixed launch contract",
+          "path": "00_governance/prompts/P8_F1X_PIIS_R02_NARROW_AUDIT_READINESS_ASSESSMENT_LAUNCH_PROMPT_FA.md",
+          "sha256": "62a35c653f638d281102550e219445bbf40b129ed5288680b9c63589f87149ba",
+          "size_bytes": 16601
+        },
+        {
+          "evidence_type": "independent symbolic audit report",
+          "path": "09_audits/runs/20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01/03_output/audit_report.md",
+          "sha256": "d8c6705841463a782a22331429b689e735a76a67a1db04171bea6685b6085be3",
+          "size_bytes": 9701
+        }
+      ],
+      "exact_statement": "A root proof candidate may proceed only after logical closure, independent audit, machine/replay duties where applicable, frozen release packaging, and external review review.",
+      "excluded_scope": [
+        "Local audit pass; package hash agreement; agent agreement."
+      ],
+      "last_checked_date": "2026-08-06",
+      "lies_on_target_reaching_path": false,
+      "maturity": {
+        "label": "precise-conjecture",
+        "level": 2
+      },
+      "node_id": "ROOT-RELEASE-GATE-v1",
+      "node_state": "open",
+      "open_dependencies": [
+        "R-COLLATZ-RAW-v1",
+        "LOGICAL-AUDIT-GATE",
+        "REPRODUCIBILITY-GATE",
+        "PUBLICATION-PACKAGE-GATE",
+        "EXTERNAL-REVIEW-GATE"
+      ],
+      "owner_or_source": "external release authority",
+      "parents": [
+        "EXTERNAL-ROOT-RELEASE"
+      ],
+      "satisfied_dependencies": [],
+      "strongest_permitted_implication": "Gate fails; external root-release gate is not reached.",
+      "upstream_dependencies": [
+        "R-COLLATZ-RAW-v1",
+        "LOGICAL-AUDIT-GATE",
+        "REPRODUCIBILITY-GATE",
+        "PUBLICATION-PACKAGE-GATE",
+        "EXTERNAL-REVIEW-GATE"
+      ],
+      "version_status": "ROOT-RELEASE-GATE-v1"
+    }
+  ],
+  "package_outcome": "READINESS_ABORTED_TECHNICAL",
+  "root_status": "open",
+  "run_id": "20260806T201407Z__P08__F1-X__piis-r02-narrow-audit-readiness__r01",
+  "schema_version": "collatz-p8-piis-r02-node-ledger/v1",
+  "source_cutoff": "2026-08-06T19:51:51Z",
+  "strongest_result_class": "valid-local-result",
+  "task_id": "t_dd91be6d",
+  "verifier_report_status": "not_applicable_symbolic_packet_no_certificate"
+}

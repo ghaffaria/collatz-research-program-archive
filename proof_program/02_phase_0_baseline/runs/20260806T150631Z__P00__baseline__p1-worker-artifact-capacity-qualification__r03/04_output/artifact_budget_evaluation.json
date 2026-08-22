@@ -1,0 +1,11 @@
+{
+  "all_ceilings_finite_positive": true,
+  "assigned_ceiling_sum_bytes": 33555456,
+  "declared_assigned_ceiling_sum_bytes": 33555456,
+  "declared_sum_with_reserve_bytes": 50332672,
+  "fixture_regular_file_bytes": 8480125,
+  "maximum_canonical_run_bytes": 268435456,
+  "result": "PASS",
+  "schema_version": "collatz-p0-artifact-budget-evaluation/v1",
+  "sum_with_reserve_bytes": 50332672
+}

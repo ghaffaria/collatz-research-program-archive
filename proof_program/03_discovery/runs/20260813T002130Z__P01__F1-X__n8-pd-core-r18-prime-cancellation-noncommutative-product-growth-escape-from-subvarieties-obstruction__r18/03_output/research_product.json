@@ -1,0 +1,226 @@
+{
+  "assumptions": [
+    "Prompt-locked exact odd-only cyclic-return semantics, q/c equations, cancellation signs/zeros/units/kappa, d/B numerators, original-minimum tag, terminal/proper-power/rotation/C2 typing, and arbitrary finite unbounded p.",
+    "The freshly qualified-validator-accepted r17 package is the immediate mathematical handoff; r01-r17 claims remain at exact scopes and statuses.",
+    "The affine matrix identities and finite diagnostic calculations use exact rational/integer arithmetic only; no group-growth or escape theorem is assumed.",
+    "Rational words, prefixes and bounded traces are diagnostics and are not assumed prompt-typed nonterminal integer cycles.",
+    "All r18 calculations and route decisions are discovery-side observations, candidate lemmas, obstructions, or author-side REF labels pending independent review."
+  ],
+  "bridge_deficits": [
+    "The exact recurrence cocycle is trapped in a solvable Borel; genuine letter noncommutativity does not supply semisimple generation or Zariski density.",
+    "Retaining every actual prime through local semisimple factors makes the ambient group, field list, support and generating set source-dependent and unbounded; selecting favorable/bounded factors loses the decoder.",
+    "No source theorem forces local generators to generate SL_2 or classifies every commuting, triangular, solvable, reducible, nongenerating, small-field and excluded-prime branch.",
+    "No verbatim product-growth, expansion, strong-approximation, approximate-subgroup, subgroup-classification or escape theorem with provenance, constants and a complete hypothesis map is imported.",
+    "Exact return confines one selected word, while standard product growth/escape concerns a whole product set or typical words; no same-object same-scale incompatibility is derived.",
+    "No finite residue-word conclusion lifts to integral source data, and no exact all-source contradiction or smaller prompt-typed target under a standard well-founded measure is decoded."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R18-01-AFFINE-COCYCLE-ROUNDTRIP: for M(b)=[[3,1],[0,2^b]], the ordered product W=M(b_(p-1))*...*M(b_0) equals [[3^p,B_0],[0,2^A]], and W.x_0=x_0 iff d*x_0=B_0. Candidate-complete author-side induction and exact arithmetic only; integrality, minimum, actual-prime events and rejection remain separate.",
+    "LEM-C-UFR-R18-02-SOLVABLE-ENVELOPE-OBSTRUCTION: all exact affine recurrence generators lie in the upper-triangular Borel of GL_2, hence their generated group remains a solvable proper algebraic subgroup even when the letters do not commute. Candidate-complete author-side structural obstruction to applying simple-group growth/density theorems to NC-R18-A.",
+    "LEM-C-UFR-R18-03-CYCLIC-ROTATION-CONJUGACY: if P_r=M(b_(r-1))*...*M(b_0), the product rooted at r is P_r W P_r^(-1), and its fixed point is x_r=P_r.x_0. Candidate-complete author-side equivariance; conjugacy alone does not recover the original-minimum tag.",
+    "LEM-C-UFR-R18-04-LOCAL-PRODUCT-UNIFORMITY-BOUNDARY: the exact NC-R18-B compiler retaining every actual prime has one SL_2(F_ell) factor per source-support prime; selecting boundedly many factors deletes source identities, while retaining all factors makes the ambient group and constants source-dependent. Candidate observation for this definition only; it is not an impossibility result for every possible compression.",
+    "BR-UFR-R18-05-NONCOMMUTATIVE-GROWTH-TO-UNIFORM-REJECTION remains open: OBL-UFR-R18-01 AND OBL-UFR-R18-02 AND OBL-UFR-R18-03 reach the program cut only with a total source compiler, sourced uniform growth/escape, source-derived same-range confinement, and exact target implication or strict descent. No r18 card closes these premises."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R18-PRIME-CANCELLATION-NONCOMMUTATIVE-PRODUCT-GROWTH-ESCAPE-FROM-SUBVARIETIES-OBSTRUCTION": "author-side REF for four exact r18 compilers; hypothesis class not universally refuted",
+    "LEM-C-UFR-R18-01/02/03": "candidate-complete author-side narrow algebraic/structural scopes; no target closure",
+    "LEM-C-UFR-R18-04": "candidate observation scoped to the defined local product compiler",
+    "N8/N1/N4/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-UFR-R18-01/02/03": "open at required compiler/theorem/incompatibility-target scopes"
+  },
+  "excluded_scope": [
+    "Any residue prime, field, group, generators, subvariety, growth theorem, contradiction, quotient, target, or measure selected after observing desired rejection, full-core membership, solver output or favorable expansion.",
+    "Generic/random/most-word growth or escape, fixed-field/fixed-generator constants, and finite-quotient conclusions promoted to every arbitrary-period integral source without exact complementary branches and lift.",
+    "Galois-representation, determinant/rank/trace/character, reciprocity, matching/capacity, parity, additive-charge, finite-state, height, S-unit, WQO, nonstandard, target-language, proof-architecture or other r01-r17 aliases as decisive mechanisms.",
+    "Unproved conjectures or theorem names with provenance_status=NOT_IMPORTED used to close a node.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation and root release."
+  ],
+  "falsifiers": [
+    {
+      "id": "RATIONAL-122-ROTATIONS-WORD-REALIZABILITY-AND-SOLVABLE-IMAGE",
+      "predicate": "For b=(1,2,2), d=5, W=[[27,23],[0,32]] and rooted rational states are (23,37,29)/5. Rotations conjugate the word and change the fixed point/root. Exact matrix and free-word compilers accept the rational recurrence but do not create integer semantics; every affine image is triangular/solvable. Actual-prime and denominator branches remain indispensable.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-ROOT-TAG-PRIME-LABEL-AND-SHORT-RELATION",
+      "predicate": "For b=(1,1,3), d=5, W=[[27,19],[0,32]] and rooted states are (19,31,49)/5. It shares p,A,d with (1,2,2) but not its ordered product. Conjugacy under rerooting does not recover the original-minimum tag; neither rational return gives a free-group identity or product-growth contradiction, and favorable prime/root selection is forbidden.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "SYMBOLIC-16K11-UNBOUNDED-GENERATORS-FUTURE-AND-DENSITY",
+      "predicate": "The prefix m=16k+11, q=(0,8k+6,2k+2), c=(16k+12,-16k-10) has unbounded coefficients and varying actual-prime events but no future word, support, field list or closure. Prefix generators cannot establish Zariski density or confinement; full coding waits for unbounded future data and supplies no uniform theorem constants.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "BOUNDED-34-47-NONCYCLE-WORD-ADMISSION",
+      "predicate": "The exact 34-step odd-only trace from 47 ends at 23, not 47. Its matrix word does not fix 47. Any compiler or escape/confinement theorem admitting it as a return fails source realizability/closure; excluding it is only a typing check, not uniform family rejection.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N1-WORD-FIELD-SUPPORT-RELATION-STRESS",
+      "predicate": "Starts 2^N-1 have N-1 consecutive valuation-one odd-only steps before a larger valuation. Word length, affine entries, future event primes, residue fields, support and possible relation length are unbounded. This defeats fixed fields, fixed generators, bounded exception tables, bounded word regimes and hidden uniform expansion constants.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "COLLISION-7-23-PREFIX-GENERATORS-AND-FUTURE-EVENTS",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1) but have next valuations 2 and 5. Prefix matrix/token choices collide while complete event coding depends on the future. Complete coding restores distinction at the cost of source-dependent unbounded generators and does not force generation, escape/confinement incompatibility or a decoder from finite quotients.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ZERO-C2-PROPER-SUBGROUP-SMALL-FIELD",
+      "predicate": "Terminal (2), proper power (2,2)->(2), all-ones, rotations, zero/same-sign/undefined events, repeated or single primes, prime renamings, C2 empty/nonempty, commuting, triangular, solvable, virtually nilpotent, reducible, nongenerating, short-relation, bounded-field and excluded-prime cases require explicit branches. Each r18 card leaves at least one such branch without a uniform theorem and target lift.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "FULL-DELETION-PROVENANCE-RANGE-TARGET-AND-ANTI-ALIAS",
+      "predicate": "Deleting source decoder, actual-prime identity, root/tag, word realizability, noncommutativity/generation, each external theorem, source confinement, exact incompatibility range, target replay/measure or exception handling disables the corresponding bridge. No deep theorem is imported and no unproved conjecture is allowed. A reduces to the prior affine/determinant normal form, B to unrelated finite quotients without lift, C to a tautological fixed-point incidence, and D to source syntax without a relation.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only NC-R18-A/B/C/D at their exact definitions, not every noncommutative, product-growth, expansion, approximate-subgroup or escape-from-subvarieties mechanism.",
+    "The affine cocycle and rotation identities are exact author-side algebra but belong to a solvable envelope and do not establish generation, escape or family rejection.",
+    "No external theorem was imported with exact provenance or independently audited; theorem names provide no inference.",
+    "Rational 122/113, 47, 7/23, 16k+11 and 2^N-1 are anti-generalization/bounded/prefix diagnostics, not nontrivial integer cycles.",
+    "No finite machine-ready obligation and separate uniform reduction theorem were produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R or the Collatz conjecture is established or refuted.",
+    "No claim that noncommuting matrices, a free word, a finite residue group, product growth, expansion, random-walk mixing or a fixed-point subvariety yields a contradiction.",
+    "No claim that validator acceptance, hashes, exact arithmetic, bounded diagnostics, agent agreement, Lean or solver output is independent mathematical verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review or release is asserted.",
+    "NO_MATHEMATICAL_CORRECTNESS_CLAIM"
+  ],
+  "open_obligations": [
+    "OBL-UFR-R18-01 remains open for at least one total bounded-dimension compiler retaining exact source transitions, cyclic/root semantics, actual primes, nondegeneracy, noncommutativity/generation, decoder and every exception over arbitrary unbounded period.",
+    "OBL-UFR-R18-02 remains open for exact sourced theorem statements, complete hypothesis maps, generation/density or proper-subgroup branches, excluded primes/constants and uniformity in fields, support, word length and source-dependent generators.",
+    "OBL-UFR-R18-03 remains open for an independently source-derived same-object same-range confinement strictly incompatible with the theorem conclusion on every branch, or a decoded strictly smaller valid standard target under an explicit standard well-founded measure.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, N8, N1, N4, F1-X, F1, F0 and R remain open.",
+    "HYP-UFR-R19-PRIME-CANCELLATION-RESIDUE-SHEAF-GLUING-OBSTRUCTION is only a proposed sibling for controller classification; it supplies no evidence or route authority."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R18-01-EXACT-SOURCE-TO-NONCOMMUTATIVE-WORD-COMPILER",
+          "OBL-UFR-R18-02-UNIFORM-PRODUCT-GROWTH-ESCAPE-THEOREM-AND-HYPOTHESIS-MAP",
+          "OBL-UFR-R18-03-SOURCE-CONFINEMENT-INCOMPATIBILITY-OR-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; no representation closes all premises",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Validated r17 mathematical handoff",
+        "status": "imported fixed at exact scope; qualified package replay ACCEPT"
+      },
+      {
+        "id": "LEM-C-UFR-R18-01",
+        "status": "candidate-complete author-side affine cocycle identity; no target closure"
+      },
+      {
+        "id": "LEM-C-UFR-R18-02",
+        "status": "candidate-complete author-side solvable-envelope obstruction"
+      },
+      {
+        "id": "LEM-C-UFR-R18-03",
+        "status": "candidate-complete author-side rotation conjugacy; root recovery open"
+      },
+      {
+        "id": "LEM-C-UFR-R18-04",
+        "status": "candidate observation for NC-R18-B only; universal compression impossibility not claimed"
+      },
+      {
+        "id": "OBL-UFR-R18-01-EXACT-SOURCE-TO-NONCOMMUTATIVE-WORD-COMPILER",
+        "status": "open; author-side REF for A/B/C/D at required total semantics"
+      },
+      {
+        "id": "OBL-UFR-R18-02-UNIFORM-PRODUCT-GROWTH-ESCAPE-THEOREM-AND-HYPOTHESIS-MAP",
+        "status": "open; no imported theorem, density proof or complete exception branches"
+      },
+      {
+        "id": "OBL-UFR-R18-03-SOURCE-CONFINEMENT-INCOMPATIBILITY-OR-WELL-FOUNDED-LIFT",
+        "status": "open; no same-range incompatibility or target descent"
+      },
+      {
+        "id": "BR-UFR-R18-05",
+        "status": "candidate AND bridge only; premises not jointly closed"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY and both N8 branches",
+        "status": "open"
+      },
+      {
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "DEF-C. For each source position define M(b_r)=[[3,1],[0,2^(b_r)]] in GL_2(Q), acting on P^1 by z -> (3z+1)/2^(b_r), and compile the ordered word W=M(b_(p-1))*...*M(b_0). Direct multiplication gives W=[[3^p,B_0],[0,2^A]], and source closure is exactly W.x_0=x_0, equivalently d*x_0=B_0. Every matrix is invertible and the word is exactly realized. For prefix P_r=M(b_(r-1))*...*M(b_0), cyclic rerooting gives W_r=P_r W P_r^(-1); this preserves a conjugacy class but does not recover the original-minimum tag. The matrices genuinely need not commute: M(1)M(2)=[[9,7],[0,8]] while M(2)M(1)=[[9,5],[0,8]]. Nevertheless every generator and product lies in the upper-triangular Borel B(Q), a solvable proper algebraic subgroup; the projective action is the prior affine recurrence normal form. Actual-prime sign/unit/kappa data do not enter M, so deleting prime identities changes nothing. Adding diagonal or upper-triangular event labels preserves the solvable envelope; adding unrelated nontriangular blocks is decorative because no source equation forces them or supplies a decoder. Product growth, expansion, strong approximation, and escape theorems are provenance_status=NOT_IMPORTED; their generation/Zariski-density hypotheses fail before use. Rational (1,2,2) yields W=[[27,23],[0,32]] and fixed point 23/5; (1,1,3) yields [[27,19],[0,32]] and fixed point 19/5, so exact coding distinguishes words but not integer validity. The 47 diagnostic is excluded by nonclosure. Word length and entries grow for 2^N-1 prefixes. First failed survivor predicate: NONCOMMUTATIVITY_WITH_GENERATION_OUTSIDE_SOLVABLE_PROPER_SUBGROUPS. Independent failures: actual-prime retention, sourced theorem map, incompatible confinement, exception completion, and target bridge. Author-side REF for this exact universal route.",
+      "id": "NC-R18-A-AFFINE-RECURRENCE-BOREL-COCYCLE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. For every actual odd cancellation prime ell in source support P_s and every valid nonzero opposite-sign event, reduce the exact normalized units U_(ell,r),V_(ell,r), sign sigma_(ell,r), and cancellation depth kappa_(ell,r) modulo ell and set u(t)=[[1,t],[0,1]], l(t)=[[1,0],[t,1]], g_(ell,r)=u(sigma*U+kappa)*l(V) in SL_2(F_ell). Zero, same-sign, undefined and ell-dividing-denominator events are separately typed rather than discarded. Retain all actual primes by taking G_s=product_(ell in P_s) SL_2(F_ell), and map each source position to the tuple of its event generators with identities in absent components. This is deterministic after the full source is known, and ordered-word realizability is definitional for the event list, but the semisimple ambient group, field list, number of factors and generating set vary with the unbounded source support. Selecting one favorable factor loses the other actual-prime data and violates the decoder/deletion test. No source identity implies that the component generators generate SL_2(F_ell): repeated units can produce a cyclic set, missing lower events give an upper-unipotent subgroup, and simultaneous triangular/reducible/proper-subgroup branches remain possible. Even when a component generates, no exact integral lift reconstructs valuations, units, signs or source closure from its residue word. Prime renaming changes the groups and cannot be treated as anonymous color. All product-growth, approximate-subgroup, expansion, subgroup-classification and strong-approximation candidates are provenance_status=NOT_IMPORTED; no constants, excluded-prime regime or uniform hypothesis map exists across varying ell, support and generators. Rational words have only diagnostic event labels and cannot be promoted to integer targets; terminal/proper-power/zero/C2 branches need separate semantics. First failed survivor predicate: UNIFORM_ALL_ACTUAL_PRIME_RETENTION_WITH_PROVED_GENERATION_AND_COMPLETE_PROPER_SUBGROUP_BRANCHES. Further failures are bounded-dimension/uniform constants, source decoder, external theorem provenance, confinement incompatibility and target lift. Author-side REF for this exact compiler.",
+      "id": "NC-R18-B-ACTUAL-PRIME-LOCAL-SL2-GENERATOR-PRODUCT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Use the exact PGL_2(Q) action of NC-R18-A and start point x_0. Compile all prefixes P_j and the endpoint pair (W,x_0). Define the algebraic incidence subvariety I={(g,z) in PGL_2 x P^1 : g.z=z}; in matrix coordinates g=[[a,b],[c,e]], its affine equation is c*z^2+(e-a)z-b=0. Every exact source return lies in I because W.x_0=x_0. With x_0 fixed, Stab(x_0) is a proper solvable subgroup and W lies in it. This is exact source-derived confinement, not a probabilistic claim. It does not conflict with product growth or escape: the source confines one selected length-p product W, not the entire product set S^p; a growth theorem saying S^n is not contained in a proper variety permits exceptional words in that variety. The incidence I is especially weak because over an algebraic closure every M\u00f6bius transformation has a fixed point after z is allowed to vary. The source letters do not individually stabilize x_0, and their affine matrices already generate a subgroup of the upper-triangular Borel, so PGL_2 Zariski-density fails. An escape claim for a nontriangular decorative extension would concern a different action unless a source decoder is independently supplied. Rotation yields conjugate endpoint pairs but does not recover the minimum root. The theorem scale, field regime, product set and confinement object therefore do not overlap. No exact sourced escape theorem or subgroup classification is imported. First failed survivor predicate: SAME_OBJECT_AND_RANGE_STRICT_INCOMPATIBILITY_BETWEEN_PRODUCT_SET_ESCAPE_AND_SINGLE_WORD_RETURN. Additional failures: generation, actual-prime retention, theorem provenance, exceptions and target bridge. Author-side REF for this exact escape/confinement route.",
+      "id": "NC-R18-C-RETURN-INCIDENCE-ESCAPE-CONFINEMENT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "DEF-C. Let each source token tau_r record b_r, the original-root bit, and the complete finite ordered list of actual-prime sign/zero/valuation/unit/kappa events at r; compile the source injectively to the positive word s_(tau_(p-1))*...*s_(tau_0) in the free group on the source-token alphabet. This retains word order, root and actual-prime identity and is genuinely noncommutative. Free words have exact normal forms and large product sets, but source cyclic return imposes no free-group identity, short relation, forbidden subvariety or small approximate-subgroup confinement. The rational return diagnostics have nonempty reduced words, demonstrating that projective return is not word equality. Quotienting by a relation chosen to make this word trivial is target-selected and circular; mapping tokens to their affine actions returns to NC-R18-A and its solvable Borel. The alphabet and generating set vary with unbounded b values, units, primes and support, so fixed-generator constants do not transfer. Removing the source decoder leaves only syntax; removing source confinement leaves no contradiction. No external theorem is imported, and no smaller valid Collatz target or well-founded measure is decoded. First failed survivor predicate: INDEPENDENT_SOURCE_DERIVATION_OF_A_GROUP_CONFINEMENT_OR_RETURN_RELATION. Further failures: uniform theorem regime, strict incompatibility and target implication. Author-side REF for this exact injective-word route.",
+      "id": "NC-R18-D-INJECTIVE-SOURCE-LABELLED-FREE-WORD",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Return ordinary narrow NO_GO_MATHEMATICAL to collatzproof for identity/package replay and r18 classification. Preserve r01-r18, the affine cocycle/solvable-envelope/rotation candidate lemmas, the all-prime product-factor uniformity boundary, every obstruction and every open target node. Proposed genuinely different sibling for controller classification: HYP-UFR-R19-PRIME-CANCELLATION-RESIDUE-SHEAF-GLUING-OBSTRUCTION, requiring an explicit residue/profinite base, stalk data from actual primes, compatible restrictions, a nontrivial independently sourced gluing obstruction rather than an inverse-limit relabeling, Archimedean/integrality/root recovery, and an exact all-source target bridge. It must be rejected if it collapses to reciprocity, S-unit support, compactness, additive charge, finite quotient, target-language, or r01-r18 machinery. Do not pause and do not route to compiler.",
+    "valid": true
+  }
+}

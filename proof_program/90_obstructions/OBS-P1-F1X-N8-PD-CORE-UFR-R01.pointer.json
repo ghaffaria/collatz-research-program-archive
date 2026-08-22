@@ -1,0 +1,40 @@
+{
+  "schema_version": "collatz-obstruction-pointer/v1",
+  "pointer_id": "OBS-P1-F1X-N8-PD-CORE-UFR-R01",
+  "status": "active-obstruction-set",
+  "scope": "P1 uniform-family rejection discovery r01; obstruction to the six tested representation mechanisms and bounded/untyped promotions only; not a refutation of arbitrary-period uniform-family rejection, canonical-core emptiness, either N8 branch, N8, or any target-reaching theorem",
+  "canonical_bytes": {
+    "path": "03_discovery/runs/20260807T050804Z__P01__F1-X__n8-pd-core-r01-uniform-family-rejection-triage__r01/03_output/obstruction_ledger.json",
+    "size_bytes": 3457,
+    "sha256": "67090c34766be1b584053fe5e96810f0cbfa99eca51fe12e7b49e4412b8cd0f9"
+  },
+  "manifest": {
+    "path": "03_discovery/runs/20260807T050804Z__P01__F1-X__n8-pd-core-r01-uniform-family-rejection-triage__r01/08_manifest/manifest.json",
+    "sha256": "1cacea7c8861c0ad3cb2ffefa4ee8ca5e9595e87243d6a7a17de63cf54f96610"
+  },
+  "entry_ids": [
+    "ENVELOPE-TAIL",
+    "PROJECTION-NONDECODER",
+    "BOUNDED-SCANS",
+    "EMPTY-THRESHOLD",
+    "TERMINAL-RATIONAL-NEGATIVE",
+    "PROPER-POWER-PRIMITIVITY",
+    "UNBOUNDED-RUN",
+    "RUN-DROP-DIVERGENCE",
+    "VARIABLE-MODULUS-ORDER",
+    "TARGET-BOUNDARY",
+    "OBS-UFR-R01-P200-EXACT-REPLAY",
+    "OBS-UFR-R01-CROSS-PERIOD-CARRY",
+    "OBSX-UFR-R01-SLACK-RESTATEMENT",
+    "OBS-UFR-R01-OPEN"
+  ],
+  "decisive_open_cut": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+  "sibling_hypothesis": "HYP-UFR-R02-PRIMITIVE-CHARGE-DECOMPOSITION",
+  "root_state": {
+    "F1-X": "open",
+    "F1": "open",
+    "F0": "open",
+    "R": "open"
+  },
+  "recorded_at_utc": "2026-08-07T06:13:15Z"
+}

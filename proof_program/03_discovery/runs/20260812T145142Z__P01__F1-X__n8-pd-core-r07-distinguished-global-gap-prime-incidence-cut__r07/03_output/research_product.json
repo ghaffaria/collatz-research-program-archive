@@ -1,0 +1,227 @@
+{
+  "assumptions": [
+    "Raw C terminal semantics, the deterministic odd-only word, A/B/d, canonical source predicates, and the distinguished original-minimum tag are prompt-locked.",
+    "The exact integer-return branch is conditioned on odd positive cyclic states satisfying 2^(b_r)x_(r+1)=3x_r+1 and x_r>x_0 internally; prompt candidates are not assumed integral or returning.",
+    "All r01-r06 claims are imported only at their frozen scopes; r06 LEM-C identities remain author-side candidate material rather than independent evidence.",
+    "All r07 derivations and exact computations are author-side observation, candidate lemma, obstruction, or REF material."
+  ],
+  "bridge_deficits": [
+    "Static prime incidence is not conserved by addition: the local equation can create or destroy odd-prime support through cancellation, so a global cut needs exact unit-residue defects rather than support/valuation counts alone.",
+    "Any valuation-flow sum telescopes to boundary data or a sum of local cancellation defects and remains valid after forgetting global incidence, integer target semantics, or tag_0.",
+    "An odd-prime Hall cover is not forced by the local affine equations; power-of-two rooted gaps can have no odd Q-incidence, while an exact-return-only cover remains an open premise with no derivation.",
+    "Retaining all prime factors, valuations, residual cofactors, signs, positions, local equations, and tag_0 makes the incidence object lossless but supplies no strict theorem advantage over the source.",
+    "Even when a nontrivial global odd content exists, dividing all gaps and coefficients does not decode a new Collatz target card and leaves x_0 unchanged."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R07-01-EXACT-FINITE-INCIDENCE-DECODER: unique signed prime factorization of every nonzero q_r and c_r, together with explicit zero symbols, cyclic positions, local equations, and tag_0, gives a total finite p-dependent lossless decoder on each actual exact integer return; candidate-complete author-side correctness only.",
+    "LEM-C-UFR-R07-02-LOCAL-VALUATION-CANCELLATION-DEFECT: for odd ell, v_ell(q_(r+1))=v_ell(3q_r+c_r); unequal input valuations give the smaller valuation, while equal valuations admit a nonnegative unit-residue cancellation excess. This is candidate-complete author-side local algebra and shows why static incidence has no conservation law.",
+    "LEM-C-UFR-R07-03-ROOT-BOUNDARY-INCIDENCE: c_0=2^(b_0)q_1 and c_(p-1)=-3q_(p-1), so odd-prime boundary incidences transfer exactly, with the separately typed ell=3 increment at the final edge; candidate-complete author-side but reducible to two local boundary laws.",
+    "LEM-C-UFR-R07-04-BASE-COEFFICIENT-COPRIMALITY: gcd(x_0,c_r)=1 for every r because c_r=(3-2^(b_r))x_0+1; candidate-complete author-side and tag-dependent in notation but local and theorem-neutral.",
+    "LEM-C-UFR-R07-05-GLOBAL-CONTENT-NONSIMULATION: if an odd ell divides every nonzero q_r and c_r, quotient gaps u_r=q_r/ell still satisfy a quotient gap equation, but y_r=x_0+u_r obeys 2^(b_r)y_(r+1)-3y_r=[1+(ell-1)(2^(b_r)-3)x_0]/ell rather than 1 in general; candidate-complete author-side obstruction to the proposed target lift.",
+    "BR-UFR-R07-06-GLOBAL-INCIDENCE-CUT-TO-UNIFORM-REJECTION remains open: incidence correctness AND a deletion-sensitive global conservation/unavoidable cut AND a proper target-preserving well-founded lift would imply the target node, but no r07 definition supplies the last two premises."
+  ],
+  "claim_statuses": {
+    "C1/C2/C3 and inherited narrow lemmas": "imported fixed at exact predecessor scopes; not re-audited",
+    "HYP-UFR-R08-DISTINGUISHED-PRIME-CANCELLATION-DEPENDENCY-FOREST": "new sibling hypothesis only",
+    "LEM-C-UFR-R07-01/02/03/04/05": "candidate-complete author-side exact definitions/algebra or route-specific nonsimulation; no target closure",
+    "N8/N4/N1/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive program cut",
+    "OBL-UFR-R07-01-GLOBAL-GAP-PRIME-INCIDENCE-CORRECTNESS": "candidate-complete only for the lossless decoder and five rejected representations; advantageous tool remains open",
+    "OBL-UFR-R07-02-GLOBAL-CONSERVATION-OR-UNAVOIDABLE-CUT": "open universally; author-side REF for GPI-R07-A/B/C/D/E",
+    "OBL-UFR-R07-03-TARGET-PRESERVING-WELL-FOUNDED-LIFT": "open universally; author-side REF for the global-content quotient lift"
+  },
+  "excluded_scope": [
+    "Any period cap, bounded prime list, fixed modulus/window, target oracle, future-return oracle, full-core oracle, unpinned theorem, solver/Lean status, certificate, or independent verdict.",
+    "P2/P3 integration, compilation, verification, independent audit execution, readiness, formalization, external review, state/registry mutation, and root release.",
+    "Any promotion of rational words, symbolic prefixes, bounded pre-return diagnostics, package validation, hashes, or author judgment to a universal exact-return conclusion."
+  ],
+  "falsifiers": [
+    {
+      "id": "INHERITED-R01-R06-AND-TYPED-BOUNDARIES",
+      "predicate": "All inherited obstructions remain active; q_0=q_p=0 and v_ell(0) is never assigned a finite value; terminal (2), proper power (2,2), all-ones, rotations, and C2 empty/nonempty branches are separately typed.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "RATIONAL-122-INTEGER-PRIME-DELETION",
+      "predicate": "For (1,2,2), x=(23/5,37/5,29/5) and q=(0,14/5,6/5,0). Integer q/c incidence is unavailable, but clearing denominator 5 preserves every affine equality and every telescoping support-flow shape, so domain exclusion alone gives no theorem connection.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-TAG-DELETION",
+      "predicate": "Rotations of (1,1,3) give rooted q lists (0,12/5,6,0), (0,18/5,-12/5,0), and (0,-6,-18/5,0). Tag_0 is required for rooted positivity, but unrooted support, Hall, product, and valuation-flow laws do not use it essentially.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "PRE-RETURN-34-47-INCIDENCE-CREATION-DESTRUCTION",
+      "predicate": "The exact 34-step prefix from 47 has odd primes repeatedly created by 3q_r+c_r despite dividing neither input and repeatedly destroyed between q_r and q_(r+1); the global odd gcd of all nonzero q/c values is one. This kills static conservation premises at pre-return scope only.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "PARAMETRIC-16K11-AND-POWER-OF-TWO-HALL-FAILURE",
+      "predicate": "For m=16k+11, q=(0,8k+6,2k+2) and c=(16k+12,-16k-10), with global gcd two; at k=0 the Q-vertex q_2=2 has no odd-prime incidence. The 47 prefix also contains power-of-two gaps. No local-law Hall cover is forced.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-2N-1-AND-7-23-LIFT-COLLISION",
+      "predicate": "m=2^N-1 has N-1 valuation-one steps and unbounded incidence/cofactor data; starts 7 and 23 share (1,1) and diverge. Fixed primes, moduli, windows, bounded corrections, and lossy support decoders lack a uniform lift.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "THREE-DELETION-TESTS",
+      "predicate": "A is lossless but tag-decorative and advantage-free; B/D reduce to local/telescoping laws and survive global-incidence deletion; C has no forced cover and no tag-essential matching; E uses all data but fails target lift. No route passes all three deletions plus theorem connection.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "GLOBAL-ODD-CONTENT-TARGET-LIFT",
+      "predicate": "Odd global content is not forced (m=16k+11 and the 47 prefix have odd content one), and conditional quotienting changes the affine constant rather than producing a smaller valid prompt card. Thus neither a universal trigger nor a well-founded target-preserving lift is available.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only five exact r07 global-incidence definitions; it does not refute all global prime arithmetic or the target node.",
+    "The lossless decoder, valuation-defect formula, boundary transfer, and coprimality identity are author-side candidate material and do not supply a conservation/cut theorem.",
+    "The m=16k+11 family and (34,47) are prefix/local obstructions rather than full-core counterexamples; rational words are anti-generalizations rather than integer witnesses.",
+    "No finite machine question with a separate uniform reduction theorem was produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that exact arithmetic, bounded diagnostics, validation, hashes, or author judgment is independent verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted."
+  ],
+  "open_obligations": [
+    "OBL-UFR-R07-01 remains open for an incidence object that is both correctly decoded and strictly advantageous rather than lossless source relabeling.",
+    "OBL-UFR-R07-02 remains the decisive r07 failure: derive a genuinely global, integer-prime, tag-sensitive conservation law or unavoidable cut not recoverable from local equations or telescoping.",
+    "OBL-UFR-R07-03 remains open: decode the cut output as a strictly smaller valid target card under an explicit well-founded measure or a fully typed terminal exception.",
+    "HYP-UFR-R08-DISTINGUISHED-PRIME-CANCELLATION-DEPENDENCY-FOREST is a new sibling direction: enrich support incidence by exact unit-residue cancellation provenance and test whether a tag-rooted acyclic dependency forest forces a proper target reduction; avoid restoring the full source.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, and every downstream node remain open."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R07-01-GLOBAL-GAP-PRIME-INCIDENCE-CORRECTNESS",
+          "OBL-UFR-R07-02-GLOBAL-CONSERVATION-OR-UNAVOIDABLE-CUT",
+          "OBL-UFR-R07-03-TARGET-PRESERVING-WELL-FOUNDED-LIFT"
+        ],
+        "semantics": "candidate AND implication only; second and third premises open and no survivor",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both branch exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "C1/C2/C3 and inherited narrow lemmas",
+        "status": "imported fixed at exact scopes; not re-audited"
+      },
+      {
+        "id": "LEM-C-UFR-R07-01/02/03/04/05",
+        "status": "candidate-complete author-side exact scopes; no target closure"
+      },
+      {
+        "id": "OBL-UFR-R07-01-GLOBAL-GAP-PRIME-INCIDENCE-CORRECTNESS",
+        "status": "candidate-complete only for exact decoder/rejected tools; advantageous version open"
+      },
+      {
+        "id": "OBL-UFR-R07-02-GLOBAL-CONSERVATION-OR-UNAVOIDABLE-CUT",
+        "status": "open universally; author-side REF for five r07 definitions"
+      },
+      {
+        "id": "OBL-UFR-R07-03-TARGET-PRESERVING-WELL-FOUNDED-LIFT",
+        "status": "open universally; quotient candidate refuted-by-nonsimulation author-side"
+      },
+      {
+        "id": "BR-UFR-R07-06-GLOBAL-INCIDENCE-CUT-TO-UNIFORM-REJECTION",
+        "status": "candidate AND bridge only; two premises open"
+      },
+      {
+        "id": "HYP-UFR-R08-DISTINGUISHED-PRIME-CANCELLATION-DEPENDENCY-FOREST",
+        "status": "new sibling hypothesis only"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N4/N1/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "Source is every actual exact integer cyclic card with odd positive x_r, x_0=m, internal q_r=x_r-x_0>0 even, signed c_r=(3-2^(b_r))x_0+1, q_0=q_p=0, local equations, cyclic order, and tag_0. Codomain is a finite p-dependent tripartite hypergraph: Q_r for nonzero q_r, C_r for nonzero c_r, P_ell for every odd prime dividing a q or c, edges (ell,Q_r,v_ell(q_r)) and (ell,C_r,v_ell(c_r)), plus signs, zero symbols, exact residual cofactors, b, positions, terminal/proper-power/rotation/C2 tags. Unique factorization gives total lossless decoding for arbitrary finite unbounded p; rational (1,2,2) has no integer q/c object. Exact advantage attempted: a global support cut separating Q and C. Failure: support is neither conserved nor unavoidable because addition creates/destroys primes, and including unit residues/local equations restores the complete source. DELETE-GLOBAL-INCIDENCE leaves the same local equations; DELETE-TAG leaves prime support unchanged; tag_0 only roots display/order. (34,47) has created/destroyed primes and odd global content one; m=16k+11 has odd global content one; 2^N-1 makes unbounded cofactors; 7/23 defeats lossy decoding. First failed predicates GLOBAL_CONSERVATION_FALSE, TAG_DECORATIVE, STRICT_THEOREM_ADVANTAGE. Correctness is LEM-C/DEF-C; theorem connection author-side REF; exact arithmetic non-TCB.",
+      "id": "GPI-R07-A-LOSSLESS-TRIPARTITE-INCIDENCE-HYPERGRAPH",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Use the same fully typed source. For each named odd ell and each nonzero local term, encode alpha_r=v_ell(3q_r), gamma_r=v_ell(c_r), beta_(r+1)=v_ell(q_(r+1)), support signs, and a cancellation-defect symbol kappa when alpha_r=gamma_r; zero endpoints are boundary symbols, never infinite finite ranks. The exact local law beta=v_ell(3q+c) is decoder-correct and p-dependent. Attempted global advantage is conservation of ell-flow around the rooted cycle with defect at tag_0. But unequal valuations pass the minimum while equal valuations permit arbitrarily positive cancellation excess; the 47 prefix exhibits primes created despite absent input incidence and primes destroyed on the next gap. Summing beta differences telescopes to typed boundary valuations plus the local defects, so DELETE-GLOBAL-INCIDENCE leaves independent local laws; DELETE-TAG merely moves the cut; denominator-cleared rational (1,2,2) preserves the flow shape, so integer arithmetic supplies only domain typing. Exact residues sufficient to determine every defect restore source data. No smaller target card, terminal exception, or well-founded measure results. First failed predicates NO_GLOBAL_CONSERVATION, DELETE_GLOBAL_SURVIVES, NO_TARGET_LIFT. Author-side LEM-C/REF; non-TCB.",
+      "id": "GPI-R07-B-PRIME-BY-PRIME-CANCELLATION-DEFECT-FLOW",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source/typing is unchanged. Codomain is the finite bipartite incidence graph with one Q vertex for each nonzero rooted gap, one C vertex for each nonzero coefficient, odd-prime-labelled edges when the endpoints share ell, exact multiplicities, cyclic positions, tag_0, unmatched vertices, residual cofactors, and lexicographically least maximum matching. Proposed unavoidable cut: every proper tagged Q subset has enough C-neighbours, forcing a prime-labelled Hall cover whose unmatched defect is concentrated at tag_0. The graph and matching are total, but the Hall premise is not forced by the affine equations: m=11 in the m=16k+11 family has q_2=2 and no odd Q-incidence, and the 47 prefix contains power-of-two gaps. These are prefix falsifiers, not exact-return witnesses; restricting Hall to exact returns merely leaves the desired unavoidability as an open return-specific premise. Rational (1,2,2) only removes the integer graph domain; rotations show matching does not encode original minimum order; retaining tag_0 as a label changes no neighbour sets. Matching produces no decoded Collatz state or well-founded descent. First failed predicates GLOBAL_HALL_UNAVOIDABILITY_OPEN, TAG_DECORATIVE, NO_TARGET_CONNECTION. DEF-C/REF; non-TCB.",
+      "id": "GPI-R07-C-TAGGED-HALL-Q-TO-C-PRIME-COVER",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source is the exact tagged cycle. For each odd ell, codomain stores the ordered support vector of all nonzero q/c values and the prefix-cut imbalance I_ell(k)=sum_(1<=r<=k)[v_ell(q_(r+1))-v_ell(q_r)] with explicit zero/boundary symbols; coefficients and local cancellation defects are retained to make each transition sound. The tag chooses k=0 and attempted advantage is an unavoidable nonzero cut before return. Algebraically every I_ell(k) is the endpoint difference v_ell(q_(k+1))-v_ell(q_1) wherever typed; adding defects rewrites it as a sum of local equations. Thus the global cut is telescoping, survives DELETE-GLOBAL-INCIDENCE as local data, and after denominator clearing works for rational sequences. DELETE-TAG changes only the chosen origin, not existence of an extremal prefix. Rotations of (1,1,3) alter rooted signs but not the telescoping identity; 2^N-1 defeats bounded cut states; 7/23 defeats prefix-only lifts. No endpoint imbalance implies a smaller target card. First failed predicates GLOBAL_CUT_TELESCOPES, INTEGER_PRIME_DIVISIBILITY_NONESSENTIAL, TAG_NONESSENTIAL, NO_WELL_FOUNDED_LIFT. Author-side LEM-C/REF; non-TCB.",
+      "id": "GPI-R07-D-DISTINGUISHED-PREFIX-VALUATION-CUT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source is the fully typed exact integer card and its complete global incidence hypergraph. Let g be the odd gcd of all nonzero q_r and c_r, with g=1 when the odd common-prime intersection is empty; retain signs, zeros, positions, residuals, tag_0, and all local equations. If g>1, quotient u_r=q_r/g and e_r=c_r/g gives an exact smaller gap/coefficient content, suggesting lexicographic measure (p,x_0,sum|q_r|). This uses genuinely global integer incidence, and rational (1,2,2) lacks the integer gcd; deleting incidence destroys g. However g>1 is not forced: m=16k+11 has total gcd two and the 47 prefix has odd global content one. More decisively, y_r=x_0+u_r is not a target trajectory; its affine constant is [1+(g-1)(2^(b_r)-3)x_0]/g, generally not one, x_0 and p do not descend, and gcd(x_0,c_r)=1 prevents scaling the base. Terminal/proper powers remain separately typed; rotations do not repair simulation; 2^N-1 defeats bounded variants. First failed predicates GLOBAL_ODD_CONTENT_NOT_FORCED and TARGET_PRESERVING_LIFT_FALSE. Tool correctness conditional LEM-C; theorem connection author-side REF; non-TCB.",
+      "id": "GPI-R07-E-GLOBAL-ODD-CONTENT-QUOTIENT-DESCENT",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Preserve r01-r07 and classify ordinary NO_GO_MATHEMATICAL in collatzproof. Route sibling HYP-UFR-R08-DISTINGUISHED-PRIME-CANCELLATION-DEPENDENCY-FOREST: static incidence failed because exact additions create/destroy primes; freeze a p-dependent tag-rooted cancellation-provenance object with unit residues, require deletion-sensitive acyclicity or an unavoidable dependency cut, and demand a proper target-preserving lift without restoring the full source.",
+    "valid": true
+  }
+}

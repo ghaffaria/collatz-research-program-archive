@@ -1,0 +1,9 @@
+{
+  "P3_started": false,
+  "blocking_findings": [],
+  "gate_recommendation": "P2_GATE_PASS_SEALED_AUDITED",
+  "independent_verdict": "PASS_WITH_LIMITATIONS",
+  "root_release_gate": "FAIL",
+  "root_state": "open",
+  "schema_version": "collatz-p2-independent-audit-verdict/v1"
+}

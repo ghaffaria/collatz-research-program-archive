@@ -1,0 +1,12 @@
+{
+  "budget_pass": true,
+  "exact_file_set": true,
+  "identities_match": true,
+  "manifest_sha256": "ddc19401f25c0224edf8147209a11cbf3893682b023a9fc3f5505f12e8714d88",
+  "manifest_sidecar_sha256": "9b28219801f89530aa106c1552812d33654e0acd5561297f780085d5ce03fd3f",
+  "no_path_escape": true,
+  "regular_files_only": true,
+  "result": "PASS",
+  "schema_version": "collatz-p1-postfreeze-replay/v1",
+  "state_markers_unchanged": true
+}

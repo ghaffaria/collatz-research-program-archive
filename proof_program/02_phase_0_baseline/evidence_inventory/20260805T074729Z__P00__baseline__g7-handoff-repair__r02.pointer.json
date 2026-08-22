@@ -1,0 +1,37 @@
+{
+  "artifacts": [
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/00_input/input_inventory.jsonl",
+      "scope": "repair-run inventory with byte-replayed inherited and current inputs",
+      "sha256": "9b1490e4ee2473fea13857680be763a6fa4c4ae9668d4e8987e3c57c5fdb7c69",
+      "size_bytes": 25995
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/00_input/inherited_sources.sha256",
+      "scope": "replayed inherited source identities",
+      "sha256": "91059e0b6dca9a2a12bed5d60d4c3ebef2e612ef5ee1457248e4f45b0b2a1ee2",
+      "size_bytes": 11425
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/00_input/skill_tree_ledger.json",
+      "scope": "current source-local and installed seven-skill tree identities",
+      "sha256": "2aebfc1d9a10a26137d01d6fa2a7fa20697ae58777099c77045e8f8eb76ba98b",
+      "size_bytes": 22000
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/03_output/repair_assessment.md",
+      "scope": "G7-only repair assessment; mathematical baseline unchanged",
+      "sha256": "86e2def0153c6b1a574a08153b784e8e0872019f13444e047908b60554371b25",
+      "size_bytes": 2950
+    },
+    {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T074729Z__P00__baseline__g7-handoff-repair__r02/06_logs/discrepancies.md",
+      "scope": "repair discrepancy and provenance disclosures",
+      "sha256": "29a95a0f1fa71069ddd64ee5f5a94f34fd49646a47c33b769603d770df57c7e5",
+      "size_bytes": 1906
+    }
+  ],
+  "gate_decision": "GO_DISCOVERY",
+  "pointer_schema": "collatz-canonical-pointer/v1",
+  "run_id": "20260805T074729Z__P00__baseline__g7-handoff-repair__r02"
+}

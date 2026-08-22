@@ -1,0 +1,24 @@
+{
+  "collatz_proved": false,
+  "counts": {
+    "incomplete": 3,
+    "not-a-formal-claim": 1,
+    "refuted": 8,
+    "valid-local-result": 2
+  },
+  "decisive_failures": [
+    "C.52 conclusion reversed under its own ergodicity premise",
+    "fixed-orbit theorem 9.143 uses ensemble probability without a bridge",
+    "CIC does not cover arbitrary nonconvergent orbits",
+    "WMH is false under its literal quantifiers",
+    "Fiber-57 absorption has an exact counterexample"
+  ],
+  "overall": "incomplete",
+  "schema_version": 1,
+  "strongest_survivors": [
+    "finite dyadic cylinder law",
+    "Mersenne bypass",
+    "narrow Lean arithmetic obstruction",
+    "published finite Barina scope"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "assumptions": [
+    "Raw C terminal semantics, deterministic odd-only word, A_k/B_k/d/D, and all canonical predicates are prompt-locked.",
+    "C1-C3 and conditional DAG edges are imported only at fixed predecessor scopes and identities.",
+    "The C2 empty branch excludes only its period and creates no cyclic-cut object.",
+    "All new derivations and exact bounded computations are author-side candidate or obstruction material."
+  ],
+  "bridge_deficits": [
+    "All-cut integrality is algebraically equivalent to d|B_0, so cyclic comparison creates no new divisibility burden.",
+    "SNF, unit-ideal, and resultant invariants are independent of the original-minimum tag; retaining the tag does not enter their theorem connection.",
+    "The only tag-essential candidate, the distinguished derivative sign, is an invertible restatement of strict-minimum order and gives no contradiction or well-founded lift.",
+    "No candidate-complete predicate rejects every primitive nonterminal exact integer return for arbitrary finite unbounded p."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R05-01-CUT-RECURRENCE: 2^(b_r)B_(r+1)=3B_r+d and, when integral, 2^(b_r)x_(r+1)=3x_r+1; candidate-complete author-side algebra.",
+    "LEM-C-UFR-R05-02-ALL-CUT-DIVISIBILITY-EQUIVALENCE: because d is odd, d|B_0 iff d|B_r for every r; candidate-complete author-side induction, theorem-neutral.",
+    "LEM-C-UFR-R05-03-CYCLIC-MATRIX-SNF: M_b has determinant (-1)^(p-1)d and determinantal divisors one below rank p, hence candidate SNF diag(1,...,1,|d|) up to diagonal-unit signs; candidate-complete author-side integer-matrix derivation.",
+    "LEM-C-UFR-R05-04-CYCLIC-STATE-UNIT-IDEAL: an integral cyclic state tuple has gcd one because every common divisor divides 2^b_r x_(r+1)-3x_r=1; candidate-complete author-side identity, theorem-neutral.",
+    "LEM-C-UFR-R05-05-RESULTANT-DIVISIBILITY: coefficientwise F_b=dX_b implies d^p divides Res(z^p-1,F_b); candidate-complete author-side determinant homogeneity, not a converse or contradiction.",
+    "BR-UFR-R05-06-CYCLIC-COMPATIBILITY-TO-UNIFORM-REJECTION remains open: correctness plus a nonrestating tag-essential arithmetic incompatibility would imply uniform rejection, but no r05 representation supplies it."
+  ],
+  "claim_statuses": {
+    "C1/C2/C3": "imported fixed AUDIT_PASS at exact narrow scopes; not re-audited",
+    "HYP-UFR-R06-DISTINGUISHED-LOCAL-PRIME-GAP-ORDER": "HYP sibling only",
+    "LEM-C-UFR-R05-01/02/03/04/05": "candidate-complete author-side exact algebra only",
+    "N8/N4/N1/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive cut",
+    "OBL-UFR-R05-01-CYCLIC-AFFINE-DATA-CORRECTNESS": "candidate-complete only for lossless CYC and rejected representations; advantageous version open",
+    "OBL-UFR-R05-02-DISTINGUISHED-CUT-INTEGER-COMPATIBILITY": "open universally; author-side REF for four exact representations"
+  },
+  "excluded_scope": [
+    "Any period cap, finite-to-infinite lift, target oracle, unpinned theorem, solver/CAS/Lean status, certificate, or independent verdict.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation, and root release.",
+    "Any promotion of rational formal words or bounded diagnostics to an integer universal statement."
+  ],
+  "falsifiers": [
+    {
+      "id": "INHERITED-ENVELOPE-BOUNDED-AND-STATE",
+      "predicate": "All r01-r04 envelope, projection, bounded-search, charge, matching, lattice, rotation, and exact-return boundary obstructions persist; no finite cap or state quotient has a uniform lift.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ROTATION-C2-TYPING",
+      "predicate": "Terminal (2) has d=1,B=(1),x=(1); proper power (2,2)->(2) has d=7,B=(7,7),x=(1,1); all-ones p=5 has d=-211 and is out of d>0 scope; C2 empty creates no CYC object; rotations retain tag_0.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "CYCLIC-DIVISIBILITY-EQUIVALENCE",
+      "predicate": "The exact recurrence 2^b_r B_(r+1)=3B_r+d and odd d imply d|B_0 iff d|B_r for every r; simultaneous cyclic integrality is not stricter than the source one-cut condition.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "RATIONAL-122-ANTI-GENERALIZATION",
+      "predicate": "Primitive rational return (1,2,2) has d=5,B=(23,37,29),x=(23/5,37/5,29/5), residues (3,2,4), and resultant 13172 not divisible by 125; it distinguishes integer domains but supplies no contradiction for integer candidates.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATIONS-113-DISTINGUISHED-DECODER",
+      "predicate": "Rotations of (1,1,3) have d=5,B=(19,31,49), residues (4,1,4), x=(19/5,31/5,49/5), and resultant 67716 congruent 91 mod 125; invariant gcd/norm/SNF objects discard tag_0, while signed derivative just restates minimum order.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "PRE-RETURN-34-47",
+      "predicate": "For p=34,m=47 the primitive b word is recorded exactly; d=19351615319297399, B_0=44834791551842521, B_0 mod d=6131560913247723, gcd(d,B_0,...,B_33)=1, every strict state exceeds 47, and endpoint is 23. It kills pre-return compatibility claims only.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-PREFIX-AND-LIFT-COLLISION",
+      "predicate": "For 2^N-1, x_j=3^j 2^(N-j)-1 for 0<=j<N, yielding N-1 consecutive valuation-one steps; starts 7 and 23 share valuations (1,1) then diverge (2 versus 5). Fixed degree, cut count, modulus, or correction lacks a uniform lift.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "THREE-DELETION-AND-THEOREM-CONNECTION",
+      "predicate": "A/SNF, B/unit ideal, and C/resultant survive deletion of tag_0 or collapse to d|B_0; D uses all three inputs but its signed derivative is exactly strict-minimum order. No route passes all deletion tests plus candidate-complete theorem connection.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only four explicit cyclic-cut definitions; it does not refute all cyclic algebra or the target node.",
+    "The recurrence, SNF, unit-ideal, and resultant lemmas are author-side candidate identities and do not exclude primitive return.",
+    "(34,47) is a pre-return prompt candidate, not a full core; rational words are anti-generalizations, not integer target witnesses.",
+    "No finite machine obligation with a separate uniform reduction theorem was produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that exact arithmetic, bounded search, validation, hashes, or author judgment is independent verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted."
+  ],
+  "open_obligations": [
+    "OBL-UFR-R05-01 remains open for a cyclic-cut representation with strict theorem advantage and complete decoder.",
+    "OBL-UFR-R05-02 remains decisive: derive a tag-essential arithmetic contradiction, proper target-preserving descent, or typed terminal exception for every primitive nonterminal exact integer return.",
+    "HYP-UFR-R06-DISTINGUISHED-LOCAL-PRIME-GAP-ORDER is an unfrozen sibling direction only.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, and every downstream node remain open."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R05-01-CYCLIC-AFFINE-DATA-CORRECTNESS",
+          "OBL-UFR-R05-02-DISTINGUISHED-CUT-INTEGER-COMPATIBILITY"
+        ],
+        "semantics": "candidate AND implication only; second premise open and no survivor",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both branch exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "C1/C2/C3",
+        "status": "imported fixed AUDIT_PASS at exact narrow scopes; not re-audited"
+      },
+      {
+        "id": "LEM-C-UFR-R05-01/02/03/04/05",
+        "status": "candidate-complete author-side identities at exact algebraic scopes; theorem-neutral"
+      },
+      {
+        "id": "OBL-UFR-R05-01-CYCLIC-AFFINE-DATA-CORRECTNESS",
+        "status": "candidate-complete only for exact CYC recurrence/decoder and four rejected objects; open for an advantageous tool"
+      },
+      {
+        "id": "OBL-UFR-R05-02-DISTINGUISHED-CUT-INTEGER-COMPATIBILITY",
+        "status": "open universally; author-side REF for DCCR-R05-A/B/C/D"
+      },
+      {
+        "id": "HYP-UFR-R06-DISTINGUISHED-LOCAL-PRIME-GAP-ORDER",
+        "status": "sibling hypothesis only"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive program cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N4/N1/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "For every source word retain CYC(b)=((r,b^(r),A^(r),B_r,d,x_r,tag_0))_r with d=2^A-3^p and B_r=sum_i 3^(p-1-i)2^(A^(r)_i). Exact cut recurrence is 2^(b_r)B_(r+1)=3B_r+d (indices mod p); since d is odd, d|B_0 iff d|B_r for every r, and then x_r=B_r/d obeys 2^(b_r)x_(r+1)=3x_r+1. Decoder retains r=0 as original minimum; terminal p=1, proper powers, rotations, and C2 empty branch are separately typed. Codomain is M_b in Z^(p x p), row r equal to -3e_r+2^(b_r)e_(r+1), together with vector 1, CYC(b), and tag_0. det(M_b)=(-1)^(p-1)d. For each 1<=k<p the k-minors include (-3)^k and a power of two, so their gcd is one; candidate Smith data are diag(1,...,1,|d|) up to diagonal-unit signs. Thus integral solvability of M_b x=1 has only one cyclic cokernel congruence, represented by d|B_0, and Cramer's numerators are B_r. Rational (1,2,2) has d=5,B=(23,37,29), residues (3,2,4), so no integral x; (1,1,3) has B=(19,31,49), residues (4,1,4); (34,47) has d=19351615319297399 and B_0 residue 6131560913247723; 2^N-1 forces p/state growth. DELETE-CYCLIC-COMPARISON fails the proposed bridge because the full module obstruction reduces to the one-cut congruence; DELETE-INTEGER-DIVISIBILITY removes integral solvability; DELETE-DISTINGUISHED-START-TAG leaves SNF unchanged. First failed predicates CYCLIC_COMPATIBILITY_COLLAPSES_TO_ONE_CUT, DISTINGUISHED_TAG_DECORATIVE, and STRICT_THEOREM_ADVANTAGE. OBL-01 candidate-complete author-side for this exact matrix; OBL-02 open. Non-TCB exact algebra; author-side LEM-C/REF.",
+      "id": "DCCR-R05-A-CYCLIC-AFFINE-COKERNEL-SNF",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For every source word retain CYC(b)=((r,b^(r),A^(r),B_r,d,x_r,tag_0))_r with d=2^A-3^p and B_r=sum_i 3^(p-1-i)2^(A^(r)_i). Exact cut recurrence is 2^(b_r)B_(r+1)=3B_r+d (indices mod p); since d is odd, d|B_0 iff d|B_r for every r, and then x_r=B_r/d obeys 2^(b_r)x_(r+1)=3x_r+1. Decoder retains r=0 as original minimum; terminal p=1, proper powers, rotations, and C2 empty branch are separately typed. When integral, codomain is the ideal I=(x_0,...,x_(p-1)) in Z with every tagged state and adjacent equation retained. Any common divisor of all x_r divides 2^(b_r)x_(r+1)-3x_r=1, hence I=Z and gcd_r x_r=1. This is unavailable as an integer-state ideal for rational (1,2,2), while proper power (2,2) and terminal (2) both give state tuple(s) of ones and satisfy the unit ideal. Rotations of (1,1,3) merely reorder rational states; (34,47) is not an integral cyclic solution; unbounded p is retained. DELETE-CYCLIC-COMPARISON removes the multi-state ideal, and DELETE-INTEGER-DIVISIBILITY destroys its Z-domain, but DELETE-DISTINGUISHED-START-TAG leaves gcd=1 unchanged. Moreover gcd=1 is compatible with arbitrarily many distinct odd integers above a minimum and yields no proper target-preserving descent. First failed predicates DISTINGUISHED_TAG_DECORATIVE and UNIT_IDEAL_NO_REJECTION. Correctness and theorem connection remain separate; author-side LEM-C/REF, non-TCB.",
+      "id": "DCCR-R05-B-CYCLIC-STATE-UNIT-IDEAL",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For every source word retain CYC(b)=((r,b^(r),A^(r),B_r,d,x_r,tag_0))_r with d=2^A-3^p and B_r=sum_i 3^(p-1-i)2^(A^(r)_i). Exact cut recurrence is 2^(b_r)B_(r+1)=3B_r+d (indices mod p); since d is odd, d|B_0 iff d|B_r for every r, and then x_r=B_r/d obeys 2^(b_r)x_(r+1)=3x_r+1. Decoder retains r=0 as original minimum; terminal p=1, proper powers, rotations, and C2 empty branch are separately typed. Codomain is F_b(z)=sum_(r=0)^(p-1) B_r z^r and the exact Sylvester determinant R_b=Res(z^p-1,F_b), plus tag_0. If every x_r is integral then F_b=d X_b coefficientwise, so homogeneity gives d^p|R_b. Exact values are R=13172 and R mod 5^3=47 for rational (1,2,2), and R=67716 with residue 91 mod 125 for (1,1,3); proper power (2,2) gives R=0 and terminal (2) gives R=1,d=1. This makes integrality visible, but recurrence already gives all coefficient divisibility from d|B_0, so the norm supplies no additional incompatibility. Cyclic coefficient rotation changes at most the harmless root-of-unity unit/sign in the norm, leaving divisibility unchanged; tag_0 is unused. DELETE-CYCLIC-COMPARISON exposes the coefficientwise one-cut source, DELETE-INTEGER-DIVISIBILITY destroys d^p divisibility, and DELETE-DISTINGUISHED-START-TAG leaves the bridge unchanged. First failed predicates RESULTANT_REPACKAGES_COEFFICIENT_DIVISIBILITY and DISTINGUISHED_TAG_DECORATIVE. Opaque CAS status is not used; determinant arithmetic is non-TCB author-side LEM-C/REF.",
+      "id": "DCCR-R05-C-CYCLOTOMIC-CUT-NUMERATOR-RESULTANT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "For every source word retain CYC(b)=((r,b^(r),A^(r),B_r,d,x_r,tag_0))_r with d=2^A-3^p and B_r=sum_i 3^(p-1-i)2^(A^(r)_i). Exact cut recurrence is 2^(b_r)B_(r+1)=3B_r+d (indices mod p); since d is odd, d|B_0 iff d|B_r for every r, and then x_r=B_r/d obeys 2^(b_r)x_(r+1)=3x_r+1. Decoder retains r=0 as original minimum; terminal p=1, proper powers, rotations, and C2 empty branch are separately typed. For an integral candidate define the monic state polynomial P_b(t)=product_r(t-x_r), retain tag_0, and use the distinguished derivative P_b'(x_0)=product_(r>0)(x_0-x_r). Strict original-minimum semantics make (-1)^(p-1)P_b'(x_0)>0 when states are distinct; repeated states require separate terminal/proper-power typing. Rational (1,2,2) has roots 23/5,37/5,29/5 and (1,1,3) roots 19/5,31/5,49/5, so P is not generally in Z[t]; integrality performs domain work. Unlike the rotation-invariant resultant, tag_0 is essential to select the signed derivative, and all cuts are compared. Yet the sign is exactly the source strict-minimum predicate in polynomial clothing and integer sets with a distinguished least element satisfy it freely; it yields neither contradiction nor a smaller valid prompt card. (34,47) is only pre-return, and 2^N-1 defeats bounded-degree/state variants. All three deletions destroy this specific signed-integral derivative statement, but the route still fails STRICT_THEOREM_ADVANTAGE / SOURCE_ORDER_RESTATEMENT. OBL-01 candidate-correct at the definition scope; OBL-02 open. Author-side DEF-C/REF, non-TCB.",
+      "id": "DCCR-R05-D-DISTINGUISHED-STATE-POLYNOMIAL-DERIVATIVE",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Preserve r01-r05 and classify ordinary NO_GO_MATHEMATICAL in collatzproof. Route sibling HYP-UFR-R06-DISTINGUISHED-LOCAL-PRIME-GAP-ORDER: retain tag_0 and every exact integer state/gap, then test whether prime-valuation/order constraints coupling at least two adjacent gaps force a proper target-preserving descent unavailable over rational words; keep correctness and theorem connection separate and rerun all deletion tests.",
+    "valid": true
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "assumptions": [
+    "The only conditional source is exactly the prompt-typed nonterminal odd-positive-integer cyclic return; no existence or absence assumption is promoted.",
+    "For fixed-word diagnostics, t_r=2^b_r is computed as an exact integer coefficient and all displayed arithmetic is rational/integer exact.",
+    "The r20 package and its narrow NO_GO_MATHEMATICAL boundary are imported only through the identity-valid qualified-validator handoff.",
+    "No external real algebraic geometry, integer proof-system, moment, flat-extension, finite-convergence or effective-degree theorem is imported."
+  ],
+  "bridge_deficits": [
+    "No card supplies a branch-complete exact variable-length polynomial/lattice compiler and decoder that decisively retains unbounded odd-integrality, exponent, actual-prime and root semantics.",
+    "The real preordering and every finite moment relaxation are feasible on the exact rational 122 witness; integrality cannot be inserted by labels or real slacks.",
+    "The exact integer elimination/cut mechanism rejects fixed words but the all-word constructor reduces to independent divisibility/branch exclusion with no strictly easier uniform theorem.",
+    "No exact theorem with source, complete hypotheses and effective uniform bounds in p, height, degree, denominator and support was imported for Positivstellensatz, SOS, moments, flatness or integer cuts.",
+    "No exact target decoder or standard well-founded descent map follows from certificate degree, Gram rank, solver objective, modular contradiction on one word, or prime-event syntax."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R21-01-CYCLIC-LINEAR-ELIMINATION: the exact weighted recurrence identity displayed in DAG node OBS-R21-01; author-side candidate-complete at fixed arbitrary finite word schema.",
+    "LEM-C-UFR-R21-02-RATIONAL-REAL-RELAXATION-WITNESS: (1,2,2) with states (23,37,29)/5 is an exact rooted real feasible point; author-side candidate-complete diagnostic.",
+    "LEM-C-UFR-R21-03-FIXED-WORD-INTEGER-MODULAR-CERTIFICATE: the 122 integer slice yields 5m=23 and is rejected modulo 5; author-side candidate-complete only for that fixed word.",
+    "LEM-C-UFR-R21-04-RANK-ONE-MOMENT-FEASIBILITY: evaluation at the rational witness gives exact rational PSD moment/localizing matrices at every finite degree; author-side candidate-complete diagnostic.",
+    "LEM-C-UFR-R21-05-ROOT-MARKED-ROTATION-SEPARATION: the 113 rotations show rootless cyclic averaging does not preserve strict original-minimum semantics; author-side candidate-complete diagnostic.",
+    "BR-UFR-R21-06-UNIFORM-CERTIFICATE-TO-FAMILY-REJECTION: candidate bridge schema only; all three r21 obligations would be required jointly, and none is closed."
+  ],
+  "claim_statuses": {
+    "HYP-UFR-R21-PRIME-CANCELLATION-UNIFORM-CYCLIC-SEMIALGEBRAIC-POSITIVSTELLENSATZ-SOS-OBSTRUCTION": "REF at author-side scope of the four frozen cards; narrow zero-survivor result, not an independent verdict or universal no-go",
+    "SOS-R21-A": "REF by exact rational feasible witness",
+    "SOS-R21-B": "REF as uniform route; fixed-word modular certificate retained as diagnostic",
+    "SOS-R21-C": "REF by exact rank-one feasible moment sequence and root-loss obstruction",
+    "SOS-R21-D": "REF by essentiality/deletion and unbounded-support failure",
+    "audit_route_authorized": "false",
+    "compiler_route_authorized": "false",
+    "integration_started": "false",
+    "machine_ready_obligation": "false",
+    "p3_admissible": "false",
+    "p3_started": "false",
+    "theorem_provenance": "NOT_IMPORTED for every external Positivstellensatz/SOS/moment/cutting-plane/finite-convergence theorem"
+  },
+  "excluded_scope": [
+    "P2/P3 integration, compilation, certificate verification, independent audit, readiness assessment, formalization, proof-state mutation and root release.",
+    "Floating-point SDP status, numerical PSD, rationalized Gram matrices, fixed-period solver searches, bounded branch-and-bound and finite-modulus tables.",
+    "Any claim that a rational diagnostic is an integer Collatz cycle or that a fixed-word modular cut is an all-period theorem.",
+    "Any claim of a universal no-go for Positivstellensatz, SOS, integer cutting-plane, moment or prime-localizing methods beyond the four tested definitions."
+  ],
+  "falsifiers": [
+    {
+      "id": "F-R21-01-RATIONAL-122-AND-ROTATIONS",
+      "predicate": "The exact word b=(1,2,2) has t=(2,4,4), d=5, B=23 and the rooted rational point (23,37,29)/5. It satisfies all cyclic affine equalities and x1>x0, x2>x0. Therefore every real recurrence/minimum relaxation containing all sources is feasible unless a sound non-real integrality mechanism excludes it; its other rotations test root typing.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R21-02-ROTATED-113-ROOT-LOSS",
+      "predicate": "The rotations of b=(1,1,3) share (p,A,d)=(3,5,5), while the ordered states rotate (19,31,49)/5. Only the rotation rooted at 19/5 satisfies both strict-root inequalities. Cyclic averaging or invariant Gram quotienting therefore loses original_minimum_tag unless a root-marked decoder is separately retained.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R21-03-16K11-UNBOUNDED-PREFIX",
+      "predicate": "For every k>=0, m=16k+11 has the exact two-step prefix q=(0,8k+6,2k+2), c=(16k+12,-16k-10), with 2q1=3q0+c0 and 4q2=3q1+c1. Coefficient height and future branch data are unbounded, defeating post-hoc fixed cuts, supports, denominators, bit bounds and monomial selections.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R21-04-47-NONCLOSURE",
+      "predicate": "The exact odd-only trace from 47 has 34 steps to 23 rather than 47 (and continues to 1). A bounded trace, near-return, or feasible prefix must be rejected before any cyclic certificate instance is constructed.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R21-05-2NMINUS1-UNBOUNDED-VARIABLES",
+      "predicate": "The starts 2^N-1 have arbitrarily long valuation-one growth prefixes, so fixed p, dimension, relaxation order, certificate degree, coefficient height, proof length, support, resource and exception tables cannot be promoted to the arbitrary-p source domain.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R21-06-7-23-PREFIX-COLLISION",
+      "predicate": "Starts 7 and 23 share valuation prefix (1,1) but have next valuations 2 and 5. A local polynomial state using only that prefix has incompatible futures; restoring full history removes the claimed finite/local certificate advantage unless a uniform variable-length grammar is supplied.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R21-07-EXCEPTION-BRANCH-SUITE",
+      "predicate": "Terminal b=(2), proper power (2,2), all-ones and rotations, zero/same-sign/undefined prime events, repeated/single-prime and prime-renaming cases, C2 empty/nonempty, strict-boundary, denominator/localization, small-period and exceptional branches were tested against each card. No card supplied one exact uniform branch-complete grammar.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "F-R21-08-DELETION-CIRCULARITY-ANTI-ALIAS",
+      "predicate": "Deleting source, lattice integrality, root tag, actual-prime data, exact rational certificate, uniform grammar, soundness theorem, exception control or target bridge independently destroys the claimed implication. Removing polynomial syntax from the remaining identities exposes only fixed-word affine telescoping/divisibility or earlier finite-lattice/rank/local-global mechanisms.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "The weighted elimination identity and modular cut are elementary fixed-word diagnostics and do not supply an all-word contradiction.",
+    "The 175 exact randomized identity checks exercised an implementation but do not establish the displayed symbolic identity; the frozen candidate derivation remains author-side and requires independent audit if later used.",
+    "The exact rank-one construction establishes feasibility only for the declared real relaxations; stronger sound integer encodings could exclude the rational witness but were not constructed uniformly here.",
+    "Actual-prime cancellation fields were tested for essentiality and support, not fully compiled into a new complete Diophantine primality formalism.",
+    "No survivor, finite machine-ready obligation, imported certificate theorem, target implication or proof candidate exists."
+  ],
+  "nonclaims": [
+    "No Collatz theorem, cycle absence, universal Positivstellensatz limitation, integer-cycle classification or root implication is established or refuted.",
+    "Exact computation, validator acceptance and author-side candidate lemmas are not independent proof verification.",
+    "The rational pseudocycles are not positive-integer nontrivial Collatz cycles.",
+    "The zero-survivor decision concerns only SOS-R21-A/B/C/D as frozen and does not close any downstream program node."
+  ],
+  "open_obligations": [
+    "OBL-UFR-R21-01-EXACT-SOURCE-TO-UNIFORM-CYCLIC-POLYNOMIAL-LATTICE-COMPILER",
+    "OBL-UFR-R21-02-UNIFORM-EXACT-RATIONAL-INFEASIBILITY-OR-DESCENT-CERTIFICATE",
+    "OBL-UFR-R21-03-CERTIFICATE-TO-EXACT-TARGET-IMPLICATION",
+    "OBL-UFR-R20-01-EXACT-SOURCE-TO-ROOTED-FIRST-RETURN-OPERATOR-COMPILER",
+    "OBL-UFR-R20-02-UNIFORM-NONCIRCULAR-OPERATOR-OR-RENEWAL-GAP",
+    "OBL-UFR-R20-03-OPERATOR-GAP-TO-EXACT-TARGET-IMPLICATION",
+    "All r19 obligations; OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION; canonical-core emptiness; both N8 branches; N8; N1; N4; F1-X; F1; F0; R."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R21-01-EXACT-SOURCE-TO-UNIFORM-CYCLIC-POLYNOMIAL-LATTICE-COMPILER",
+          "OBL-UFR-R21-02-UNIFORM-EXACT-RATIONAL-INFEASIBILITY-OR-DESCENT-CERTIFICATE",
+          "OBL-UFR-R21-03-CERTIFICATE-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "semantics": "candidate AND implication; all premises remain open",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "OBS-R21-01-CYCLIC-ELIMINATION",
+          "OBS-R21-02-RATIONAL-122-WITNESS",
+          "OBS-R21-03-FIXED-WORD-MODULAR-CUT",
+          "OBS-R21-04-RANK-ONE-MOMENT-WITNESS",
+          "OBS-R21-05-ROOT-AVERAGING-LOSS"
+        ],
+        "semantics": "falsification/diagnostic evidence; no target implication",
+        "to": "representation tournament only"
+      },
+      {
+        "from": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "program edge remains open and is not established here",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      }
+    ],
+    "nodes": [
+      {
+        "dependencies": [],
+        "id": "OBS-R21-01-CYCLIC-ELIMINATION",
+        "proposition": "For fixed p and t_r=2^b_r, cyclic f_r=t_r x_(r+1)-3x_r-1 satisfy sum_r [3^(p-1-r) product_(j<r)t_j] f_r = (product_r t_r-3^p)x_0 - sum_r 3^(p-1-r)product_(j<r)t_j.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [
+          "OBS-R21-01-CYCLIC-ELIMINATION"
+        ],
+        "id": "OBS-R21-02-RATIONAL-122-WITNESS",
+        "proposition": "b=(1,2,2), x=(23,37,29)/5 is a rooted positive strict-prefix real cyclic solution, but not an integer solution.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [
+          "OBS-R21-01-CYCLIC-ELIMINATION"
+        ],
+        "id": "OBS-R21-03-FIXED-WORD-MODULAR-CUT",
+        "proposition": "Any integer solution for b=(1,2,2) would satisfy 5x_0=23, contradicted by reduction modulo 5; this closes only that fixed word.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [
+          "OBS-R21-02-RATIONAL-122-WITNESS"
+        ],
+        "id": "OBS-R21-04-RANK-ONE-MOMENT-WITNESS",
+        "proposition": "Evaluation at any rational feasible real point supplies exact rational rank-one PSD moment and nonnegative localizing matrices at every finite order; hence the 122 real relaxation cannot have an SOS infeasibility dual.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "OBS-R21-05-ROOT-AVERAGING-LOSS",
+        "proposition": "For rotations of b=(1,1,3), ordered states rotate (19,31,49)/5; only the least-state root satisfies all strict-root inequalities, so a rootless cyclic quotient does not decode original_minimum_tag.",
+        "status": "candidate-complete"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R21-01-EXACT-SOURCE-TO-UNIFORM-CYCLIC-POLYNOMIAL-LATTICE-COMPILER",
+        "proposition": "Give one total exact source-preserving variable-length compiler and decoder retaining arbitrary p, exponentiation data, odd integrality, recurrence, closure, root, primitive/proper-power, actual-prime events and all branches.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R21-01-EXACT-SOURCE-TO-UNIFORM-CYCLIC-POLYNOMIAL-LATTICE-COMPILER"
+        ],
+        "id": "OBL-UFR-R21-02-UNIFORM-EXACT-RATIONAL-INFEASIBILITY-OR-DESCENT-CERTIFICATE",
+        "proposition": "Give one finite exact rational/integer certificate grammar and checker, sound and uniformly constructible for arbitrary p, height, valuation and prime support with no hidden bounds or source-absence oracle.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R21-01-EXACT-SOURCE-TO-UNIFORM-CYCLIC-POLYNOMIAL-LATTICE-COMPILER",
+          "OBL-UFR-R21-02-UNIFORM-EXACT-RATIONAL-INFEASIBILITY-OR-DESCENT-CERTIFICATE"
+        ],
+        "id": "OBL-UFR-R21-03-CERTIFICATE-TO-EXACT-TARGET-IMPLICATION",
+        "proposition": "Prove identical-domain all-source coverage, strictness/integrality/exception semantics, and exact contradiction or strict descent to a smaller prompt-typed target under a standard well-founded measure.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R20-01",
+        "proposition": "Preserved r20 exact rooted first-return operator compiler obligation.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R20-01"
+        ],
+        "id": "OBL-UFR-R20-02",
+        "proposition": "Preserved r20 uniform noncircular operator/renewal gap obligation.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R20-01",
+          "OBL-UFR-R20-02"
+        ],
+        "id": "OBL-UFR-R20-03",
+        "proposition": "Preserved r20 operator gap to exact target implication obligation.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-UFR-R19-01/02/03",
+        "proposition": "All three r19 residue-sheaf compiler, obstruction and Archimedean admissible-image/target-lift obligations remain open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-UFR-R21-01-EXACT-SOURCE-TO-UNIFORM-CYCLIC-POLYNOMIAL-LATTICE-COMPILER",
+          "OBL-UFR-R21-02-UNIFORM-EXACT-RATIONAL-INFEASIBILITY-OR-DESCENT-CERTIFICATE",
+          "OBL-UFR-R21-03-CERTIFICATE-TO-EXACT-TARGET-IMPLICATION"
+        ],
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "proposition": "Reject every prompt-typed nonterminal exact cyclic source or produce a strictly smaller valid standard target.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "proposition": "Canonical-core emptiness remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "proposition": "N8 periodic-divisibility branch remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [],
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "proposition": "N8 aperiodic-image branch remains open.",
+        "status": "open"
+      },
+      {
+        "dependencies": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE"
+        ],
+        "id": "N8/N1/N4/F1-X/F1/F0/R",
+        "proposition": "Every downstream program target remains open; proof_candidate=none and root release is forbidden.",
+        "status": "open"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "REJECTED. For each fixed valuation word b, use real variables x_0,...,x_(p-1), constants t_r=2^b_r, equalities f_r=t_r x_(r+1)-3x_r-1 with cyclic indexing, and root inequalities x_0>0 and x_r-x_0>0. A rational Positivstellensatz/preordering checker would expand rational SOS factors and verify -1=sigma_0+sum sigma_I g_I+sum h_j f_j. The exact rooted b=(1,2,2) point (23,37,29)/5 satisfies every retained equality and strict inequality, so the relaxation is nonempty and no sound infeasibility identity exists. Real slack x=2y+1 does not restore integer typing; no all-p strictness/denominator/prime grammar or target decoder was produced. First failed predicate: source-containing real relaxation is infeasible.",
+      "id": "SOS-R21-A-REAL-CYCLIC-RECURRENCE-PREORDERING",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. Use the same variable-length cyclic recurrence over odd positive integer lattice variables, with root inequalities, divisibility/valuation branches and exact rule replay. The exact elimination identity sum_r 3^(p-1-r)(prod_(j<r)t_j) f_r=(prod t_r-3^p)x_0-B gives d x_0=B. It yields the narrow fixed-word modular rejection 5m=23 for b=(1,2,2), checkable by reduction modulo 5. But an all-word constructor must derive an independent contradiction for every eligible word; the available rule reduces to proving d does not divide B (plus state/branch checks), which is the word-specific cycle obstruction rather than a strictly easier uniform certificate theorem. No bounded branch-and-bound, fixed modulus, or period-by-period basis is admissible. First failed predicate: uniform all-p rational/integer certificate grammar independent of source absence.",
+      "id": "SOS-R21-B-EXACT-INTEGER-LATTICE-CUTTING-IDEAL",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. For a fixed word and degree s, take the root-marked monomial vector v_s(x), moment matrix M_s and localizing matrices for recurrence/minimum generators; a source gives exact PSD matrices. At the rational (1,2,2) point, evaluation moments give M_s=v_s v_s^T and every nonnegative localizer is g(x)v v^T, exact rational PSD at every finite order. Thus no dual SOS infeasibility witness exists for the real relaxation at any order. Cyclic averaging additionally loses the unique root exposed by rotations of (1,1,3). No imported uniform Archimedean, finite-convergence or flat-extension theorem covers unbounded p, height and branch count. First failed predicate: finite exact root-preserving hierarchy obstruction uniform in arbitrary p.",
+      "id": "SOS-R21-C-ROOT-MARKED-CYCLIC-MOMENT-GRAM",
+      "status": "REJECTED"
+    },
+    {
+      "description": "REJECTED. Attempt a variable-length per-source ideal with actual prime constants and sign/zero/valuation/unit/kappa event variables, checked by exact factorization/valuation equalities and localizing polynomials. Unbounded prime support prevents one fixed finite support, while source-indexed support is only an instance schema. No decisive certificate term was found: deleting every prime-event generator leaves the same recurrence elimination and fixed-word divisibility obstruction, and prime renaming changes labels without changing that conclusion. Using a selected finite prime set would be unsound; primality labels without exact checks are decorative. First failed predicate: actual-prime essentiality in one uniform all-support target implication.",
+      "id": "SOS-R21-D-ACTUAL-PRIME-LOCALIZING-IDEAL",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Route the frozen identity-valid zero-survivor package to collatzproof for narrow r21 classification and selection of one genuinely different r22 sibling. Ordinary mathematical failure is not a pause; compiler/auditor routing is unauthorized.",
+    "valid": true
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "claims": [
+    {
+      "adversarial_tests": [
+        "word (4,2), starts 5 and 133",
+        "1,003,585 arbitrary positive-n finite falsification cases"
+      ],
+      "assumptions": [
+        "a_i>=1",
+        "exact integer arithmetic",
+        "odd inverses modulo powers of two"
+      ],
+      "claimed_implication_to_collatz": "none; local exact-cylinder semantics only",
+      "domain": "every finite positive valuation word; every positive integer n",
+      "exact_statement_audited": "For every positive word a_0,...,a_(j-1), j>=1, and every positive integer n, n==r_j mod M_j iff all tilde m_k, 0<=k<=j, are positive odd integers and the totalized recurrence has exact valuations a_0,...,a_(j-1).",
+      "first_exact_failed_predicate": null,
+      "id": "R02-C1/BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER",
+      "map": "totalized algebraic odd-only recurrence; no terminal claim",
+      "quantifiers": "for every j>=1, word, and n",
+      "severity": null,
+      "sources": [
+        {
+          "authoritative_quote": "For every positive word of length j>=1 and every positive integer n, n == r_j (mod M_j) iff for every 0<=k<=j, tilde m_k is a positive odd integer, and for every 0<=k<j, tilde m_(k+1)=(3 tilde m_k+1)/2^a_k with v2(3 tilde m_k+1)=a_k.",
+          "location": "137-179",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92"
+        },
+        {
+          "authoritative_quote": "n congruent to r_j modulo M_j iff every tilde m_k for 0<=k<=j is a positive odd integer and the totalized recurrence realizes exactly valuations a_0,...,a_(j-1)",
+          "location": "revised_candidate_statements/proof_obligation_dag",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.json",
+          "sha256": "4748283932a3f1c69b7619ef59002446f20d07d45a13bbd5b2588f0666765967"
+        }
+      ],
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "The statement holds exactly as frozen for the totalized recurrence.",
+      "symbolic_derivation": "Affine induction proves D_k=2^A_k tilde m_k. Necessity follows from final oddness. Sufficiency propagates the final congruence backward modulo 2^(A_k+1): all later terms vanish, leaving an odd multiple of 3D_k+2^A_k. Since -2^A_k==2^A_k modulo 2^(A_k+1), D_k==2^A_k. Positivity and oddness of every quotient then make every prescribed valuation exact.",
+      "terminal_convention": "not used in the equivalence; totalization through 1 is explicit",
+      "translation_losses": [
+        "the totalized class alone does not encode earlier terminality; this loss is handled only by R02-C2"
+      ]
+    },
+    {
+      "adversarial_tests": [
+        "word (4,2): n=5 excluded and n=133 retained",
+        "word (4): n=5 retained with endpoint 1"
+      ],
+      "assumptions": [
+        "R02-C1",
+        "explicit finite terminal mask"
+      ],
+      "claimed_implication_to_collatz": "none; finite terminal semantics only",
+      "domain": "every finite positive word; positive odd starts under stop-at-1 semantics",
+      "exact_statement_audited": "For every positive word and positive odd n, genuine terminalized length-j prefixes equal the C1 congruence class intersected with tilde m_k(n)!=1 for exactly 0<=k<j; endpoint tilde m_j=1 is allowed.",
+      "first_exact_failed_predicate": null,
+      "id": "R02-C2/BL-PIIS-R02-02-TERMINAL-AWARE-EXACT-CYLINDER",
+      "map": "terminalized odd-only itinerary stopped at first 1",
+      "quantifiers": "for every word and every positive odd n",
+      "severity": null,
+      "sources": [
+        {
+          "authoritative_quote": "The positive odd starts having a genuine terminalized length-j prefix with valuations a_0,...,a_(j-1) are exactly {n>0 odd : n==r_j (mod M_j) and tilde m_k(n)!=1 for every 0<=k<j}.",
+          "location": "181-199",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92"
+        },
+        {
+          "authoritative_quote": "The genuine terminalized length-j prefix set equals the congruence class n congruent to r_j modulo M_j intersected with tilde m_k(n)!=1 for every 0<=k<j.",
+          "location": "revised_candidate_statements/proof_obligation_dag",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.json",
+          "sha256": "4748283932a3f1c69b7619ef59002446f20d07d45a13bbd5b2588f0666765967"
+        }
+      ],
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "The statement holds exactly as frozen with the k<j mask.",
+      "symbolic_derivation": "C1 gives the totalized word in both directions. The terminalized prefix exists exactly when no pre-step state is 1, proving both set inclusions.",
+      "terminal_convention": "exclude 1 only at stages k<j; allow it at endpoint j; infer no later valuation",
+      "translation_losses": []
+    },
+    {
+      "adversarial_tests": [
+        "all-ones inverse limit -1 and no stabilization",
+        "(4,2,2,...) stabilization at 5 interpreted only diagonally"
+      ],
+      "assumptions": [
+        "a_i>=1",
+        "M_j=2^(A_j+1)",
+        "least nonnegative residues"
+      ],
+      "claimed_implication_to_collatz": "none; model membership only",
+      "domain": "infinite positive words / compatible nested exact-cylinder chains; fixed positive integer n",
+      "exact_statement_audited": "For every infinite compatible nested exact-cylinder chain, the checked compatibility/cofinality/oddness data define x in Z_2; for every fixed positive integer n, x is the diagonal image of n iff the least residues eventually equal n.",
+      "first_exact_failed_predicate": null,
+      "id": "R02-C3/BL-PIIS-R02-03-DIAGONAL-STABILIZATION",
+      "map": "pure inverse-limit arithmetic; no orbit terminal semantics",
+      "quantifiers": "for every chain and every fixed n",
+      "severity": null,
+      "sources": [
+        {
+          "authoritative_quote": "For every fixed positive integer n, x is the diagonal image of n in Z_2 iff there exists J such that r_j=n for every j>=J.",
+          "location": "201-227",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92"
+        },
+        {
+          "authoritative_quote": "The inverse-limit point x is the diagonal image of fixed positive integer n in Z_2 iff there exists J such that r_j=n for every j>=J.",
+          "location": "revised_candidate_statements/proof_obligation_dag",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.json",
+          "sha256": "4748283932a3f1c69b7619ef59002446f20d07d45a13bbd5b2588f0666765967"
+        }
+      ],
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "The pure Z_2 biconditional holds exactly with no orbit conclusion.",
+      "symbolic_derivation": "M_j divides M_(j+1); C1 back-propagation gives residue compatibility; A_j>=j gives cofinality; residues are odd. Diagonal equality gives least residue n once M_j>n; stabilization gives equality modulo cofinally many powers of two.",
+      "terminal_convention": "none; terminal promotion is prohibited",
+      "translation_losses": [
+        "diagonal membership contains no all-stage nonterminality"
+      ]
+    },
+    {
+      "adversarial_tests": [
+        "(4,2,2,...) with n=5 fails the mask",
+        "all-ones has no positive stabilized n"
+      ],
+      "assumptions": [
+        "R02-C1",
+        "R02-C3",
+        "compatibility and cofinality",
+        "all-stage mask as an independent conjunct"
+      ],
+      "claimed_implication_to_collatz": "none; N8 and checkpoint rate absent",
+      "domain": "infinite compatible chain; one fixed positive odd integer n",
+      "exact_statement_audited": "For every compatible chain and fixed positive odd n, eventual r_j=n together with tilde m_k(n)!=1 for every k>=0 iff n generates the infinite terminalized exact word.",
+      "first_exact_failed_predicate": null,
+      "id": "R02-C4/BL-PIIS-R02-04-INFINITE-TERMINALIZED-IMAGE",
+      "map": "C1 totalized states plus terminalized stop-at-1 semantics",
+      "quantifiers": "for every chain and every fixed positive odd n",
+      "severity": null,
+      "sources": [
+        {
+          "authoritative_quote": "[there exists J such that r_j=n for every j>=J] AND [tilde m_k(n)!=1 for every k>=0] iff n generates the infinite terminalized exact word (a_i)_(i>=0).",
+          "location": "228-243",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92"
+        },
+        {
+          "authoritative_quote": "[r_j eventually stabilizes at n] AND [tilde m_k(n)!=1 for every k>=0] iff n generates the infinite terminalized exact word.",
+          "location": "revised_candidate_statements/proof_obligation_dag",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.json",
+          "sha256": "4748283932a3f1c69b7619ef59002446f20d07d45a13bbd5b2588f0666765967"
+        }
+      ],
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "The two-conjunct terminalized-image biconditional holds exactly.",
+      "symbolic_derivation": "Stabilization gives membership in every cylinder and C1 gives every finite word; the mask permits all terminalized steps. Conversely an infinite exact word gives all cylinder memberships and nonterminality; C3 gives stabilization.",
+      "terminal_convention": "infinite means no state 1 at any finite stage",
+      "translation_losses": []
+    },
+    {
+      "adversarial_tests": [
+        "2^N-1 varies the start with N and is not a fixed infinite counterexample",
+        "even-start broadening rejected"
+      ],
+      "assumptions": [
+        "imported C3/N6 AUDIT_PASS at exact P7 r01 scope"
+      ],
+      "claimed_implication_to_collatz": "none; N8, N4, and target-reaching edges remain open",
+      "domain": "every fixed positive odd start",
+      "exact_statement_audited": "On every fixed positive odd start, N6 terminality-or-unbounded-E implies that no infinite nonterminal exact itinerary has bounded E (N7).",
+      "first_exact_failed_predicate": null,
+      "id": "N6_TO_N7_MINIMAL_FIXED_START_EDGE",
+      "map": "terminalized odd-only map",
+      "quantifiers": "universal over fixed positive odd n",
+      "severity": null,
+      "sources": [
+        {
+          "authoritative_quote": "N6 => N7 on fixed positive odd starts. N5 is not a dependency of this fixed-start edge.",
+          "location": "313-343",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92"
+        },
+        {
+          "authoritative_quote": "N6-NEW-UNBOUNDED-STATE-INVARIANT => N7-BOUNDED-EXCESS-BAD-IMAGE-EXCLUSION; direct implication on fixed positive odd starts; minimal edge",
+          "location": "revised_candidate_statements/proof_obligation_dag",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.json",
+          "sha256": "4748283932a3f1c69b7619ef59002446f20d07d45a13bbd5b2588f0666765967"
+        }
+      ],
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "The minimal edge is exactly N6=>N7 on fixed positive odd starts.",
+      "symbolic_derivation": "A bounded-E infinite nonterminal fixed start contradicts both disjuncts of N6. Dependency deletion removes N5 without changing the proof.",
+      "terminal_convention": "an infinite nonterminal itinerary never reaches 1",
+      "translation_losses": []
+    },
+    {
+      "adversarial_tests": [
+        "(4,2,2,...) proves the mask cannot be deleted",
+        "all-ones proves fixed-positive membership cannot be inferred from compactness"
+      ],
+      "assumptions": [
+        "R02-C1 through R02-C4",
+        "compatibility",
+        "cofinality",
+        "fixed positive odd n",
+        "all-stage mask"
+      ],
+      "claimed_implication_to_collatz": "none; abstract-chain translation only",
+      "domain": "compatible cofinal chain and one fixed positive odd n",
+      "exact_statement_audited": "For a compatible cofinal chain and fixed positive odd n, N5A diagonal membership AND all-stage nonterminality AND the valid C1 bridge are equivalent to N5B infinite terminalized-word membership.",
+      "first_exact_failed_predicate": null,
+      "id": "N5A_N5B_ABSTRACT_CHAIN_TRANSLATION",
+      "map": "pure Z_2 membership translated to terminalized odd-only semantics",
+      "quantifiers": "for every such chain and fixed n",
+      "severity": null,
+      "sources": [
+        {
+          "authoritative_quote": "N5A AND all-stage nonterminality AND BL-PIIS-R02-01 <=> N5B.",
+          "location": "336-343",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.md",
+          "sha256": "543e489c0bc003212ccc7f7d9558292557856cd3b5e0cf41c928c4daf1e1dc92"
+        },
+        {
+          "authoritative_quote": "N5A-Z2-DIAGONAL-MEMBERSHIP AND all-stage nonterminality AND BL-PIIS-R02-01-TOTALIZED-EXACT-CYLINDER <=> N5B-INFINITE-TERMINALIZED-IMAGE.",
+          "location": "revised_candidate_statements/proof_obligation_dag",
+          "path": "03_discovery/runs/20260806T184214Z__P01__F1-X__positive-integer-image-separator-triage__r02/03_output/research_product.json",
+          "sha256": "4748283932a3f1c69b7619ef59002446f20d07d45a13bbd5b2588f0666765967"
+        }
+      ],
+      "status": "AUDIT_PASS",
+      "strongest_surviving_formulation": "The displayed translation is exact only with all listed domain and terminal assumptions explicit.",
+      "symbolic_derivation": "R02-C3 identifies diagonal membership/stabilization; R02-C4 and C1 translate it plus the mask exactly to an infinite terminalized word, in both directions.",
+      "terminal_convention": "explicit all-stage nonterminality; never inferred from diagonal membership",
+      "translation_losses": []
+    }
+  ],
+  "fixed_open_nodes": [
+    "N8-SUBCRITICAL-UNBOUNDED-IMAGE-EXCLUSION",
+    "N1-CHECKPOINT-TOTALITY",
+    "N4-SCOPED-DOMAIN-COVERAGE",
+    "F1-X",
+    "F1",
+    "R"
+  ],
+  "imported_fixed_statuses": {
+    "C3/LEM-PIIS-R01-03": {
+      "ledger_sha256": "df2a273e6b8e1947db1eb188dfabd91d976467a6eda899998603512a1d2a5f22",
+      "report_sha256": "402158452bc39845f1a5f7e82a08d0d0cba14e29b246b4aa5a9af734e5f397c7",
+      "scope": "every fixed positive odd start: terminal 1 or E_j unbounded",
+      "status": "AUDIT_PASS"
+    },
+    "C4/BL-PIIS-R01-04": {
+      "ledger_sha256": "df2a273e6b8e1947db1eb188dfabd91d976467a6eda899998603512a1d2a5f22",
+      "report_sha256": "402158452bc39845f1a5f7e82a08d0d0cba14e29b246b4aa5a9af734e5f397c7",
+      "scope": "exact identity only: 3^j*2^A_j>10^j iff 2^E_j>(5/3)^j",
+      "status": "AUDIT_PASS"
+    }
+  },
+  "map_lock": {
+    "raw": "C(n)=n/2 if even; C(n)=3n+1 if odd",
+    "terminalized": "odd-only itinerary stopped at first state 1",
+    "totalized": "prescribed positive-word algebraic odd-only recurrence, allowed through 1"
+  },
+  "package_outcome": "AUDIT_PASS_NARROW_R02_TERMINAL_SCOPE",
+  "run_id": "20260806T192619Z__P07__F1-X__piis-r02-terminal-scope-symbolic-claim-audit__r01",
+  "schema_version": "collatz-p7-piis-r02-claim-ledger/v1"
+}

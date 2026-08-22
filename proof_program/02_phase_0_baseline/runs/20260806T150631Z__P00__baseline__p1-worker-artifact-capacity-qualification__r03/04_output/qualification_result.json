@@ -1,0 +1,16 @@
+{
+  "classification": "NO_GO_TECHNICAL",
+  "derived_from_fixture_matrix": true,
+  "external_model_probe_count": 0,
+  "fixture_matrix_result": "FAIL",
+  "mathematical_state_changed": false,
+  "p1_launch_started": false,
+  "provider_token_capacity_measured": false,
+  "reason_code": "FIXTURE_negative_manifest_identity_mismatch_MANIFEST_SCHEMA_INVALID",
+  "run_id": "20260806T150631Z__P00__baseline__p1-worker-artifact-capacity-qualification__r03",
+  "schema_version": "collatz-p0-artifact-capacity-qualification-result/v1",
+  "source_syntax_result": "PASS",
+  "subagent_count": 0,
+  "successful_model_controlled_external_action_count": 0,
+  "verdict_marker": "P0_P1_WORKER_ARTIFACT_CAPACITY_NO_GO"
+}

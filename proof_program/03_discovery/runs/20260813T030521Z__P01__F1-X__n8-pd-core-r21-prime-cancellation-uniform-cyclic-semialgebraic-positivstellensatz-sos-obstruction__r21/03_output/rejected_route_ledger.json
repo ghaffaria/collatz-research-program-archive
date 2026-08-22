@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "id": "SOS-R21-A-REAL-CYCLIC-RECURRENCE-PREORDERING",
+      "reason": "Rejected because its source-containing real system has an exact rational rooted feasible point, while labels and real oddness slacks do not enforce unbounded integer semantics.",
+      "witness": "b=(1,2,2), x=(23,37,29)/5; all f_r=0 and strict-root inequalities are positive."
+    },
+    {
+      "id": "SOS-R21-B-EXACT-INTEGER-LATTICE-CUTTING-IDEAL",
+      "reason": "Rejected as a uniform route because the exact elimination grammar reaches only word-specific d m=B and needs an independent all-word nondivisibility/branch theorem.",
+      "witness": "Fixed 122 gives 5m=23 and a valid modulo-5 rejection, but no arbitrary-p constructor beyond the cycle obstruction."
+    },
+    {
+      "id": "SOS-R21-C-ROOT-MARKED-CYCLIC-MOMENT-GRAM",
+      "reason": "Rejected because the 122 real point produces exact feasible moments at every order, root averaging loses typing, and no uniform finite-convergence theorem is imported.",
+      "witness": "M_s=v_s(x)v_s(x)^T and g(x)M_s are exact rational PSD for every retained g>=0 at x=(23,37,29)/5."
+    },
+    {
+      "id": "SOS-R21-D-ACTUAL-PRIME-LOCALIZING-IDEAL",
+      "reason": "Rejected because actual-prime support is unbounded and deleting prime-event constraints leaves the same recurrence/divisibility conclusion; prime content is not decisive.",
+      "witness": "No certificate term fails under prime deletion; fixed support/anonymous prime colors violate source semantics."
+    },
+    {
+      "id": "ALIAS-R21-GENERIC-APPLY-POSITIVSTELLENSATZ",
+      "reason": "Dropped because no explicit identity, rational SOS factors, generator signs, strictness gadget, source-containing system, theorem hypotheses or checker were supplied.",
+      "witness": "Deleting the theorem name leaves no certificate predicate."
+    },
+    {
+      "id": "ALIAS-R21-FLOATING-SDP-GRAM",
+      "reason": "Dropped because floating feasibility/eigenvalues and rationalized matrices have no exact SOS decomposition or independently replayable identity.",
+      "witness": "Numeric PSD does not contradict the exact rational feasible point and is outside the acceptance contract."
+    },
+    {
+      "id": "ALIAS-R21-FIXED-PERIOD-GROEBNER-BRANCHBOUND",
+      "reason": "Dropped because period-by-period elimination, finite modulus, bounded branch-and-bound and fixed degree lack an all-p reduction/constructor.",
+      "witness": "2^N-1 and 16k+11 escape every fixed dimension, coefficient and exception table."
+    },
+    {
+      "id": "ALIAS-R21-UNROOTED-CYCLIC-INVARIANTS",
+      "reason": "Dropped because averaging rotations destroys original-minimum typing.",
+      "witness": "Rotations of 113 share cyclic data but only the root 19/5 satisfies strict-root inequalities."
+    },
+    {
+      "id": "ALIAS-R21-POLYNOMIALIZED-AFFINE-TELESCOPE",
+      "reason": "Dropped as an earlier affine/additive route when SOS syntax is removed.",
+      "witness": "The decisive identity is exactly sum weights*f_r=d x0-B."
+    },
+    {
+      "id": "ALIAS-R21-GRAM-RANK-DETERMINANT",
+      "reason": "Dropped because rank/determinant vocabulary supplies no infeasibility or target bridge and aliases prior rank/determinant routes.",
+      "witness": "A feasible source point naturally has rank-one moments rather than an excluding rank gap."
+    },
+    {
+      "id": "ALIAS-R21-SELECTED-PRIME-SUPPORT",
+      "reason": "Dropped because favorable fixed prime sets, prime colors or post-hoc factors do not cover unbounded actual-prime records.",
+      "witness": "DELETE-ACTUAL-PRIME-CANCELLATION leaves the same claimed conclusion."
+    },
+    {
+      "id": "ALIAS-R21-CERTIFICATE-DEGREE-AS-DESCENT",
+      "reason": "Dropped because proof length/degree/order/Gram rank is not a standard well-founded measure on prompt-typed source targets.",
+      "witness": "No decoder maps a smaller certificate statistic to a smaller valid positive-integer cyclic target."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

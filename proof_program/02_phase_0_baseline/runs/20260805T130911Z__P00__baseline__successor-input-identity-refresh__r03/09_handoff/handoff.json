@@ -1,0 +1,175 @@
+{
+  "artifacts": {
+    "common_brief": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/COMMON_BRIEF-v1.md",
+      "scope": "sanitized future P1-visible brief; version and location authorized by handoff schema r01",
+      "sha256": "e8da6423bdf7fbc34eeb624dc31f48f7bbc1d2abfe9b68f51b8cf853f47b2eec",
+      "size_bytes": 3109
+    },
+    "common_input_manifest": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/COMMON_INPUT_MANIFEST-v1.json",
+      "scope": "authoritative collatz-common-input/v1 successor envelope",
+      "sha256": "f0a292a64cfc7dc47cc91bb3f9f3cd51413a3c1b697afec20e6a158d90795d1d",
+      "size_bytes": 21542
+    },
+    "environment_isolation_capability_probe": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/07_environment/environment_isolation_capability_probe.json",
+      "scope": "tested deny-default read-only process capability",
+      "sha256": "efa114c4c9d0758d32910478fd42574491d09097eb498b29295873d03c9f16d1",
+      "size_bytes": 1933
+    },
+    "gate_candidate": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/GATE_CANDIDATE.md",
+      "scope": "neutral candidate pending detached final identity",
+      "sha256": "5da0e56df4b992b0a16def7fe6a9e5d4646683f0ea6cb23b749e8f50f238381d",
+      "size_bytes": 1548
+    },
+    "immutable_snapshot_inventory": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/immutable_snapshot_inventory.json",
+      "scope": "four run-local replay-critical immutable state snapshots",
+      "sha256": "8f16b3b273d6f65317b6d75ed8d17a344342dc8ea50b424490786e2afe31db22",
+      "size_bytes": 3490
+    },
+    "open_obligations": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/09_handoff/open_obligations.md",
+      "scope": "open mathematical and operational obligations",
+      "sha256": "f68a544e17edc6306e97b59496a692548edc6a38d47545675121e92fa58ead1f",
+      "size_bytes": 1261
+    },
+    "predecessor_replay_classification": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/predecessor_replay_classification.json",
+      "scope": "honest 42/46 historical recursive replay and exact known four-path drift",
+      "sha256": "3e572ed1fb5087713b4c56f202706dd644ce47ec83de91ab9ab58ccd0621aa64",
+      "size_bytes": 39471
+    },
+    "prefreeze_validation": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/05_tests/prefreeze_validation.json",
+      "scope": "author-side prefreeze validation; no gate authority",
+      "sha256": "1f049481c9b6ac175cb402902e9b965ab5e4bcd03bbeb259d30d8e8894a2d0e7",
+      "size_bytes": 1927
+    },
+    "recursive_successor_input_validation": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/05_tests/recursive_successor_input_validation.json",
+      "scope": "author-side recursive replay; no gate authority",
+      "sha256": "4f7f64fafefe8e87979349ea6623412a13610584c31797cbfd9898a7d4c75c12",
+      "size_bytes": 52157
+    },
+    "snapshot_attempt_ledger": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/snapshot_attempt_ledger.json",
+      "scope": "coherent pre/copy/post state snapshot evidence",
+      "sha256": "0659a78ef6512e28c3c1b2e913a2855794a2fe7d8e835090b2d1fa53a8d40148",
+      "size_bytes": 8975
+    },
+    "successor_replay_critical_input_ledger": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/successor_replay_critical_inputs.json",
+      "scope": "controller replay ledger excluding live mutable paths and the historical predecessor ledger",
+      "sha256": "b20bc1ea2e7dc29581288c74e51119f558ef7aced6e8e12e7805f0e5f6972506",
+      "size_bytes": 20788
+    },
+    "target_card": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/P1_SUCCESSOR_TARGET_CARD-v1.md",
+      "scope": "frozen deterministic P1-visible target; mathematical workflow not executed",
+      "sha256": "6f2f99679b1fdc3be27f40e80ddba5aa83cde6a05154831908c6beb53c90fdb0",
+      "size_bytes": 3294
+    },
+    "the_mind_tree_identity": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/the_mind_tree_identity.json",
+      "scope": "installed/source-local byte-identical tree identity",
+      "sha256": "94892fb8dcc5b9710432ec5e289d431aae9c4fb9984d8e85b0a45194f69609f6",
+      "size_bytes": 5652
+    },
+    "transition_authorization_assessment": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/03_output/transition_authorization_assessment.md",
+      "scope": "separate P0 refresh authorization and P1 successor transition classification",
+      "sha256": "dc76e4ff58928a2d2ed5f6a394c772f1ee252e48ac3cec36e36fdf988d4c171a",
+      "size_bytes": 2468
+    },
+    "upstream_identity_replay": {
+      "absolute_path": "[LOCAL_PROJECT_ROOT]/proof_program/02_phase_0_baseline/runs/20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03/00_input/upstream_identity_replay.json",
+      "scope": "P0/P1/P2 packages, sidecars, common inputs, controller provenance and P3-state replay",
+      "sha256": "febcaf260567e39d9b78e8f5afca2a3bb8df9b0551dcab36f3f266e83ad8cf0f",
+      "size_bytes": 28334
+    }
+  },
+  "candidate_input_complete": true,
+  "created_at_utc": "2026-08-05T13:38:55.726937Z",
+  "from_phase": "P0-successor-input-identity-refresh",
+  "leakage_policy": "the future P1 execution controller consumes and hash-checks the exact common-manifest bytes; the mathematical worker is a fresh zero-read context injected only with the sanitized target card and receives no common brief, manifest bytes, raw memo, synthesis, audit, predecessor output, P3 proposal, desired verdict, live state, or controller report",
+  "mathematical_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "node_or_route_changes": [],
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "next_action": "await a separate explicit user instruction to launch the isolated P1 successor using the exact frozen successor input-manifest and target-card hashes",
+  "nonlaunch_statement": "No new P1, P2, P3, P4, or downstream run was launched by this task.",
+  "p0_refresh_authorization": "AUTHORIZED",
+  "p1_launch_started": false,
+  "p1_successor_transition_admissibility": "ADMISSIBLE",
+  "p3_registered_state": {
+    "P3_started": false,
+    "admissible_for_P3_integration": false,
+    "integration_started": false,
+    "status": "NO_ADMISSIBLE_P3_INTEGRATION_INPUT"
+  },
+  "parent_run_ids": [
+    "20260805T074729Z__P00__baseline__g7-handoff-repair__r02",
+    "20260805T084552Z__P01__F1-X__mechanism-triage__r01",
+    "20260805T084553Z__P02__F1-X__multidisciplinary-triage__r01"
+  ],
+  "phase_boundaries": {
+    "P3_executed": false,
+    "P4_executed": false,
+    "certificate_verification_executed": false,
+    "compiler_executed": false,
+    "lean_executed": false,
+    "new_P1_executed": false,
+    "new_P2_executed": false,
+    "proof_audit_executed": false,
+    "readiness_executed": false,
+    "solver_executed": false
+  },
+  "predecessor_identity": {
+    "failure_set": [
+      "00_governance/state/CURRENT_STATE.md",
+      "00_governance/state/branch_registry.jsonl",
+      "00_governance/state/phase_registry.jsonl",
+      "00_governance/state/program_state.json"
+    ],
+    "known_mutable_reference_drift": 4,
+    "ledger_file": "PASS",
+    "package": "PASS",
+    "recursive_replay": "42/46 PASS",
+    "repair_scope_accepted": true,
+    "unexpected_mismatches": 0
+  },
+  "run_id": "20260805T130911Z__P00__baseline__successor-input-identity-refresh__r03",
+  "schema_version": "collatz-phase-handoff/v1",
+  "snapshot_attempts_used": 1,
+  "snapshot_bundle_sha256": "bbb5d909146d7d60ed2f83d763e686767cacb4774f4cf96e140c15d5a0ebca7f",
+  "status_before_detached_gate": "PENDING_FINAL_IDENTITY",
+  "successor_input_ready": false,
+  "successor_input_ready_semantics": "false while PENDING_FINAL_IDENTITY; only an external P0_REFRESH_PASS may establish final readiness",
+  "successor_replay": {
+    "expected": "100 percent",
+    "historical_predecessor_ledger_imported": false,
+    "live_mutable_state_paths_imported": false,
+    "record_count": 40
+  },
+  "task_id": "OBJ-002A-P0-SUCCESSOR-INPUT-IDENTITY-REFRESH",
+  "the_mind_identity": {
+    "byte_identical": true,
+    "installed_path": "[LOCAL_USER_HOME]/.codex/skills/the-mind-of-a-mathematician",
+    "installed_tree_sha256": "228589002b4efe62d75dfafa1a13c5d3a0cbbe2bd740b7815b3f7a457c55fa13",
+    "source_local_path": "[LOCAL_PROJECT_ROOT]/codex_skills/the-mind-of-a-mathematician",
+    "source_local_tree_sha256": "228589002b4efe62d75dfafa1a13c5d3a0cbbe2bd740b7815b3f7a457c55fa13"
+  },
+  "to_phase": "P1-successor-input-only-after-separate-explicit-user-instruction",
+  "visibility_policy": {
+    "controller": "future P1 execution controller consumes the exact full common-manifest bytes, records their SHA-256, replays controller-only dependencies, and injects only the target card",
+    "forbidden": "raw memo, synthesis, audit, predecessor outputs, P3 proposal, desired verdict, controller provenance ledgers, and live mutable governance state",
+    "future_p1_worker": "only P1_SUCCESSOR_TARGET_CARD-v1.md bytes; zero filesystem read; no common brief or common-manifest bytes"
+  }
+}

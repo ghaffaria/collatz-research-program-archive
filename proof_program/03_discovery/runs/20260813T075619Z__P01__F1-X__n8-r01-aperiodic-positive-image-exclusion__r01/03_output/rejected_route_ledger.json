@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "id": "R01-A-PREFIX-CYLINDER-DIAGONAL",
+      "reason": "REJECTED at the full-card gate. Exact affine cylinders r_j mod 2^(A_j+1), least-residue diagonal stabilization, and the independent all-stage terminal mask; exact local semantics but no exclusion mechanism for a stabilized aperiodic chain.",
+      "witness": "Sparse aperiodic compatible data and the all-ones -1 limit separate compatibility from positive ordinary-integer image rigidity."
+    },
+    {
+      "id": "R01-B-CARRY-SLACK-AUTOMATON",
+      "reason": "REJECTED at the full-card gate. Carry states c_j=(m_j-1)/2 and slack L_j=U_j-E_j with identities 2^(a_j-1)(2c_(j+1)+1)=3c_j+2 and L_(j+1)=L_j+delta_j+1-a_j; Markovian but infinite-state and unbounded-memory.",
+      "witness": "The exact carry c_j is unbounded and no finite decoder or well-founded ranking was obtained."
+    },
+    {
+      "id": "R01-C-LOW-COMPLEXITY-APERIODIC-SUBSHIFT",
+      "reason": "REJECTED at the full-card gate. Sparse-defect words with a_j=2 at powers of two and 1 otherwise satisfy every-prefix budget and are provably aperiodic; factor complexity exposes structure but not positive-integer image exclusion.",
+      "witness": "Power-of-two sparse defects are aperiodic and budget-compatible but supply no positive-integer image."
+    },
+    {
+      "id": "R01-D-RENEWAL-BLOCK-DEFECT",
+      "reason": "REJECTED at the full-card gate. Decompose the word into near-critical runs separated by valuation defects and compare block growth; block data loses prefix phase, fixed-start carries, and image membership.",
+      "witness": "Block-end ratios and favorable rotations lose early-prefix slack and fixed-start carries."
+    },
+    {
+      "id": "R01-E-FINITE-QUOTIENT-DECODER",
+      "reason": "REJECTED at the full-card gate. Track residues/carries/slack modulo bounded data and seek a finite aperiodicity obstruction; no finite quotient was found with a proved decoder that preserves fixed start, all-prefix budget, and terminal semantics.",
+      "witness": "Starts 7 and 23 share valuation prefix (1,1) then diverge; quotient soundness without a sidecar/decoder is insufficient."
+    }
+  ],
+  "schema_version": "sentinel-rejected-route-ledger/v1"
+}

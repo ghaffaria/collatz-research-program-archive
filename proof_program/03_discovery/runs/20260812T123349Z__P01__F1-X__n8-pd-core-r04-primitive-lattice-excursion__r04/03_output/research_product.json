@@ -1,0 +1,217 @@
+{
+  "assumptions": [
+    "Raw C terminal semantics, deterministic odd-only word, a_p/rho_p/E_p/S_p, A_k/B_k/d/D, and all canonical predicates are prompt-locked.",
+    "C1-C3 and conditional DAG edges are imported only at fixed predecessor scopes and identities.",
+    "The empty S_p branch excludes only its period and creates no maximum, candidate, lattice path, or decoder.",
+    "All new derivations and bounded computations are author-side candidate or obstruction material."
+  ],
+  "bridge_deficits": [
+    "The exact lattice recurrence, divisibility, and decoder reduce to the original integer orbit gaps; they provide no predicate excluding primitive nonterminal exact return.",
+    "Content normalization has no target-preserving well-founded lift; zero-cut renewal is blocked tautologically by strict-prefix positivity.",
+    "Rotation covariance conflicts with the distinguished minimum decoder, and retaining full tags/data removes quotient advantage.",
+    "No representation makes integrality do theorem work beyond excluding rational formal words from its domain."
+  ],
+  "bridge_lemmas": [
+    "LEM-C-UFR-R04-01-WEIGHTED-LATTICE-RECURRENCE: Delta_(k+1)=3Delta_k+2^A_k[1-m(2^b_k-3)] and S_(k+1)=S_k+3^(p-k-1)2^A_k[1-m(2^b_k-3)]; candidate-complete author-side algebra.",
+    "LEM-C-UFR-R04-02-INTEGER-GAP-DIVISIBILITY: for integer odd m and deterministic integer m_k, S_k=3^(p-k)2^A_k(m_k-m), hence 2^(A_k+1)3^(p-k)|S_k and q_k=(m_k-m)/2 is integral; candidate-complete author-side identity.",
+    "LEM-C-UFR-R04-03-STRICT-RETURN-IRREDUCIBILITY: S_0=S_p=0 and S_k>0 at strict prefixes imply no interior zero cut; candidate-complete author-side order observation, theorem-neutral.",
+    "BR-UFR-R04-04-LATTICE-TO-UNIFORM-REJECTION remains open: correctness plus a genuinely arithmetic primitive-return obstruction would imply uniform rejection, but no r04 representation supplies the obstruction."
+  ],
+  "claim_statuses": {
+    "C1/C2/C3": "imported fixed AUDIT_PASS at exact narrow scopes; not re-audited",
+    "HYP-UFR-R05-DISTINGUISHED-CYCLIC-CUT-RESULTANT": "HYP sibling specification only",
+    "LEM-C-UFR-R04-01/02/03": "candidate-complete author-side identities/observation; no target closure",
+    "N8/N4/N1/F1-X/F1/F0/R": "open; proof_candidate none; root release FAIL",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION": "open decisive cut",
+    "OBL-UFR-R04-01-INTEGER-LATTICE-EXCURSION-CORRECTNESS": "candidate-complete only for exact normalized orbit-gap representation; open for an advantageous tool",
+    "OBL-UFR-R04-02-LATTICE-TO-UNIFORM-REJECTION": "open universally; author-side REF for PLE-R04-A/B/C/D/E"
+  },
+  "excluded_scope": [
+    "Any period cap, finite-to-infinite lift, target oracle, unpinned theorem, solver/Lean status, certificate, or independent verdict.",
+    "P2/P3 integration, compilation, verification, audit execution, readiness, formalization, external review, state/registry mutation, and root release.",
+    "Any promotion of rational formal words or bounded integer diagnostics to an integer universal statement."
+  ],
+  "falsifiers": [
+    {
+      "id": "ENVELOPE-PROJECTION-BOUNDED-EMPTY",
+      "predicate": "Inherited E_70(3)<2<=E_71(3), (71,3)->3->5->1, p<=14/p<=200 zero-hit scans, and empty S_p branches show that envelopes/projections/bounded tables do not decode or prove a uniform result; max(empty) is never formed.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "TERMINAL-PROPER-POWER-ROTATION-TYPING",
+      "predicate": "Terminal (2), all-ones, proper power (2,2)->(2), and rotations of (1,1,3) require distinct terminal/d<=0/primitive/rotation semantics; a rotation quotient loses the distinguished decoder.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "UNBOUNDED-RUN-DROP-AND-LATTICE-STATE",
+      "predicate": "2^N-1 has arbitrarily long valuation-one prefixes and unbounded gap coordinates; starts 7 and 23 share 1,1 then diverge. No bounded state, block, or fixed-modulus lattice closure is uniform in p.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "CHARGE-MATCHING-ENDPOINT-AND-TARGET-BOUNDARY",
+      "predicate": "All r02/r03 charges and matchers retain their failures: endpoint residual is D, exact-return surplus is zero, and all downstream target/release nodes remain separate and open.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "RATIONAL-122-INTEGRALITY-ANTI-GENERALIZATION",
+      "predicate": "Primitive rational return word (1,2,2) has m=23/5 and S=(0,252/5,144/5,0): it is excluded from integer lattice/divisibility domains, yet positivity, irreducibility, renewal, and rotation mechanisms that do not use the denominators work unchanged and fail INTEGRALITY_DOES_NO_WORK.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "LATTICE-GCD-CONTENT-LIFT",
+      "predicate": "Exact integer pre-return card (34,47) has gcd of strict S_k equal to 48; dividing content does not decode a smaller integer prompt card, while retaining full lift data provides no descent.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "PRIMITIVE-RETURN-NONCIRCULARITY",
+      "predicate": "Strict-prefix exact return itself forbids interior zero vertices, so an irreducible lattice return is automatic; no arithmetic contradiction, proper decomposition, or forbidden return follows without restating a target predicate.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "ROTATION-DECODER-AND-UNBOUNDED-P",
+      "predicate": "Rotations (1,1,3),(1,3,1),(3,1,1) have B=19,31,49 and different path signs; deleting the cut tag loses the minimum decoder, retaining it loses quotient advantage, and state growth with arbitrary p remains unbounded.",
+      "status": "TRIGGERED"
+    }
+  ],
+  "limitations": [
+    "Zero survivors rejects only five explicit lattice definitions; it does not refute all arithmetic lattice approaches or the target node.",
+    "The recurrence/divisibility lemmas are lossless reformulations of integer orbit gaps and do not exclude a primitive return.",
+    "(34,47) is a pre-return prompt candidate, not a full core; rational (1,2,2) is an anti-generalization, not an integer target witness.",
+    "No finite machine obligation with a separate uniform reduction theorem was produced, so compiler routing is unauthorized."
+  ],
+  "nonclaims": [
+    "No claim that uniform-family rejection, canonical-core emptiness, N8, F1-X, F1, F0, R, or the Collatz conjecture is established or refuted.",
+    "No claim that exact arithmetic, bounded search, validation, hashes, or author judgment is independent verification.",
+    "No survivor, proof candidate, certificate, formalization, fresh audit verdict, readiness promotion, external review, or release is asserted."
+  ],
+  "open_obligations": [
+    "OBL-UFR-R04-01 remains open for an advantageous finite lattice factorization/decomposition with full decoder and arbitrary finite unbounded p.",
+    "OBL-UFR-R04-02 remains the decisive r04 failure: derive a genuinely arithmetic contradiction, proper decomposition with well-founded lift, or typed terminal exception for every primitive nonterminal exact return.",
+    "HYP-UFR-R05-DISTINGUISHED-CYCLIC-CUT-RESULTANT: retain all cyclic affine cuts plus the original minimum tag and test whether exact integer divisibility gives a primitive gcd/resultant obstruction unavailable over rational returns.",
+    "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION, canonical-core emptiness, both N8 branches, and every downstream node."
+  ],
+  "proof_obligation_dag": {
+    "edges": [
+      {
+        "from": [
+          "OBL-UFR-R04-01-INTEGER-LATTICE-EXCURSION-CORRECTNESS",
+          "OBL-UFR-R04-02-LATTICE-TO-UNIFORM-REJECTION"
+        ],
+        "semantics": "candidate AND implication only; second premise open and no survivor",
+        "to": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+      },
+      {
+        "from": [
+          "C1",
+          "C2",
+          "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION"
+        ],
+        "semantics": "imported fixed conditional AND edge only",
+        "to": "OBL-PD-R01-CANONICAL-CORE-EMPTY"
+      },
+      {
+        "from": [
+          "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+          "fixed audited PD normalization lemmas"
+        ],
+        "semantics": "imported conditional AND edge only",
+        "to": "OBL-N8-R01-PERIODIC-DIVISIBILITY"
+      },
+      {
+        "from": [
+          "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+          "OBL-N8-R01-APERIODIC-IMAGE",
+          "fixed split lemmas"
+        ],
+        "semantics": "imported conditional AND edge; both branch exclusions open",
+        "to": "N8"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "C1/C2/C3",
+        "status": "imported fixed AUDIT_PASS at exact narrow scopes; not re-audited"
+      },
+      {
+        "id": "LEM-C-UFR-R04-01/02/03",
+        "status": "candidate-complete author-side identities/observation; theorem-neutral"
+      },
+      {
+        "id": "OBL-UFR-R04-01-INTEGER-LATTICE-EXCURSION-CORRECTNESS",
+        "status": "candidate-complete only for normalized gap representation A; open for any advantageous factor/decomposition tool"
+      },
+      {
+        "id": "OBL-UFR-R04-02-LATTICE-TO-UNIFORM-REJECTION",
+        "status": "open universally; author-side REF for five r04 definitions"
+      },
+      {
+        "id": "BR-UFR-R04-04-LATTICE-TO-UNIFORM-REJECTION",
+        "status": "candidate AND bridge only; no surviving premises"
+      },
+      {
+        "id": "HYP-UFR-R05-DISTINGUISHED-CYCLIC-CUT-RESULTANT",
+        "status": "new sibling hypothesis only"
+      },
+      {
+        "id": "OBL-PD-CORE-R01-UNIFORM-FAMILY-REJECTION",
+        "status": "open decisive cut"
+      },
+      {
+        "id": "OBL-PD-R01-CANONICAL-CORE-EMPTY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-PERIODIC-DIVISIBILITY",
+        "status": "open"
+      },
+      {
+        "id": "OBL-N8-R01-APERIODIC-IMAGE",
+        "status": "open"
+      },
+      {
+        "id": "N8/N4/N1/F1-X/F1/F0/R",
+        "status": "open downstream; proof_candidate none; release FAIL"
+      }
+    ]
+  },
+  "representations": [
+    {
+      "description": "Source: the full prompt card (p,m,b,A,B) and its ordered weighted excursion S_k. Codomain: finite integer states (k,A_k,b_k,S_k,q_k) with q_k=S_k/(2^(A_k+1)3^(p-k))=(m_k-m)/2. The exact recurrence is Delta_(k+1)=3Delta_k+2^A_k[1-m(2^b_k-3)] and S_(k+1)=S_k+3^(p-k-1)2^A_k[1-m(2^b_k-3)]; decoder m_k=m+2q_k retains the distinguished minimum, all rotations remain tagged, and terminal/proper powers are separate. For integer starts q_k is integral; rational (1,2,2) has S=(0,252/5,144/5,0), so it is inapplicable for an integer-lattice reason. But the integer predicate is only that odd-orbit gaps are integers: positivity/zero are exactly m_k>m and m_p=m. First failed predicate INTEGRALITY_DOES_NO_WORK / STRICT_THEOREM_ADVANTAGE. (34,47) is a cheapest integer pre-return nondecoder: all strict S_k are positive while S_34<0. Author-side DEF-C/LEM-C, non-TCB.",
+      "id": "PLE-R04-A-NORMALIZED-ORBIT-GAP-LATTICE",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source: the integer vertices S_1,...,S_(p-1); codomain: content c=gcd(|S_k|) and primitive lattice segment S/c, with the full word/start retained as lift data. The rational (1,2,2) is outside the integer content domain. Exact integer cards need not have content one: (34,47) has gcd of strict S_k equal to 48. Dividing by c generally destroys the powers-of-two/three orbit-gap decoder and constructs no smaller positive integer prompt card; keeping m,b,A as lift data prevents size descent. Proper power (2,2)->(2) handles only nonprimitive words. First failed predicate LATTICE_GCD_CONTENT_LIFT: no target-preserving well-founded lift for primitive scope. Author-side REF, non-TCB.",
+      "id": "PLE-R04-B-CONTENT-GCD-DESCENT",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source: an exact-return path S_0=S_p=0 with S_k>0 for 0<k<p; codomain: its factorization at interior zero vertices into primitive lattice excursions, ties by earliest cut. The construction and decoder are exact for arbitrary finite p, but every in-scope strict-minimum candidate has no interior zero by definition, so it is already one irreducible block. Claiming a proper decomposition contradicts the source strict-prefix condition rather than deriving arithmetic structure. Rational (1,2,2) is likewise a positive irreducible return, so the proposed mechanism works unchanged over rational excursions. First failed predicates PRIMITIVE_RETURN_NONCIRCULARITY and INTEGRALITY_DOES_NO_WORK. Author-side REF, non-TCB.",
+      "id": "PLE-R04-C-IRREDUCIBLE-RENEWAL-RETURN",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source: (S_k,A_k,b_k) with exact divisibility 2^(A_k+1)3^(p-k)|S_k for integer odd starts; codomain: the finite p-dependent residue/order table of q_k=S_k/(2^(A_k+1)3^(p-k)) and valuation guards. The decoder is exact only if unbounded integers q_k, A_k, p, and the full distinguished word are retained. Any bounded modulus/state loses order and lift semantics; retaining them all is an invertible restatement of m_k=m+2q_k. The rational (1,2,2) fails divisibility/integrality, but no universal integer incompatibility follows. The 2^N-1 family forces unbounded q/state. First failed predicates UNBOUNDED_P_LATTICE_STATE and STRICT_THEOREM_ADVANTAGE. Author-side REF, non-TCB.",
+      "id": "PLE-R04-D-DIVISIBILITY-FILTERED-VERTEX-AUTOMATON",
+      "status": "REJECTED"
+    },
+    {
+      "description": "Source: every cyclic cut of a primitive valuation word, each retaining its affine B, rational return B/d, path, and tag identifying the original minimum; codomain: the tagged orbit of lattice/rational excursions with lexicographic cut order. Rotations of (1,1,3) have B=19,31,49 and paths with incompatible signs; the least rotation does not preserve the distinguished minimum decoder. Keeping the original tag and full affine data repairs correctness but collapses to separate source paths and yields no new decomposition. Rational (1,2,2) shows the same rotation issue without integer leverage. First failed predicate ROTATION_DISTINGUISHED_DECODER / INTEGRALITY_DOES_NO_WORK. Author-side REF, non-TCB.",
+      "id": "PLE-R04-E-ROTATION-COVARIANT-CUT-LATTICE",
+      "status": "REJECTED"
+    }
+  ],
+  "root_state": {
+    "F1": "open",
+    "F1-X": "open",
+    "R": "open",
+    "proof_candidate": "none",
+    "root_release_gate": "FAIL"
+  },
+  "schema_version": "collatz-p1-artifact-product/v1",
+  "survivors": [],
+  "zero_survivor_branch": {
+    "next_action": "Preserve r01/r02/r03 and all five r04 killed lattice routes; classify ordinary NO_GO_MATHEMATICAL in collatzproof. Route sibling HYP-UFR-R05-DISTINGUISHED-CYCLIC-CUT-RESULTANT: retain the original minimum tag and test whether exact integer return d|B forces a nontrivial gcd/resultant obstruction across all cyclic affine cuts, with correctness and target-connection obligations separate and terminal/proper-power cases typed.",
+    "valid": true
+  }
+}
